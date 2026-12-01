@@ -5,16 +5,16 @@
   if (!el) return;
 
   const DAYS = [
-    { color: '#3498db', stops: [
+    { color: '#3B82F6', stops: [
       ['La Torre Tours (Tupiza)', -21.44566, -65.71886], ['El Sillar', -21.45060, -65.81769], ['Ciudad del Encanto', -21.44271, -66.60851],
       ['San Pablo de Lípez', -21.63487, -66.64057], ['San Antonio de Lípez', -21.77386, -66.88633], ['Quetena Chico', -22.19730, -67.35393]] },
-    { color: '#e67e22', stops: [
+    { color: '#F97316', stops: [
       ['Quetena Chico', -22.19730, -67.35393], ['Laguna Hedionda Sur', -22.45945, -67.38521], ['Salar de Chalviri', -22.47374, -67.55934],
       ['Desierto Salvador Dalí', -22.62157, -67.66798], ['Laguna Verde', -22.79534, -67.83611], ['Sol de Mañana', -22.45342, -67.76826], ['Laguna Colorada', -22.20493, -67.75493]] },
-    { color: '#d4a40c', stops: [
+    { color: '#D4A000', stops: [
       ['Laguna Colorada', -22.20493, -67.75493], ['Árbol de Piedra', -22.04154, -67.89435], ["Laguna Q'ara", -21.89979, -67.86765],
       ['Julaca', -20.84897, -67.59607], ['Villa Candelaria', -20.63805, -67.60644]] },
-    { color: '#27ae60', stops: [
+    { color: '#22C55E', stops: [
       ['Villa Candelaria', -20.63805, -67.60644], ['Isla Incahuasi', -20.24203, -67.62524], ['Uyuni', -20.46182, -66.82160]] },
   ];
   const LABELLED = new Set(['La Torre Tours (Tupiza)', 'Quetena Chico', 'Laguna Verde', 'Laguna Colorada', 'Villa Candelaria', 'Isla Incahuasi', 'Uyuni']);
@@ -54,7 +54,7 @@
     map.fitBounds(all);
 
     // Enlace con el itinerario: abrir un día resalta su tramo; tocar un tramo abre el día.
-    const days = [...document.querySelectorAll('.t-itin .day')];
+    const days = [...document.querySelectorAll('.t-itin details.day')];
     const focus = (i) => {
       lines.forEach((ln, j) => ln.setStyle({ opacity: i === -1 || i === j ? 0.95 : 0.25, weight: i === j ? 7 : 5 }));
       days.forEach((d, j) => d.classList.toggle('is-active', i === j));
