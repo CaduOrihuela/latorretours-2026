@@ -5,7 +5,7 @@
   "type": "info",
   "section": null,
   "meta": {
-    "title": "Hospedagem Básica"
+    "title": "Hospedagem básica"
   },
   "h1": "PRONTO PARA A AVENTURA?",
   "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
@@ -36,7 +36,16 @@
     },
     {
       "type": "slides",
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/img/wp/quetena2.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/quetena3.jpeg",
+          "alt": ""
+        }
+      ],
       "items": []
     },
     {
@@ -50,7 +59,20 @@
     },
     {
       "type": "slides",
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/img/wp/polques2.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques3.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques5.jpeg",
+          "alt": ""
+        }
+      ],
       "items": []
     },
     {
@@ -64,7 +86,20 @@
     },
     {
       "type": "slides",
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/img/wp/huayllajara3.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/huayllajara1.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/huayllajara6.jpeg",
+          "alt": ""
+        }
+      ],
       "items": []
     },
     {
@@ -78,7 +113,20 @@
     },
     {
       "type": "slides",
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/img/wp/villamar2.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques3.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques5.jpeg",
+          "alt": ""
+        }
+      ],
       "items": []
     },
     {
@@ -92,7 +140,20 @@
     },
     {
       "type": "slides",
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/img/wp/candelaria10.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/candelaria2.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/candelaria6.jpeg",
+          "alt": ""
+        }
+      ],
       "items": []
     },
     {

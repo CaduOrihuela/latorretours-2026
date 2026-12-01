@@ -1,0 +1,138 @@
+{
+  "key": "tours-in-tupiza",
+  "path": "/tours-in-tupiza/",
+  "lang": "en",
+  "type": "hub",
+  "section": "tupiza",
+  "meta": {
+    "title": "Tours in Tupiza"
+  },
+  "h1": "TOURS AROUND TUPIZA",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "TOURS AROUND TUPIZA"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "THE BEAUTIFUL JEWEL OF BOLIVIA"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Turning dreams into real stories to tell"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "SURROUNDINGS OF TUPIZA"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/jeep_tour-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "JEEP TOURS HALF AND FULL DAY"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 35"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>A comfortable way to visit our beautiful sights. Tupiza is a delightful valley known for the red hills that surround the city and for its multicolored canyons and landscapes…</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/tours-in-tupiza/jeep-tours-around-tupiza/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/la_torre_tupiza-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "HORSEBACK RIDING FROM 3 HOURS TO 3 DAYS"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 35"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>An adventurous way to visit our beautiful landscapes around Tupiza while enjoying the nature, flora, and fauna. You will have an unforgettable experience in the Bolivian Old West…</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/tours-in-tupiza/horse-tours-around-tupiza/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/toroyoj-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "TRIATHLON FULL DAY TRIP"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 80"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>A nice combination of 3 activities for visiting our beautiful landscapes around Tupiza: 3 hours by jeep, 3 hours on horseback, and 1 hour of biking or trekking…</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/tours-in-tupiza/triathlon-in-tupiza/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "JEEP TOURS",
+      "subtitle": "HALF AND FULL DAY",
+      "priceFrom": "from USD 35",
+      "text": "A comfortable way to visit our beautiful sights. Tupiza is a delightful valley known for the red hills that surround the city and for its multicolored canyons and landscapes…",
+      "href": "/tours-in-tupiza/jeep-tours-around-tupiza/",
+      "image": "/assets/img/wp/jeep_tour-444.jpg",
+      "cat": []
+    },
+    {
+      "title": "HORSEBACK RIDING",
+      "subtitle": "FROM 3 HOURS TO 3 DAYS",
+      "priceFrom": "from USD 35",
+      "text": "An adventurous way to visit our beautiful landscapes around Tupiza while enjoying the nature, flora, and fauna. You will have an unforgettable experience in the Bolivian Old West…",
+      "href": "/tours-in-tupiza/horse-tours-around-tupiza/",
+      "image": "/assets/img/wp/la_torre_tupiza-444.jpg",
+      "cat": []
+    },
+    {
+      "title": "TRIATHLON",
+      "subtitle": "FULL DAY TRIP",
+      "priceFrom": "from USD 80",
+      "text": "A nice combination of 3 activities for visiting our beautiful landscapes around Tupiza: 3 hours by jeep, 3 hours on horseback, and 1 hour of biking or trekking…",
+      "href": "/tours-in-tupiza/triathlon-in-tupiza/",
+      "image": "/assets/img/wp/toroyoj-444.jpg",
+      "cat": []
+    }
+  ]
+}

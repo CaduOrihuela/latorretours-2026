@@ -11,7 +11,6 @@
     "images": "node scripts/images.mjs",
     "i18n:export": "node scripts/i18n-export.mjs",
     "i18n:apply": "node scripts/i18n-apply.mjs",
-    "i18n:fill": "node scripts/i18n-fill.mjs",
     "build": "eleventy",
     "build:preview": "PATH_PREFIX=/latorretours-2026/sitio/ NOINDEX=1 OUT_DIR=dist-preview eleventy",
     "dev": "eleventy --serve --port=8080",

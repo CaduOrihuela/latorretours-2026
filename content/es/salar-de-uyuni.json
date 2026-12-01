@@ -18,7 +18,7 @@
     {
       "type": "heading",
       "level": 1,
-      "text": "DÓNDE LA TIERRA ENCUENTRA EL CIELO"
+      "text": "DONDE LA TIERRA SE ENCUENTRA CON EL CIELO"
     },
     {
       "type": "heading",
@@ -28,12 +28,12 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "POR FAVOR SELECCIONA UNA CATEGORÍA"
+      "text": "POR FAVOR, SELECCIONA UNA CATEGORÍA"
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "TOUR ESTÁNDAR"
+      "text": "TOURS ESTÁNDAR"
     },
     {
       "type": "heading",
@@ -52,7 +52,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Visita el Salar de Uyuni con rutas estándar desde Tupiza, Uyuni o San Pedro de Atacama.</p>"
+      "html": "<p>Visita el Salar de Uyuni por las rutas estándar desde Tupiza, Uyuni o San Pedro de Atacama.</p>"
     },
     {
       "type": "image",
@@ -63,7 +63,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Tour de 4 días de Tupiza a UyuniTour Estándar"
+      "text": "tour de 4 días de tupiza a uyuni Tour estándar"
     },
     {
       "type": "heading",
@@ -72,12 +72,12 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Descubre el Salar más grande del mundo con 10.582 kilómetros cuadrados ubicado al suroeste de Bolivia. Esta región semidesértica, de tierras volcánicas encierra en su interior recursos naturales de extraordinaria belleza unidos por una característica sorprendente: el color. El Salar de Uyuni y las impresionantes lagunas, Verde y Colorada son sus mejores exponentes.</p>"
+      "html": "<p>Descubre el salar más grande del mundo, con 10.582 km², ubicado en el suroeste de Bolivia. Esta región semidesértica de tierras volcánicas guarda recursos naturales de extraordinaria belleza, unidos por una característica sorprendente: el color. El Salar de Uyuni y las lagunas Celeste, Verde y Colorada son sus mejores exponentes.</p>"
     },
     {
       "type": "button",
       "text": "LEER MÁS",
-      "href": "/es/salar-de-uyuni/4-days-tupiza-uyuni/"
+      "href": "/salar-de-uyuni/4-days-tupiza-uyuni/"
     },
     {
       "type": "image",
@@ -88,7 +88,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "3 días desde San Pedro AtacamaTour Estándar"
+      "text": "tour de 3 días desde san pedro Tour estándar"
     },
     {
       "type": "heading",
@@ -97,12 +97,12 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Si vienes de Chile, este es el viaje adecuado para ti, te unirás al viaje estándar de 4 días Tupiza – Uyuni, a partir del segundo día sin perderte ninguna atracción principal, visitarás el salar más grande del mundo, lagunas de colores, géiseres, aguas termales y más…</p>"
+      "html": "<p>Si vienes desde Chile, este es el tour indicado para ti: te unirás al tour estándar de 4 días Tupiza – Uyuni a partir del segundo día, sin perderte ningún atractivo principal. Visitarás el salar más grande del mundo, lagunas de colores, géiseres, aguas termales y más…</p>"
     },
     {
       "type": "button",
       "text": "LEER MÁS",
-      "href": "/es/salar-de-uyuni/3-days-san-pedro-uyuni/"
+      "href": "/salar-de-uyuni/3-days-san-pedro-uyuni/"
     },
     {
       "type": "image",
@@ -113,7 +113,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Tour de 3 días de Tupiza/Uyuni a San PedroTour Estándar"
+      "text": "tour de 3 días de tupiza/uyuni a san pedro Tour estándar"
     },
     {
       "type": "heading",
@@ -122,12 +122,12 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Si tu próximo destino es Chile, esta es la mejor opción para ti, visitarás los principales atractivos de la región como el Salar de Uyuni, las lagunas de colores, los géiseres, los desiertos y al final del recorrido cruzarás la frontera y ir a San Pedro de Atacama.</p>"
+      "html": "<p>Si tu próximo destino es Chile, esta es la mejor opción para ti: visitarás los principales atractivos de la región, como el Salar de Uyuni, las lagunas de colores, los géiseres y los desiertos, y al final del tour cruzarás la frontera para seguir hasta San Pedro de Atacama.</p>"
     },
     {
       "type": "button",
       "text": "LEER MÁS",
-      "href": "/es/salar-de-uyuni/3-days-uyuni-san-pedro/"
+      "href": "/salar-de-uyuni/3-days-uyuni-san-pedro/"
     },
     {
       "type": "image",
@@ -138,7 +138,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Tour de 3 días de Uyuni a UyuniTour Estándar"
+      "text": "Tour de 3 días de Uyuni a Uyuni Tour estándar"
     },
     {
       "type": "heading",
@@ -147,21 +147,21 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Wste es el viaje estándar de 3 días de Uyuni a Uyuni, donde verá el Salar más grande del mundo con 10,582 kilómetros cuadrados ubicado en el suroeste de Bolivia. La Reserva Nacional Eduardo Abaroa es otro de los principales atractivos de este recorrido, donde verás Laguna Verde, Laguna colorada y más…</p>"
+      "html": "<p>Este es el tour estándar de 3 días de Uyuni a Uyuni, en el que verás el salar más grande del mundo, con 10.582 kilómetros cuadrados, ubicado en el suroeste de Bolivia. La Reserva Nacional Eduardo Abaroa es otro de los principales atractivos de este tour: allí verás la Laguna Verde, la Laguna Colorada y más…</p>"
     },
     {
       "type": "button",
       "text": "LEER MÁS",
-      "href": "/es/salar-de-uyuni/3-days-uyuni-uyuni/"
+      "href": "/salar-de-uyuni/3-days-uyuni-uyuni/"
     },
     {
       "type": "heading",
       "level": 3,
-      "text": "TOURS AL SALAR DE UYUNI CON VOLCANES"
+      "text": "TOURS AL SALAR DE UYUNI ESCALANDO VOLCANES"
     },
     {
       "type": "text-editor",
-      "html": "<p>Visite el Salar de Uyuni y escale uno o más de los increíbles volcanes de esta región.</p>"
+      "html": "<p>Visita el Salar de Uyuni y escala uno o más de los increíbles volcanes de esta región.</p>"
     },
     {
       "type": "image",
@@ -172,7 +172,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Volcán Uturuncu5 días de tour"
+      "text": "volcán uturuncu tour de 5 días"
     },
     {
       "type": "heading",
@@ -181,12 +181,12 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Este es el tour estándar del salar a Uyuni, agregando la escalada al volcán Uturuncu (6008 m.s.n.m.), una vez en la cima, verá una hermosa vista de la Laguna Celeste y toda la zona de Los Lípez, este volcán es el más alto de la región, es fácil escalarlo, pero la altitud puede dificultarlo.</p>"
+      "html": "<p>Es el tour estándar del salar hasta Uyuni, al que se suma el ascenso al volcán Uturuncu (6.008 msnm). Desde la cima tendrás una hermosa vista de la Laguna Celeste y de toda la zona de Los Lípez. Es el volcán más alto de la región; es fácil de escalar, pero la altura puede complicarlo.</p>"
     },
     {
       "type": "button",
       "text": "LEER MÁS",
-      "href": "/es/salar-de-uyuni/5-days-tupiza-uyuni-uturuncu/"
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-uturuncu/"
     },
     {
       "type": "image",
@@ -197,7 +197,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Volcán Licancabur5 días de tour"
+      "text": "volcán licancabur tour de 5 días"
     },
     {
       "type": "heading",
@@ -206,12 +206,12 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Este es el tour estándar del salar a Uyuni, agregando la escalada al volcán Licancabur (5916 m.s.n.m.), una vez en la cima, verá una hermosa vista de la Laguna Verde y la Laguna Blanca, este es el volcán más difícil de escalar.</p>"
+      "html": "<p>Es el tour estándar del salar hasta Uyuni, al que se suma el ascenso al volcán Licancabur (5.916 msnm). Desde la cima tendrás una hermosa vista de la Laguna Verde y la Laguna Blanca. Es el volcán más difícil de escalar.</p>"
     },
     {
       "type": "button",
       "text": "LEER MÁS",
-      "href": "/es/salar-de-uyuni/5-days-tupiza-uyuni-licancabur/"
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-licancabur/"
     },
     {
       "type": "image",
@@ -222,7 +222,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Volcán Tunupa5 días de tour"
+      "text": "volcán tunupa tour de 5 días"
     },
     {
       "type": "heading",
@@ -231,12 +231,12 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Este es el tour estándar del salar, agregando la escalada al volcán Tunupa (5432 m.s.n.m.), una vez en la cima, verá una hermosa vista de los dos salares más grandes de Bolivia, el Salar de Uyuni y el Salar de Coipasa, este es el volcán más fácil de escalar.</p>"
+      "html": "<p>Es el tour estándar del salar, al que se suma el ascenso al volcán Tunupa (5.432 msnm). Desde la cima tendrás una hermosa vista de los dos salares más grandes de Bolivia, el Salar de Uyuni y el Salar de Coipasa. Es el volcán más fácil de escalar.</p>"
     },
     {
       "type": "button",
       "text": "LEER MÁS",
-      "href": "/es/salar-de-uyuni/5-days-tupiza-uyuni-tunupa/"
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-tunupa/"
     },
     {
       "type": "image",
@@ -247,7 +247,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Amante de Volcanes7 días de tour"
+      "text": "amantes de los volcanes tour de 7 días"
     },
     {
       "type": "heading",
@@ -256,12 +256,12 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Si el tour estándar al salar no es suficiente y eres amante de la escalada, combinamos el tour estándar al salar con los tres volcanes de la región: Uturuncu, Licancabur y Tunupa.</p>"
+      "html": "<p>Si el tour estándar del salar no es suficiente para ti y eres amante de la escalada, lo combinamos con los tres volcanes de la región: Uturuncu, Licancabur y Tunupa.</p>"
     },
     {
       "type": "button",
       "text": "LEER MÁS",
-      "href": "/es/salar-de-uyuni/7-days-tupiza-uyuni-climbing-lovers/"
+      "href": "/salar-de-uyuni/7-days-tupiza-uyuni-climbing-lovers/"
     },
     {
       "type": "heading",
@@ -270,7 +270,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Visita el Salar de Uyuni como pocas personas lo hacen, visitando atractivos menos comunes o por rutas no convencionales.</p>"
+      "html": "<p>Visita el Salar de Uyuni como pocos lo hacen, conociendo atractivos menos visitados o siguiendo rutas no convencionales.</p>"
     },
     {
       "type": "image",
@@ -281,7 +281,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "Laguna Celeste y Ciudad de Roma5 días de tour"
+      "text": "laguna celeste y ciudad de roma tour de 5 días"
     },
     {
       "type": "heading",
@@ -290,12 +290,12 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Este es el tour estándar al Salar de Uyuni, añadiendo la espectacular Ciudad de Roma y la Laguna Celeste. También podrás ver el Volcán Uturuncu, pequeños pueblos y mucho más…</p>"
+      "html": "<p>Es el tour estándar del salar hasta Uyuni, al que se suman la espectacular Ciudad de Roma y la Laguna Celeste. También podrás ver el volcán Uturuncu, pequeños pueblos y mucho más…</p>"
     },
     {
       "type": "button",
       "text": "LEER MÁS",
-      "href": "/es/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/"
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/"
     },
     {
       "type": "image",
@@ -306,7 +306,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "full lipez tour6 días de tour"
+      "text": "tour completo por los lípez tour de 6 días"
     },
     {
       "type": "heading",
@@ -315,12 +315,12 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Si desea visitar todos los lugares alrededor del salar de Uyuni, debe tomar este tour, además del tour estándar, visitará toda el área de Los Lipez, incluida Ciudad del Encanto, Ciudad de Roma, Laguna Celeste, Laguna Negra y más (podemos incluir un volcán si está interesado).</p>"
+      "html": "<p>Si quieres conocer todos los lugares alrededor del Salar de Uyuni, este es el tour que debes tomar: además del recorrido estándar, visitarás toda la zona de Los Lípez, incluidas la Ciudad del Encanto, la Ciudad de Roma, la Laguna Celeste, la Laguna Negra y más (podemos incluir un volcán si te interesa).</p>"
     },
     {
       "type": "button",
       "text": "LEER MÁS",
-      "href": "/es/salar-de-uyuni/6-day-trip-tupiza-uyuni-full-lipez-tour/"
+      "href": "/salar-de-uyuni/6-day-trip-tupiza-uyuni-full-lipez-tour/"
     },
     {
       "type": "image",
@@ -331,7 +331,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "atacama y salar de uyuni6 días de tour"
+      "text": "atacama y salar de uyuni tour de 6 días"
     },
     {
       "type": "heading",
@@ -340,43 +340,43 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Si quieres visitar Bolivia y una parte de Chile a tu manera, combinamos el tour estándar al salar de Uyuni con los principales atractivos de San Pedro de Atacama como los Geysers del Tatio, el Valle de la Luna y la Laguna Cejar. En este tour pasarás un día y medio en San Pedro de Atacama y luego continuarás con el tour del salar hasta Uyuni.</p>"
+      "html": "<p>Si quieres conocer Bolivia y, de paso, una parte de Chile, combinamos el tour estándar del salar con los principales atractivos de San Pedro de Atacama, como los géiseres del Tatio, el Valle de la Luna y la Laguna Cejar. En este tour pasarás un día y medio en San Pedro y luego continuarás con el tour del salar hasta Uyuni.</p>"
     },
     {
       "type": "button",
       "text": "LEER MÁS",
-      "href": "/es/salar-de-uyuni/6-days-tupiza-san-pedro-atacama-uyuni/"
+      "href": "/salar-de-uyuni/6-days-tupiza-san-pedro-atacama-uyuni/"
     }
   ],
   "cards": [
     {
-      "title": "Tour de 4 días de Tupiza a Uyuni",
-      "subtitle": "Tour Estándar",
+      "title": "tour de 4 días de tupiza a uyuni",
+      "subtitle": "Tour estándar",
       "priceFrom": "desde USD 297",
-      "text": "Descubre el Salar más grande del mundo con 10.582 kilómetros cuadrados ubicado al suroeste de Bolivia. Esta región semidesértica, de tierras volcánicas encierra en su interior recursos naturales de extraordinaria belleza unidos por una característica sorprendente: el color. El Salar de Uyuni y las impresionantes lagunas, Verde y Colorada son sus mejores exponentes.",
-      "href": "/es/salar-de-uyuni/4-days-tupiza-uyuni/",
+      "text": "Descubre el salar más grande del mundo, con 10.582 km², ubicado en el suroeste de Bolivia. Esta región semidesértica de tierras volcánicas guarda recursos naturales de extraordinaria belleza, unidos por una característica sorprendente: el color. El Salar de Uyuni y las lagunas Celeste, Verde y Colorada son sus mejores exponentes.",
+      "href": "/salar-de-uyuni/4-days-tupiza-uyuni/",
       "image": "/assets/img/wp/salar_agua-444.jpg",
       "cat": [
         "standard"
       ]
     },
     {
-      "title": "3 días desde San Pedro Atacama",
-      "subtitle": "Tour Estándar",
+      "title": "tour de 3 días desde san pedro",
+      "subtitle": "Tour estándar",
       "priceFrom": "desde USD 327",
-      "text": "Si vienes de Chile, este es el viaje adecuado para ti, te unirás al viaje estándar de 4 días Tupiza – Uyuni, a partir del segundo día sin perderte ninguna atracción principal, visitarás el salar más grande del mundo, lagunas de colores, géiseres, aguas termales y más…",
-      "href": "/es/salar-de-uyuni/3-days-san-pedro-uyuni/",
+      "text": "Si vienes desde Chile, este es el tour indicado para ti: te unirás al tour estándar de 4 días Tupiza – Uyuni a partir del segundo día, sin perderte ningún atractivo principal. Visitarás el salar más grande del mundo, lagunas de colores, géiseres, aguas termales y más…",
+      "href": "/salar-de-uyuni/3-days-san-pedro-uyuni/",
       "image": "/assets/img/wp/geysers-444.jpg",
       "cat": [
         "standard"
       ]
     },
     {
-      "title": "Tour de 3 días de Tupiza/Uyuni a San Pedro",
-      "subtitle": "Tour Estándar",
+      "title": "tour de 3 días de tupiza/uyuni a san pedro",
+      "subtitle": "Tour estándar",
       "priceFrom": "desde USD 307",
-      "text": "Si tu próximo destino es Chile, esta es la mejor opción para ti, visitarás los principales atractivos de la región como el Salar de Uyuni, las lagunas de colores, los géiseres, los desiertos y al final del recorrido cruzarás la frontera y ir a San Pedro de Atacama.",
-      "href": "/es/salar-de-uyuni/3-days-uyuni-san-pedro/",
+      "text": "Si tu próximo destino es Chile, esta es la mejor opción para ti: visitarás los principales atractivos de la región, como el Salar de Uyuni, las lagunas de colores, los géiseres y los desiertos, y al final del tour cruzarás la frontera para seguir hasta San Pedro de Atacama.",
+      "href": "/salar-de-uyuni/3-days-uyuni-san-pedro/",
       "image": "/assets/img/wp/laguna_verde-444.jpg",
       "cat": [
         "standard"
@@ -384,76 +384,76 @@
     },
     {
       "title": "Tour de 3 días de Uyuni a Uyuni",
-      "subtitle": "Tour Estándar",
+      "subtitle": "Tour estándar",
       "priceFrom": "desde USD 277",
-      "text": "Wste es el viaje estándar de 3 días de Uyuni a Uyuni, donde verá el Salar más grande del mundo con 10,582 kilómetros cuadrados ubicado en el suroeste de Bolivia. La Reserva Nacional Eduardo Abaroa es otro de los principales atractivos de este recorrido, donde verás Laguna Verde, Laguna colorada y más…",
-      "href": "/es/salar-de-uyuni/3-days-uyuni-uyuni/",
+      "text": "Este es el tour estándar de 3 días de Uyuni a Uyuni, en el que verás el salar más grande del mundo, con 10.582 kilómetros cuadrados, ubicado en el suroeste de Bolivia. La Reserva Nacional Eduardo Abaroa es otro de los principales atractivos de este tour: allí verás la Laguna Verde, la Laguna Colorada y más…",
+      "href": "/salar-de-uyuni/3-days-uyuni-uyuni/",
       "image": "/assets/img/wp/isla_incahuasi-444.jpg",
       "cat": [
         "standard"
       ]
     },
     {
-      "title": "Volcán Uturuncu",
-      "subtitle": "5 días de tour",
+      "title": "volcán uturuncu",
+      "subtitle": "tour de 5 días",
       "priceFrom": "desde USD 297",
-      "text": "Este es el tour estándar del salar a Uyuni, agregando la escalada al volcán Uturuncu (6008 m.s.n.m.), una vez en la cima, verá una hermosa vista de la Laguna Celeste y toda la zona de Los Lípez, este volcán es el más alto de la región, es fácil escalarlo, pero la altitud puede dificultarlo.",
-      "href": "/es/salar-de-uyuni/5-days-tupiza-uyuni-uturuncu/",
+      "text": "Es el tour estándar del salar hasta Uyuni, al que se suma el ascenso al volcán Uturuncu (6.008 msnm). Desde la cima tendrás una hermosa vista de la Laguna Celeste y de toda la zona de Los Lípez. Es el volcán más alto de la región; es fácil de escalar, pero la altura puede complicarlo.",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-uturuncu/",
       "image": "/assets/img/wp/volcan_uturuncu-444.jpg",
       "cat": [
         "volcanoes"
       ]
     },
     {
-      "title": "Volcán Licancabur",
-      "subtitle": "5 días de tour",
+      "title": "volcán licancabur",
+      "subtitle": "tour de 5 días",
       "priceFrom": "desde USD 297",
-      "text": "Este es el tour estándar del salar a Uyuni, agregando la escalada al volcán Licancabur (5916 m.s.n.m.), una vez en la cima, verá una hermosa vista de la Laguna Verde y la Laguna Blanca, este es el volcán más difícil de escalar.",
-      "href": "/es/salar-de-uyuni/5-days-tupiza-uyuni-licancabur/",
+      "text": "Es el tour estándar del salar hasta Uyuni, al que se suma el ascenso al volcán Licancabur (5.916 msnm). Desde la cima tendrás una hermosa vista de la Laguna Verde y la Laguna Blanca. Es el volcán más difícil de escalar.",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-licancabur/",
       "image": "/assets/img/wp/volcan_licancabur_4-444.jpg",
       "cat": [
         "volcanoes"
       ]
     },
     {
-      "title": "Volcán Tunupa",
-      "subtitle": "5 días de tour",
+      "title": "volcán tunupa",
+      "subtitle": "tour de 5 días",
       "priceFrom": "desde USD 297",
-      "text": "Este es el tour estándar del salar, agregando la escalada al volcán Tunupa (5432 m.s.n.m.), una vez en la cima, verá una hermosa vista de los dos salares más grandes de Bolivia, el Salar de Uyuni y el Salar de Coipasa, este es el volcán más fácil de escalar.",
-      "href": "/es/salar-de-uyuni/5-days-tupiza-uyuni-tunupa/",
+      "text": "Es el tour estándar del salar, al que se suma el ascenso al volcán Tunupa (5.432 msnm). Desde la cima tendrás una hermosa vista de los dos salares más grandes de Bolivia, el Salar de Uyuni y el Salar de Coipasa. Es el volcán más fácil de escalar.",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-tunupa/",
       "image": "/assets/img/wp/volcan_tunupa-444.jpg",
       "cat": [
         "volcanoes"
       ]
     },
     {
-      "title": "Amante de Volcanes",
-      "subtitle": "7 días de tour",
+      "title": "amantes de los volcanes",
+      "subtitle": "tour de 7 días",
       "priceFrom": "desde USD 447",
-      "text": "Si el tour estándar al salar no es suficiente y eres amante de la escalada, combinamos el tour estándar al salar con los tres volcanes de la región: Uturuncu, Licancabur y Tunupa.",
-      "href": "/es/salar-de-uyuni/7-days-tupiza-uyuni-climbing-lovers/",
+      "text": "Si el tour estándar del salar no es suficiente para ti y eres amante de la escalada, lo combinamos con los tres volcanes de la región: Uturuncu, Licancabur y Tunupa.",
+      "href": "/salar-de-uyuni/7-days-tupiza-uyuni-climbing-lovers/",
       "image": "/assets/img/wp/volcan_licancabur_2-444.jpg",
       "cat": [
         "volcanoes"
       ]
     },
     {
-      "title": "Laguna Celeste y Ciudad de Roma",
-      "subtitle": "5 días de tour",
+      "title": "laguna celeste y ciudad de roma",
+      "subtitle": "tour de 5 días",
       "priceFrom": "desde USD 297",
-      "text": "Este es el tour estándar al Salar de Uyuni, añadiendo la espectacular Ciudad de Roma y la Laguna Celeste. También podrás ver el Volcán Uturuncu, pequeños pueblos y mucho más…",
-      "href": "/es/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/",
+      "text": "Es el tour estándar del salar hasta Uyuni, al que se suman la espectacular Ciudad de Roma y la Laguna Celeste. También podrás ver el volcán Uturuncu, pequeños pueblos y mucho más…",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/",
       "image": "/assets/img/wp/laguna_celeste-444.jpg",
       "cat": [
         "special"
       ]
     },
     {
-      "title": "tour completo de lípez",
-      "subtitle": "6 días de tour",
+      "title": "tour completo por los lípez",
+      "subtitle": "tour de 6 días",
       "priceFrom": "desde USD 397",
-      "text": "Si desea visitar todos los lugares alrededor del salar de Uyuni, debe tomar este tour, además del tour estándar, visitará toda el área de Los Lipez, incluida Ciudad del Encanto, Ciudad de Roma, Laguna Celeste, Laguna Negra y más (podemos incluir un volcán si está interesado).",
-      "href": "/es/salar-de-uyuni/6-day-trip-tupiza-uyuni-full-lipez-tour/",
+      "text": "Si quieres conocer todos los lugares alrededor del Salar de Uyuni, este es el tour que debes tomar: además del recorrido estándar, visitarás toda la zona de Los Lípez, incluidas la Ciudad del Encanto, la Ciudad de Roma, la Laguna Celeste, la Laguna Negra y más (podemos incluir un volcán si te interesa).",
+      "href": "/salar-de-uyuni/6-day-trip-tupiza-uyuni-full-lipez-tour/",
       "image": "/assets/img/wp/ciudad_de_roma-444.jpg",
       "cat": [
         "special"
@@ -461,10 +461,10 @@
     },
     {
       "title": "atacama y salar de uyuni",
-      "subtitle": "6 días de tour",
+      "subtitle": "tour de 6 días",
       "priceFrom": "desde USD 597",
-      "text": "Si quieres visitar Bolivia y una parte de Chile a tu manera, combinamos el tour estándar al salar de Uyuni con los principales atractivos de San Pedro de Atacama como los Geysers del Tatio, el Valle de la Luna y la Laguna Cejar. En este tour pasarás un día y medio en San Pedro de Atacama y luego continuarás con el tour del salar hasta Uyuni.",
-      "href": "/es/salar-de-uyuni/6-days-tupiza-san-pedro-atacama-uyuni/",
+      "text": "Si quieres conocer Bolivia y, de paso, una parte de Chile, combinamos el tour estándar del salar con los principales atractivos de San Pedro de Atacama, como los géiseres del Tatio, el Valle de la Luna y la Laguna Cejar. En este tour pasarás un día y medio en San Pedro y luego continuarás con el tour del salar hasta Uyuni.",
+      "href": "/salar-de-uyuni/6-days-tupiza-san-pedro-atacama-uyuni/",
       "image": "/assets/img/wp/geysers_2-444.jpg",
       "cat": [
         "special"

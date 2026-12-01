@@ -1,0 +1,38 @@
+{
+  "key": "privacy-policy",
+  "path": "/privacy-policy/",
+  "lang": "en",
+  "type": "info",
+  "section": null,
+  "meta": {
+    "title": "Privacy Policy"
+  },
+  "h1": "READY FOR THE ADVENTURE?",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "READY FOR THE ADVENTURE?"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "COME AND JOIN US"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Turning dreams into real stories to tell"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PRIVACY POLICY"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>This Privacy Policy sets out the terms under which La Torre Tours uses and protects the information its users provide when using its website. The company is committed to the security of its users’ data. When we ask you to fill in personal information fields by which you can be identified, we do so ensuring that the information will be used only in accordance with the terms of this document. However, this Privacy Policy may change or be updated over time, so we strongly recommend that you review this page regularly to make sure you agree with any changes.</p><h4><b>Information we collect:</b></h4><p>Our website may collect personal information such as your full name, WhatsApp number, email address, and demographic information. When necessary, specific information may also be required to process an order, make a delivery, or issue an invoice.</p><h4><b>How we use the information we collect:</b></h4><p>Our website uses the information to provide the best possible service, in particular to keep a record of users and services.</p><p>We may periodically send emails through our site with special offers, new products, and other advertising information that we consider relevant or beneficial to you. These emails will be sent to the address you provide, and you may cancel them at any time.</p><p>La Torre Tours is firmly committed to keeping your information secure. We use the most advanced systems and update them constantly to ensure that there is no unauthorized access.</p><h4><b>Use of Cookies:</b></h4><p>A cookie is a file that is sent to your computer with a request for permission to be stored there. Once you accept, the file is created, and the cookie then provides information about web traffic and makes future visits easier for returning visitors.</p><p>Cookies also allow a website to recognize you individually and therefore provide you with the best personalized service. This website uses cookies to identify which pages are visited and how often. This information is used only for statistical analysis and is then permanently deleted. You can delete cookies from your computer at any time. However, cookies help websites provide a better service, and they do not give access to information from your computer or about you unless you choose to provide it directly. You can accept or decline the use of cookies; however, most browsers accept cookies automatically because they make for a better web service. You can also change your computer’s settings to decline cookies. If you decline them, you may not be able to use some of our services.</p><h4><b>Links to third parties:</b></h4><p>This website may contain links to other sites that may be of interest to you. Once you click on these links and leave our page, we no longer have control over the site you are redirected to, and we are therefore not responsible for the terms, the privacy, or the protection of your data on those third-party sites. Those sites are subject to their own privacy policies, so we recommend that you consult them to confirm that you agree with them.</p><h4><b>Control of your personal information:</b></h4><p>You can restrict the collection or use of the personal information you provide to our website at any time. Each time you are asked to fill in a form, such as a user registration form, you can check or uncheck the option to receive information by email.</p><p>If you have checked the option to receive our newsletter or advertising, you can cancel it at any time. The company will not sell, transfer, or distribute the personal information it collects without your consent, unless required to do so by a competent judicial or fiscal authority by means of a court order, a fiscal requirement, or a similar instrument. La Torre Tours reserves the right to change the terms of this Privacy Policy at any time.</p>"
+    }
+  ]
+}

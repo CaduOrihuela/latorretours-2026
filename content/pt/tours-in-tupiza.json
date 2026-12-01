@@ -7,18 +7,18 @@
   "meta": {
     "title": "Passeios em Tupiza"
   },
-  "h1": "PASSEIOS EM TUPIZA",
+  "h1": "PASSEIOS NOS ARREDORES DE TUPIZA",
   "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
   "blocks": [
     {
       "type": "heading",
       "level": 1,
-      "text": "PASSEIOS EM TUPIZA"
+      "text": "PASSEIOS NOS ARREDORES DE TUPIZA"
     },
     {
       "type": "heading",
       "level": 1,
-      "text": "A JOIA BELA DA BOLIVIA"
+      "text": "A BELA JOIA DA BOLÍVIA"
     },
     {
       "type": "heading",
@@ -39,7 +39,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "PASSEIO EM CARROMEIO DIA E DIA INTEIRO"
+      "text": "PASSEIOS DE JIPE MEIO DIA E DIA INTEIRO"
     },
     {
       "type": "heading",
@@ -48,12 +48,12 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Uma maneira confortável de visitar nossos belos lugares, Tupiza é um vale encantado caracterizado por colinas vermelhas que cercam a cidade e seus cânions e paisagens multicoloridas...</p>"
+      "html": "<p>Uma maneira confortável de conhecer nossos belos lugares: Tupiza é um vale encantador, marcado pelos morros vermelhos que cercam a cidade e por seus cânions e paisagens multicoloridas…</p>"
     },
     {
       "type": "button",
       "text": "LEIA MAIS",
-      "href": "/pt/tours-in-tupiza/jeep-tours-around-tupiza/"
+      "href": "/tours-in-tupiza/jeep-tours-around-tupiza/"
     },
     {
       "type": "image",
@@ -64,7 +64,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "PASSEIOS A CAVALODESDE 3 HORAS ATÉ 3 DIAS"
+      "text": "PASSEIOS A CAVALO DE 3 HORAS A 3 DIAS"
     },
     {
       "type": "heading",
@@ -73,12 +73,12 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Uma opção de aventura para visitar nossas belas paisagens ao redor de Tupiza, apreciando a natureza, a flora e a fauna, você terá uma experiência inesquecível no velho oeste boliviano...</p>"
+      "html": "<p>Uma opção de aventura para conhecer as belas paisagens ao redor de Tupiza, apreciando a natureza, a flora e a fauna: você terá uma experiência inesquecível pelo velho oeste boliviano…</p>"
     },
     {
       "type": "button",
       "text": "LEIA MAIS",
-      "href": "/pt/tours-in-tupiza/horse-tours-around-tupiza/"
+      "href": "/tours-in-tupiza/horse-tours-around-tupiza/"
     },
     {
       "type": "image",
@@ -89,7 +89,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "TRIATHLONDIA INTEIRO"
+      "text": "TRIATLO PASSEIO DE DIA INTEIRO"
     },
     {
       "type": "heading",
@@ -98,39 +98,39 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Uma bela combinação de 3 atividades para visitar nossas belas paisagens, você terá 3 horas de carro, 3 horas de cavalo e 1 hora de bike ou trilha...</p>"
+      "html": "<p>Uma boa combinação de 3 atividades para conhecer as belas paisagens ao redor de Tupiza: são 3 horas de jipe, 3 horas a cavalo e 1 hora de bike ou caminhada…</p>"
     },
     {
       "type": "button",
       "text": "LEIA MAIS",
-      "href": "/pt/tours-in-tupiza/triathlon-in-tupiza/"
+      "href": "/tours-in-tupiza/triathlon-in-tupiza/"
     }
   ],
   "cards": [
     {
-      "title": "PASSEIO EM CARRO",
+      "title": "PASSEIOS DE JIPE",
       "subtitle": "MEIO DIA E DIA INTEIRO",
       "priceFrom": "a partir de USD 35",
-      "text": "Uma maneira confortável de visitar nossos belos lugares, Tupiza é um vale encantado caracterizado por colinas vermelhas que cercam a cidade e seus cânions e paisagens multicoloridas...",
-      "href": "/pt/tours-in-tupiza/jeep-tours-around-tupiza/",
+      "text": "Uma maneira confortável de conhecer nossos belos lugares: Tupiza é um vale encantador, marcado pelos morros vermelhos que cercam a cidade e por seus cânions e paisagens multicoloridas…",
+      "href": "/tours-in-tupiza/jeep-tours-around-tupiza/",
       "image": "/assets/img/wp/jeep_tour-444.jpg",
       "cat": []
     },
     {
       "title": "PASSEIOS A CAVALO",
-      "subtitle": "DESDE 3 HORAS ATÉ 3 DIAS",
+      "subtitle": "DE 3 HORAS A 3 DIAS",
       "priceFrom": "a partir de USD 35",
-      "text": "Uma opção de aventura para visitar nossas belas paisagens ao redor de Tupiza, apreciando a natureza, a flora e a fauna, você terá uma experiência inesquecível no velho oeste boliviano...",
-      "href": "/pt/tours-in-tupiza/horse-tours-around-tupiza/",
+      "text": "Uma opção de aventura para conhecer as belas paisagens ao redor de Tupiza, apreciando a natureza, a flora e a fauna: você terá uma experiência inesquecível pelo velho oeste boliviano…",
+      "href": "/tours-in-tupiza/horse-tours-around-tupiza/",
       "image": "/assets/img/wp/la_torre_tupiza-444.jpg",
       "cat": []
     },
     {
-      "title": "TRIATHLON",
-      "subtitle": "DIA INTEIRO",
+      "title": "TRIATLO",
+      "subtitle": "PASSEIO DE DIA INTEIRO",
       "priceFrom": "a partir de USD 80",
-      "text": "Uma bela combinação de 3 atividades para visitar nossas belas paisagens, você terá 3 horas de carro, 3 horas de cavalo e 1 hora de bike ou trilha...",
-      "href": "/pt/tours-in-tupiza/triathlon-in-tupiza/",
+      "text": "Uma boa combinação de 3 atividades para conhecer as belas paisagens ao redor de Tupiza: são 3 horas de jipe, 3 horas a cavalo e 1 hora de bike ou caminhada…",
+      "href": "/tours-in-tupiza/triathlon-in-tupiza/",
       "image": "/assets/img/wp/toroyoj-444.jpg",
       "cat": []
     }

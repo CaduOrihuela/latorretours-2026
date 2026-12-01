@@ -5,15 +5,15 @@
   "type": "info",
   "section": null,
   "meta": {
-    "title": "Hospedaje Básico"
+    "title": "Hospedaje básico"
   },
-  "h1": "LISTO PARA LA AVENTURA?",
+  "h1": "¿LISTO PARA LA AVENTURA?",
   "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
   "blocks": [
     {
       "type": "heading",
       "level": 1,
-      "text": "LISTO PARA LA AVENTURA?"
+      "text": "¿LISTO PARA LA AVENTURA?"
     },
     {
       "type": "heading",
@@ -32,11 +32,20 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Quetena es un pequeño pueblo donde viven alrededor de 500 personas; la altitud es de aproximadamente 4.191 m.s.n.m. En invierno (junio – agosto), la temperatura por la noche puede llegar a -25 °C.</p><p><b>SERVICIOS BÁSICOS:</b> Los servicios básicos son muy limitados; por ejemplo, la electricidad solo funciona hasta las 10 p.m. Por otro lado, si quieres ducharte, te recomendamos hacerlo apenas llegues, alrededor de las 6pm – 7pm, porque las tuberías de agua suelen congelarse por la mañana y no es posible tomar una ducha caliente antes de las 8 am.</p><p><b>CALEFACCIÓN:</b> No hay calefacción en este tipo de hospedaje.</p>"
+      "html": "<p>Quetena es un pequeño pueblo donde viven alrededor de 500 personas; la altitud es de aproximadamente 4.191 msnm. En invierno (junio – agosto), la temperatura por la noche puede llegar a -25 °C.</p><p><b>SERVICIOS BÁSICOS:</b> Los servicios básicos son muy limitados; por ejemplo, la electricidad solo funciona hasta las 10:00 pm. Por otro lado, si quieres ducharte, te recomendamos hacerlo apenas llegues, entre las 6:00 pm y las 7:00 pm, porque las tuberías de agua suelen congelarse por la mañana y no es posible tomar una ducha caliente antes de las 8:00 am.</p><p><b>CALEFACCIÓN:</b> No hay calefacción en este tipo de hospedaje.</p>"
     },
     {
       "type": "slides",
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/img/wp/quetena2.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/quetena3.jpeg",
+          "alt": ""
+        }
+      ],
       "items": []
     },
     {
@@ -46,11 +55,24 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Las Aguas Termales de Polques son fuentes termales ubicadas en el Parque Nacional Eduardo Abaroa. En este lugar hay alrededor de cinco hospedajes básicos; la altitud es de 4.396 m.s.n.m.</p><p><b>SERVICIOS BÁSICOS:</b> Los servicios básicos son muy limitados; por ejemplo, la electricidad solo funciona hasta las 10 p.m. Si quieres ducharte, te recomendamos hacerlo después de llegar a este pueblo, alrededor de las 6pm – 7pm, porque las tuberías de agua suelen congelarse por la mañana y no es posible tomar una ducha caliente antes de las 8 am.</p><p><b>CALEFACCIÓN:</b> Hay calefacción en la habitación privada con baño privado; funciona con gas natural y a veces no huele bien.</p>"
+      "html": "<p>Las Aguas Termales de Polques están en el Parque Nacional Eduardo Abaroa. En este lugar hay alrededor de cinco hospedajes básicos; la altitud es de 4.396 msnm.</p><p><b>SERVICIOS BÁSICOS:</b> Los servicios básicos son muy limitados; por ejemplo, la electricidad solo funciona hasta las 10:00 pm. Si quieres ducharte, te recomendamos hacerlo después de llegar a este pueblo, entre las 6:00 pm y las 7:00 pm, porque las tuberías de agua suelen congelarse por la mañana y no es posible tomar una ducha caliente antes de las 8:00 am.</p><p><b>CALEFACCIÓN:</b> Hay calefacción en la habitación privada con baño privado; funciona con gas natural y a veces no huele bien.</p>"
     },
     {
       "type": "slides",
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/img/wp/polques2.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques3.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques5.jpeg",
+          "alt": ""
+        }
+      ],
       "items": []
     },
     {
@@ -60,11 +82,24 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Huayllajara es un pueblo ubicado a unos 5 km de la Laguna Colorada. Aquí se encuentran los hospedajes para pernoctar en Lípez. La altitud es de 4.242 m.s.n.m.</p><p><b>SERVICIOS BÁSICOS:</b> Los servicios básicos son muy limitados; por ejemplo, la electricidad solo funciona hasta las 10 p.m. Si quieres ducharte, te recomendamos hacerlo después de llegar a este pueblo, alrededor de las 6pm – 7pm, porque las tuberías de agua suelen congelarse por la mañana y no es posible tomar una ducha caliente antes de las 8 am.</p><p><b>CALEFACCIÓN:</b> NO hay calefacción en la habitación.</p>"
+      "html": "<p>Huayllajara es un pueblo ubicado a unos 5 km de la Laguna Colorada. Aquí están los hospedajes donde se pasa la noche en Lípez. La altitud es de 4.242 msnm.</p><p><b>SERVICIOS BÁSICOS:</b> Los servicios básicos son muy limitados; por ejemplo, la electricidad solo funciona hasta las 10:00 pm. Si quieres ducharte, te recomendamos hacerlo después de llegar a este pueblo, entre las 6:00 pm y las 7:00 pm, porque las tuberías de agua suelen congelarse por la mañana y no es posible tomar una ducha caliente antes de las 8:00 am.</p><p><b>CALEFACCIÓN:</b> NO hay calefacción en la habitación.</p>"
     },
     {
       "type": "slides",
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/img/wp/huayllajara3.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/huayllajara1.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/huayllajara6.jpeg",
+          "alt": ""
+        }
+      ],
       "items": []
     },
     {
@@ -74,11 +109,24 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Villa Mar es un pueblo de la zona de Lípez; tiene alrededor de 346 habitantes y una altitud de 4.017 m.s.n.m.</p><p><b>SERVICIOS BÁSICOS:</b> En este pueblo hay electricidad las 24 horas. Aun así, también es recomendable que te duches después de llegar a este pueblo, alrededor de las 6pm – 7pm, porque las tuberías de agua suelen congelarse por la mañana y no es posible tomar una ducha caliente antes de las 8 am.</p><p><b>CALEFACCIÓN:</b> Hay calefacción en las habitaciones privadas con baño privado.</p>"
+      "html": "<p>Villa Mar es un pueblo de la zona de Lípez; tiene alrededor de 346 habitantes y una altitud de 4.017 msnm.</p><p><b>SERVICIOS BÁSICOS:</b> En este pueblo hay electricidad las 24 horas. Aun así, también es recomendable que te duches después de llegar a este pueblo, entre las 6:00 pm y las 7:00 pm, porque las tuberías de agua suelen congelarse por la mañana y no es posible tomar una ducha caliente antes de las 8:00 am.</p><p><b>CALEFACCIÓN:</b> Hay calefacción en las habitaciones privadas con baño privado.</p>"
     },
     {
       "type": "slides",
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/img/wp/villamar2.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques3.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques5.jpeg",
+          "alt": ""
+        }
+      ],
       "items": []
     },
     {
@@ -88,11 +136,24 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Villa Candelaria es un pueblo del municipio de Colcha K; tiene alrededor de 125 habitantes y una altitud de 3.700 m.s.n.m.</p><p><b>SERVICIOS BÁSICOS:</b> En este pueblo hay electricidad las 24 horas. Aun así, también es recomendable que te duches después de llegar a este pueblo, alrededor de las 6pm – 7pm, porque las tuberías de agua suelen congelarse por la mañana y no es posible tomar una ducha caliente antes de las 8 am.</p><p><b>CALEFACCIÓN:</b> NO hay calefacción en las habitaciones con baño privado.</p>"
+      "html": "<p>Villa Candelaria es un pueblo del municipio de Colcha K; tiene alrededor de 125 habitantes y una altitud de 3.700 msnm.</p><p><b>SERVICIOS BÁSICOS:</b> En este pueblo hay electricidad las 24 horas. Aun así, también es recomendable que te duches después de llegar a este pueblo, entre las 6:00 pm y las 7:00 pm, porque las tuberías de agua suelen congelarse por la mañana y no es posible tomar una ducha caliente antes de las 8:00 am.</p><p><b>CALEFACCIÓN:</b> NO hay calefacción en las habitaciones con baño privado.</p>"
     },
     {
       "type": "slides",
-      "images": [],
+      "images": [
+        {
+          "src": "/assets/img/wp/candelaria10.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/candelaria2.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/candelaria6.jpeg",
+          "alt": ""
+        }
+      ],
       "items": []
     },
     {

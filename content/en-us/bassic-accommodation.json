@@ -1,0 +1,190 @@
+{
+  "key": "bassic-accommodation",
+  "path": "/bassic-accommodation/",
+  "lang": "en",
+  "type": "info",
+  "section": null,
+  "meta": {
+    "title": "Basic Accommodation"
+  },
+  "h1": "READY FOR THE ADVENTURE?",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "READY FOR THE ADVENTURE?"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "COME AND JOIN US"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Turning dreams into real stories to tell"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "QUETENA"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Quetena is a small village of around 500 people, at an altitude of around 4,191 m above sea level. On winter nights (June–August), the temperature can drop to -25 °C.</p><p><b>BASIC SERVICES:</b> Basic services are very limited; for example, electricity is available only until 10:00 pm. If you want to take a shower, plan to do so as soon as you arrive, between 6:00 and 7:00 pm, because the water pipes usually freeze in the morning and a hot shower is not possible before 8:00 am.</p><p><b>HEATING:</b> There is no heating in this kind of accommodation.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [
+        {
+          "src": "/assets/img/wp/quetena2.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/quetena3.jpeg",
+          "alt": ""
+        }
+      ],
+      "items": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "POLQUES"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>The Aguas Termales de Polques are hot springs in Eduardo Abaroa National Park. There are around five basic accommodations here, at an altitude of 4,396 m above sea level.</p><p><b>BASIC SERVICES:</b> Basic services are very limited; for example, electricity is available only until 10:00 pm. If you want to take a shower, plan to do so after you arrive, between 6:00 and 7:00 pm, because the water pipes usually freeze in the morning and a hot shower is not possible before 8:00 am.</p><p><b>HEATING:</b> The private rooms with private bathrooms have heating. It runs on natural gas and sometimes gives off an unpleasant smell.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [
+        {
+          "src": "/assets/img/wp/polques2.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques3.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques5.jpeg",
+          "alt": ""
+        }
+      ],
+      "items": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "HUAYLLAJARA"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Huayllajara is a village about 5 km from Laguna Colorada. This is where the lodgings for overnight stays in Lípez are located. The altitude is 4,242 m above sea level.</p><p><b>BASIC SERVICES:</b> Basic services are very limited; for example, electricity is available only until 10:00 pm. If you want to take a shower, plan to do so after you arrive, between 6:00 and 7:00 pm, because the water pipes usually freeze in the morning and a hot shower is not possible before 8:00 am.</p><p><b>HEATING:</b> There is NO heating in the room.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [
+        {
+          "src": "/assets/img/wp/huayllajara3.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/huayllajara1.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/huayllajara6.jpeg",
+          "alt": ""
+        }
+      ],
+      "items": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "VILLAMAR"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Villa Mar is a village in the Lípez region with about 346 residents and an elevation of 4,017 m above sea level.</p><p><b>BASIC SERVICES:</b> This village has electricity 24 hours a day. Even so, we recommend taking a shower after you arrive, between 6:00 and 7:00 pm, because the water pipes usually freeze in the morning and a hot shower is not possible before 8:00 am.</p><p><b>HEATING:</b> There is heating in the private rooms with private bathrooms.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [
+        {
+          "src": "/assets/img/wp/villamar2.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques3.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques5.jpeg",
+          "alt": ""
+        }
+      ],
+      "items": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "VILLA CANDELARIA - SALT HOSTEL"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Villa Candelaria is a village in the municipality of Colcha K with about 125 residents and an elevation of 3,700 m above sea level.</p><p><b>BASIC SERVICES:</b> This village has electricity 24 hours a day. Even so, we recommend taking a shower after you arrive, between 6:00 and 7:00 pm, because the water pipes usually freeze in the morning and a hot shower is not possible before 8:00 am.</p><p><b>HEATING:</b> There is NO heating in the rooms with private bathrooms.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [
+        {
+          "src": "/assets/img/wp/candelaria10.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/candelaria2.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/candelaria6.jpeg",
+          "alt": ""
+        }
+      ],
+      "items": []
+    },
+    {
+      "type": "icon-box",
+      "title": "[email protected]",
+      "text": "",
+      "href": "https://book.latorretours-tupiza.com/mail"
+    },
+    {
+      "type": "icon-box",
+      "title": "+591 26942633",
+      "text": "",
+      "href": "https://book.latorretours-tupiza.com/tel"
+    },
+    {
+      "type": "icon-box",
+      "title": "+591 76751355",
+      "text": "",
+      "href": "http://book.latorretours-tupiza.com/wp"
+    },
+    {
+      "type": "icon-box",
+      "title": "@torretours",
+      "text": "",
+      "href": "https://book.latorretours-tupiza.com/ig"
+    },
+    {
+      "type": "icon-box",
+      "title": "@latorretours",
+      "text": "",
+      "href": "https://book.latorretours-tupiza.com/fb"
+    }
+  ]
+}

@@ -7,13 +7,13 @@
   "meta": {
     "title": "Cómo llegar a Tupiza"
   },
-  "h1": "LISTO PARA LA AVENTURA?",
+  "h1": "¿LISTO PARA LA AVENTURA?",
   "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
   "blocks": [
     {
       "type": "heading",
       "level": 1,
-      "text": "LISTO PARA LA AVENTURA?"
+      "text": "¿LISTO PARA LA AVENTURA?"
     },
     {
       "type": "heading",
@@ -39,11 +39,11 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "En bus: Hay buses diarios que salen a las 7:30 pm u 8:00 pm y llegan alrededor de las 6:30 am o 7:00 am. Algunas empresas son: Expreso Tupiza, Trans Illimani, Panamericana Bus, Trans del Sur 1. Por favor, pide un bus cama, leito o Suite. La mejor es Expreso Tupiza; puedes reservar en línea en este sitio: https://www.ticketsbolivia.com/, donde tienes que elegir salida desde La Paz y destino Villazón (frontera con Argentina); la última parada o ciudad es Villazón y Tupiza es una parada antes. El bus Suite cuesta generalmente alrededor de 37 USD, el bus Cama alrededor de 27 USD y el bus Normal alrededor de 15 USD.",
+          "text": "En bus: Hay buses diarios que salen a las 7:30 pm u 8:00 pm y llegan alrededor de las 6:30 am o 7:00 am. Algunas empresas son: Expreso Tupiza, Trans Illimani, Panamericana Bus, Trans del Sur 1. Por favor, pide un bus cama, leito o Suite. La mejor es Expreso Tupiza; puedes reservar en línea en este sitio: https://www.ticketsbolivia.com/, donde tienes que elegir salida desde La Paz y destino Villazón (frontera con Argentina); la última parada o ciudad es Villazón y Tupiza es una parada antes. El bus Suite cuesta generalmente alrededor de USD 37, el bus Cama alrededor de USD 27 y el bus Normal alrededor de USD 15.",
           "href": "https://www.ticketsbolivia.com/"
         },
         {
-          "text": "En avión + bus: Puedes tomar el vuelo de La Paz a Uyuni. En este sitio web puedes comprar tu pasaje de avión: https://www.boa.bo/ y luego tomar un bus a Tupiza o uno de los taxis compartidos que en Bolivia se llaman rapiditos. A veces, cuando tenemos un tour que termina ese día, podemos ir a la terminal de buses de Uyuni, recogerte a las 2pm y llevarte a Tupiza (llegando alrededor de las 5 – 6 pm); este traslado cuesta 15 USD.",
+          "text": "En avión + bus: Puedes tomar el vuelo de La Paz a Uyuni. En este sitio web puedes comprar tu pasaje de avión: https://www.boa.bo/ y luego tomar un bus a Tupiza o uno de los taxis compartidos que en Bolivia se llaman rapiditos. A veces, cuando tenemos un tour que termina ese día, podemos ir a la terminal de buses de Uyuni, recogerte a las 2:00 pm y llevarte a Tupiza (llegando entre las 5:00 pm y las 6:00 pm); este traslado cuesta USD 15.",
           "href": ""
         }
       ]
@@ -57,15 +57,15 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "En bus: Hay buses diarios a las 10:00 am, 2:00 pm y 6:00 pm, que llegan alrededor de las 6:30 am o 7:00 am. Algunas empresas son: ATL, Trans Segovia, Expreso Tupiza, Trans Illimani, Panamericana Bus, Trans del Sur 1. El pasaje cuesta generalmente unos 3 USD. No se puede reservar en línea, solo en la boletería.",
+          "text": "En bus: Hay buses diarios a las 10:00 am, 2:00 pm y 6:00 pm, que llegan alrededor de las 6:30 am o 7:00 am. Algunas empresas son: ATL, Trans Segovia, Expreso Tupiza, Trans Illimani, Panamericana Bus, Trans del Sur 1. El pasaje cuesta generalmente unos USD 3. No se puede reservar en línea, solo en la boletería.",
           "href": ""
         },
         {
-          "text": "En minivan compartida o rapiditos: Tienes que ir a la antigua terminal de buses de Villazón, donde puedes tomar un taxi compartido (en Bolivia se les llama \"rapiditos\"). Salen casi cada media hora: necesitan reunir un grupo de 6 pasajeros para salir, y juntar a 6 personas generalmente toma alrededor de media hora; ellos se encargan de completar el auto, no te preocupes por eso. El pasaje cuesta generalmente unos 3-4 USD. No se puede reservar en línea, solo en la boletería.",
+          "text": "En minivan compartida o rapiditos: Tienes que ir a la antigua terminal de buses de Villazón, donde puedes tomar un taxi compartido (en Bolivia se les llama \"rapiditos\"). Salen casi cada media hora: necesitan reunir un grupo de 6 pasajeros para salir, y juntar a 6 personas generalmente toma alrededor de media hora; ellos se encargan de completar el vehículo, no te preocupes por eso. El pasaje cuesta generalmente unos USD 3-4. No se puede reservar en línea, solo en la boletería.",
           "href": ""
         },
         {
-          "text": "En auto privado: Podemos ir a recogerte en un traslado privado. Cuesta 50 USD por el auto, en el que pueden viajar de 1 a 5 pasajeros.",
+          "text": "En vehículo privado: Podemos ir a recogerte en un traslado privado. Cuesta USD 50 por el vehículo, en el que pueden viajar de 1 a 5 pasajeros.",
           "href": ""
         }
       ]
@@ -79,15 +79,15 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "En bus: Hay buses diarios a las 8:00 am, 12:00 pm y 9:00 pm. El viaje dura 5 horas. Algunas empresas son: Expreso Tupiza, Oglobo, Panamericana Bus. El pasaje cuesta generalmente unos 8-10 USD. No se puede reservar en línea, solo en la boletería.",
+          "text": "En bus: Hay buses diarios a las 8:00 am, 12:00 pm y 9:00 pm. El viaje dura 5 horas. Algunas empresas son: Expreso Tupiza, Oglobo, Panamericana Bus. El pasaje cuesta generalmente unos USD 8-10. No se puede reservar en línea, solo en la boletería.",
           "href": ""
         },
         {
-          "text": "En minivan compartida o rapiditos: Tienes que ir a la antigua terminal de buses de Potosí, donde puedes tomar un taxi compartido (en Bolivia se les llama \"rapiditos\"). Salen en cuanto tienen un grupo completo de 6 pasajeros; juntar a 6 personas generalmente toma unas 2 - 3 horas; ellos se encargan de completar el auto, no te preocupes por eso. El pasaje cuesta generalmente unos 12 USD.",
+          "text": "En minivan compartida o rapiditos: Tienes que ir a la antigua terminal de buses de Potosí, donde puedes tomar un taxi compartido (en Bolivia se les llama \"rapiditos\"). Salen en cuanto tienen un grupo completo de 6 pasajeros; juntar a 6 personas generalmente toma unas 2 a 3 horas; ellos se encargan de completar el vehículo, no te preocupes por eso. El pasaje cuesta generalmente unos USD 12.",
           "href": ""
         },
         {
-          "text": "En auto privado: Podemos ir a recogerte en un traslado privado. Cuesta 200 USD por el auto, en el que pueden viajar de 1 a 5 pasajeros.",
+          "text": "En vehículo privado: Podemos ir a recogerte en un traslado privado. Cuesta USD 200 por el vehículo, en el que pueden viajar de 1 a 5 pasajeros.",
           "href": ""
         }
       ]
@@ -101,11 +101,11 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "En bus: Hay buses diarios a las 6:00 pm y 9:00 pm. El viaje dura 8 horas. Algunas empresas son: 6 de Octubre Bus, El Inca Bus. El pasaje cuesta generalmente unos 15-20 USD. Puedes reservar en línea: https://www.ticketsbolivia.com/. Si quieres viajar de día, tienes que viajar de Sucre a Potosí y luego de Potosí a Tupiza.",
+          "text": "En bus: Hay buses diarios a las 6:00 pm y 9:00 pm. El viaje dura 8 horas. Algunas empresas son: 6 de Octubre Bus, El Inca Bus. El pasaje cuesta generalmente unos USD 15-20. Puedes reservar en línea: https://www.ticketsbolivia.com/. Si quieres viajar de día, tienes que ir de Sucre a Potosí y luego de Potosí a Tupiza.",
           "href": "https://www.ticketsbolivia.com/"
         },
         {
-          "text": "En auto privado: Podemos ir a recogerte en un traslado privado. Cuesta 300 USD por el auto, en el que pueden viajar de 1 a 5 pasajeros.",
+          "text": "En vehículo privado: Podemos ir a recogerte en un traslado privado. Cuesta USD 300 por el vehículo, en el que pueden viajar de 1 a 5 pasajeros.",
           "href": ""
         }
       ]
@@ -119,11 +119,11 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "En bus: Hay buses diarios a las 9:00 am y 9:00 pm. El viaje dura 5 horas. Algunas empresas son: Trans Juarez, Trans SAMA y Narvaez Bus. El pasaje cuesta generalmente unos 8 - 12 USD. Puedes reservar en línea: https://www.ticketsbolivia.com/.",
+          "text": "En bus: Hay buses diarios a las 9:00 am y 9:00 pm. El viaje dura 5 horas. Algunas empresas son: Trans Juarez, Trans SAMA y Narvaez Bus. El pasaje cuesta generalmente unos USD 8-12. Puedes reservar en línea: https://www.ticketsbolivia.com/.",
           "href": "https://www.ticketsbolivia.com/"
         },
         {
-          "text": "En auto privado: Podemos ir a recogerte en un traslado privado. Cuesta 200 USD por el auto, en el que pueden viajar de 1 a 5 pasajeros.",
+          "text": "En vehículo privado: Podemos ir a recogerte en un traslado privado. Cuesta USD 200 por el vehículo, en el que pueden viajar de 1 a 5 pasajeros.",
           "href": ""
         }
       ]

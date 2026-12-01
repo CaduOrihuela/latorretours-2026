@@ -22,12 +22,12 @@ export default {
   excluded: {
     fees: {
       icon: 'ticket-simple',
-      title: { en: 'Entrance fees', es: 'Entradas', pt: 'Entradas', fr: 'Droits d’entrée', it: 'Ingressi' },
+      title: { en: 'Entrance fees', es: 'Entradas', pt: 'Ingressos', fr: 'Droits d’entrée', it: 'Ingressi' },
       // {bs} se rellena con el total en bolivianos cuando se conoce (ver feesBs); si no, queda vacío.
       text: {
-        en: 'Paid in cash along the route, in bolivianos{bs}. There are no ATMs: withdraw before you leave.',
-        es: 'Se pagan en efectivo durante la ruta, en bolivianos{bs}. No hay cajeros: retira antes de salir.',
-        pt: 'Pagas em dinheiro durante o roteiro, em bolivianos{bs}. Não há caixas eletrônicos: saque antes de sair.',
+        en: 'Paid in cash along the route, in bolivianos{bs}. There are no ATMs: withdraw cash before you leave.',
+        es: 'Se pagan en efectivo durante la ruta, en bolivianos{bs}. No hay cajeros: retira efectivo antes de salir.',
+        pt: 'Pagos em dinheiro durante o roteiro, em bolivianos{bs}. Não há caixas eletrônicos: saque antes de sair.',
         fr: 'À payer en espèces en cours de route, en bolivianos{bs}. Pas de distributeur : retirez de l’argent avant le départ.',
         it: 'Si pagano in contanti lungo il percorso, in bolivianos{bs}. Non ci sono bancomat: prelevate prima di partire.',
       },
@@ -47,7 +47,7 @@ export default {
     bathrooms: {
       icon: 'restroom',
       badge: '~1 USD/{use}',
-      title: { en: 'Public bathrooms', es: 'Baños públicos', pt: 'Banheiros públicos', fr: 'Toilettes publiques', it: 'Bagni pubblici' },
+      title: { en: 'Public restrooms', es: 'Baños públicos', pt: 'Banheiros públicos', fr: 'Toilettes publiques', it: 'Bagni pubblici' },
       text: {
         en: 'Scarce along the route. Carry toilet paper and coins (Bs 5–10).',
         es: 'Hay pocos en la ruta. Lleva papel higiénico y monedas (Bs 5–10).',
@@ -70,12 +70,12 @@ export default {
     },
     shower: {
       icon: 'shower',
-      soft: { en: 'Basic only', es: 'Solo en Básico', pt: 'Só no Básico', fr: 'Basic uniquement', it: 'Solo in Basic' },
-      title: { en: 'Hot shower', es: 'Ducha caliente', pt: 'Banho quente', fr: 'Douche chaude', it: 'Doccia calda' },
+      soft: { en: 'Basic only', es: 'Solo en Basic', pt: 'Só no Basic', fr: 'Basic uniquement', it: 'Solo in Basic' },
+      title: { en: 'Hot shower', es: 'Ducha caliente', pt: 'Chuveiro quente', fr: 'Douche chaude', it: 'Doccia calda' },
       text: {
         en: 'Included in Comfort and Deluxe. On Basic it costs about 20 Bs per shower, per person, and is not always available.',
-        es: 'Incluida en Comfort y Deluxe. En Básico cuesta unos 20 Bs por ducha, por persona, y no siempre hay.',
-        pt: 'Incluído em Comfort e Deluxe. No Básico custa cerca de 20 Bs por banho, por pessoa, e nem sempre há.',
+        es: 'Incluida en Comfort y Deluxe. En Basic cuesta unos 20 Bs por ducha, por persona, y no siempre hay.',
+        pt: 'Incluído em Comfort e Deluxe. No Basic custa cerca de 20 Bs por banho, por pessoa, e nem sempre há.',
         fr: 'Incluse en Comfort et Deluxe. En Basic, elle coûte environ 20 Bs par douche et par personne, et n’est pas toujours disponible.',
         it: 'Inclusa in Comfort e Deluxe. In Basic costa circa 20 Bs a doccia, a persona, e non sempre è disponibile.',
       },
@@ -101,7 +101,7 @@ export default {
     { icon: 'mitten',
       title: { en: 'Warm clothes', es: 'Ropa abrigada', pt: 'Roupas quentes', fr: 'Vêtements chauds', it: 'Abbigliamento caldo' },
       text: {
-        en: 'Down jacket, thermals, gloves and hat. Winter nights drop to −25 °C.',
+        en: 'Down jacket, thermals, gloves, and hat. Winter nights drop to −25 °C.',
         es: 'Chaqueta de plumas, ropa térmica, guantes y gorro. En invierno las noches bajan a −25 °C.',
         pt: 'Jaqueta de plumas, roupa térmica, luvas e gorro. No inverno as noites chegam a −25 °C.',
         fr: 'Doudoune, sous-vêtements thermiques, gants et bonnet. En hiver, les nuits descendent à −25 °C.',
@@ -119,8 +119,8 @@ export default {
     { icon: 'sun',
       title: { en: 'Sun protection', es: 'Protección solar', pt: 'Proteção solar', fr: 'Protection solaire', it: 'Protezione solare' },
       text: {
-        en: 'SPF 50+ sunscreen and polarised sunglasses. UV is intense at altitude and the salt reflects like a mirror.',
-        es: 'Protector SPF 50+ y gafas polarizadas. La radiación es fuerte en altura y la sal refleja como un espejo.',
+        en: 'SPF 50+ sunscreen and polarized sunglasses. UV is intense at altitude and the salt reflects like a mirror.',
+        es: 'Protector solar FPS 50+ y lentes de sol polarizados. La radiación es fuerte en altura y la sal refleja como un espejo.',
         pt: 'Protetor FPS 50+ e óculos polarizados. A radiação é forte na altitude e o sal reflete como um espelho.',
         fr: 'Crème solaire SPF 50+ et lunettes polarisées. Les UV sont intenses en altitude et le sel réfléchit comme un miroir.',
         it: 'Crema solare SPF 50+ e occhiali polarizzati. I raggi UV sono intensi in quota e il sale riflette come uno specchio.',
@@ -137,8 +137,8 @@ export default {
     { icon: 'toilet-paper',
       title: { en: 'Hygiene kit', es: 'Kit de higiene', pt: 'Kit de higiene', fr: 'Trousse de toilette', it: 'Kit per l’igiene' },
       text: {
-        en: 'Toilet paper, hand sanitiser, a small towel and your toiletries.',
-        es: 'Papel higiénico, gel desinfectante, una toalla pequeña y tus artículos de aseo.',
+        en: 'Toilet paper, hand sanitizer, a small towel, and your toiletries.',
+        es: 'Papel higiénico, alcohol en gel, una toalla pequeña y tus artículos de aseo.',
         pt: 'Papel higiênico, álcool em gel, uma toalha pequena e seus itens de higiene.',
         fr: 'Papier toilette, gel hydroalcoolique, une petite serviette et vos affaires de toilette.',
         it: 'Carta igienica, gel igienizzante, un piccolo asciugamano e i vostri prodotti per l’igiene.',

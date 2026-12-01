@@ -11,7 +11,11 @@ import cards from './cards.js';
 import { num } from '../../scripts/format.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const load = (lang, key) => JSON.parse(readFileSync(join(ROOT, 'content', lang, key + '.json'), 'utf8'));
+// El inglés que se muestra es el revisado (content/en-us). El de la web actual (content/en) no se muestra:
+// es la clave de las traducciones y de él se leen los importes, que siguen un formato fijo.
+const FOLDER = { en: 'en-us' };
+const load = (lang, key) => JSON.parse(readFileSync(join(ROOT, 'content', FOLDER[lang] || lang, key + '.json'), 'utf8'));
+const source = (key) => JSON.parse(readFileSync(join(ROOT, 'content', 'en', key + '.json'), 'utf8'));
 const PREFIX = Object.fromEntries(LANGS.map((l) => [l.code, l.prefix]));
 const CODES = LANGS.map((l) => l.code);
 const loc = (lang, path) => PREFIX[lang] + path;
@@ -40,7 +44,7 @@ const COMMON = new Set(`
   gêiseres histórias hospedagem hospedagens hostel inclui inteiro joia junte leia levar maior mais mineira natureza nas noite
   noites nos nosso nossos não nós num numa onde paixão partir passeio passeios pela pelas pelo pelos pessoas precisa preços
   privacidade privativo pronto quero reais região rota saindo se selecione seu sonhos sua tamanho termais termos terra
-  transformando triathlon um uma usa venha viagem voo vulcão vulcões às
+  transformando triathlon triatlo jipe meio mina padrão um uma usa venha viagem voo vulcão vulcões às
   amoureux andines ascension auberge auberges autour avec aventure basique basiques canyons catégorie cette chaudes cheval
   chez ciel cimetière circuit circuits comment complet complète confidentialité contactez cœur dans demi depuis dernière
   désert emporter environs est exception excursion excursions explorer expérience générales grand groupe heures histoires
@@ -78,7 +82,10 @@ function titleCase(s, lang = 'en') {
     if (m) return (start ? cap(m[1]) : m[1]) + m[2] + (lower(m[3]) ? m[3] : cap(m[3]));
     return start || !lower(w) ? cap(w) : w;
   }).join('');
-  return FIXED.reduce((t, name) => t.replace(new RegExp('\\b' + name + '\\b', 'gi'), name), out).replace(/\bUsd\b/g, 'USD');
+  return FIXED.reduce((t, name) => t.replace(new RegExp('\\b' + name + '\\b', 'gi'), name), out)
+    .replace(/\bUsd\b/g, 'USD')
+    // Una letra suelta al final es una variante ("Half Day Tour A"), no una preposición.
+    .replace(/(\s)([ab])$/, (m, space, letter) => space + letter.toUpperCase());
 }
 
 const HTML_LANG = Object.fromEntries(LANGS.map((l) => [l.code, l.code === 'pt' ? 'pt-BR' : l.code]));
@@ -250,7 +257,7 @@ function tourLang(p, lang) {
   const key = fileKey(p.path);
   const f = facts[key] || {};
   const t = load(lang, key).tour;
-  const en = lang === 'en' ? t : load('en', key).tour;
+  const en = source(key).tour;
   const card = cardIndex[lang][p.path] || {};
   const group = (g) => ({
     key: g.key,
