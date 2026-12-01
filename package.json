@@ -8,6 +8,7 @@
     "extract": "node scripts/extract.mjs",
     "images": "node scripts/images.mjs",
     "build": "eleventy",
+    "build:preview": "PATH_PREFIX=/latorretours-2026/sitio/ NOINDEX=1 OUT_DIR=dist-preview eleventy",
     "dev": "eleventy --serve --port=8080",
     "check": "node scripts/check-site.mjs"
   },

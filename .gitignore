@@ -3,3 +3,4 @@
 node_modules/
 dist/
 migration/raw/
+dist-preview/

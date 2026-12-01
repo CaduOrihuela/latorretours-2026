@@ -1,4 +1,5 @@
 // Configuración de Eleventy: src/ -> dist/
+import { EleventyHtmlBasePlugin } from '@11ty/eleventy';
 import site from './src/_data/site.js';
 
 const PREFIX = Object.fromEntries(site.langs.map((l) => [l.code, l.prefix]));
@@ -9,6 +10,12 @@ export default function (cfg) {
   cfg.addWatchTarget('content/');
   cfg.addGlobalData('year', new Date().getFullYear());
 
+  // Vista de pruebas en una subruta (por ejemplo GitHub Pages):
+  //   PATH_PREFIX=/latorretours-2026/ NOINDEX=1 OUT_DIR=dist-preview npx eleventy
+  // El plugin antepone PATH_PREFIX a todos los enlaces internos; con "/" no cambia nada.
+  cfg.addPlugin(EleventyHtmlBasePlugin);
+  cfg.addGlobalData('noindex', !!process.env.NOINDEX);
+
   // Ruta en el idioma de la página: {{ '/contact-us/' | loc(p.lang) }}
   cfg.addFilter('loc', (path, lang) => (PREFIX[lang] || '') + path);
   cfg.addFilter('usd', (n) => 'US$' + Number(n).toLocaleString('en-US'));
@@ -17,7 +24,8 @@ export default function (cfg) {
   cfg.addFilter('json', (v) => JSON.stringify(v).replace(/</g, '\\u003c'));
 
   return {
-    dir: { input: 'src', output: 'dist', includes: '_includes', data: '_data' },
+    pathPrefix: process.env.PATH_PREFIX || '/',
+    dir: { input: 'src', output: process.env.OUT_DIR || 'dist', includes: '_includes', data: '_data' },
     templateFormats: ['njk'],
     htmlTemplateEngine: 'njk',
   };

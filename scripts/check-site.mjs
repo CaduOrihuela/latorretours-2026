@@ -7,7 +7,9 @@ import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 import { LANGS, PAGES } from './pages.mjs';
 
-const DIST = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
+const DIST = join(dirname(fileURLToPath(import.meta.url)), '..', process.env.OUT_DIR || 'dist');
+// Si el sitio se generó para una subruta, los enlaces internos empiezan por ella.
+const BASE = (process.env.PATH_PREFIX || '/').replace(/\/$/, '');
 const exists = (p) => access(p).then(() => true, () => false);
 const FORBIDDEN = [/best price/i, /mejor precio garantizado/i, /847/, /vaccinat|vacunad|vacinad/i, /48 hours|48 horas/i, /24\/7/, /\b(15|18|22)\+? (years|años|anos)\b/i];
 const errors = [];
@@ -23,8 +25,9 @@ async function walk(dir) {
 
 // Una ruta interna existe si hay archivo o carpeta con index.html.
 async function resolves(url) {
-  const path = decodeURIComponent(url.split('#')[0].split('?')[0]);
+  let path = decodeURIComponent(url.split('#')[0].split('?')[0]);
   if (!path) return true;
+  if (BASE) { if (!path.startsWith(BASE + '/') && path !== BASE) return false; path = path.slice(BASE.length) || '/'; }
   return (await exists(join(DIST, path, 'index.html'))) || (/\.[a-z0-9]+$/i.test(path) && (await exists(join(DIST, path))));
 }
 

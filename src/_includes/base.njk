@@ -7,7 +7,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{{ p.title }}{% if p.kind != 'home' %} | La Torre Tours{% endif %}</title>
 <meta name="description" content="{{ p.desc }}">
-<link rel="canonical" href="{{ site.origin }}{{ p.url }}">
+{% if noindex %}<meta name="robots" content="noindex, nofollow">
+{% endif %}<link rel="canonical" href="{{ site.origin }}{{ p.url }}">
 {%- for l in site.langs %}
 <link rel="alternate" hreflang="{{ l.html }}" href="{{ site.origin }}{{ p.alt[l.code] }}">
 {%- endfor %}
