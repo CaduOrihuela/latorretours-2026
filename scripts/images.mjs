@@ -37,6 +37,7 @@ await mkdir(DEST, { recursive: true });
 for (const url of EXTRA) localName(url);
 for (const { code } of LANGS) {
   const dir = join(ROOT, 'content', code);
+  if (!(await exists(dir))) continue;
   for (const f of (await readdir(dir)).filter((x) => x.endsWith('.json'))) {
     const data = JSON.parse(await readFile(join(dir, f), 'utf8'));
     await writeFile(join(dir, f), JSON.stringify(rewrite(data), null, 2) + '\n');

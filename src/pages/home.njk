@@ -17,7 +17,7 @@ layout: base.njk
     <p class="eyebrow">{{ t.c.since }}</p>
     <h1>{{ H.h1 }}</h1>
     <p class="lead">{{ H.lead }}</p>
-    {{ rating(site, t) }}
+    {{ rating(site, t, p.lang) }}
     <div class="where">
       <p class="where-q">{{ H.where }}</p>
       <div class="where-btns">
@@ -97,7 +97,7 @@ layout: base.njk
 <section class="band">
   <div class="wrap">
     <h2>{{ t.tour.reviews }}</h2>
-    {{ rating(site, t) }}
+    {{ rating(site, t, p.lang) }}
     {{ reviewsWidget(site, t) }}
   </div>
 </section>

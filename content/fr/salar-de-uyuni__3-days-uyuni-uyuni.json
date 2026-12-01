@@ -1,0 +1,768 @@
+{
+  "key": "salar-de-uyuni__3-days-uyuni-uyuni",
+  "path": "/salar-de-uyuni/3-days-uyuni-uyuni/",
+  "lang": "fr",
+  "type": "tour",
+  "section": "salar",
+  "meta": {
+    "title": "Circuit de 3 jours d'Uyuni à Uyuni"
+  },
+  "h1": "Circuit de 3 jours d'Uyuni à uyuni",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Circuit de 3 jours d'Uyuni à uyuni"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "L'ITINÉRAIRE DE VOTRE EXPÉRIENCE"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- JOUR 1"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- JOUR 2"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- JOUR 3"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/3-days-uyuni-uyuni-original-1.jpeg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "LE PROGRAMME DE VOTRE EXPÉRIENCE"
+    },
+    {
+      "type": "toggle",
+      "items": [
+        {
+          "title": "JOUR 1 : CIMETIÈRE DES TRAINS - ISLA INCAHUASI - SALAR DE UYUNI - CANDELARIA",
+          "html": "<p>Nous viendrons vous chercher en n'importe quel point d'Uyuni à 10 h 30 pour commencer notre circuit (si vous êtes à Tupiza, nous partirons à 7 h 00). À seulement 10 minutes d'Uyuni se trouve le <strong>Cementerio de trenes</strong>, où vous verrez de nombreux trains anciens. Nous nous rendrons ensuite à <strong>Colchani</strong>, le village où le sel est transformé et où vous trouverez de l'artisanat en sel et des vêtements en laine de lama. Après 20 minutes de route sur le salar, nous arriverons aux <strong>Escaleras de Sal</strong> (escalier de sel), où vous verrez des blocs de sel. Près de cet endroit, nous trouverons les <strong>Ojos del Salar</strong> et les <strong>Montones de Sal.</strong> Vers 13 h 00, nous arriverons au premier hôtel de sel (aujourd'hui un musée), situé à peu près au milieu du salar, où nous déjeunerons. Ensuite, nous roulerons encore un peu pour trouver l'endroit idéal pour les célèbres photos en perspective du Salar de Uyuni ; nous y passerons environ 1 heure. Dans l'après-midi, nous visiterons l'<strong>Isla Incahuasi,</strong> où vous verrez des cactus géants (cette île n'est visitée que pendant la saison sèche). En fin d'après-midi, nous roulerons près de la frontière pour admirer un magnifique <strong>coucher de soleil sur l'extraordinaire Salar de Uyuni.</strong> Nous irons enfin à notre hébergement en sel pour y passer la première nuit.</p><p><strong>Remarque 1 :</strong> Pendant la saison des pluies (normalement de janvier à avril), si le salar est très inondé, nous ne pouvons pas dormir à Villa Candelaria. Depuis Anaconda, nous irons à Uyuni ou à Colchani pour y passer la nuit.<br><strong>Remarque 2 :</strong> Pendant la saison des pluies, si le salar est très inondé, nous ne pouvons pas visiter l'Isla Incahuasi.</p>"
+        },
+        {
+          "title": "JOUR 2 : CANDELARIA - LAGUNES ANDINES - LAGUNA COLORADA",
+          "html": "<p>Nous quitterons l'hébergement vers 7 h 30 et traverserons de petits villages comme <strong>Julaca et Alota</strong>, puis vous arriverez à la <strong>Laguna Turquiri ou Laguna Negra</strong>, où vous pourrez voir des canards andins noirs. Nous poursuivrons ensuite notre route jusqu'à la <strong>Laguna Kara et la Laguna Kachi</strong>, 2 magnifiques lagunes andines. Puis nous roulerons un moment et arriverons au <strong>Desierto de Siloli</strong>, où nous verrons une belle combinaison de couleurs dans les montagnes, avant d'arriver à l'<strong>Árbol de Piedra</strong> (l'Arbre de pierre), où vous verrez de nombreuses formations rocheuses. Vers 15 h 00 – 16 h 00, nous arriverons à la <strong>Laguna Colorada</strong>, où nous passerons environ 1 heure à marcher autour de la lagune et à observer les flamants roses. Nous passerons la nuit à Huayllajara, à quelques minutes de la lagune.</p>"
+        },
+        {
+          "title": "JOUR 3 : GEYSERS - SOURCES CHAUDES - LAGUNA VERDE - UYUNI",
+          "html": "<p>Tôt le matin, nous irons voir le lever du soleil aux <strong>geysers et fumerolles</strong>, puis nous roulerons jusqu'à <strong>Polques</strong>, où se trouvent les sources chaudes ; vous pourrez vous y baigner un moment. Nous roulerons ensuite 15 minutes jusqu'au <b>Desierto de Dalí</b>, un lieu de montagnes aux couleurs surréalistes, qui rappelle les tableaux de Salvador Dalí, avec des formations rocheuses de lave pétrifiée. Nous visiterons ensuite la <b>Laguna Verde</b> (4250 m d'altitude), dont l'eau présente une coloration vert émeraude due à sa teneur en arsenic et en magnésium. Elle se trouve au pied du volcan Licancabur (5868 m), qui marque la frontière entre le Chili et la Bolivie. Nous retournerons ensuite aux sources chaudes (environ 1 heure de route), puis nous roulerons environ 5 à 6 heures pour rentrer à Uyuni.</p>"
+        }
+      ]
+    },
+    {
+      "type": "image-carousel",
+      "images": [
+        {
+          "src": "/assets/img/wp/el_sillar-639.webp",
+          "alt": "El Sillar"
+        },
+        {
+          "src": "/assets/img/wp/aguas_termales-639.webp",
+          "alt": "Sources chaudes"
+        },
+        {
+          "src": "/assets/img/wp/desierto_dali-639.webp",
+          "alt": "Desierto Dalí"
+        },
+        {
+          "src": "/assets/img/wp/geysers_2-639.webp",
+          "alt": "Geysers"
+        },
+        {
+          "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+          "alt": "Laguna Colorada"
+        },
+        {
+          "src": "/assets/img/wp/laguna_honda-639.webp",
+          "alt": "Laguna Honda"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+          "alt": "Salar de Uyuni"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+          "alt": "Salar de Uyuni"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PRIX DE CETTE EXPÉRIENCE"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Veuillez indiquer si vous souhaitez un circuit partagé ou privé"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "CIRCUIT PARTAGÉ"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "CIRCUIT PRIVÉ"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Un <strong>circuit partagé</strong> est la meilleure option si vous voyagez seul ou si vous souhaitez rencontrer d'autres personnes pendant cette aventure extraordinaire. Nous compléterons le groupe avec d'autres voyageurs, vous n'avez donc pas à vous en préoccuper.</p>"
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "BASIC",
+        "note": "5 personnes maximum par véhicule",
+        "currency": "$US",
+        "price": 277,
+        "period": "Par personne",
+        "features": [
+          "Transport en 4x4",
+          "Oxygène pour les urgences",
+          "Chauffeur-guide hispanophone et cuisinier",
+          "Tous les repas pendant le circuit",
+          "2 nuits en hébergements basiques",
+          "Sacs de couchage",
+          "Dortoir de 5 lits avec salle de bain partagée",
+          "Douche en service supplémentaire (lorsque disponible)"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "COMFORT",
+        "note": "5 personnes maximum par véhicule",
+        "currency": "$US",
+        "price": 347,
+        "period": "Par personne",
+        "features": [
+          "Transport en 4x4",
+          "Oxygène pour les urgences",
+          "Chauffeur-guide hispanophone et cuisinier",
+          "Tous les repas pendant le circuit",
+          "2 nuits en hébergements basiques",
+          "Sacs de couchage",
+          "Chambre privée (twin ou double pour 2 personnes) *USD 33 de supplément pour une chambre single",
+          "Douche chaude dans la chambre",
+          "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+          "Prise en charge dans n'importe quel hébergement de Tupiza"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "button",
+      "text": "JE VEUX RÉSERVER CETTE EXPÉRIENCE",
+      "href": "https://book.latorretours-tupiza.com/3d-uyuni-uyuni-s"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Un <strong>circuit privé</strong> est la meilleure option si vous souhaitez voyager avec plus de confort et aimez voyager de manière indépendante, sans suivre les horaires standard pour les arrêts et les photos.</p>"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "VEUILLEZ SÉLECTIONNER LA TAILLE DE VOTRE GROUPE"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2 PERSONNES"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3 PERSONNES"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4 PERSONNES"
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "BASIC",
+        "note": "Base 2 personnes",
+        "currency": "$US",
+        "price": 650,
+        "period": "Par personne",
+        "features": [
+          "Transport en 4x4",
+          "Départ garanti",
+          "Oxygène pour les urgences",
+          "Chauffeur-guide hispanophone et cuisinier",
+          "Tous les repas pendant le circuit",
+          "Sacs de couchage",
+          "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+          "Prise en charge dans n'importe quel hébergement de Tupiza",
+          "2 nuits en hébergements basiques",
+          "Twin avec salle de bain partagée",
+          "Douche en service supplémentaire (lorsque disponible)"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "COMFORT",
+        "note": "Base 2 personnes",
+        "currency": "$US",
+        "price": 700,
+        "period": "Par personne",
+        "features": [
+          "Transport en 4x4",
+          "Départ garanti",
+          "Oxygène pour les urgences",
+          "Chauffeur-guide hispanophone et cuisinier",
+          "Tous les repas pendant le circuit",
+          "Sacs de couchage",
+          "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+          "Prise en charge dans n'importe quel hébergement de Tupiza",
+          "2 nuits en hébergements basiques",
+          "Chambre twin ou double avec salle de bain privée",
+          "Douche chaude dans la chambre"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "DELUXE",
+        "note": "Base 2 personnes",
+        "currency": "$US",
+        "price": 1000,
+        "period": "Par personne",
+        "features": [
+          "Transport en 4x4",
+          "Départ garanti",
+          "Oxygène pour les urgences",
+          "Chauffeur-guide hispanophone et cuisinier",
+          "Tous les repas pendant le circuit",
+          "Sacs de couchage",
+          "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+          "Prise en charge dans n'importe quel hébergement de Tupiza",
+          "1 nuit en hébergement basique",
+          "1 nuit à l'hôtel Palacio de Sal ou similaire",
+          "Chambre twin ou double avec salle de bain privée",
+          "Douche chaude dans la chambre"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "BASIC",
+        "note": "Base 3 personnes",
+        "currency": "$US",
+        "price": 450,
+        "period": "Par personne",
+        "features": [
+          "Transport en 4x4",
+          "Départ garanti",
+          "Oxygène pour les urgences",
+          "Chauffeur-guide hispanophone et cuisinier",
+          "Tous les repas pendant le circuit",
+          "Sacs de couchage",
+          "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+          "Prise en charge dans n'importe quel hébergement de Tupiza",
+          "2 nuits en hébergements basiques",
+          "Triple avec salle de bain partagée",
+          "Douche en service supplémentaire (lorsque disponible)"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "COMFORT",
+        "note": "Base 3 personnes",
+        "currency": "$US",
+        "price": 500,
+        "period": "Par personne",
+        "features": [
+          "Transport en 4x4",
+          "Départ garanti",
+          "Oxygène pour les urgences",
+          "Chauffeur-guide hispanophone et cuisinier",
+          "Tous les repas pendant le circuit",
+          "Sacs de couchage",
+          "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+          "Prise en charge dans n'importe quel hébergement de Tupiza",
+          "2 nuits en hébergements basiques",
+          "Chambre triple avec salle de bain privée",
+          "Douche chaude dans la chambre"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "DELUXE",
+        "note": "Base 3 personnes",
+        "currency": "$US",
+        "price": 700,
+        "period": "Par personne",
+        "features": [
+          "Transport en 4x4",
+          "Départ garanti",
+          "Oxygène pour les urgences",
+          "Chauffeur-guide hispanophone et cuisinier",
+          "Tous les repas pendant le circuit",
+          "Sacs de couchage",
+          "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+          "Prise en charge dans n'importe quel hébergement de Tupiza",
+          "1 nuit en hébergement basique",
+          "1 nuit à l'hôtel Luna Salada ou similaire",
+          "Chambre triple avec salle de bain privée",
+          "Douche chaude dans la chambre"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "BASIC",
+        "note": "Base 4 personnes",
+        "currency": "$US",
+        "price": 350,
+        "period": "Par personne",
+        "features": [
+          "Transport en 4x4",
+          "Départ garanti",
+          "Oxygène pour les urgences",
+          "Chauffeur-guide hispanophone et cuisinier",
+          "Tous les repas pendant le circuit",
+          "Sacs de couchage",
+          "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+          "Prise en charge dans n'importe quel hébergement de Tupiza",
+          "2 nuits en hébergements basiques",
+          "Quadruple avec salle de bain partagée",
+          "Douche en service supplémentaire (lorsque disponible)"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "COMFORT",
+        "note": "Base 4 personnes",
+        "currency": "$US",
+        "price": 400,
+        "period": "Par personne",
+        "features": [
+          "Transport en 4x4",
+          "Départ garanti",
+          "Oxygène pour les urgences",
+          "Chauffeur-guide hispanophone et cuisinier",
+          "Tous les repas pendant le circuit",
+          "Sacs de couchage",
+          "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+          "Prise en charge dans n'importe quel hébergement de Tupiza",
+          "2 nuits en hébergements basiques",
+          "2 chambres twin ou doubles avec salle de bain privée",
+          "Douche chaude dans la chambre"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "DELUXE",
+        "note": "Base 4 personnes",
+        "currency": "$US",
+        "price": 700,
+        "period": "Par personne",
+        "features": [
+          "Transport en 4x4",
+          "Départ garanti",
+          "Oxygène pour les urgences",
+          "Chauffeur-guide hispanophone et cuisinier",
+          "Tous les repas pendant le circuit",
+          "Sacs de couchage",
+          "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+          "Prise en charge dans n'importe quel hébergement de Tupiza",
+          "1 nuit en hébergement basique",
+          "1 nuit à l'hôtel Palacio de Sal ou similaire",
+          "2 chambres twin ou doubles avec salle de bain privée",
+          "Douche chaude dans la chambre"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "button",
+      "text": "JE VEUX RÉSERVER CETTE EXPÉRIENCE",
+      "href": "https://book.latorretours-tupiza.com/3d-uyuni-uyuni-p"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p><b>NON INCLUS</b></p><ul><li><strong>Droits d’entrée, 28 USD par personne :</strong> de nombreux droits d’entrée sont à payer pendant le circuit ; au total, pour l’ensemble du voyage, ils s’élèvent à 190 Bs (environ 28 USD). *Vous devez avoir ce montant en pesos boliviens.</li><li><strong>Guide anglophone, 260 USD par groupe :</strong> ce tarif couvre l’ensemble du voyage et du groupe, et il est totalement optionnel. *Si vous participez à un circuit en groupe partagé et que les autres membres n’ont pas besoin d’un guide anglophone, vous devrez payer la totalité du montant pour bénéficier de ce service.</li><li><strong>Utilisation des toilettes publiques</strong>, lorsqu’elles sont disponibles. Environ 5 à 7 Bs (1 USD) par utilisation.</li><li><strong>Douche chaude</strong>, pour l’option Basic en circuit partagé ou privé.</li><li><strong>Pourboires :</strong> totalement optionnels, sans montant minimum ni maximum.</li></ul>"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p><b>À APPORTER</b></p><ul><li>Vêtements chauds</li><li>Chaussures confortables</li><li>Crème solaire</li><li>Lunettes de soleil</li><li>Papier toilette</li><li>Serviette</li><li>Produits de soins personnels</li></ul>"
+    }
+  ],
+  "tour": {
+    "title": "Circuit de 3 jours d'Uyuni à uyuni",
+    "subtitle": "",
+    "routeImage": {
+      "src": "/assets/img/wp/3-days-uyuni-uyuni-original-1.jpeg",
+      "alt": ""
+    },
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "JOUR 1 : CIMETIÈRE DES TRAINS - ISLA INCAHUASI - SALAR DE UYUNI - CANDELARIA",
+        "html": "<p>Nous viendrons vous chercher en n'importe quel point d'Uyuni à 10 h 30 pour commencer notre circuit (si vous êtes à Tupiza, nous partirons à 7 h 00). À seulement 10 minutes d'Uyuni se trouve le <strong>Cementerio de trenes</strong>, où vous verrez de nombreux trains anciens. Nous nous rendrons ensuite à <strong>Colchani</strong>, le village où le sel est transformé et où vous trouverez de l'artisanat en sel et des vêtements en laine de lama. Après 20 minutes de route sur le salar, nous arriverons aux <strong>Escaleras de Sal</strong> (escalier de sel), où vous verrez des blocs de sel. Près de cet endroit, nous trouverons les <strong>Ojos del Salar</strong> et les <strong>Montones de Sal.</strong> Vers 13 h 00, nous arriverons au premier hôtel de sel (aujourd'hui un musée), situé à peu près au milieu du salar, où nous déjeunerons. Ensuite, nous roulerons encore un peu pour trouver l'endroit idéal pour les célèbres photos en perspective du Salar de Uyuni ; nous y passerons environ 1 heure. Dans l'après-midi, nous visiterons l'<strong>Isla Incahuasi,</strong> où vous verrez des cactus géants (cette île n'est visitée que pendant la saison sèche). En fin d'après-midi, nous roulerons près de la frontière pour admirer un magnifique <strong>coucher de soleil sur l'extraordinaire Salar de Uyuni.</strong> Nous irons enfin à notre hébergement en sel pour y passer la première nuit.</p><p><strong>Remarque 1 :</strong> Pendant la saison des pluies (normalement de janvier à avril), si le salar est très inondé, nous ne pouvons pas dormir à Villa Candelaria. Depuis Anaconda, nous irons à Uyuni ou à Colchani pour y passer la nuit.<br><strong>Remarque 2 :</strong> Pendant la saison des pluies, si le salar est très inondé, nous ne pouvons pas visiter l'Isla Incahuasi.</p>"
+      },
+      {
+        "title": "JOUR 2 : CANDELARIA - LAGUNES ANDINES - LAGUNA COLORADA",
+        "html": "<p>Nous quitterons l'hébergement vers 7 h 30 et traverserons de petits villages comme <strong>Julaca et Alota</strong>, puis vous arriverez à la <strong>Laguna Turquiri ou Laguna Negra</strong>, où vous pourrez voir des canards andins noirs. Nous poursuivrons ensuite notre route jusqu'à la <strong>Laguna Kara et la Laguna Kachi</strong>, 2 magnifiques lagunes andines. Puis nous roulerons un moment et arriverons au <strong>Desierto de Siloli</strong>, où nous verrons une belle combinaison de couleurs dans les montagnes, avant d'arriver à l'<strong>Árbol de Piedra</strong> (l'Arbre de pierre), où vous verrez de nombreuses formations rocheuses. Vers 15 h 00 – 16 h 00, nous arriverons à la <strong>Laguna Colorada</strong>, où nous passerons environ 1 heure à marcher autour de la lagune et à observer les flamants roses. Nous passerons la nuit à Huayllajara, à quelques minutes de la lagune.</p>"
+      },
+      {
+        "title": "JOUR 3 : GEYSERS - SOURCES CHAUDES - LAGUNA VERDE - UYUNI",
+        "html": "<p>Tôt le matin, nous irons voir le lever du soleil aux <strong>geysers et fumerolles</strong>, puis nous roulerons jusqu'à <strong>Polques</strong>, où se trouvent les sources chaudes ; vous pourrez vous y baigner un moment. Nous roulerons ensuite 15 minutes jusqu'au <b>Desierto de Dalí</b>, un lieu de montagnes aux couleurs surréalistes, qui rappelle les tableaux de Salvador Dalí, avec des formations rocheuses de lave pétrifiée. Nous visiterons ensuite la <b>Laguna Verde</b> (4250 m d'altitude), dont l'eau présente une coloration vert émeraude due à sa teneur en arsenic et en magnésium. Elle se trouve au pied du volcan Licancabur (5868 m), qui marque la frontière entre le Chili et la Bolivie. Nous retournerons ensuite aux sources chaudes (environ 1 heure de route), puis nous roulerons environ 5 à 6 heures pour rentrer à Uyuni.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/wp/el_sillar-639.webp",
+        "alt": "El Sillar"
+      },
+      {
+        "src": "/assets/img/wp/aguas_termales-639.webp",
+        "alt": "Sources chaudes"
+      },
+      {
+        "src": "/assets/img/wp/desierto_dali-639.webp",
+        "alt": "Desierto Dalí"
+      },
+      {
+        "src": "/assets/img/wp/geysers_2-639.webp",
+        "alt": "Geysers"
+      },
+      {
+        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+        "alt": "Laguna Colorada"
+      },
+      {
+        "src": "/assets/img/wp/laguna_honda-639.webp",
+        "alt": "Laguna Honda"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+        "alt": "Salar de Uyuni"
+      }
+    ],
+    "groups": [
+      {
+        "key": "shared",
+        "plans": [
+          {
+            "name": "BASIC",
+            "note": "5 personnes maximum par véhicule",
+            "currency": "$US",
+            "price": 277,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone et cuisinier",
+              "Tous les repas pendant le circuit",
+              "2 nuits en hébergements basiques",
+              "Sacs de couchage",
+              "Dortoir de 5 lits avec salle de bain partagée",
+              "Douche en service supplémentaire (lorsque disponible)"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "COMFORT",
+            "note": "5 personnes maximum par véhicule",
+            "currency": "$US",
+            "price": 347,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone et cuisinier",
+              "Tous les repas pendant le circuit",
+              "2 nuits en hébergements basiques",
+              "Sacs de couchage",
+              "Chambre privée (twin ou double pour 2 personnes) *USD 33 de supplément pour une chambre single",
+              "Douche chaude dans la chambre",
+              "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+              "Prise en charge dans n'importe quel hébergement de Tupiza"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "2",
+        "plans": [
+          {
+            "name": "BASIC",
+            "note": "Base 2 personnes",
+            "currency": "$US",
+            "price": 650,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone et cuisinier",
+              "Tous les repas pendant le circuit",
+              "Sacs de couchage",
+              "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+              "Prise en charge dans n'importe quel hébergement de Tupiza",
+              "2 nuits en hébergements basiques",
+              "Twin avec salle de bain partagée",
+              "Douche en service supplémentaire (lorsque disponible)"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "COMFORT",
+            "note": "Base 2 personnes",
+            "currency": "$US",
+            "price": 700,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone et cuisinier",
+              "Tous les repas pendant le circuit",
+              "Sacs de couchage",
+              "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+              "Prise en charge dans n'importe quel hébergement de Tupiza",
+              "2 nuits en hébergements basiques",
+              "Chambre twin ou double avec salle de bain privée",
+              "Douche chaude dans la chambre"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Base 2 personnes",
+            "currency": "$US",
+            "price": 1000,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone et cuisinier",
+              "Tous les repas pendant le circuit",
+              "Sacs de couchage",
+              "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+              "Prise en charge dans n'importe quel hébergement de Tupiza",
+              "1 nuit en hébergement basique",
+              "1 nuit à l'hôtel Palacio de Sal ou similaire",
+              "Chambre twin ou double avec salle de bain privée",
+              "Douche chaude dans la chambre"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "3",
+        "plans": [
+          {
+            "name": "BASIC",
+            "note": "Base 3 personnes",
+            "currency": "$US",
+            "price": 450,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone et cuisinier",
+              "Tous les repas pendant le circuit",
+              "Sacs de couchage",
+              "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+              "Prise en charge dans n'importe quel hébergement de Tupiza",
+              "2 nuits en hébergements basiques",
+              "Triple avec salle de bain partagée",
+              "Douche en service supplémentaire (lorsque disponible)"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "COMFORT",
+            "note": "Base 3 personnes",
+            "currency": "$US",
+            "price": 500,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone et cuisinier",
+              "Tous les repas pendant le circuit",
+              "Sacs de couchage",
+              "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+              "Prise en charge dans n'importe quel hébergement de Tupiza",
+              "2 nuits en hébergements basiques",
+              "Chambre triple avec salle de bain privée",
+              "Douche chaude dans la chambre"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Base 3 personnes",
+            "currency": "$US",
+            "price": 700,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone et cuisinier",
+              "Tous les repas pendant le circuit",
+              "Sacs de couchage",
+              "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+              "Prise en charge dans n'importe quel hébergement de Tupiza",
+              "1 nuit en hébergement basique",
+              "1 nuit à l'hôtel Luna Salada ou similaire",
+              "Chambre triple avec salle de bain privée",
+              "Douche chaude dans la chambre"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "BASIC",
+            "note": "Base 4 personnes",
+            "currency": "$US",
+            "price": 350,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone et cuisinier",
+              "Tous les repas pendant le circuit",
+              "Sacs de couchage",
+              "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+              "Prise en charge dans n'importe quel hébergement de Tupiza",
+              "2 nuits en hébergements basiques",
+              "Quadruple avec salle de bain partagée",
+              "Douche en service supplémentaire (lorsque disponible)"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "COMFORT",
+            "note": "Base 4 personnes",
+            "currency": "$US",
+            "price": 400,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone et cuisinier",
+              "Tous les repas pendant le circuit",
+              "Sacs de couchage",
+              "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+              "Prise en charge dans n'importe quel hébergement de Tupiza",
+              "2 nuits en hébergements basiques",
+              "2 chambres twin ou doubles avec salle de bain privée",
+              "Douche chaude dans la chambre"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Base 4 personnes",
+            "currency": "$US",
+            "price": 700,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone et cuisinier",
+              "Tous les repas pendant le circuit",
+              "Sacs de couchage",
+              "Nous vous aidons à acheter vos billets de bus pour Tupiza",
+              "Prise en charge dans n'importe quel hébergement de Tupiza",
+              "1 nuit en hébergement basique",
+              "1 nuit à l'hôtel Palacio de Sal ou similaire",
+              "2 chambres twin ou doubles avec salle de bain privée",
+              "Douche chaude dans la chambre"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {
+      "2": "2 PERSONNES",
+      "3": "3 PERSONNES",
+      "4": "4 PERSONNES"
+    },
+    "modeLabels": {
+      "shared": "CIRCUIT PARTAGÉ",
+      "private": "CIRCUIT PRIVÉ"
+    },
+    "sharedIntro": "<p>Un <strong>circuit partagé</strong> est la meilleure option si vous voyagez seul ou si vous souhaitez rencontrer d'autres personnes pendant cette aventure extraordinaire. Nous compléterons le groupe avec d'autres voyageurs, vous n'avez donc pas à vous en préoccuper.</p>",
+    "privateIntro": "<p>Un <strong>circuit privé</strong> est la meilleure option si vous souhaitez voyager avec plus de confort et aimez voyager de manière indépendante, sans suivre les horaires standard pour les arrêts et les photos.</p>",
+    "book": {
+      "shared": "https://book.latorretours-tupiza.com/3d-uyuni-uyuni-s",
+      "private": "https://book.latorretours-tupiza.com/3d-uyuni-uyuni-p"
+    },
+    "extras": [
+      {
+        "title": "NON INCLUS",
+        "html": "<ul><li><strong>Droits d’entrée, 28 USD par personne :</strong> de nombreux droits d’entrée sont à payer pendant le circuit ; au total, pour l’ensemble du voyage, ils s’élèvent à 190 Bs (environ 28 USD). *Vous devez avoir ce montant en pesos boliviens.</li><li><strong>Guide anglophone, 260 USD par groupe :</strong> ce tarif couvre l’ensemble du voyage et du groupe, et il est totalement optionnel. *Si vous participez à un circuit en groupe partagé et que les autres membres n’ont pas besoin d’un guide anglophone, vous devrez payer la totalité du montant pour bénéficier de ce service.</li><li><strong>Utilisation des toilettes publiques</strong>, lorsqu’elles sont disponibles. Environ 5 à 7 Bs (1 USD) par utilisation.</li><li><strong>Douche chaude</strong>, pour l’option Basic en circuit partagé ou privé.</li><li><strong>Pourboires :</strong> totalement optionnels, sans montant minimum ni maximum.</li></ul>"
+      },
+      {
+        "title": "À APPORTER",
+        "html": "<ul><li>Vêtements chauds</li><li>Chaussures confortables</li><li>Crème solaire</li><li>Lunettes de soleil</li><li>Papier toilette</li><li>Serviette</li><li>Produits de soins personnels</li></ul>"
+      }
+    ]
+  }
+}

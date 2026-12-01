@@ -1,0 +1,138 @@
+{
+  "key": "around-bolivia",
+  "path": "/around-bolivia/",
+  "lang": "fr",
+  "type": "hub",
+  "section": "bolivia",
+  "meta": {
+    "title": "Autour de la Bolivie"
+  },
+  "h1": "CIRCUITS AUTOUR DE LA BOLIVIE",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "CIRCUITS AUTOUR DE LA BOLIVIE"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "LE CŒUR DE L'AMÉRIQUE DU SUD"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Transformer vos rêves en véritables histoires à raconter"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "CIRCUITS AUTOUR DE LA BOLIVIE"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/desierto_dali-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ALTIPLANO TOUR 10 JOURS"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 1600"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Un circuit extraordinaire pour découvrir tout l'Altiplano bolivien. Vous visiterez la région du Lípez, la Réserve nationale Eduardo Abaroa, avec ses lagunes colorées, ses geysers et ses déserts, le Salar de Uyuni, le plus grand désert de sel du monde, la Réserve nationale Sajama, la ville de La Paz et le lac Titicaca.</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/around-bolivia/10-days-tupiza-la-paz-altiplano-tour/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/copacabana-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "VILLES ET NATURE 10 JOURS"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 1800"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Une belle combinaison pour découvrir une partie de l'Altiplano bolivien et les principales villes touristiques. Vous visiterez la région du Lípez, la Réserve nationale Eduardo Abaroa, avec ses lagunes colorées, ses geysers et ses déserts, le Salar de Uyuni, le plus grand désert de sel du monde, les villes coloniales de Potosí et de Sucre, la ville de La Paz et le lac Titicaca.</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/around-bolivia/10-days-tupiza-la-paz-cities-and-nature/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/laguna_colorada_2-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "EXPLORER LA BOLIVIE 18 JOURS"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 2600"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Si vous recherchez une expérience plus complète en Bolivie, c'est assurément une très bonne option : nous visiterons des villes comme La Paz, Sucre, Potosí et Tupiza, mais aussi des sites extraordinaires comme la Réserve nationale Eduardo Abaroa, le parc national Sajama, le lac Titicaca et bien plus encore…</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/around-bolivia/18-days-explore-bolivia/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "ALTIPLANO TOUR",
+      "subtitle": "10 JOURS",
+      "priceFrom": "à partir de USD 1600",
+      "text": "Un circuit extraordinaire pour découvrir tout l'Altiplano bolivien. Vous visiterez la région du Lípez, la Réserve nationale Eduardo Abaroa, avec ses lagunes colorées, ses geysers et ses déserts, le Salar de Uyuni, le plus grand désert de sel du monde, la Réserve nationale Sajama, la ville de La Paz et le lac Titicaca.",
+      "href": "/around-bolivia/10-days-tupiza-la-paz-altiplano-tour/",
+      "image": "/assets/img/wp/desierto_dali-444.jpg",
+      "cat": []
+    },
+    {
+      "title": "VILLES ET NATURE",
+      "subtitle": "10 JOURS",
+      "priceFrom": "à partir de USD 1800",
+      "text": "Une belle combinaison pour découvrir une partie de l'Altiplano bolivien et les principales villes touristiques. Vous visiterez la région du Lípez, la Réserve nationale Eduardo Abaroa, avec ses lagunes colorées, ses geysers et ses déserts, le Salar de Uyuni, le plus grand désert de sel du monde, les villes coloniales de Potosí et de Sucre, la ville de La Paz et le lac Titicaca.",
+      "href": "/around-bolivia/10-days-tupiza-la-paz-cities-and-nature/",
+      "image": "/assets/img/wp/copacabana-444.jpg",
+      "cat": []
+    },
+    {
+      "title": "EXPLORER LA BOLIVIE",
+      "subtitle": "18 JOURS",
+      "priceFrom": "à partir de USD 2600",
+      "text": "Si vous recherchez une expérience plus complète en Bolivie, c'est assurément une très bonne option : nous visiterons des villes comme La Paz, Sucre, Potosí et Tupiza, mais aussi des sites extraordinaires comme la Réserve nationale Eduardo Abaroa, le parc national Sajama, le lac Titicaca et bien plus encore…",
+      "href": "/around-bolivia/18-days-explore-bolivia/",
+      "image": "/assets/img/wp/laguna_colorada_2-444.jpg",
+      "cat": []
+    }
+  ]
+}

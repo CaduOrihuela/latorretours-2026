@@ -1,0 +1,301 @@
+{
+  "key": "tours-in-tupiza__triathlon-in-tupiza",
+  "path": "/tours-in-tupiza/triathlon-in-tupiza/",
+  "lang": "it",
+  "type": "tour",
+  "section": "tupiza",
+  "meta": {
+    "title": "Triathlon a Tupiza"
+  },
+  "h1": "Triathlon a tupiza",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Triathlon a tupiza"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "IL PERCORSO DELLA VOSTRA ESPERIENZA"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- In auto"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- In bici"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- A cavallo"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/triatlon-in-tupiza-original-e1682998569918.jpeg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "L’ITINERARIO DELLA VOSTRA ESPERIENZA"
+    },
+    {
+      "type": "toggle",
+      "items": [
+        {
+          "title": "IN AUTO",
+          "html": "<p>Il primo luogo che visitiamo è la <b>Quebrada de Palala,</b> una spettacolare formazione di rocce irregolari, plasmata in molti anni da una intensa erosione. Si prosegue verso <b>Tambillo</b> tra rigogliosi salici, risalendo la corrente fino a <b>Monterrico</b> e <b>Charahota</b>, dove si vedono grandi rocce di arenaria erose, distese di fiori selvatici, stormi di uccelli selvatici e persino <b>“La Poronga”</b>, un monumento naturale unico di tipo fallico di circa 50m. Poi torneremo a Tupiza per andare nella parte sud della regione.</p>"
+        },
+        {
+          "title": "IN BICI E IN AUTO",
+          "html": "<p>Una volta a Tupiza prenderemo le nostre bici e pedaleremo verso la parte sud, fino all’altra sponda del fiume; lungo la strada attraverseremo El Angosto, uno stretto passo di montagna dove passa solo il fiume Tupiza. Proseguendo vedremo la confluenza dei fiumi San Juan del Oro e Tupiza, comunemente chiamata <b>Entre Ríos.</b> Andremo a un belvedere per ammirare tutto il paesaggio di questo luogo e da qui vedrete anche <strong>La Torre</strong>, una gigantesca roccia di enorme altezza situata in mezzo alla valle.</p><p>Dopo il giro in bici riprenderemo l’auto e andremo a Toroyoj, un luogo di riposo e svago, circondato da enormi e aguzze rocce colorate verticali, ai cui piedi scorre il fiume San Juan del Oro. Qui potrete passeggiare nei dintorni e, se volete, anche fare il bagno nel fiume. Poi andremo nel punto in cui ci aspettano i cavalli.</p>"
+        },
+        {
+          "title": "A CAVALLO",
+          "html": "<p>Il primo luogo che visitiamo è la <b>Quebrada de Palmira,</b> un posto pieno di canyon e burroni che formano pareti di terra argillosa rossa e montagne rosse verticali come la <b>Puerta del Diablo,</b> dove si ergono orgogliose mostrando il loro splendore, secondo la leggenda. Durante il carnevale di Tupiza il diavolo si innamorò di una cholita e decise di rapirla. Poiché il carnevale stava per finire e il diavolo non poteva più stare tra gli umani, caricò la cholita e fuggì dalla città. In quella corsa spaccò in due un’enorme roccia, ed è ciò che ha dato il nome a questa meraviglia naturale. Dopo aver superato la Puerta del Diablo, più a nord, visitiamo la <b>Valle de los Machos</b>, che si trova a 3071 metri sul livello del mare. Sono formazioni rocciose erose dal vento, così chiamate per il loro aspetto fallico, e sullo sfondo visiteremo il <b>Cañon del Inca.</b></p><p><strong>Nota:</strong> se non amate i cavalli, possiamo fare questa parte anche in auto e aggiungere un trekking al <b>Cañón del Duende.</b></p>"
+        }
+      ]
+    },
+    {
+      "type": "image-carousel",
+      "images": [
+        {
+          "src": "/assets/img/wp/el_sillar-639.webp",
+          "alt": "El Sillar"
+        },
+        {
+          "src": "/assets/img/wp/aguas_termales-639.webp",
+          "alt": "Sorgenti termali"
+        },
+        {
+          "src": "/assets/img/wp/desierto_dali-639.webp",
+          "alt": "Desierto Dalí"
+        },
+        {
+          "src": "/assets/img/wp/geysers_2-639.webp",
+          "alt": "Geyser"
+        },
+        {
+          "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+          "alt": "Laguna Colorada"
+        },
+        {
+          "src": "/assets/img/wp/laguna_honda-639.webp",
+          "alt": "Laguna Honda"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+          "alt": "Salar de Uyuni"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+          "alt": "Salar de Uyuni"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PREZZI PER QUESTA ESPERIENZA"
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "2 persone",
+        "note": "",
+        "currency": "$",
+        "price": 120,
+        "period": "A persona",
+        "features": [
+          "Trasporto in 4x4",
+          "Biciclette e attrezzatura",
+          "Cavallo e attrezzatura",
+          "Guida in spagnolo",
+          "Acqua minerale",
+          "Snack e frutta"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "3 persone",
+        "note": "",
+        "currency": "$",
+        "price": 95,
+        "period": "A persona",
+        "features": [
+          "Trasporto in 4x4",
+          "Biciclette e attrezzatura",
+          "Cavallo e attrezzatura",
+          "Guida in spagnolo",
+          "Acqua minerale",
+          "Snack e frutta"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "4 persone",
+        "note": "",
+        "currency": "$",
+        "price": 80,
+        "period": "A persona",
+        "features": [
+          "Trasporto in 4x4",
+          "Biciclette e attrezzatura",
+          "Cavallo e attrezzatura",
+          "Guida in spagnolo",
+          "Acqua minerale",
+          "Snack e frutta"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "button",
+      "text": "VOGLIO PRENOTARE QUESTA ESPERIENZA",
+      "href": "https://book.latorretours-tupiza.com/triathlon"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p><b>NON INCLUSO</b></p><ul><li><strong>Guida in inglese, USD 70 a gruppo:</strong> questo prezzo vale per tutto il gruppo. (la parte a cavallo si svolge solo con guida in spagnolo)</li><li><strong>Mance:</strong> sono del tutto facoltative e non c’è un importo minimo né massimo.</li></ul><p><strong>Nota:</strong> per la parte a cavallo è necessario indossare pantaloni lunghi e scarpe da ginnastica comode oppure stivali da equitazione.</p>"
+    }
+  ],
+  "tour": {
+    "title": "Triathlon a tupiza",
+    "subtitle": "",
+    "routeImage": {
+      "src": "/assets/img/wp/triatlon-in-tupiza-original-e1682998569918.jpeg",
+      "alt": ""
+    },
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "IN AUTO",
+        "html": "<p>Il primo luogo che visitiamo è la <b>Quebrada de Palala,</b> una spettacolare formazione di rocce irregolari, plasmata in molti anni da una intensa erosione. Si prosegue verso <b>Tambillo</b> tra rigogliosi salici, risalendo la corrente fino a <b>Monterrico</b> e <b>Charahota</b>, dove si vedono grandi rocce di arenaria erose, distese di fiori selvatici, stormi di uccelli selvatici e persino <b>“La Poronga”</b>, un monumento naturale unico di tipo fallico di circa 50m. Poi torneremo a Tupiza per andare nella parte sud della regione.</p>"
+      },
+      {
+        "title": "IN BICI E IN AUTO",
+        "html": "<p>Una volta a Tupiza prenderemo le nostre bici e pedaleremo verso la parte sud, fino all’altra sponda del fiume; lungo la strada attraverseremo El Angosto, uno stretto passo di montagna dove passa solo il fiume Tupiza. Proseguendo vedremo la confluenza dei fiumi San Juan del Oro e Tupiza, comunemente chiamata <b>Entre Ríos.</b> Andremo a un belvedere per ammirare tutto il paesaggio di questo luogo e da qui vedrete anche <strong>La Torre</strong>, una gigantesca roccia di enorme altezza situata in mezzo alla valle.</p><p>Dopo il giro in bici riprenderemo l’auto e andremo a Toroyoj, un luogo di riposo e svago, circondato da enormi e aguzze rocce colorate verticali, ai cui piedi scorre il fiume San Juan del Oro. Qui potrete passeggiare nei dintorni e, se volete, anche fare il bagno nel fiume. Poi andremo nel punto in cui ci aspettano i cavalli.</p>"
+      },
+      {
+        "title": "A CAVALLO",
+        "html": "<p>Il primo luogo che visitiamo è la <b>Quebrada de Palmira,</b> un posto pieno di canyon e burroni che formano pareti di terra argillosa rossa e montagne rosse verticali come la <b>Puerta del Diablo,</b> dove si ergono orgogliose mostrando il loro splendore, secondo la leggenda. Durante il carnevale di Tupiza il diavolo si innamorò di una cholita e decise di rapirla. Poiché il carnevale stava per finire e il diavolo non poteva più stare tra gli umani, caricò la cholita e fuggì dalla città. In quella corsa spaccò in due un’enorme roccia, ed è ciò che ha dato il nome a questa meraviglia naturale. Dopo aver superato la Puerta del Diablo, più a nord, visitiamo la <b>Valle de los Machos</b>, che si trova a 3071 metri sul livello del mare. Sono formazioni rocciose erose dal vento, così chiamate per il loro aspetto fallico, e sullo sfondo visiteremo il <b>Cañon del Inca.</b></p><p><strong>Nota:</strong> se non amate i cavalli, possiamo fare questa parte anche in auto e aggiungere un trekking al <b>Cañón del Duende.</b></p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/wp/el_sillar-639.webp",
+        "alt": "El Sillar"
+      },
+      {
+        "src": "/assets/img/wp/aguas_termales-639.webp",
+        "alt": "Sorgenti termali"
+      },
+      {
+        "src": "/assets/img/wp/desierto_dali-639.webp",
+        "alt": "Desierto Dalí"
+      },
+      {
+        "src": "/assets/img/wp/geysers_2-639.webp",
+        "alt": "Geyser"
+      },
+      {
+        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+        "alt": "Laguna Colorada"
+      },
+      {
+        "src": "/assets/img/wp/laguna_honda-639.webp",
+        "alt": "Laguna Honda"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+        "alt": "Salar de Uyuni"
+      }
+    ],
+    "groups": [
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "2 persone",
+            "note": "",
+            "currency": "$",
+            "price": 120,
+            "period": "A persona",
+            "features": [
+              "Trasporto in 4x4",
+              "Biciclette e attrezzatura",
+              "Cavallo e attrezzatura",
+              "Guida in spagnolo",
+              "Acqua minerale",
+              "Snack e frutta"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "3 persone",
+            "note": "",
+            "currency": "$",
+            "price": 95,
+            "period": "A persona",
+            "features": [
+              "Trasporto in 4x4",
+              "Biciclette e attrezzatura",
+              "Cavallo e attrezzatura",
+              "Guida in spagnolo",
+              "Acqua minerale",
+              "Snack e frutta"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "4 persone",
+            "note": "",
+            "currency": "$",
+            "price": 80,
+            "period": "A persona",
+            "features": [
+              "Trasporto in 4x4",
+              "Biciclette e attrezzatura",
+              "Cavallo e attrezzatura",
+              "Guida in spagnolo",
+              "Acqua minerale",
+              "Snack e frutta"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {},
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {
+      "private": "https://book.latorretours-tupiza.com/triathlon"
+    },
+    "extras": [
+      {
+        "title": "NON INCLUSO",
+        "html": "<ul><li><strong>Guida in inglese, USD 70 a gruppo:</strong> questo prezzo vale per tutto il gruppo. (la parte a cavallo si svolge solo con guida in spagnolo)</li><li><strong>Mance:</strong> sono del tutto facoltative e non c’è un importo minimo né massimo.</li></ul><p><strong>Nota:</strong> per la parte a cavallo è necessario indossare pantaloni lunghi e scarpe da ginnastica comode oppure stivali da equitazione.</p>"
+      }
+    ]
+  }
+}

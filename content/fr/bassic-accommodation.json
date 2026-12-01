@@ -1,0 +1,190 @@
+{
+  "key": "bassic-accommodation",
+  "path": "/bassic-accommodation/",
+  "lang": "fr",
+  "type": "info",
+  "section": null,
+  "meta": {
+    "title": "Hébergement basique"
+  },
+  "h1": "PRÊT POUR L'AVENTURE ?",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "PRÊT POUR L'AVENTURE ?"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "REJOIGNEZ-NOUS"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Transformer vos rêves en véritables histoires à raconter"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "QUETENA"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Quetena est un petit village d'environ 500 habitants, situé à une altitude d'environ 4191 m. En hiver (juin – août), la température peut descendre à -25 °C la nuit.</p><p><b>SERVICES DE BASE :</b> Les services de base sont très limités ; par exemple, l'électricité ne fonctionne que jusqu'à 22 h. D'autre part, si vous souhaitez prendre une douche, il vaut mieux la prendre dès votre arrivée, vers 18 h – 19 h, car les canalisations d'eau gèlent généralement le matin et il n'est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Il n'y a pas de chauffage dans ce type d'hébergement.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [
+        {
+          "src": "/assets/img/wp/quetena2.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/quetena3.jpeg",
+          "alt": ""
+        }
+      ],
+      "items": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "POLQUES"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Les Aguas Termales de Polques sont des sources chaudes situées dans le parc national Eduardo Abaroa. On y trouve environ cinq hébergements basiques, à une altitude de 4396 m.</p><p><b>SERVICES DE BASE :</b> Les services de base sont très limités ; par exemple, l'électricité ne fonctionne que jusqu'à 22 h. Si vous souhaitez prendre une douche, il vaut mieux la prendre dès votre arrivée dans ce village, vers 18 h – 19 h, car les canalisations d'eau gèlent généralement le matin et il n'est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> La chambre privée avec salle de bain privée est chauffée au gaz naturel, qui dégage parfois une odeur désagréable.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [
+        {
+          "src": "/assets/img/wp/polques2.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques3.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques5.jpeg",
+          "alt": ""
+        }
+      ],
+      "items": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "HUAYLLAJARA"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Huayllajara est un village situé à environ 5 km de la Laguna Colorada. C'est là que se trouvent les hébergements pour les séjours dans le Lipez. L'altitude est de 4242 m.</p><p><b>SERVICES DE BASE :</b> Les services de base sont très limités ; par exemple, l'électricité ne fonctionne que jusqu'à 22 h. Si vous souhaitez prendre une douche, il vaut mieux la prendre dès votre arrivée dans ce village, vers 18 h – 19 h, car les canalisations d'eau gèlent généralement le matin et il n'est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Il n'y a PAS de chauffage dans la chambre.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [
+        {
+          "src": "/assets/img/wp/huayllajara3.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/huayllajara1.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/huayllajara6.jpeg",
+          "alt": ""
+        }
+      ],
+      "items": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "VILLAMAR"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Villa Mar est un village de la région du Lipez, qui compte environ 346 habitants et se trouve à 4017 m d'altitude.</p><p><b>SERVICES DE BASE :</b> Il y a de l'électricité 24 h sur 24 dans ce village. Il est toutefois également recommandé de prendre sa douche dès votre arrivée dans ce village, vers 18 h – 19 h, car les canalisations d'eau gèlent généralement le matin et il n'est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Les chambres privées avec salle de bain privée sont chauffées.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [
+        {
+          "src": "/assets/img/wp/villamar2.jpg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques3.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/polques5.jpeg",
+          "alt": ""
+        }
+      ],
+      "items": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "VILLA CANDELARIA - AUBERGE DE SEL"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Villa Candelaria est un village de la municipalité de Colcha K, qui compte environ 125 habitants et se trouve à 3700 m d'altitude.</p><p><b>SERVICES DE BASE :</b> Il y a de l'électricité 24 h sur 24 dans ce village. Il est toutefois également recommandé de prendre sa douche dès votre arrivée dans ce village, vers 18 h – 19 h, car les canalisations d'eau gèlent généralement le matin et il n'est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Il n'y a PAS de chauffage dans les chambres avec salle de bain privée.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [
+        {
+          "src": "/assets/img/wp/candelaria10.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/candelaria2.jpeg",
+          "alt": ""
+        },
+        {
+          "src": "/assets/img/wp/candelaria6.jpeg",
+          "alt": ""
+        }
+      ],
+      "items": []
+    },
+    {
+      "type": "icon-box",
+      "title": "[email protected]",
+      "text": "",
+      "href": "https://book.latorretours-tupiza.com/mail"
+    },
+    {
+      "type": "icon-box",
+      "title": "+591 26942633",
+      "text": "",
+      "href": "https://book.latorretours-tupiza.com/tel"
+    },
+    {
+      "type": "icon-box",
+      "title": "+591 76751355",
+      "text": "",
+      "href": "http://book.latorretours-tupiza.com/wp"
+    },
+    {
+      "type": "icon-box",
+      "title": "@torretours",
+      "text": "",
+      "href": "https://book.latorretours-tupiza.com/ig"
+    },
+    {
+      "type": "icon-box",
+      "title": "@latorretours",
+      "text": "",
+      "href": "https://book.latorretours-tupiza.com/fb"
+    }
+  ]
+}

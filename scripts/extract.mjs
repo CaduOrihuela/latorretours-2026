@@ -6,7 +6,7 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
-import { ORIGIN, LANGS, PAGES, fileKey } from './pages.mjs';
+import { ORIGIN, SOURCE_LANGS as LANGS, PAGES, fileKey } from './pages.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const RAW = join(ROOT, 'migration', 'raw');

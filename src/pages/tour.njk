@@ -6,7 +6,7 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
-{%- from "parts.njk" import cards, rating, reviewsWidget -%}
+{%- from "parts.njk" import cards, rating, reviewsWidget, icon, extras -%}
 {%- set t = ui[p.lang] -%}
 {%- set T = t.tour -%}
 {%- set tour = p.tour -%}
@@ -32,17 +32,24 @@ layout: base.njk
         {%- if p.origin %}<span class="chip">{{ t.origins[p.origin.key].nav }}</span>{% endif %}
         {%- if tour.tag %}<span class="chip chip-alt">{{ t.tags[tour.tag] }}</span>{% endif %}
       </div>
-      {%- if tour.star %}{{ rating(site, t) }}{% endif %}
+      {{ rating(site, t, p.lang) }}
       <p class="head-price"><small>{{ t.c.from }}</small> <strong>{{ tour.minPrice | usd }}</strong> <small>{{ t.c.perPerson }}</small></p>
+      {%- if c.facts.length %}
+      <ul class="facts">
+        {%- for f in c.facts %}
+        <li>{{ icon(f.icon) }}<span>{{ f.label }}{% if p.lang == 'fr' %}&nbsp;{% endif %}: <strong>{{ f.value }}</strong></span></li>
+        {%- endfor %}
+      </ul>
+      {%- endif %}
     </div>
   </header>
 
   <div class="wrap tour-grid">
     {%- if c.gallery.length %}
     <section class="t-gallery" aria-label="{{ T.gallery }}">
-      <div class="gal">
+      <div class="gal" data-gallery>
         {%- for g in c.gallery %}
-        <a class="gal-item" href="{{ g.src }}"><img src="{{ g.src }}" alt="{{ g.alt or T.photo }}" loading="{% if loop.index <= 2 %}eager{% else %}lazy{% endif %}" width="639" height="426">{% if g.alt %}<span>{{ g.alt }}</span>{% endif %}</a>
+        <a class="gal-item" href="{{ g.src }}" data-caption="{{ g.alt }}"><img src="{{ g.src }}" alt="{{ g.alt or T.photo }}" loading="{% if loop.index <= 2 %}eager{% else %}lazy{% endif %}" width="639" height="426">{% if g.alt %}<span>{{ g.alt }}</span>{% endif %}</a>
         {%- endfor %}
       </div>
     </section>
@@ -51,12 +58,26 @@ layout: base.njk
     <section class="t-itin" id="itinerary">
       <h2>{{ T.itinerary }}</h2>
       {%- if c.routeIntro %}<div class="prose">{{ c.routeIntro | safe }}</div>{% endif %}
-      {%- for s in c.itinerary %}
-      <details class="day" data-day="{{ loop.index }}"{% if loop.first %} open{% endif %}>
-        <summary>{{ s.title }}</summary>
-        <div class="prose">{{ s.html | safe }}</div>
-      </details>
-      {%- endfor %}
+      <ol class="days">
+        {%- for s in c.itinerary %}
+        <li class="dayx dc{{ loop.index0 % 7 }}">
+          <details class="day" data-day="{{ loop.index }}"{% if loop.first %} open{% endif %}>
+            <summary>
+              <span class="day-n">{{ s.n or loop.index }}</span>
+              <span class="day-h">
+                <span class="day-t">{{ s.title }}</span>
+                {%- if s.meta.length %}
+                <span class="day-meta">
+                  {%- for m in s.meta %}<span>{{ icon(m.icon) }}{{ m.text }}</span>{% endfor %}
+                </span>
+                {%- endif %}
+              </span>
+            </summary>
+            <div class="prose">{{ s.html | safe }}</div>
+          </details>
+        </li>
+        {%- endfor %}
+      </ol>
     </section>
 
     {%- if c.routeImage or tour.star %}
@@ -82,7 +103,6 @@ layout: base.njk
       {%- endif %}
       {%- for m in c.modes %}
       <div class="mode{% if loop.first %} on{% endif %}" data-panel="mode" data-key="{{ m.key }}" data-label="{{ m.label }}"{% if m.book and m.book.href %} data-book="{{ m.book.href }}"{% endif %}>
-        {%- if m.intro %}<div class="mode-intro prose">{{ m.intro | safe }}</div>{% endif %}
         {%- if m.groups.length > 1 %}
         <p class="lbl">{{ T.travellers }}</p>
         <div class="seg seg-sm" role="group" aria-label="{{ T.travellers }}">
@@ -93,24 +113,34 @@ layout: base.njk
         {%- endif %}
         {%- for g in m.groups %}
         <div class="group{% if loop.first %} on{% endif %}" data-panel="group" data-key="{{ g.key }}" data-label="{{ g.label }}">
+          {%- if g.plans.length > 1 %}<p class="lbl">{{ T.level }}</p>{% endif %}
+          <div class="levels levels-{{ g.plans.length }}">
+            {%- for pl in g.plans %}
+            <label class="level">
+              <input type="radio" name="plan-{{ m.key }}-{{ g.key }}" value="{{ pl.price }}" data-name="{{ pl.name }}" data-i="{{ loop.index0 }}"{% if loop.first %} checked{% endif %}{% if pl.sheetKey %} data-sheet-key="{{ pl.sheetKey }}"{% endif %}>
+              {%- if pl.ribbon %}<span class="level-rib">{{ pl.ribbon }}</span>{% endif %}
+              <span class="level-name">{{ pl.name }}</span>
+              <span class="level-price" data-price>{{ pl.price | usd }}</span>
+            </label>
+            {%- endfor %}
+          </div>
           {%- for pl in g.plans %}
-          <label class="plan">
-            <input type="radio" name="plan-{{ m.key }}-{{ g.key }}" value="{{ pl.price }}" data-name="{{ pl.name }}"{% if loop.first %} checked{% endif %}{% if pl.sheetKey %} data-sheet-key="{{ pl.sheetKey }}"{% endif %}>
-            <span class="plan-top">
-              <span class="plan-name">{{ pl.name }}{% if pl.ribbon %} <em>{{ pl.ribbon }}</em>{% endif %}</span>
-              <span class="plan-price" data-price>{{ pl.price | usd }}</span>
-            </span>
-            {%- if pl.note %}<span class="plan-note">{{ pl.note }}</span>{% endif %}
-            {%- if pl.features.length %}
-            <details class="plan-more">
-              <summary>{{ T.included }}</summary>
-              <ul>{% for f in pl.features %}<li>{{ f }}</li>{% endfor %}</ul>
-            </details>
-            {%- endif %}
-          </label>
+          {%- if pl.diff.length %}
+          <div class="level-panel{% if loop.first %} on{% endif %}" data-level="{{ loop.index0 }}">
+            <p class="lbl lbl-accent">{% if g.common.length %}{{ T.adds }}{% else %}{{ T.included }}{% endif %}: {{ pl.name }}</p>
+            <ul class="feat feat-diff">{% for f in pl.diff %}<li>{{ f }}</li>{% endfor %}</ul>
+          </div>
+          {%- endif %}
           {%- endfor %}
+          {%- if g.common.length %}
+          <details class="common">
+            <summary>{{ T.common }} <small>{{ g.common.length }}</small></summary>
+            <ul class="feat">{% for f in g.common %}<li>{{ f }}</li>{% endfor %}</ul>
+          </details>
+          {%- endif %}
         </div>
         {%- endfor %}
+        {%- if m.intro %}<div class="mode-intro prose">{{ m.intro | safe }}</div>{% endif %}
       </div>
       {%- endfor %}
       <div class="book-total"><span>{{ T.total }}</span><strong data-total>{{ first.groups[0].plans[0].price | usd }}</strong></div>
@@ -118,20 +148,11 @@ layout: base.njk
       <a class="btn btn-wa btn-block" data-wa-btn href="{{ p.wa | wa }}">{{ T.ask }}</a>
     </section>
 
-    {%- if c.extras.length %}
-    <section class="t-extras" id="info">
-      <h2>{{ T.info }}</h2>
-      <div class="extras">
-        {%- for e in c.extras %}
-        <div class="extra"><h3>{{ e.title }}</h3><div class="prose">{{ e.html | safe }}</div></div>
-        {%- endfor %}
-      </div>
-    </section>
-    {%- endif %}
+    {{ extras(c.extras) }}
 
     <section class="t-reviews" id="reviews">
       <h2>{{ T.reviews }}</h2>
-      {%- if tour.star %}{{ rating(site, t) }}{% endif %}
+      {{ rating(site, t, p.lang) }}
       {{ reviewsWidget(site, t) }}
     </section>
   </div>

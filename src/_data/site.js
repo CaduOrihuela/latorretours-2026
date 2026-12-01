@@ -14,12 +14,14 @@ export default {
   facebookLabel: '@latorretours',
   logo: '/assets/img/wp/Logo_LaTorre_transparente.svg',
   langs: [
-    { code: 'en', prefix: '', label: 'English', short: 'EN', html: 'en' },
-    { code: 'es', prefix: '/es', label: 'Español', short: 'ES', html: 'es' },
-    { code: 'pt', prefix: '/pt', label: 'Português', short: 'PT', html: 'pt-BR' },
+    { code: 'en', prefix: '', label: 'English', short: 'EN', html: 'en', flag: '/assets/img/flags/en.svg' },
+    { code: 'es', prefix: '/es', label: 'Español', short: 'ES', html: 'es', flag: '/assets/img/flags/es.svg' },
+    { code: 'pt', prefix: '/pt', label: 'Português', short: 'PT', html: 'pt-BR', flag: '/assets/img/flags/pt.svg' },
+    { code: 'fr', prefix: '/fr', label: 'Français', short: 'FR', html: 'fr', flag: '/assets/img/flags/fr.svg' },
+    { code: 'it', prefix: '/it', label: 'Italiano', short: 'IT', html: 'it', flag: '/assets/img/flags/it.svg' },
   ],
-  // Nota del tour de 4 días en Viator (incluye reseñas de TripAdvisor). Comprobada el 30-11-2026.
-  rating: { value: '4.9', count: 138, source: 'Viator', date: '2026-11-30', url: 'https://www.viator.com/tours/Sucre/4-Day-Trip-from-Tupiza-to-Uyuni/d23958-51662P2' },
+  // Nota de la empresa: total de reseñas en Google, TripAdvisor y Facebook (dato del dueño, 30-11-2026).
+  rating: { value: 4.8, count: 2307 },
   // Widget de reseñas que ya usa la web actual.
   elfsight: '4c894d63-47e4-47c9-9a67-a2255dc3101a',
   // Hoja de precios publicada como CSV: tour, plan_key, price, badge.

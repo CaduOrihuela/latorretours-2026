@@ -19,6 +19,13 @@
     nav.querySelectorAll('details.dd > summary').forEach((s) => s.addEventListener('click', (e) => { if (wide.matches) e.preventDefault(); }));
   }
 
+  // ── Idioma: el desplegable se cierra al tocar fuera o con Escape ──
+  const lang = document.querySelector('details.lang');
+  if (lang) {
+    document.addEventListener('click', (e) => { if (lang.open && !lang.contains(e.target)) lang.open = false; });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') lang.open = false; });
+  }
+
   // ── Precios y reserva ──────────────────────────────────
   const usd = (n) => 'US$' + Number(n).toLocaleString('en-US');
   const box = document.querySelector('[data-booking]');
@@ -33,6 +40,8 @@
       const mode = box.querySelector('.mode.on');
       const group = mode.querySelector('.group.on');
       const plan = group.querySelector('input:checked') || group.querySelector('input');
+      // Al elegir un nivel se muestra lo que lo distingue de los demás.
+      group.querySelectorAll('.level-panel').forEach((p) => p.classList.toggle('on', p.dataset.level === plan.dataset.i));
       totalEl.textContent = usd(plan.value);
       if (barTotal && touched) barTotal.textContent = usd(plan.value);
       const href = mode.dataset.book;
@@ -68,7 +77,7 @@
           const p = prices[input.dataset.sheetKey];
           if (!p) return;
           input.value = p;
-          const label = input.closest('.plan').querySelector('[data-price]');
+          const label = input.closest('.level').querySelector('[data-price]');
           if (label) label.textContent = usd(p);
         });
         refresh();
@@ -80,5 +89,65 @@
     if (bar && 'IntersectionObserver' in window) {
       new IntersectionObserver(([entry]) => bar.classList.toggle('is-hidden', entry.isIntersecting), { rootMargin: '0px 0px -80px 0px' }).observe(box);
     }
+  }
+
+  // ── Galería: visor para recorrer las fotos con flechas, teclado o deslizando ──
+  const galleries = document.querySelectorAll('[data-gallery]');
+  if (galleries.length) {
+    const L = document.body.dataset;
+    const lb = document.createElement('div');
+    lb.className = 'lb';
+    lb.hidden = true;
+    lb.setAttribute('role', 'dialog');
+    lb.setAttribute('aria-modal', 'true');
+    lb.innerHTML =
+      '<img class="lb-img" alt="">' +
+      '<p class="lb-cap"><span></span><small></small></p>' +
+      `<button type="button" class="lb-btn lb-close" aria-label="${L.close || 'Close'}">×</button>` +
+      `<button type="button" class="lb-btn lb-prev" aria-label="${L.prev || 'Previous'}">‹</button>` +
+      `<button type="button" class="lb-btn lb-next" aria-label="${L.next || 'Next'}">›</button>`;
+    document.body.appendChild(lb);
+    const img = lb.querySelector('.lb-img');
+    const cap = lb.querySelector('.lb-cap span');
+    const count = lb.querySelector('.lb-cap small');
+    let items = [];
+    let at = 0;
+    let opener = null;
+
+    const show = (i) => {
+      at = (i + items.length) % items.length;
+      const a = items[at];
+      img.src = a.href;
+      img.alt = a.dataset.caption || '';
+      cap.textContent = a.dataset.caption || '';
+      count.textContent = `${at + 1} / ${items.length}`;
+      lb.querySelector('.lb-prev').hidden = lb.querySelector('.lb-next').hidden = items.length < 2;
+    };
+    const open = (list, i, from) => { items = list; opener = from; lb.hidden = false; document.body.classList.add('lb-open'); show(i); lb.querySelector('.lb-close').focus(); };
+    const close = () => { lb.hidden = true; document.body.classList.remove('lb-open'); img.removeAttribute('src'); if (opener) opener.focus(); };
+
+    galleries.forEach((g) => {
+      const list = [...g.querySelectorAll('a[href]')];
+      list.forEach((a, i) => a.addEventListener('click', (e) => { e.preventDefault(); open(list, i, a); }));
+    });
+    lb.addEventListener('click', (e) => {
+      if (e.target.closest('.lb-prev')) show(at - 1);
+      else if (e.target.closest('.lb-next')) show(at + 1);
+      else if (e.target.closest('.lb-close') || e.target === lb) close();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (lb.hidden) return;
+      if (e.key === 'Escape') close();
+      else if (e.key === 'ArrowLeft') show(at - 1);
+      else if (e.key === 'ArrowRight') show(at + 1);
+    });
+    let x0 = null;
+    lb.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    lb.addEventListener('touchend', (e) => {
+      if (x0 === null) return;
+      const dx = e.changedTouches[0].clientX - x0;
+      x0 = null;
+      if (Math.abs(dx) > 45) show(dx < 0 ? at + 1 : at - 1);
+    });
   }
 })();

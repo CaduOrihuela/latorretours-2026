@@ -6,7 +6,7 @@
 import { mkdir, writeFile, access } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { ORIGIN, LANGS, PAGES, fileKey } from './pages.mjs';
+import { ORIGIN, SOURCE_LANGS as LANGS, PAGES, fileKey } from './pages.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const OUT = join(ROOT, 'migration', 'raw');

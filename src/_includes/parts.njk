@@ -1,5 +1,19 @@
 {#- Piezas reutilizables. Las macros no ven los datos de la página: todo llega por parámetro. -#}
 
+{#- Iconos de línea, dibujados a mano para no cargar una librería. -#}
+{% macro icon(name) -%}
+<svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+{%- if name == 'clock' %}<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+{%- elif name == 'flag' %}<path d="M5 21V4"/><path d="M5 4h12l-2.5 4 2.5 4H5"/>
+{%- elif name == 'route' %}<circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7"/>
+{%- elif name == 'mountain' %}<path d="M3 19l6-10 4 6 2-3 6 7z"/>
+{%- elif name == 'moon' %}<path d="M20 14.5A8 8 0 1 1 9.5 4a7.5 7.5 0 0 0 10.5 10.5z"/>
+{%- elif name == 'check' %}<path d="M5 12l5 5 9-10"/>
+{%- elif name == 'plus' %}<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>
+{%- endif -%}
+</svg>
+{%- endmacro %}
+
 {#- Tarjeta de tour: en móvil es una fila compacta, en pantallas anchas una tarjeta con foto arriba. -#}
 {% macro card(tour, lang, t) %}
 {%- set c = tour.i18n[lang] -%}
@@ -24,9 +38,11 @@
 </div>
 {% endmacro %}
 
-{#- Nota con su fuente. Es la del tour de 4 días en Viator: no se usa como nota de toda la empresa. -#}
-{% macro rating(site, t) %}
-<p class="rating"><span class="stars" aria-hidden="true">★</span> {{ t.rating.line | fill({ 'v': site.rating.value, 'n': site.rating.count }) }}</p>
+{#- Nota de la empresa: total de reseñas en Google, TripAdvisor y Facebook. -#}
+{% macro rating(site, t, lang) %}
+{%- set v = site.rating.value | dec(lang) -%}
+{%- set n = site.rating.count | num(lang) -%}
+<p class="rating"><span class="stars" aria-hidden="true">★</span> {{ t.rating.line | fill({ 'v': v, 'n': n }) }}</p>
 {% endmacro %}
 
 {#- Widget de reseñas que ya usa la web actual (TripAdvisor vía Elfsight). -#}
@@ -59,13 +75,43 @@
 </nav>
 {% endmacro %}
 
+{#- "No incluido" como tarjetas con importe y "Qué llevar" como fichas con visto. -#}
+{% macro extras(list) %}
+{%- for e in list %}
+<section class="t-extra t-extra-{{ e.kind }}">
+  <h2>{{ e.title }}</h2>
+  {%- if e.items.length and e.kind == 'excluded' %}
+  <div class="xcards">
+    {%- for it in e.items %}
+    <div class="xcard">
+      <span class="xcard-ico">{{ icon('plus') }}</span>
+      <div class="xcard-body">
+        {%- if it.title %}<h3>{{ it.title }}</h3>{% endif %}
+        {%- if it.amount %}<span class="xcard-amt">{{ it.amount }}</span>{% endif %}
+        {%- if it.html %}<p>{{ it.html | safe }}</p>{% endif %}
+      </div>
+    </div>
+    {%- endfor %}
+  </div>
+  {%- elif e.items.length %}
+  <div class="tiles">
+    {%- for it in e.items %}
+    <div class="tile"><span class="tile-ico">{{ icon('check') }}</span><span>{% if it.title %}<strong>{{ it.title }}</strong> {% endif %}{{ it.html | safe }}</span></div>
+    {%- endfor %}
+  </div>
+  {%- endif %}
+  {%- if e.rest %}<div class="prose">{{ e.rest | safe }}</div>{% endif %}
+</section>
+{%- endfor %}
+{% endmacro %}
+
 {#- Bloques genéricos de las páginas de información. -#}
 {% macro blocks(list) %}
 {%- for b in list %}
   {%- if b.type == 'heading' %}<h2>{{ b.text }}</h2>
   {%- elif b.type == 'text-editor' %}<div class="prose">{{ b.html | safe }}</div>
   {%- elif b.type == 'icon-list' %}<ul class="list">{% for i in b.items %}<li>{{ i.text }}</li>{% endfor %}</ul>
-  {%- elif b.type == 'slides' %}<div class="gal">{% for i in b.images %}<a class="gal-item" href="{{ i.src }}"><img src="{{ i.src }}" alt="" loading="lazy" width="639" height="426"></a>{% endfor %}</div>
+  {%- elif b.type == 'slides' %}<div class="gal" data-gallery>{% for i in b.images %}<a class="gal-item" href="{{ i.src }}"><img src="{{ i.src }}" alt="" loading="lazy" width="639" height="426"></a>{% endfor %}</div>
   {%- elif b.type == 'image' and b.src %}<img class="block-img" src="{{ b.src }}" alt="{{ b.alt }}" loading="lazy">
   {%- elif b.type == 'toggle' or b.type == 'tabs' %}{% for i in b.items %}<details class="day"><summary>{{ i.title }}</summary><div class="prose">{{ i.html | safe }}</div></details>{% endfor %}
   {%- endif %}

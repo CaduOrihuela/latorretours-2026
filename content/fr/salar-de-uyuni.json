@@ -1,0 +1,474 @@
+{
+  "key": "salar-de-uyuni",
+  "path": "/salar-de-uyuni/",
+  "lang": "fr",
+  "type": "hub",
+  "section": "salar",
+  "meta": {
+    "title": "Salar de Uyuni"
+  },
+  "h1": "SALAR DE UYUNI",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "SALAR DE UYUNI"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "LÀ OÙ LA TERRE RENCONTRE LE CIEL"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Transformer vos rêves en véritables histoires à raconter"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "VEUILLEZ SÉLECTIONNER UNE CATÉGORIE"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "CIRCUITS STANDARD"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "CIRCUITS VOLCANS"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "CIRCUITS D'EXCEPTION"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "CIRCUITS STANDARD AU SALAR DE UYUNI"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Visitez le Salar de Uyuni avec les itinéraires standard au départ de Tupiza, d'Uyuni ou de San Pedro de Atacama.</p>"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/salar_agua-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Circuit de 4 jours de Tupiza à Uyuni Circuit standard"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 297"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Découvrez le plus grand désert de sel du monde, d'une superficie de 10 582 kilomètres carrés, situé dans le sud-ouest de la Bolivie. Cette région semi-désertique aux terres volcaniques renferme des ressources naturelles d'une beauté extraordinaire, réunies par une caractéristique surprenante : la couleur. Le Salar de Uyuni et les lagunes Céleste, Verte et Rouge en sont les meilleurs exemples.</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/salar-de-uyuni/4-days-tupiza-uyuni/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/geysers-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Circuit de 3 jours depuis San Pedro Circuit standard"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 327"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Si vous arrivez du Chili, ce circuit est fait pour vous : vous rejoindrez le circuit standard de 4 jours Tupiza – Uyuni dès le deuxième jour, sans manquer aucune attraction principale. Vous visiterez le plus grand désert de sel du monde, des lagunes colorées, des geysers, des sources chaudes et bien plus encore…</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/salar-de-uyuni/3-days-san-pedro-uyuni/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/laguna_verde-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Circuit de 3 jours de Tupiza/Uyuni à San Pedro Circuit standard"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 307"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Si votre prochaine destination est le Chili, c'est la meilleure option pour vous : vous visiterez les principales attractions de la région comme le Salar de Uyuni, les lagunes colorées, les geysers, les déserts et, à la fin du circuit, vous passerez la frontière pour vous rendre à San Pedro de Atacama.</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/salar-de-uyuni/3-days-uyuni-san-pedro/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/isla_incahuasi-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "Circuit de 3 jours d'Uyuni à Uyuni Circuit standard"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 277"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Il s'agit du circuit standard de 3 jours d'Uyuni à Uyuni, où vous verrez le plus grand désert de sel du monde, d'une superficie de 10 582 kilomètres carrés, situé dans le sud-ouest de la Bolivie. La Réserve nationale Eduardo Abaroa est une autre attraction majeure de ce circuit, où vous verrez la Laguna Verde, la Laguna Colorada et bien plus encore …</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/salar-de-uyuni/3-days-uyuni-uyuni/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "CIRCUITS AU SALAR DE UYUNI AVEC ASCENSION DE VOLCANS"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Visitez le Salar de Uyuni et gravissez un ou plusieurs des volcans extraordinaires de cette région.</p>"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/volcan_uturuncu-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "volcan uturuncu 5 jours"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 297"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Il s'agit du circuit standard du désert de sel d'Uyuni, auquel s'ajoute l'ascension du volcan Uturuncu (6008 m d'altitude). Une fois au sommet, vous aurez une magnifique vue sur la lagune bleu ciel et sur toute la région du Lipez. Ce volcan est le plus haut de la région ; il est facile à gravir, mais l'altitude peut rendre l'ascension difficile.</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-uturuncu/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/volcan_licancabur_4-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "volcan licancabur 5 jours"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 297"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Il s'agit du circuit standard du désert de sel d'Uyuni, auquel s'ajoute l'ascension du volcan Licancabur (5916 m d'altitude). Une fois au sommet, vous aurez une magnifique vue sur la Laguna Verde et la Laguna Blanca ; c'est le volcan le plus difficile à gravir.</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-licancabur/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/volcan_tunupa-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "volcan tunupa 5 jours"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 297"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Il s'agit du circuit standard du désert de sel, auquel s'ajoute l'ascension du volcan Tunupa (5432 m d'altitude). Une fois au sommet, vous aurez une magnifique vue sur les deux plus grands salars de Bolivie, le Salar de Uyuni et le Salar de Coipasa ; c'est le volcan le plus facile à gravir.</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-tunupa/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/volcan_licancabur_2-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "amoureux des volcans 7 jours"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 447"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Si le circuit standard du désert de sel ne vous suffit pas et que vous aimez l'alpinisme, nous combinons le circuit standard du désert de sel avec les trois volcans de la région : Uturuncu, Licancabur et Tunupa.</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/salar-de-uyuni/7-days-tupiza-uyuni-climbing-lovers/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "CIRCUITS SPÉCIAUX AUTOUR DU LÍPEZ ET DU SALAR DE UYUNI"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Visitez le Salar de Uyuni comme peu de gens le font, en découvrant des attractions moins courantes ou par des itinéraires non conventionnels.</p>"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/laguna_celeste-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "laguna celeste et ciudad de roma 5 jours"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 297"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Il s'agit du circuit standard du désert de sel d'Uyuni, auquel s'ajoutent la spectaculaire Ciudad de Roma et la lagune bleu ciel. Vous pourrez également voir le volcan Uturuncu, de petits villages et bien plus encore…</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/ciudad_de_roma-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "circuit complet du lipez 6 jours"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 397"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Si vous souhaitez visiter tous les sites autour du désert de sel d'Uyuni, ce circuit est fait pour vous : en plus du circuit standard, vous visiterez toute la région du Lipez, notamment la Ciudad del Encanto, la Ciudad de Roma, la lagune bleu ciel, la Laguna Negra et bien plus encore (nous pouvons inclure un volcan si cela vous intéresse).</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/salar-de-uyuni/6-day-trip-tupiza-uyuni-full-lipez-tour/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/geysers_2-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "atacama et salar de uyuni 6 jours"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "à partir de USD 597"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Si vous souhaitez visiter la Bolivie et une partie du Chili sur votre route, nous combinons le circuit standard du désert de sel avec les principales attractions de San Pedro de Atacama, comme les geysers del Tatio, la Valle de la Luna et la Laguna Cejar. Dans ce circuit, vous passerez un jour et demi à San Pedro, puis vous poursuivrez le circuit du désert de sel jusqu'à Uyuni.</p>"
+    },
+    {
+      "type": "button",
+      "text": "EN SAVOIR PLUS",
+      "href": "/salar-de-uyuni/6-days-tupiza-san-pedro-atacama-uyuni/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "Circuit de 4 jours de Tupiza à Uyuni",
+      "subtitle": "Circuit standard",
+      "priceFrom": "à partir de USD 297",
+      "text": "Découvrez le plus grand désert de sel du monde, d'une superficie de 10 582 kilomètres carrés, situé dans le sud-ouest de la Bolivie. Cette région semi-désertique aux terres volcaniques renferme des ressources naturelles d'une beauté extraordinaire, réunies par une caractéristique surprenante : la couleur. Le Salar de Uyuni et les lagunes Céleste, Verte et Rouge en sont les meilleurs exemples.",
+      "href": "/salar-de-uyuni/4-days-tupiza-uyuni/",
+      "image": "/assets/img/wp/salar_agua-444.jpg",
+      "cat": [
+        "standard"
+      ]
+    },
+    {
+      "title": "Circuit de 3 jours depuis San Pedro",
+      "subtitle": "Circuit standard",
+      "priceFrom": "à partir de USD 327",
+      "text": "Si vous arrivez du Chili, ce circuit est fait pour vous : vous rejoindrez le circuit standard de 4 jours Tupiza – Uyuni dès le deuxième jour, sans manquer aucune attraction principale. Vous visiterez le plus grand désert de sel du monde, des lagunes colorées, des geysers, des sources chaudes et bien plus encore…",
+      "href": "/salar-de-uyuni/3-days-san-pedro-uyuni/",
+      "image": "/assets/img/wp/geysers-444.jpg",
+      "cat": [
+        "standard"
+      ]
+    },
+    {
+      "title": "Circuit de 3 jours de Tupiza/Uyuni à San Pedro",
+      "subtitle": "Circuit standard",
+      "priceFrom": "à partir de USD 307",
+      "text": "Si votre prochaine destination est le Chili, c'est la meilleure option pour vous : vous visiterez les principales attractions de la région comme le Salar de Uyuni, les lagunes colorées, les geysers, les déserts et, à la fin du circuit, vous passerez la frontière pour vous rendre à San Pedro de Atacama.",
+      "href": "/salar-de-uyuni/3-days-uyuni-san-pedro/",
+      "image": "/assets/img/wp/laguna_verde-444.jpg",
+      "cat": [
+        "standard"
+      ]
+    },
+    {
+      "title": "Circuit de 3 jours d'Uyuni à Uyuni",
+      "subtitle": "Circuit standard",
+      "priceFrom": "à partir de USD 277",
+      "text": "Il s'agit du circuit standard de 3 jours d'Uyuni à Uyuni, où vous verrez le plus grand désert de sel du monde, d'une superficie de 10 582 kilomètres carrés, situé dans le sud-ouest de la Bolivie. La Réserve nationale Eduardo Abaroa est une autre attraction majeure de ce circuit, où vous verrez la Laguna Verde, la Laguna Colorada et bien plus encore …",
+      "href": "/salar-de-uyuni/3-days-uyuni-uyuni/",
+      "image": "/assets/img/wp/isla_incahuasi-444.jpg",
+      "cat": [
+        "standard"
+      ]
+    },
+    {
+      "title": "volcan uturuncu",
+      "subtitle": "5 jours",
+      "priceFrom": "à partir de USD 297",
+      "text": "Il s'agit du circuit standard du désert de sel d'Uyuni, auquel s'ajoute l'ascension du volcan Uturuncu (6008 m d'altitude). Une fois au sommet, vous aurez une magnifique vue sur la lagune bleu ciel et sur toute la région du Lipez. Ce volcan est le plus haut de la région ; il est facile à gravir, mais l'altitude peut rendre l'ascension difficile.",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-uturuncu/",
+      "image": "/assets/img/wp/volcan_uturuncu-444.jpg",
+      "cat": [
+        "volcanoes"
+      ]
+    },
+    {
+      "title": "volcan licancabur",
+      "subtitle": "5 jours",
+      "priceFrom": "à partir de USD 297",
+      "text": "Il s'agit du circuit standard du désert de sel d'Uyuni, auquel s'ajoute l'ascension du volcan Licancabur (5916 m d'altitude). Une fois au sommet, vous aurez une magnifique vue sur la Laguna Verde et la Laguna Blanca ; c'est le volcan le plus difficile à gravir.",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-licancabur/",
+      "image": "/assets/img/wp/volcan_licancabur_4-444.jpg",
+      "cat": [
+        "volcanoes"
+      ]
+    },
+    {
+      "title": "volcan tunupa",
+      "subtitle": "5 jours",
+      "priceFrom": "à partir de USD 297",
+      "text": "Il s'agit du circuit standard du désert de sel, auquel s'ajoute l'ascension du volcan Tunupa (5432 m d'altitude). Une fois au sommet, vous aurez une magnifique vue sur les deux plus grands salars de Bolivie, le Salar de Uyuni et le Salar de Coipasa ; c'est le volcan le plus facile à gravir.",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-tunupa/",
+      "image": "/assets/img/wp/volcan_tunupa-444.jpg",
+      "cat": [
+        "volcanoes"
+      ]
+    },
+    {
+      "title": "amoureux des volcans",
+      "subtitle": "7 jours",
+      "priceFrom": "à partir de USD 447",
+      "text": "Si le circuit standard du désert de sel ne vous suffit pas et que vous aimez l'alpinisme, nous combinons le circuit standard du désert de sel avec les trois volcans de la région : Uturuncu, Licancabur et Tunupa.",
+      "href": "/salar-de-uyuni/7-days-tupiza-uyuni-climbing-lovers/",
+      "image": "/assets/img/wp/volcan_licancabur_2-444.jpg",
+      "cat": [
+        "volcanoes"
+      ]
+    },
+    {
+      "title": "laguna celeste et ciudad de roma",
+      "subtitle": "5 jours",
+      "priceFrom": "à partir de USD 297",
+      "text": "Il s'agit du circuit standard du désert de sel d'Uyuni, auquel s'ajoutent la spectaculaire Ciudad de Roma et la lagune bleu ciel. Vous pourrez également voir le volcan Uturuncu, de petits villages et bien plus encore…",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/",
+      "image": "/assets/img/wp/laguna_celeste-444.jpg",
+      "cat": [
+        "special"
+      ]
+    },
+    {
+      "title": "circuit complet du lipez",
+      "subtitle": "6 jours",
+      "priceFrom": "à partir de USD 397",
+      "text": "Si vous souhaitez visiter tous les sites autour du désert de sel d'Uyuni, ce circuit est fait pour vous : en plus du circuit standard, vous visiterez toute la région du Lipez, notamment la Ciudad del Encanto, la Ciudad de Roma, la lagune bleu ciel, la Laguna Negra et bien plus encore (nous pouvons inclure un volcan si cela vous intéresse).",
+      "href": "/salar-de-uyuni/6-day-trip-tupiza-uyuni-full-lipez-tour/",
+      "image": "/assets/img/wp/ciudad_de_roma-444.jpg",
+      "cat": [
+        "special"
+      ]
+    },
+    {
+      "title": "atacama et salar de uyuni",
+      "subtitle": "6 jours",
+      "priceFrom": "à partir de USD 597",
+      "text": "Si vous souhaitez visiter la Bolivie et une partie du Chili sur votre route, nous combinons le circuit standard du désert de sel avec les principales attractions de San Pedro de Atacama, comme les geysers del Tatio, la Valle de la Luna et la Laguna Cejar. Dans ce circuit, vous passerez un jour et demi à San Pedro, puis vous poursuivrez le circuit du désert de sel jusqu'à Uyuni.",
+      "href": "/salar-de-uyuni/6-days-tupiza-san-pedro-atacama-uyuni/",
+      "image": "/assets/img/wp/geysers_2-444.jpg",
+      "cat": [
+        "special"
+      ]
+    }
+  ]
+}

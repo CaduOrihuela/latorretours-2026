@@ -1,0 +1,421 @@
+{
+  "key": "tours-in-tupiza__jeep-tours-around-tupiza",
+  "path": "/tours-in-tupiza/jeep-tours-around-tupiza/",
+  "lang": "it",
+  "type": "tour",
+  "section": "tupiza",
+  "meta": {
+    "title": "Tour in jeep intorno a Tupiza"
+  },
+  "h1": "Tour in jeep intorno a tupiza",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Tour in jeep intorno a tupiza"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "IL PERCORSO DELLA VOSTRA ESPERIENZA"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- Tour di mezza giornata A"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- Tour di mezza giornata B"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/jeep-tour-around-tupiza-original-e1682958852884.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "L’ITINERARIO DELLA VOSTRA ESPERIENZA"
+    },
+    {
+      "type": "tabs",
+      "items": [
+        {
+          "title": "Escursione di mezza giornata A",
+          "html": "<p>La partenza è dal nostro ufficio alle 09:30 o alle 14:30. Durante questo tour di 3 ore apprezzeremo i luoghi turistici più impressionanti di TUPIZA, con una combinazione di formazioni rocciose di vari colori, fiumi, valli, gole e canyon. Il primo luogo che visitiamo è la <b>Quebrada de Palala,</b> una spettacolare formazione di rocce irregolari, plasmata in molti anni da una intensa erosione. Si prosegue verso <b>Tambillo</b> tra rigogliosi salici, risalendo la corrente fino a <b>Monterrico</b> e <b>Charahota</b>, dove si vedono grandi rocce di arenaria erose, distese di fiori selvatici, stormi di uccelli selvatici e persino <b>“La Poronga”</b>, un monumento naturale unico di tipo fallico di circa 50m. Poi torneremo a Tupiza per andare nella parte sud della regione.</p><p>Il primo luogo che visitiamo è la <b>Quebrada de Palmira,</b> un posto pieno di canyon e burroni che formano pareti di terra argillosa rossa e montagne rosse verticali come la <b>Puerta del Diablo,</b> dove si ergono orgogliose mostrando il loro splendore, secondo la leggenda. Durante il carnevale di Tupiza il diavolo si innamorò di una cholita e decise di rapirla. Poiché il carnevale stava per finire e il diavolo non poteva più stare tra gli umani, caricò la cholita e fuggì dalla città. In quella corsa spaccò in due un’enorme roccia, ed è ciò che ha dato il nome a questa meraviglia naturale. Dopo aver superato la Puerta del Diablo, più a nord, visitiamo la <b>Valle de los Machos</b>, che si trova a 3071 metri sul livello del mare. Sono formazioni rocciose erose dal vento, così chiamate per il loro aspetto fallico, e sullo sfondo visiteremo il <b>Cañon del Inca.</b></p><p><strong>Nota:</strong> quando facciamo il tour di una giornata intera, svolgiamo questo itinerario al mattino e l’<strong>Escursione di mezza giornata B</strong> nel pomeriggio</p>"
+        },
+        {
+          "title": "Escursione di mezza giornata B",
+          "html": "<p>La partenza è dal nostro ufficio alle 09:30 o alle 14:30. Durante questa escursione di 3 ore visiteremo la parte sud della regione. Per prima cosa raggiungeremo <b>Toroyoj,</b> un luogo di riposo e svago, circondato da enormi e aguzze rocce colorate verticali, ai cui piedi scorre il fiume San Juan del Oro. Qui potrete passeggiare nei dintorni e, se volete, anche fare il bagno nel fiume.</p><p>L’escursione prosegue lungo ripidi sentieri nel <b>Cañon del Duende</b>, un impressionante canyon, così chiamato per la formazione rocciosa sulla sua sommità, simile a un elfo. Qui potremo passeggiare per un po’ lungo il canyon. Dopodiché torneremo vicino a Tupiza per prendere un percorso parallelo e raggiungere l’altra sponda del fiume; lungo la strada attraverseremo El Angosto, uno stretto passo di montagna dove passa solo il fiume Tupiza. Proseguendo vedremo la confluenza dei fiumi San Juan del Oro e Tupiza, comunemente chiamata <b>Entre Ríos.</b> Andremo a un belvedere per ammirare tutto il paesaggio di questo luogo e da qui vedrete anche <strong>La Torre</strong>, una gigantesca roccia di enorme altezza situata in mezzo alla valle.</p><p><strong>Nota:</strong> quando facciamo il tour di una giornata intera, svolgiamo questo itinerario nel pomeriggio e l’<strong>Escursione di mezza giornata A</strong> al mattino.</p>"
+        }
+      ]
+    },
+    {
+      "type": "image-carousel",
+      "images": [
+        {
+          "src": "/assets/img/wp/el_sillar-639.webp",
+          "alt": "El Sillar"
+        },
+        {
+          "src": "/assets/img/wp/aguas_termales-639.webp",
+          "alt": "Sorgenti termali"
+        },
+        {
+          "src": "/assets/img/wp/desierto_dali-639.webp",
+          "alt": "Desierto Dalí"
+        },
+        {
+          "src": "/assets/img/wp/geysers_2-639.webp",
+          "alt": "Geyser"
+        },
+        {
+          "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+          "alt": "Laguna Colorada"
+        },
+        {
+          "src": "/assets/img/wp/laguna_honda-639.webp",
+          "alt": "Laguna Honda"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+          "alt": "Salar de Uyuni"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+          "alt": "Salar de Uyuni"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PREZZI PER QUESTA ESPERIENZA"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "SELEZIONATE LA DIMENSIONE DEL VOSTRO GRUPPO"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2 PERSONE"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3 PERSONE"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4 PERSONE"
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "Tour di mezza giornata",
+        "note": "Base 2 persone",
+        "currency": "$",
+        "price": 70,
+        "period": "A persona",
+        "features": [
+          "Dovete scegliere UNA delle opzioni descritte",
+          "Trasporto in 4x4",
+          "Partenza garantita",
+          "Autista-guida in spagnolo"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "Tour di una giornata intera",
+        "note": "Base 2 persone",
+        "currency": "$",
+        "price": 120,
+        "period": "A persona",
+        "features": [
+          "Combineremo ENTRAMBE le opzioni descritte",
+          "Trasporto in 4x4",
+          "Partenza garantita",
+          "Autista-guida in spagnolo",
+          "Pranzo al sacco",
+          "Acqua minerale",
+          "Snack e frutta"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "Tour di mezza giornata",
+        "note": "Base 3 persone",
+        "currency": "$",
+        "price": 47,
+        "period": "A persona",
+        "features": [
+          "Dovete scegliere UNA delle opzioni descritte",
+          "Trasporto in 4x4",
+          "Partenza garantita",
+          "Autista-guida in spagnolo"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "Tour di una giornata intera",
+        "note": "Base 3 persone",
+        "currency": "$",
+        "price": 80,
+        "period": "A persona",
+        "features": [
+          "Combineremo ENTRAMBE le opzioni descritte",
+          "Trasporto in 4x4",
+          "Partenza garantita",
+          "Autista-guida in spagnolo",
+          "Pranzo al sacco",
+          "Acqua minerale",
+          "Snack e frutta"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "Tour di mezza giornata",
+        "note": "In base a 4-5 persone",
+        "currency": "$",
+        "price": 35,
+        "period": "A persona",
+        "features": [
+          "Dovete scegliere UNA delle opzioni descritte",
+          "Trasporto in 4x4",
+          "Partenza garantita",
+          "Autista-guida in spagnolo"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "Tour di una giornata intera",
+        "note": "In base a 4-5 persone",
+        "currency": "$",
+        "price": 60,
+        "period": "A persona",
+        "features": [
+          "Combineremo ENTRAMBE le opzioni descritte",
+          "Trasporto in 4x4",
+          "Partenza garantita",
+          "Autista-guida in spagnolo",
+          "Pranzo al sacco",
+          "Acqua minerale",
+          "Snack e frutta"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "button",
+      "text": "VOGLIO PRENOTARE QUESTA ESPERIENZA",
+      "href": "https://book.latorretours-tupiza.com/jeep-tour"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p><b>NON INCLUSO</b></p><ul><li><strong>Guida in inglese, USD 30 per il tour di mezza giornata e USD 50 per il tour di una giornata intera:</strong> questo costo vale per tutto il viaggio e per tutto il gruppo ed è del tutto facoltativo.</li><li><strong>Cibo e bevande</strong>, solo per l’escursione di mezza giornata. L’escursione di una giornata intera include già il pranzo e l’acqua minerale.</li><li><strong>Mance:</strong> sono del tutto facoltative e non c’è un importo minimo né massimo.</li></ul>"
+    }
+  ],
+  "tour": {
+    "title": "Tour in jeep intorno a tupiza",
+    "subtitle": "",
+    "routeImage": {
+      "src": "/assets/img/wp/jeep-tour-around-tupiza-original-e1682958852884.jpg",
+      "alt": ""
+    },
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "Escursione di mezza giornata A",
+        "html": "<p>La partenza è dal nostro ufficio alle 09:30 o alle 14:30. Durante questo tour di 3 ore apprezzeremo i luoghi turistici più impressionanti di TUPIZA, con una combinazione di formazioni rocciose di vari colori, fiumi, valli, gole e canyon. Il primo luogo che visitiamo è la <b>Quebrada de Palala,</b> una spettacolare formazione di rocce irregolari, plasmata in molti anni da una intensa erosione. Si prosegue verso <b>Tambillo</b> tra rigogliosi salici, risalendo la corrente fino a <b>Monterrico</b> e <b>Charahota</b>, dove si vedono grandi rocce di arenaria erose, distese di fiori selvatici, stormi di uccelli selvatici e persino <b>“La Poronga”</b>, un monumento naturale unico di tipo fallico di circa 50m. Poi torneremo a Tupiza per andare nella parte sud della regione.</p><p>Il primo luogo che visitiamo è la <b>Quebrada de Palmira,</b> un posto pieno di canyon e burroni che formano pareti di terra argillosa rossa e montagne rosse verticali come la <b>Puerta del Diablo,</b> dove si ergono orgogliose mostrando il loro splendore, secondo la leggenda. Durante il carnevale di Tupiza il diavolo si innamorò di una cholita e decise di rapirla. Poiché il carnevale stava per finire e il diavolo non poteva più stare tra gli umani, caricò la cholita e fuggì dalla città. In quella corsa spaccò in due un’enorme roccia, ed è ciò che ha dato il nome a questa meraviglia naturale. Dopo aver superato la Puerta del Diablo, più a nord, visitiamo la <b>Valle de los Machos</b>, che si trova a 3071 metri sul livello del mare. Sono formazioni rocciose erose dal vento, così chiamate per il loro aspetto fallico, e sullo sfondo visiteremo il <b>Cañon del Inca.</b></p><p><strong>Nota:</strong> quando facciamo il tour di una giornata intera, svolgiamo questo itinerario al mattino e l’<strong>Escursione di mezza giornata B</strong> nel pomeriggio</p>"
+      },
+      {
+        "title": "Escursione di mezza giornata B",
+        "html": "<p>La partenza è dal nostro ufficio alle 09:30 o alle 14:30. Durante questa escursione di 3 ore visiteremo la parte sud della regione. Per prima cosa raggiungeremo <b>Toroyoj,</b> un luogo di riposo e svago, circondato da enormi e aguzze rocce colorate verticali, ai cui piedi scorre il fiume San Juan del Oro. Qui potrete passeggiare nei dintorni e, se volete, anche fare il bagno nel fiume.</p><p>L’escursione prosegue lungo ripidi sentieri nel <b>Cañon del Duende</b>, un impressionante canyon, così chiamato per la formazione rocciosa sulla sua sommità, simile a un elfo. Qui potremo passeggiare per un po’ lungo il canyon. Dopodiché torneremo vicino a Tupiza per prendere un percorso parallelo e raggiungere l’altra sponda del fiume; lungo la strada attraverseremo El Angosto, uno stretto passo di montagna dove passa solo il fiume Tupiza. Proseguendo vedremo la confluenza dei fiumi San Juan del Oro e Tupiza, comunemente chiamata <b>Entre Ríos.</b> Andremo a un belvedere per ammirare tutto il paesaggio di questo luogo e da qui vedrete anche <strong>La Torre</strong>, una gigantesca roccia di enorme altezza situata in mezzo alla valle.</p><p><strong>Nota:</strong> quando facciamo il tour di una giornata intera, svolgiamo questo itinerario nel pomeriggio e l’<strong>Escursione di mezza giornata A</strong> al mattino.</p>"
+      }
+    ],
+    "itineraryKind": "tabs",
+    "gallery": [
+      {
+        "src": "/assets/img/wp/el_sillar-639.webp",
+        "alt": "El Sillar"
+      },
+      {
+        "src": "/assets/img/wp/aguas_termales-639.webp",
+        "alt": "Sorgenti termali"
+      },
+      {
+        "src": "/assets/img/wp/desierto_dali-639.webp",
+        "alt": "Desierto Dalí"
+      },
+      {
+        "src": "/assets/img/wp/geysers_2-639.webp",
+        "alt": "Geyser"
+      },
+      {
+        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+        "alt": "Laguna Colorada"
+      },
+      {
+        "src": "/assets/img/wp/laguna_honda-639.webp",
+        "alt": "Laguna Honda"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+        "alt": "Salar de Uyuni"
+      }
+    ],
+    "groups": [
+      {
+        "key": "2",
+        "plans": [
+          {
+            "name": "Tour di mezza giornata",
+            "note": "Base 2 persone",
+            "currency": "$",
+            "price": 70,
+            "period": "A persona",
+            "features": [
+              "Dovete scegliere UNA delle opzioni descritte",
+              "Trasporto in 4x4",
+              "Partenza garantita",
+              "Autista-guida in spagnolo"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "Tour di una giornata intera",
+            "note": "Base 2 persone",
+            "currency": "$",
+            "price": 120,
+            "period": "A persona",
+            "features": [
+              "Combineremo ENTRAMBE le opzioni descritte",
+              "Trasporto in 4x4",
+              "Partenza garantita",
+              "Autista-guida in spagnolo",
+              "Pranzo al sacco",
+              "Acqua minerale",
+              "Snack e frutta"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "3",
+        "plans": [
+          {
+            "name": "Tour di mezza giornata",
+            "note": "Base 3 persone",
+            "currency": "$",
+            "price": 47,
+            "period": "A persona",
+            "features": [
+              "Dovete scegliere UNA delle opzioni descritte",
+              "Trasporto in 4x4",
+              "Partenza garantita",
+              "Autista-guida in spagnolo"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "Tour di una giornata intera",
+            "note": "Base 3 persone",
+            "currency": "$",
+            "price": 80,
+            "period": "A persona",
+            "features": [
+              "Combineremo ENTRAMBE le opzioni descritte",
+              "Trasporto in 4x4",
+              "Partenza garantita",
+              "Autista-guida in spagnolo",
+              "Pranzo al sacco",
+              "Acqua minerale",
+              "Snack e frutta"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "Tour di mezza giornata",
+            "note": "In base a 4-5 persone",
+            "currency": "$",
+            "price": 35,
+            "period": "A persona",
+            "features": [
+              "Dovete scegliere UNA delle opzioni descritte",
+              "Trasporto in 4x4",
+              "Partenza garantita",
+              "Autista-guida in spagnolo"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "Tour di una giornata intera",
+            "note": "In base a 4-5 persone",
+            "currency": "$",
+            "price": 60,
+            "period": "A persona",
+            "features": [
+              "Combineremo ENTRAMBE le opzioni descritte",
+              "Trasporto in 4x4",
+              "Partenza garantita",
+              "Autista-guida in spagnolo",
+              "Pranzo al sacco",
+              "Acqua minerale",
+              "Snack e frutta"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {
+      "2": "2 PERSONE",
+      "3": "3 PERSONE",
+      "4": "4 PERSONE"
+    },
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {
+      "private": "https://book.latorretours-tupiza.com/jeep-tour"
+    },
+    "extras": [
+      {
+        "title": "NON INCLUSO",
+        "html": "<ul><li><strong>Guida in inglese, USD 30 per il tour di mezza giornata e USD 50 per il tour di una giornata intera:</strong> questo costo vale per tutto il viaggio e per tutto il gruppo ed è del tutto facoltativo.</li><li><strong>Cibo e bevande</strong>, solo per l’escursione di mezza giornata. L’escursione di una giornata intera include già il pranzo e l’acqua minerale.</li><li><strong>Mance:</strong> sono del tutto facoltative e non c’è un importo minimo né massimo.</li></ul>"
+      }
+    ]
+  }
+}

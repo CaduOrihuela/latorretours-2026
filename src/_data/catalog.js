@@ -1,11 +1,13 @@
 // Lee el contenido extraído (content/) y arma lo que usan las plantillas:
-// tours, orígenes y una lista de páginas por tipo, cada una en sus tres idiomas.
+// tours, orígenes y una lista de páginas por tipo, cada una en todos los idiomas.
 
 import { readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { PAGES, LANGS, fileKey } from '../../scripts/pages.mjs';
 import ui from './ui.js';
+import facts from './facts.js';
+import { num } from '../../scripts/format.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const load = (lang, key) => JSON.parse(readFileSync(join(ROOT, 'content', lang, key + '.json'), 'utf8'));
@@ -13,12 +15,14 @@ const PREFIX = Object.fromEntries(LANGS.map((l) => [l.code, l.prefix]));
 const CODES = LANGS.map((l) => l.code);
 const loc = (lang, path) => PREFIX[lang] + path;
 const alt = (path) => Object.fromEntries(CODES.map((c) => [c, loc(c, path)]));
-const stripLang = (href) => (href || '').replace(/^\/(es|pt)(?=\/)/, '');
+const stripLang = (href) => (href || '').replace(/^\/(es|pt|fr|it)(?=\/)/, '');
 const plain = (html) => (html || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim();
 const cut = (s, n = 155) => (s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)).replace(/[,;:.]$/, '') + '…');
 
+const hour = (o, lang) => (o ? (lang === 'en' ? o.en : o.x) : '');
+
 // Los títulos llegan con mayúsculas y minúsculas mezcladas; aquí se normalizan.
-const SMALL = new Set(['a', 'al', 'and', 'around', 'by', 'com', 'con', 'da', 'das', 'de', 'del', 'do', 'dos', 'e', 'el', 'em', 'en', 'from', 'in', 'la', 'las', 'los', 'na', 'no', 'o', 'of', 'or', 'ou', 'para', 'por', 'the', 'to', 'with', 'y']);
+const SMALL = new Set(['a', 'al', 'and', 'around', 'au', 'aux', 'by', 'com', 'con', 'da', 'dal', 'das', 'de', 'del', 'des', 'di', 'do', 'dos', 'du', 'e', 'ed', 'el', 'em', 'en', 'et', 'from', 'il', 'in', 'la', 'las', 'le', 'les', 'los', 'na', 'no', 'o', 'of', 'or', 'ou', 'para', 'per', 'por', 'the', 'to', 'with', 'y', 'à']);
 function titleCase(s) {
   if (!s) return '';
   return s.toLowerCase().split(/(\s+|-|\/|:)/).map((w, i) => {
@@ -41,7 +45,7 @@ for (const code of CODES) {
 
 // ── Tours ──
 const SHEET_PLANS = { shared: ['shared_basic', 'shared_comfort', 'shared_comfort_plus'], private: ['basic', 'comfort', 'deluxe'] };
-const NEW_2027 = { en: 'New for 2027', es: 'Nuevo 2027', pt: 'Novo 2027' };
+const NEW_2027 = { en: 'New for 2027', es: 'Nuevo 2027', pt: 'Novo 2027', fr: 'Nouveau 2027', it: 'Novità 2027' };
 
 function bookLink(href) {
   if (!href) return null;
@@ -49,9 +53,70 @@ function bookLink(href) {
   return { href: href.replace(/^http:/, 'https:') };
 }
 
+// Itinerario: "Day 1: A - B - C" pasa a número 1 y título "A → B → C"; el resumen del día sale de facts.js.
+const DAY_RE = /^(day|d[ií]a|jour|giorno)\s*(\d+)\s*[:.\-–]?\s*/i;
+function step(s, i, lang, f) {
+  const T = ui[lang].tour;
+  let title = titleCase(s.title);
+  let n = null;
+  const m = title.match(DAY_RE);
+  if (m) { n = Number(m[2]); title = title.slice(m[0].length); }
+  title = title.split(/\s+-\s+/).join(' → ');
+  const d = (f.days && f.days[i]) || null;
+  const meta = [];
+  if (d) {
+    if (d.start) meta.push({ icon: 'clock', text: T.dayStart.replace('{t}', hour(d.start, lang)) });
+    if (d.altitude) meta.push({ icon: 'mountain', text: T.maxAlt.replace('{a}', num(d.altitude, lang) + ' m') });
+    if (d.night) meta.push({ icon: 'moon', text: T.night.replace('{p}', d.night) });
+    if (d.nightNear) meta.push({ icon: 'moon', text: T.nightNear.replace('{p}', d.nightNear) });
+    if (d.arrive) meta.push({ icon: 'flag', text: T.arriveAt.replace('{p}', d.arrive).replace('{t}', hour(d.arriveTime, lang)).trim() });
+  }
+  return { n, title, html: s.html, meta };
+}
+
+// Datos clave del encabezado: punto de encuentro, llegada y distancia.
+function headFacts(p, lang, f) {
+  const T = ui[lang].tour;
+  const out = [];
+  if (p.start) out.push({ icon: 'clock', label: T.meet, value: f.meetTime ? T.timeIn.replace('{t}', hour(f.meetTime, lang)).replace('{p}', p.start) : p.start });
+  if (p.end) out.push(f.arriveTime ? { icon: 'flag', label: T.arriveIn.replace('{p}', p.end), value: hour(f.arriveTime, lang) } : { icon: 'flag', label: T.endsIn, value: p.end });
+  if (f.distanceKm) out.push({ icon: 'route', label: T.distance, value: '~' + num(f.distanceKm, lang) + ' km' });
+  return out;
+}
+
+// "No incluido" y "Qué llevar" llegan como listas; cada punto pasa a ser un bloque.
+// "<strong>Entrance fees, USD 32 per person:</strong> texto" -> título, importe y texto.
+function extraItems(html) {
+  const list = html.match(/<ul>(.*?)<\/ul>/s);
+  if (!list) return { items: [], rest: html };
+  const items = [...list[1].matchAll(/<li>(.*?)<\/li>/gs)].map((m) => {
+    const li = m[1].trim();
+    const head = li.match(/^<(strong|b)>(.*?)<\/\1>\s*(.*)$/s);
+    if (!head) return { title: '', amount: '', html: li };
+    const label = plain(head[2]).replace(/\s*[:：]\s*$/, '');
+    const comma = label.indexOf(',');
+    return {
+      title: comma > 0 ? label.slice(0, comma).trim() : label,
+      amount: comma > 0 ? label.slice(comma + 1).trim() : '',
+      html: head[3].replace(/^[\s:,]+/, '').replace(/^\p{Ll}/u, (ch) => ch.toUpperCase()),
+    };
+  });
+  return { items, rest: html.replace(list[0], '').trim() };
+}
+
+// Para comparar niveles: lo común a todos y lo que distingue a cada uno.
+function withDiffs(group) {
+  const lists = group.plans.map((pl) => pl.features);
+  group.common = lists.length > 1 ? lists[0].filter((f) => lists.every((l) => l.includes(f))) : [];
+  for (const pl of group.plans) pl.diff = [...(pl.note ? [pl.note] : []), ...pl.features.filter((f) => !group.common.includes(f))];
+  return group;
+}
+
 function tourLang(p, lang) {
   const T = ui[lang].tour;
-  const t = load(lang, fileKey(p.path)).tour;
+  const key = fileKey(p.path);
+  const f = facts[key] || {};
+  const t = load(lang, key).tour;
   const card = cardIndex[lang][p.path] || {};
   const group = (g) => ({
     key: g.key,
@@ -73,6 +138,8 @@ function tourLang(p, lang) {
     const comfort = shared[0].plans[1];
     shared[0].plans.push({ ...comfort, name: comfort.name + '+', note: comfort.note.replace('5', '4'), price: 450, ribbon: NEW_2027[lang], sheetKey: 'shared_comfort_plus' });
   }
+  shared.forEach(withDiffs);
+  priv.forEach(withDiffs);
 
   const modes = [];
   if (shared.length) modes.push({ key: 'shared', label: titleCase(t.modeLabels.shared) || T.shared, intro: t.sharedIntro, groups: shared, book: bookLink(t.book.shared) });
@@ -86,12 +153,13 @@ function tourLang(p, lang) {
     cardTitle: titleCase(card.title) || title,
     cardSubtitle: titleCase(card.subtitle),
     cardText: card.text || '',
-    itinerary: t.itinerary.map((s) => ({ title: titleCase(s.title), html: s.html })),
+    facts: headFacts(p, lang, f),
+    itinerary: t.itinerary.map((s, i) => step(s, i, lang, f)),
     gallery: t.gallery,
     routeImage: t.routeImage,
     routeIntro: t.routeIntro,
     modes,
-    extras: t.extras.map((e, i) => ({ title: i === 0 ? T.notIncluded : T.bring, html: e.html })),
+    extras: t.extras.map((e, i) => ({ kind: i === 0 ? 'excluded' : 'bring', title: i === 0 ? T.notIncluded : T.bring, ...extraItems(e.html) })),
   };
 }
 

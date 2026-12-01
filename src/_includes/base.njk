@@ -27,7 +27,7 @@
 <link rel="stylesheet" href="/assets/css/site.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="k-{{ p.kind }}">
+<body class="k-{{ p.kind }}" data-close="{{ t.tour.close }}" data-prev="{{ t.tour.prev }}" data-next="{{ t.tour.next }}">
 <a class="skip" href="#main">{{ t.c.home }} ↓</a>
 
 <header class="hdr">
@@ -35,8 +35,6 @@
     <a class="logo" href="{{ '/' | loc(p.lang) }}" aria-label="La Torre Tours — {{ t.c.home }}">
       <img src="{{ site.logo }}" alt="La Torre Tours" width="132" height="45">
     </a>
-    <a class="btn btn-sm hdr-cta" href="{% if p.kind == 'tour' %}#book{% else %}{{ '/salar-de-uyuni/' | loc(p.lang) }}{% endif %}">{{ t.nav.book }}</a>
-    <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="{{ t.nav.menu }}"><span></span><span></span><span></span></button>
     <nav class="nav" id="nav" aria-label="{{ t.nav.menu }}">
       <details class="dd" open>
         <summary>{{ t.nav.salar }}</summary>
@@ -51,12 +49,19 @@
       <a href="{{ '/around-bolivia/' | loc(p.lang) }}">{{ t.nav.bolivia }}</a>
       <a href="{{ '/plan-your-trip/' | loc(p.lang) }}">{{ t.nav.plan }}</a>
       <a href="{{ '/reviews/' | loc(p.lang) }}">{{ t.nav.reviews }}</a>
-      <div class="langs" aria-label="{{ t.nav.lang }}">
+    </nav>
+    <details class="lang">
+      <summary aria-label="{{ t.nav.lang }}">
+        {%- for l in site.langs %}{% if l.code == p.lang %}<img src="{{ l.flag }}" alt="" width="24" height="16"><span>{{ l.short }}</span>{% endif %}{% endfor -%}
+      </summary>
+      <div class="lang-menu">
         {%- for l in site.langs %}
-        <a href="{{ p.alt[l.code] }}" hreflang="{{ l.html }}" lang="{{ l.html }}"{% if l.code == p.lang %} aria-current="true"{% endif %}><span class="lang-short">{{ l.short }}</span><span class="lang-long">{{ l.label }}</span></a>
+        <a href="{{ p.alt[l.code] }}" hreflang="{{ l.html }}" lang="{{ l.html }}"{% if l.code == p.lang %} aria-current="true"{% endif %}><img src="{{ l.flag }}" alt="" width="24" height="16" loading="lazy">{{ l.label }}</a>
         {%- endfor %}
       </div>
-    </nav>
+    </details>
+    <a class="btn btn-sm hdr-cta" href="{% if p.kind == 'tour' %}#book{% else %}{{ '/salar-de-uyuni/' | loc(p.lang) }}{% endif %}">{{ t.nav.book }}</a>
+    <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="{{ t.nav.menu }}"><span></span><span></span><span></span></button>
   </div>
 </header>
 

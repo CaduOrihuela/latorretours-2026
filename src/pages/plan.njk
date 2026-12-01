@@ -6,6 +6,7 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
+{%- from "parts.njk" import extras -%}
 {%- set t = ui[p.lang] -%}
 <header class="page-head">
   <div class="wrap">
@@ -29,10 +30,8 @@ layout: base.njk
 <section class="band band-alt">
   <div class="wrap">
     <p class="muted">{{ t.plan.bringNote }}</p>
-    <div class="extras">
-      {%- for e in p.extras %}
-      <div class="extra"><h2>{{ e.title }}</h2><div class="prose">{{ e.html | safe }}</div></div>
-      {%- endfor %}
+    <div class="plan-extras">
+      {{ extras(p.extras) }}
     </div>
   </div>
 </section>

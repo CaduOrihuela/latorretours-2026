@@ -35,7 +35,7 @@ async function resolves(url) {
 let legacy = 0;
 for (const lang of LANGS) for (const page of PAGES) {
   if (await exists(join(DIST, lang.prefix, page.path, 'index.html'))) legacy++;
-  else errors.push(`falta la ruta heredada ${lang.prefix}${page.path}`);
+  else errors.push(`falta la ruta ${lang.prefix}${page.path}`);
 }
 
 // 2. Cada página, una por una.
@@ -48,7 +48,7 @@ for (const file of files) {
   if ($('h1').length !== 1) errors.push(`${rel}: ${$('h1').length} títulos h1`);
   if (!$('meta[name="viewport"]').length) errors.push(`${rel}: sin meta viewport`);
   if (!$('title').text().trim() || !$('meta[name="description"]').attr('content')) errors.push(`${rel}: sin título o descripción`);
-  if ($('link[rel="alternate"][hreflang]').length !== 4) errors.push(`${rel}: hreflang incompleto`);
+  if ($('link[rel="alternate"][hreflang]').length !== LANGS.length + 1) errors.push(`${rel}: hreflang incompleto`);
   if (html.includes('wp-content')) errors.push(`${rel}: referencia a wp-content`);
   const text = $('body').text();
   for (const re of FORBIDDEN) { const m = text.match(re); if (m) errors.push(`${rel}: texto vetado "${m[0]}"`); }
@@ -59,7 +59,7 @@ for (const file of files) {
   }
 }
 
-console.log(`rutas heredadas: ${legacy} de ${LANGS.length * PAGES.length} · páginas revisadas: ${files.length} · enlaces y archivos distintos: ${linkCache.size}`);
+console.log(`rutas de la web actual en ${LANGS.length} idiomas: ${legacy} de ${LANGS.length * PAGES.length} · páginas revisadas: ${files.length} · enlaces y archivos distintos: ${linkCache.size}`);
 if (errors.length) {
   const shown = errors.slice(0, 40);
   console.log(`problemas (${errors.length}):\n` + shown.join('\n') + (errors.length > shown.length ? `\n… y ${errors.length - shown.length} más` : ''));

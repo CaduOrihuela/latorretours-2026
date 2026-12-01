@@ -4,7 +4,7 @@
 import { readFile } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { LANGS, PAGES, fileKey } from './pages.mjs';
+import { SOURCE_LANGS as LANGS, PAGES, fileKey } from './pages.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const load = async (lang, key) => JSON.parse(await readFile(join(ROOT, 'content', lang, key + '.json'), 'utf8'));

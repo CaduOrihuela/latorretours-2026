@@ -1,6 +1,7 @@
 // Configuración de Eleventy: src/ -> dist/
 import { EleventyHtmlBasePlugin } from '@11ty/eleventy';
 import site from './src/_data/site.js';
+import { num } from './scripts/format.mjs';
 
 const PREFIX = Object.fromEntries(site.langs.map((l) => [l.code, l.prefix]));
 
@@ -19,6 +20,9 @@ export default function (cfg) {
   // Ruta en el idioma de la página: {{ '/contact-us/' | loc(p.lang) }}
   cfg.addFilter('loc', (path, lang) => (PREFIX[lang] || '') + path);
   cfg.addFilter('usd', (n) => 'US$' + Number(n).toLocaleString('en-US'));
+  // Números con el formato de cada idioma: {{ 2307 | num(p.lang) }} y {{ 4.8 | dec(p.lang) }}
+  cfg.addFilter('num', (n, lang) => num(n, lang));
+  cfg.addFilter('dec', (n, lang) => (lang === 'en' ? String(n) : String(n).replace('.', ',')));
   cfg.addFilter('fill', (s, map) => Object.entries(map || {}).reduce((out, [k, v]) => out.replaceAll(`{${k}}`, v), s || ''));
   cfg.addFilter('wa', (text) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text || '')}`);
   cfg.addFilter('json', (v) => JSON.stringify(v).replace(/</g, '\\u003c'));

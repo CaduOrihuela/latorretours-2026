@@ -18,8 +18,7 @@ layout: base.njk
 
 <section class="band">
   <div class="wrap narrow">
-    {{ rating(site, t) }}
-    <p><a href="{{ site.rating.url }}" rel="noopener">{{ t.reviews.source }} →</a></p>
+    {{ rating(site, t, p.lang) }}
     {{ reviewsWidget(site, t) }}
   </div>
 </section>

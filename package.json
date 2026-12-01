@@ -7,6 +7,8 @@
     "snapshot": "node scripts/snapshot.mjs",
     "extract": "node scripts/extract.mjs",
     "images": "node scripts/images.mjs",
+    "i18n:export": "node scripts/i18n-export.mjs",
+    "i18n:apply": "node scripts/i18n-apply.mjs",
     "build": "eleventy",
     "build:preview": "PATH_PREFIX=/latorretours-2026/sitio/ NOINDEX=1 OUT_DIR=dist-preview eleventy",
     "dev": "eleventy --serve --port=8080",

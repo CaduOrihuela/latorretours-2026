@@ -1,0 +1,295 @@
+{
+  "key": "tours-in-tupiza__horse-tours-around-tupiza",
+  "path": "/tours-in-tupiza/horse-tours-around-tupiza/",
+  "lang": "fr",
+  "type": "tour",
+  "section": "tupiza",
+  "meta": {
+    "title": "Excursions à cheval autour de Tupiza"
+  },
+  "h1": "Excursions à cheval autour de tupiza",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Excursions à cheval autour de tupiza"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "L'ITINÉRAIRE DE VOTRE EXPÉRIENCE"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>L’excursion de 5 heures comprend les attractions de l’excursion à cheval de 3 heures. Et dans l’excursion à cheval de 7 heures, nous ajoutons quelques attractions à l’itinéraire de l’excursion de 5 heures. <br><strong>Des excursions plus longues de 2, 3 et 4 jours sont disponibles et chiffrées sur demande.</strong></p>"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- 3 heures"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- 5 heures"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- 7 heures"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/horse-trips-around-tupiza-original-e1682958730535.jpeg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "LE PROGRAMME DE VOTRE EXPÉRIENCE"
+    },
+    {
+      "type": "tabs",
+      "items": [
+        {
+          "title": "3 heures",
+          "html": "<p>Cette excursion de 3 heures peut partir à l’heure qui vous convient le mieux, entre 09h00 et 15h00. Pendant cette excursion de 3 heures, nous découvrirons les lieux touristiques les plus impressionnants de TUPIZA, avec un ensemble de formations rocheuses. Le premier lieu que nous visiterons est la <b>Quebrada de Palmira,</b> un endroit rempli de canyons et de ravins formant des murs de terre argileuse rouge, et de montagnes rouges verticales comme la <b>Puerta del Diablo,</b> qui se dressent fièrement en affichant leur splendeur, dit la légende. Pendant le carnaval de Tupiza, le diable tomba amoureux d’une cholita et décida de l’enlever. Comme le carnaval touchait à sa fin et que le diable ne pouvait plus rester parmi les humains, il chargea la cholita et s’enfuit de la ville. Dans cette course, il fendit en deux un immense rocher, et c’est ce qui a donné son nom à cette merveille naturelle. Après la Puerta del Diablo, plus au nord, nous visitons la <b>Valle de los Machos,</b> située à 3071 mètres d’altitude. Ce sont des formations rocheuses érodées par le vent, ainsi nommées en raison de leur aspect phallique, et à l’arrière-plan nous visiterons le <b>Cañón del Inca.</b></p>"
+        },
+        {
+          "title": "5 heures",
+          "html": "<p>Cette excursion de 5 heures peut partir à l’heure qui vous convient le mieux, entre 09h00 et 13h00. Pendant cette excursion de 5 heures, nous découvrirons les lieux touristiques les plus impressionnants de TUPIZA, avec un ensemble de formations rocheuses. Comme pour l’excursion à cheval de 3 heures, nous visiterons la <strong>Quebrada de Palmira, la Puerta del Diablo et la Valle de los Machos,</strong> mais nous n’entrerons pas dans le Cañón del Inca.</p><p>À la place, nous poursuivrons notre visite jusqu’au <b>Cañón del Duende,</b> un canyon impressionnant, ainsi nommé à cause de la formation rocheuse à son sommet, qui ressemble à un lutin. Nous pourrons y marcher un moment dans le canyon. Après cela, nous retournerons à Tupiza.</p>"
+        },
+        {
+          "title": "7 heures",
+          "html": "<p>Cette excursion de 7 heures peut partir à 09h00 ou à 10h00. Pendant cette excursion de 7 heures, nous découvrirons les lieux touristiques les plus impressionnants de TUPIZA, avec un ensemble de formations rocheuses. Comme pour l’excursion à cheval de 5 heures, nous visiterons la <strong>Quebrada de Palmira, la Puerta del Diablo, la Valle de los Machos et le Cañón del Duende.</strong> Nous atteindrons ensuite <b>Toroyoj,</b> un lieu de repos et de détente, entouré d’immenses roches colorées verticales et acérées, à vos pieds coule la rivière San Juan del Oro. Vous pourrez vous promener dans ce lieu. Après cela, nous poursuivrons notre route en traversant la rivière pour atteindre <strong>La Torre</strong>, un rocher gigantesque d’une hauteur énorme situé au milieu de la vallée, puis nous retournerons enfin à Tupiza. Sur le chemin du retour vers Tupiza, nous verrons la jonction des rivières San Juan del Oro et Tupiza, communément appelée <b>Entre Ríos</b> et traverserons <strong>El Angosto.</strong></p><p><strong>Remarque :</strong> pendant la saison des pluies, cette excursion n’est pas possible car la rivière est trop haute et nous ne pouvons pas la traverser à cheval.</p>"
+        }
+      ]
+    },
+    {
+      "type": "image-carousel",
+      "images": [
+        {
+          "src": "/assets/img/wp/el_sillar-639.webp",
+          "alt": "El Sillar"
+        },
+        {
+          "src": "/assets/img/wp/aguas_termales-639.webp",
+          "alt": "Sources chaudes"
+        },
+        {
+          "src": "/assets/img/wp/desierto_dali-639.webp",
+          "alt": "Desierto Dalí"
+        },
+        {
+          "src": "/assets/img/wp/geysers_2-639.webp",
+          "alt": "Geysers"
+        },
+        {
+          "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+          "alt": "Laguna Colorada"
+        },
+        {
+          "src": "/assets/img/wp/laguna_honda-639.webp",
+          "alt": "Laguna Honda"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+          "alt": "Salar de Uyuni"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+          "alt": "Salar de Uyuni"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PRIX DE CETTE EXPÉRIENCE"
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "3 heures",
+        "note": "",
+        "currency": "$",
+        "price": 35,
+        "period": "Par personne",
+        "features": [
+          "Cheval et équipement",
+          "Départ garanti à partir de 2 personnes",
+          "Guide hispanophone"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "5 heures",
+        "note": "",
+        "currency": "$",
+        "price": 55,
+        "period": "Par personne",
+        "features": [
+          "Cheval et équipement",
+          "Départ garanti à partir de 2 personnes",
+          "Guide hispanophone",
+          "Eau minérale"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "7 heures",
+        "note": "",
+        "currency": "$",
+        "price": 75,
+        "period": "Par personne",
+        "features": [
+          "Cheval et équipement",
+          "Départ garanti à partir de 2 personnes",
+          "Guide hispanophone",
+          "Eau minérale",
+          "Panier-repas",
+          "Collations et fruits"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "button",
+      "text": "JE VEUX RÉSERVER CETTE EXPÉRIENCE",
+      "href": "https://book.latorretours-tupiza.com/horses"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p><b>NON INCLUS</b></p><ul><li><strong>Guide anglophone :</strong> malheureusement, nous n’avons pas de guide anglophone pour ces excursions.</li><li><strong>Repas et boissons</strong>, pour les excursions de 3 ou 5 heures</li><li><strong>Pourboires :</strong> totalement optionnels, sans montant minimum ni maximum.</li></ul><p><strong>Remarque :</strong> vous devez porter un pantalon long, des baskets confortables ou des bottes d’équitation.</p>"
+    }
+  ],
+  "tour": {
+    "title": "Excursions à cheval autour de tupiza",
+    "subtitle": "",
+    "routeImage": {
+      "src": "/assets/img/wp/horse-trips-around-tupiza-original-e1682958730535.jpeg",
+      "alt": ""
+    },
+    "routeIntro": "<p>L’excursion de 5 heures comprend les attractions de l’excursion à cheval de 3 heures. Et dans l’excursion à cheval de 7 heures, nous ajoutons quelques attractions à l’itinéraire de l’excursion de 5 heures. <br><strong>Des excursions plus longues de 2, 3 et 4 jours sont disponibles et chiffrées sur demande.</strong></p>",
+    "itinerary": [
+      {
+        "title": "3 heures",
+        "html": "<p>Cette excursion de 3 heures peut partir à l’heure qui vous convient le mieux, entre 09h00 et 15h00. Pendant cette excursion de 3 heures, nous découvrirons les lieux touristiques les plus impressionnants de TUPIZA, avec un ensemble de formations rocheuses. Le premier lieu que nous visiterons est la <b>Quebrada de Palmira,</b> un endroit rempli de canyons et de ravins formant des murs de terre argileuse rouge, et de montagnes rouges verticales comme la <b>Puerta del Diablo,</b> qui se dressent fièrement en affichant leur splendeur, dit la légende. Pendant le carnaval de Tupiza, le diable tomba amoureux d’une cholita et décida de l’enlever. Comme le carnaval touchait à sa fin et que le diable ne pouvait plus rester parmi les humains, il chargea la cholita et s’enfuit de la ville. Dans cette course, il fendit en deux un immense rocher, et c’est ce qui a donné son nom à cette merveille naturelle. Après la Puerta del Diablo, plus au nord, nous visitons la <b>Valle de los Machos,</b> située à 3071 mètres d’altitude. Ce sont des formations rocheuses érodées par le vent, ainsi nommées en raison de leur aspect phallique, et à l’arrière-plan nous visiterons le <b>Cañón del Inca.</b></p>"
+      },
+      {
+        "title": "5 heures",
+        "html": "<p>Cette excursion de 5 heures peut partir à l’heure qui vous convient le mieux, entre 09h00 et 13h00. Pendant cette excursion de 5 heures, nous découvrirons les lieux touristiques les plus impressionnants de TUPIZA, avec un ensemble de formations rocheuses. Comme pour l’excursion à cheval de 3 heures, nous visiterons la <strong>Quebrada de Palmira, la Puerta del Diablo et la Valle de los Machos,</strong> mais nous n’entrerons pas dans le Cañón del Inca.</p><p>À la place, nous poursuivrons notre visite jusqu’au <b>Cañón del Duende,</b> un canyon impressionnant, ainsi nommé à cause de la formation rocheuse à son sommet, qui ressemble à un lutin. Nous pourrons y marcher un moment dans le canyon. Après cela, nous retournerons à Tupiza.</p>"
+      },
+      {
+        "title": "7 heures",
+        "html": "<p>Cette excursion de 7 heures peut partir à 09h00 ou à 10h00. Pendant cette excursion de 7 heures, nous découvrirons les lieux touristiques les plus impressionnants de TUPIZA, avec un ensemble de formations rocheuses. Comme pour l’excursion à cheval de 5 heures, nous visiterons la <strong>Quebrada de Palmira, la Puerta del Diablo, la Valle de los Machos et le Cañón del Duende.</strong> Nous atteindrons ensuite <b>Toroyoj,</b> un lieu de repos et de détente, entouré d’immenses roches colorées verticales et acérées, à vos pieds coule la rivière San Juan del Oro. Vous pourrez vous promener dans ce lieu. Après cela, nous poursuivrons notre route en traversant la rivière pour atteindre <strong>La Torre</strong>, un rocher gigantesque d’une hauteur énorme situé au milieu de la vallée, puis nous retournerons enfin à Tupiza. Sur le chemin du retour vers Tupiza, nous verrons la jonction des rivières San Juan del Oro et Tupiza, communément appelée <b>Entre Ríos</b> et traverserons <strong>El Angosto.</strong></p><p><strong>Remarque :</strong> pendant la saison des pluies, cette excursion n’est pas possible car la rivière est trop haute et nous ne pouvons pas la traverser à cheval.</p>"
+      }
+    ],
+    "itineraryKind": "tabs",
+    "gallery": [
+      {
+        "src": "/assets/img/wp/el_sillar-639.webp",
+        "alt": "El Sillar"
+      },
+      {
+        "src": "/assets/img/wp/aguas_termales-639.webp",
+        "alt": "Sources chaudes"
+      },
+      {
+        "src": "/assets/img/wp/desierto_dali-639.webp",
+        "alt": "Desierto Dalí"
+      },
+      {
+        "src": "/assets/img/wp/geysers_2-639.webp",
+        "alt": "Geysers"
+      },
+      {
+        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+        "alt": "Laguna Colorada"
+      },
+      {
+        "src": "/assets/img/wp/laguna_honda-639.webp",
+        "alt": "Laguna Honda"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+        "alt": "Salar de Uyuni"
+      }
+    ],
+    "groups": [
+      {
+        "key": "2",
+        "plans": [
+          {
+            "name": "3 heures",
+            "note": "",
+            "currency": "$",
+            "price": 35,
+            "period": "Par personne",
+            "features": [
+              "Cheval et équipement",
+              "Départ garanti à partir de 2 personnes",
+              "Guide hispanophone"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "5 heures",
+            "note": "",
+            "currency": "$",
+            "price": 55,
+            "period": "Par personne",
+            "features": [
+              "Cheval et équipement",
+              "Départ garanti à partir de 2 personnes",
+              "Guide hispanophone",
+              "Eau minérale"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "7 heures",
+            "note": "",
+            "currency": "$",
+            "price": 75,
+            "period": "Par personne",
+            "features": [
+              "Cheval et équipement",
+              "Départ garanti à partir de 2 personnes",
+              "Guide hispanophone",
+              "Eau minérale",
+              "Panier-repas",
+              "Collations et fruits"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {},
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {
+      "private": "https://book.latorretours-tupiza.com/horses"
+    },
+    "extras": [
+      {
+        "title": "NON INCLUS",
+        "html": "<ul><li><strong>Guide anglophone :</strong> malheureusement, nous n’avons pas de guide anglophone pour ces excursions.</li><li><strong>Repas et boissons</strong>, pour les excursions de 3 ou 5 heures</li><li><strong>Pourboires :</strong> totalement optionnels, sans montant minimum ni maximum.</li></ul><p><strong>Remarque :</strong> vous devez porter un pantalon long, des baskets confortables ou des bottes d’équitation.</p>"
+      }
+    ]
+  }
+}

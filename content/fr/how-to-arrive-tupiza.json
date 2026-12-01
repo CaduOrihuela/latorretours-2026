@@ -1,0 +1,132 @@
+{
+  "key": "how-to-arrive-tupiza",
+  "path": "/how-to-arrive-tupiza/",
+  "lang": "fr",
+  "type": "info",
+  "section": null,
+  "meta": {
+    "title": "Comment arriver à Tupiza"
+  },
+  "h1": "PRÊT POUR L'AVENTURE ?",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "PRÊT POUR L'AVENTURE ?"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "REJOIGNEZ-NOUS"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Transformer vos rêves en véritables histoires à raconter"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "COMMENT ARRIVER À TUPIZA"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "DEPUIS LA PAZ"
+    },
+    {
+      "type": "icon-list",
+      "items": [
+        {
+          "text": "En bus : des bus circulent tous les jours, avec un départ à 19 h 30 ou 20 h 00 et une arrivée vers 6 h 30 ou 7 h 00. Parmi les compagnies : Expreso Tupiza, Trans Illimani, Panamericana Bus, Trans del Sur 1. Demandez un bus cama, leito ou Suite. Le meilleur est Expreso Tupiza ; vous pouvez réserver en ligne sur ce site : https://www.ticketsbolivia.com/ . Il faut choisir le départ de La Paz et la destination Villazon (frontière avec l'Argentine), qui est le dernier arrêt ou la dernière ville du trajet ; Tupiza se trouve un arrêt avant. Un bus Suite coûte généralement environ 37 USD, un bus Cama environ 27 USD et un bus normal environ 15 USD.",
+          "href": "https://www.ticketsbolivia.com/"
+        },
+        {
+          "text": "En avion + bus : vous pouvez prendre le vol de La Paz à Uyuni. Vous pouvez acheter votre billet d'avion sur ce site : https://www.boa.bo/ , puis prendre un bus pour Tupiza ou un taxi collectif appelé « rapiditos » en Bolivie. Parfois, lorsqu'un de nos circuits se termine ce jour-là, nous pouvons aller vous chercher à la gare routière d'Uyuni à 14 h et vous conduire à Tupiza (arrivée vers 17 h – 18 h) ; ce transfert coûte 15 USD.",
+          "href": ""
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "DEPUIS VILLAZON"
+    },
+    {
+      "type": "icon-list",
+      "items": [
+        {
+          "text": "En bus : des bus circulent tous les jours à 10 h 00, 14 h 00 et 18 h 00, avec une arrivée vers 6 h 30 ou 7 h 00. Parmi les compagnies : ATL, Trans Segovia, Expreso Tupiza, Trans Illimani, Panamericana Bus, Trans del Sur 1. Le billet coûte généralement environ 3 USD. Il n'est pas possible de réserver en ligne, uniquement au guichet.",
+          "href": ""
+        },
+        {
+          "text": "En minibus collectif ou « rapiditos » : vous devez vous rendre à l'ancienne gare routière de Villazon, où vous pouvez prendre un taxi collectif (appelé en Bolivie « rapiditos »). Ils partent presque toutes les demi-heures, dès qu'ils ont un groupe de 6 passagers ; réunir 6 personnes prend généralement environ une demi-heure, ils se chargent de compléter la voiture, ne vous en préoccupez pas. Le billet coûte généralement environ 3-4 USD. Il n'est pas possible de réserver en ligne, uniquement au guichet.",
+          "href": ""
+        },
+        {
+          "text": "En voiture privée : nous pouvons venir vous chercher en transfert privé. Le tarif est de 50 USD par voiture, pour 1 à 5 passagers.",
+          "href": ""
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "DEPUIS POTOSI"
+    },
+    {
+      "type": "icon-list",
+      "items": [
+        {
+          "text": "En bus : des bus circulent tous les jours à 8 h 00, 12 h 00 et 21 h 00. Le trajet dure 5 h. Parmi les compagnies : Expreso Tupiza, Oglobo, Panamericana Bus. Le billet coûte généralement environ 8-10 USD. Il n'est pas possible de réserver en ligne, uniquement au guichet.",
+          "href": ""
+        },
+        {
+          "text": "En minibus collectif ou « rapiditos » : vous devez vous rendre à l'ancienne gare routière de Potosí, où vous pouvez prendre un taxi collectif (appelé en Bolivie « rapiditos »). Ils partent dès qu'ils ont un groupe complet de 6 passagers ; réunir 6 personnes prend généralement environ 2 à 3 heures, ils se chargent de compléter la voiture, ne vous en préoccupez pas. Le billet coûte généralement environ 12 USD.",
+          "href": ""
+        },
+        {
+          "text": "En voiture privée : nous pouvons venir vous chercher en transfert privé. Le tarif est de 200 USD par voiture, pour 1 à 5 passagers.",
+          "href": ""
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "DEPUIS SUCRE"
+    },
+    {
+      "type": "icon-list",
+      "items": [
+        {
+          "text": "En bus : des bus circulent tous les jours à 18 h 00 et 21 h 00. Le trajet dure 8 h. Parmi les compagnies : 6 de Octubre Bus, El Inca Bus. Le billet coûte généralement environ 15-20 USD. Vous pouvez réserver en ligne : https://www.ticketsbolivia.com/ . Si vous souhaitez voyager de jour, vous devez aller de Sucre à Potosi, puis de Potosi à Tupiza.",
+          "href": "https://www.ticketsbolivia.com/"
+        },
+        {
+          "text": "En voiture privée : nous pouvons venir vous chercher en transfert privé. Le tarif est de 300 USD par voiture, pour 1 à 5 passagers.",
+          "href": ""
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "DEPUIS TARIJA"
+    },
+    {
+      "type": "icon-list",
+      "items": [
+        {
+          "text": "En bus : des bus circulent tous les jours à 9 h 00 et 21 h 00. Le trajet dure 5 h. Parmi les compagnies : Trans Juarez, Trans SAMA et Narvaez Bus. Le billet coûte généralement environ 8 - 12 USD. Vous pouvez réserver en ligne : https://www.ticketsbolivia.com/ .",
+          "href": "https://www.ticketsbolivia.com/"
+        },
+        {
+          "text": "En voiture privée : nous pouvons venir vous chercher en transfert privé. Le tarif est de 200 USD par voiture, pour 1 à 5 passagers.",
+          "href": ""
+        }
+      ]
+    }
+  ]
+}
