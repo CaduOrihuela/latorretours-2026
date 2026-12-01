@@ -23,7 +23,7 @@ export default {
   // Caja de precios de la ficha de tour. Dos variantes; se cambia aquí y se vuelve a generar el sitio.
   //   'levels': botones por nivel y, debajo, lo que distingue al nivel elegido
   //   'table':  tabla comparativa con todas las prestaciones y un visto por nivel
-  priceBox: 'table',
+  priceBox: 'levels',
   // Nota de la empresa: total de reseñas en Google, TripAdvisor y Facebook (dato del dueño, 30-11-2026).
   rating: { value: 4.8, count: 2307 },
   // Widget de reseñas que ya usa la web actual.
