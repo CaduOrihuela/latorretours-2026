@@ -1,0 +1,421 @@
+{
+  "key": "tours-in-tupiza__jeep-tours-around-tupiza",
+  "path": "/tours-in-tupiza/jeep-tours-around-tupiza/",
+  "lang": "en",
+  "type": "tour",
+  "section": "tupiza",
+  "meta": {
+    "title": "Jeep Tours Around Tupiza"
+  },
+  "h1": "Jeep tour around tupiza",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Jeep tour around tupiza"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ROUTE OF YOUR EXPERIENCE"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- Half Day Tour A"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- Half Day Tour B"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/jeep-tour-around-tupiza-original-e1682958852884.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ITINERARY OF YOUR EXPERIENCE"
+    },
+    {
+      "type": "tabs",
+      "items": [
+        {
+          "title": "Half Day Trip A",
+          "html": "<p>The departure is from our office at 09:30 or 14:30, during this 3 hours tourwe will appreciate the most impressive tourist places of TUPIZA, with a combination of rock formations of multiple colors, rivers, valleys, gorges and canyons.The first place we visited is<b>Quebrada de Palala,</b>a spectacular formation of irregular rocks, formed during many years by an intense erosion. Continue to<b>Tambillo</b>through leafy willows, upstream to<b>Monterrico</b>and<b>Charahota</b>where you can see large eroded sandstone rocks, stretches of wildflowers, flocks of wild birds, even<b>“La Poronga”</b>a unique natural monument of phallic type of about 50m. Then, we will return o Tupiza to go to the south part of the region.</p><p>The first place we visit is<b>Quebrada de Palmira,</b>a place full of canyons, ravines forming walls of red clay soil and vertical red mountains such as<b>La Puerta del Diablo,</b>where they stand proud showing their splendor, the legend says. During the carnival of Tupiza the devil fell in love with a cholita, so he decided to kidnap her. As the carnival came to an end and the devil could no longer be among the humans, he loaded the cholita and ran out of town. In that race, split in two a huge rock and that is what gave name to that natural wonder.After passing La Puerta del Diablo, further north, we visit the<b>Valle de los Machos</b>is 3071 meters above sea level. They are rock formations eroded by the wind called by their phallic appearance and in the background we will visit the<b>Cañon del Inca.</b></p><p><strong>Note:</strong>When we do a Full day trip, we will do this itinerary during the morning and the <strong>Half Day Trip B</strong> during the afternoon</p>"
+        },
+        {
+          "title": "Half Day Trip B",
+          "html": "<p>The departure is from our office at 09:30 or 14:30, during this 3 hour trip, we will visit the south part of the region. Firstly, we will reach <b>Toroyoj,</b> a place of rest and recreation, surrounded by huge and sharp vertical colored rocks, at your feet runs the San Juan del Oro River. Here you will be able to walk around this place, and even swim in the river if you want.</p><p>The trip continues through steep paths in<b>El Cañon del Duende</b>is an impressive canyon, named for the rock formation on its summit, similar to an elf. Here we will be able to walk around the canyon for some time.After this, we will go back close to Tupiza to take a parallel route in order to go to the other side of the River, in our way, we will cross El Angosto, a narrow mountain pass where only the Tupiza River fits. Continue, we will see a junction of the San Juan del Oro and Tupiza Rivers, commonly called<b>Entre Ríos.</b>We will go to a viewpoint to appreciate all the landscape of this place, from here, you will also see <strong>La Torre</strong>, a gigantic rock of enormous height located in the middle of the valley.</p><p><strong>Note:</strong>When we do a Full day trip, we will do this itinerary during the afternoon and the <strong>Half Day Trip A</strong> during the morning.</p>"
+        }
+      ]
+    },
+    {
+      "type": "image-carousel",
+      "images": [
+        {
+          "src": "/assets/img/wp/el_sillar-639.webp",
+          "alt": "El Sillar"
+        },
+        {
+          "src": "/assets/img/wp/aguas_termales-639.webp",
+          "alt": "Hot Springs"
+        },
+        {
+          "src": "/assets/img/wp/desierto_dali-639.webp",
+          "alt": "Desierto Dalí"
+        },
+        {
+          "src": "/assets/img/wp/geysers_2-639.webp",
+          "alt": "Geysers"
+        },
+        {
+          "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+          "alt": "Laguna Colorada"
+        },
+        {
+          "src": "/assets/img/wp/laguna_honda-639.webp",
+          "alt": "Laguna Honda"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+          "alt": "Salar de Uyuni"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+          "alt": "Salar de Uyuni"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PRICES FOR THIS EXPERIENCE"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "PLEASE, SELECT THE SIZE OF YOUR GROUP"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2 PEOPLE"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3 PEOPLE"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4 PEOPLE"
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "Half Day Tour",
+        "note": "Based in 2 people",
+        "currency": "$",
+        "price": 70,
+        "period": "Per person",
+        "features": [
+          "You need to choose ONE of the options described",
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Spanish Speaking Driver-Guide"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "Full Day Tour",
+        "note": "Based in 2 people",
+        "currency": "$",
+        "price": 120,
+        "period": "Per person",
+        "features": [
+          "We will combine BOTH options described",
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Spanish Speaking Driver-Guide",
+          "Box Lunch",
+          "Mineral Water",
+          "Snacks and Fruits"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "Half Day Tour",
+        "note": "Based in 3 people",
+        "currency": "$",
+        "price": 47,
+        "period": "Per person",
+        "features": [
+          "You need to choose ONE of the options described",
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Spanish Speaking Driver-Guide"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "Full Day Tour",
+        "note": "Based in 3 people",
+        "currency": "$",
+        "price": 80,
+        "period": "Per person",
+        "features": [
+          "We will combine BOTH options described",
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Spanish Speaking Driver-Guide",
+          "Box Lunch",
+          "Mineral Water",
+          "Snacks and Fruits"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "Half Day Tour",
+        "note": "Based in 4-5 people",
+        "currency": "$",
+        "price": 35,
+        "period": "Per person",
+        "features": [
+          "You need to choose ONE of the options described",
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Spanish Speaking Driver-Guide"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "Full Day Tour",
+        "note": "Based in 4-5 people",
+        "currency": "$",
+        "price": 60,
+        "period": "Per person",
+        "features": [
+          "We will combine BOTH options described",
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Spanish Speaking Driver-Guide",
+          "Box Lunch",
+          "Mineral Water",
+          "Snacks and Fruits"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "button",
+      "text": "I WANT TO BOOK THIS EXPERIENCE",
+      "href": "https://book.latorretours-tupiza.com/jeep-tour"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p><b>EXCLUDINGS</b></p><ul><li><strong>English guide, USD 30 for Half Day Tour and USD 50 for a Full Day Tour:</strong> This cost is for the whole trip and whole group and it is totally optional.</li><li><strong>Food and beverage</strong>, only for Half Day trip. Full Day trip already includes lunch and mineral water.</li><li><strong>Tips,</strong> this is totally optional and there is not a minimum nor maximum amount.</li></ul>"
+    }
+  ],
+  "tour": {
+    "title": "Jeep tour around tupiza",
+    "subtitle": "",
+    "routeImage": {
+      "src": "/assets/img/wp/jeep-tour-around-tupiza-original-e1682958852884.jpg",
+      "alt": ""
+    },
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "Half Day Trip A",
+        "html": "<p>The departure is from our office at 09:30 or 14:30, during this 3 hours tourwe will appreciate the most impressive tourist places of TUPIZA, with a combination of rock formations of multiple colors, rivers, valleys, gorges and canyons.The first place we visited is<b>Quebrada de Palala,</b>a spectacular formation of irregular rocks, formed during many years by an intense erosion. Continue to<b>Tambillo</b>through leafy willows, upstream to<b>Monterrico</b>and<b>Charahota</b>where you can see large eroded sandstone rocks, stretches of wildflowers, flocks of wild birds, even<b>“La Poronga”</b>a unique natural monument of phallic type of about 50m. Then, we will return o Tupiza to go to the south part of the region.</p><p>The first place we visit is<b>Quebrada de Palmira,</b>a place full of canyons, ravines forming walls of red clay soil and vertical red mountains such as<b>La Puerta del Diablo,</b>where they stand proud showing their splendor, the legend says. During the carnival of Tupiza the devil fell in love with a cholita, so he decided to kidnap her. As the carnival came to an end and the devil could no longer be among the humans, he loaded the cholita and ran out of town. In that race, split in two a huge rock and that is what gave name to that natural wonder.After passing La Puerta del Diablo, further north, we visit the<b>Valle de los Machos</b>is 3071 meters above sea level. They are rock formations eroded by the wind called by their phallic appearance and in the background we will visit the<b>Cañon del Inca.</b></p><p><strong>Note:</strong>When we do a Full day trip, we will do this itinerary during the morning and the <strong>Half Day Trip B</strong> during the afternoon</p>"
+      },
+      {
+        "title": "Half Day Trip B",
+        "html": "<p>The departure is from our office at 09:30 or 14:30, during this 3 hour trip, we will visit the south part of the region. Firstly, we will reach <b>Toroyoj,</b> a place of rest and recreation, surrounded by huge and sharp vertical colored rocks, at your feet runs the San Juan del Oro River. Here you will be able to walk around this place, and even swim in the river if you want.</p><p>The trip continues through steep paths in<b>El Cañon del Duende</b>is an impressive canyon, named for the rock formation on its summit, similar to an elf. Here we will be able to walk around the canyon for some time.After this, we will go back close to Tupiza to take a parallel route in order to go to the other side of the River, in our way, we will cross El Angosto, a narrow mountain pass where only the Tupiza River fits. Continue, we will see a junction of the San Juan del Oro and Tupiza Rivers, commonly called<b>Entre Ríos.</b>We will go to a viewpoint to appreciate all the landscape of this place, from here, you will also see <strong>La Torre</strong>, a gigantic rock of enormous height located in the middle of the valley.</p><p><strong>Note:</strong>When we do a Full day trip, we will do this itinerary during the afternoon and the <strong>Half Day Trip A</strong> during the morning.</p>"
+      }
+    ],
+    "itineraryKind": "tabs",
+    "gallery": [
+      {
+        "src": "/assets/img/wp/el_sillar-639.webp",
+        "alt": "El Sillar"
+      },
+      {
+        "src": "/assets/img/wp/aguas_termales-639.webp",
+        "alt": "Hot Springs"
+      },
+      {
+        "src": "/assets/img/wp/desierto_dali-639.webp",
+        "alt": "Desierto Dalí"
+      },
+      {
+        "src": "/assets/img/wp/geysers_2-639.webp",
+        "alt": "Geysers"
+      },
+      {
+        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+        "alt": "Laguna Colorada"
+      },
+      {
+        "src": "/assets/img/wp/laguna_honda-639.webp",
+        "alt": "Laguna Honda"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+        "alt": "Salar de Uyuni"
+      }
+    ],
+    "groups": [
+      {
+        "key": "2",
+        "plans": [
+          {
+            "name": "Half Day Tour",
+            "note": "Based in 2 people",
+            "currency": "$",
+            "price": 70,
+            "period": "Per person",
+            "features": [
+              "You need to choose ONE of the options described",
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Spanish Speaking Driver-Guide"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "Full Day Tour",
+            "note": "Based in 2 people",
+            "currency": "$",
+            "price": 120,
+            "period": "Per person",
+            "features": [
+              "We will combine BOTH options described",
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Spanish Speaking Driver-Guide",
+              "Box Lunch",
+              "Mineral Water",
+              "Snacks and Fruits"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "3",
+        "plans": [
+          {
+            "name": "Half Day Tour",
+            "note": "Based in 3 people",
+            "currency": "$",
+            "price": 47,
+            "period": "Per person",
+            "features": [
+              "You need to choose ONE of the options described",
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Spanish Speaking Driver-Guide"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "Full Day Tour",
+            "note": "Based in 3 people",
+            "currency": "$",
+            "price": 80,
+            "period": "Per person",
+            "features": [
+              "We will combine BOTH options described",
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Spanish Speaking Driver-Guide",
+              "Box Lunch",
+              "Mineral Water",
+              "Snacks and Fruits"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "Half Day Tour",
+            "note": "Based in 4-5 people",
+            "currency": "$",
+            "price": 35,
+            "period": "Per person",
+            "features": [
+              "You need to choose ONE of the options described",
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Spanish Speaking Driver-Guide"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "Full Day Tour",
+            "note": "Based in 4-5 people",
+            "currency": "$",
+            "price": 60,
+            "period": "Per person",
+            "features": [
+              "We will combine BOTH options described",
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Spanish Speaking Driver-Guide",
+              "Box Lunch",
+              "Mineral Water",
+              "Snacks and Fruits"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {
+      "2": "2 PEOPLE",
+      "3": "3 PEOPLE",
+      "4": "4 PEOPLE"
+    },
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {
+      "private": "https://book.latorretours-tupiza.com/jeep-tour"
+    },
+    "extras": [
+      {
+        "title": "EXCLUDINGS",
+        "html": "<ul><li><strong>English guide, USD 30 for Half Day Tour and USD 50 for a Full Day Tour:</strong> This cost is for the whole trip and whole group and it is totally optional.</li><li><strong>Food and beverage</strong>, only for Half Day trip. Full Day trip already includes lunch and mineral water.</li><li><strong>Tips,</strong> this is totally optional and there is not a minimum nor maximum amount.</li></ul>"
+      }
+    ]
+  }
+}

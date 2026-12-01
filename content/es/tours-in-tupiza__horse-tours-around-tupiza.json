@@ -1,0 +1,295 @@
+{
+  "key": "tours-in-tupiza__horse-tours-around-tupiza",
+  "path": "/tours-in-tupiza/horse-tours-around-tupiza/",
+  "lang": "es",
+  "type": "tour",
+  "section": "tupiza",
+  "meta": {
+    "title": "Horse Tours Around Tupiza"
+  },
+  "h1": "Cabalgatas alrededor de Tupiza",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Cabalgatas alrededor de Tupiza"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "RUTA DE TU EXPERIENCIA"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>El viaje de 5 horas incluye atracciones del viaje de 3 horas a caballo. Y en la ruta a caballo de 7 horas añadimos algunos atractivos al itinerario de la ruta de 5 horas. <br><strong>Los tours más largos de 2, 3 y 4 días están disponibles y cotizados bajo pedido.</strong></p>"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- 3 Horas"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- 5 Horas"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- 7 Horas"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/horse-trips-around-tupiza-original-e1682958730535.jpeg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ITINERARIO DE TU EXPERIENCIA"
+    },
+    {
+      "type": "tabs",
+      "items": [
+        {
+          "title": "3 Horas",
+          "html": "<p>Este viaje de 3 horas puede salir en el mejor horario para ti, de 09:00 a 15:00. Durante este recorrido de 3 horasapreciaremos los lugares turísticos más impresionantes de TUPIZA, con una combinación de formaciones rocosas.El primer lugar que visitamos es<b>Quebrada de Palmira,</b>un lugar lleno de cañones, barrancos formando paredes de tierra arcillosa roja y montañas rojas verticales como<b>La Puerta del Diablo,</b>donde se alzan orgullosos mostrando su esplendor, dice la leyenda. Durante el carnaval de Tupiza el diablo se enamoró de una cholita, por lo que decidió secuestrarla. Como el carnaval llegaba a su fin y el diablo ya no podía estar entre los humanos, cargó la cholita y salió corriendo del pueblo. En esa carrera, partió en dos una enorme roca y eso fue lo que le dio nombre a esa maravilla natural.Después de pasar La Puerta del Diablo, más al norte, visitamos el<b>Valle de los Machos</b>está a 3071 metros sobre el nivel del mar. Son formaciones rocosas erosionadas por el viento llamadas por su apariencia fálica y al fondo visitaremos el<b>Cañón del Inca.</b></p>"
+        },
+        {
+          "title": "5 Horas",
+          "html": "<p>Este viaje de 5 horas puede salir en el mejor horario para ti, de 09:00 a 13:00. Durante este recorrido de 5 horas apreciaremos los lugares turísticos más impresionantes de TUPIZA, con una combinación de formaciones rocosas. Similar a la cabalgata de 3 horas, visitaremos <strong>Quebrada de Palmira, Puerta del Diablo y Valle de los Machos,</strong> pero no ingresaremos al Cañón del Inca.</p><p>En cambio, continuaremos nuestra visita al<b>Cañón del Duende,</b>quees un cañón impresionante, llamado así por la formación rocosa en su cumbre, similar a un duende. Aquí podremos caminar alrededor del cañón por un tiempo.Después de esto, regresaremos a Tupiza.</p>"
+        },
+        {
+          "title": "7 Horas",
+          "html": "<p>Este viaje de 7 horas puede salir a las 09:00 o 10:00. Durante este recorrido de 7 horas apreciaremos los lugares turísticos más impresionantes de TUPIZA, con una combinación de formaciones rocosas. Similar a la cabalgata de 5 horas, visitaremos <strong>Quebrada de Palmira, Puerta del Diablo, Valle de los Machos y Cañón del Duende.</strong>Después llegaremos a <b>Toroyoj,</b> un lugar de descanso y esparcimiento, rodeado de enormes y afiladas paredes verticales de colores rocas, a tus pies corre el río San Juan del Oro. Aquí podrás caminar por este lugar.Después de esto, continuaremos nuestro viaje cruzando el río, para llegar a <strong>La Torre</strong>, una gigantesca roca de enorme altura ubicada en el medio del valle, y finalmente, regresaremos a Tupiza. Durante nuestro camino de regreso a Tupiza,veremos un cruce de los ríos San Juan del Oro y Tupiza, comúnmente llamados <b>Entre Ríos</b> y cruzar <strong>El Angosto.</strong></p><p><strong>Nota:</strong>Durante la temporada de lluvias no es posible hacer este viaje porque el río es muy alto y no podemos cruzarlo a caballo.</p>"
+        }
+      ]
+    },
+    {
+      "type": "image-carousel",
+      "images": [
+        {
+          "src": "/assets/img/wp/el_sillar-639.webp",
+          "alt": "El Sillar"
+        },
+        {
+          "src": "/assets/img/wp/aguas_termales-639.webp",
+          "alt": "Hot Springs"
+        },
+        {
+          "src": "/assets/img/wp/desierto_dali-639.webp",
+          "alt": "Desierto Dalí"
+        },
+        {
+          "src": "/assets/img/wp/geysers_2-639.webp",
+          "alt": "Geysers"
+        },
+        {
+          "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+          "alt": "Laguna Colorada"
+        },
+        {
+          "src": "/assets/img/wp/laguna_honda-639.webp",
+          "alt": "Laguna Honda"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+          "alt": "Salar de Uyuni"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+          "alt": "Salar de Uyuni"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PRECIOS DE ESTA EXPERIENCIA"
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "3 Horas",
+        "note": "",
+        "currency": "$",
+        "price": 35,
+        "period": "Por persona",
+        "features": [
+          "Caballo y Equipo",
+          "Salida Garantizada desde 2 personas",
+          "Guía en Español"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "5 Hours",
+        "note": "",
+        "currency": "$",
+        "price": 55,
+        "period": "Por persona",
+        "features": [
+          "Caballo y Equipo",
+          "Salida Garantizada desde 2 personas",
+          "Guía en Español",
+          "Agua Mineral"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "7 Hours",
+        "note": "",
+        "currency": "$",
+        "price": 75,
+        "period": "Por persona",
+        "features": [
+          "Caballo y Equipo",
+          "Salida Garantizada desde 2 personas",
+          "Guía en Español",
+          "Agua Mineral",
+          "Box Lunch",
+          "Snacks y Frutas"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "button",
+      "text": "QUIERO RESERVAR ESTA EXPERIENCIA",
+      "href": "https://book.latorretours-tupiza.com/horses"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p><b>NO INCLUYE</b></p><ul><li><strong>Guía en inglés,</strong>desafortunadamente, no tenemos guía en inglés para estos viajes.</li><li><strong>Alimentos y bebidas</strong>, para viajes de 3 o 5 horas</li><li><strong>Propinas</strong> esto es totalmente opcional y no hay un monto mínimo o máximo.</li></ul><p><strong>Nota:</strong>Debes usar pantalones largos, zapatillas cómodas o botas de montar.</p>"
+    }
+  ],
+  "tour": {
+    "title": "Cabalgatas alrededor de Tupiza",
+    "subtitle": "",
+    "routeImage": {
+      "src": "/assets/img/wp/horse-trips-around-tupiza-original-e1682958730535.jpeg",
+      "alt": ""
+    },
+    "routeIntro": "<p>El viaje de 5 horas incluye atracciones del viaje de 3 horas a caballo. Y en la ruta a caballo de 7 horas añadimos algunos atractivos al itinerario de la ruta de 5 horas. <br><strong>Los tours más largos de 2, 3 y 4 días están disponibles y cotizados bajo pedido.</strong></p>",
+    "itinerary": [
+      {
+        "title": "3 Horas",
+        "html": "<p>Este viaje de 3 horas puede salir en el mejor horario para ti, de 09:00 a 15:00. Durante este recorrido de 3 horasapreciaremos los lugares turísticos más impresionantes de TUPIZA, con una combinación de formaciones rocosas.El primer lugar que visitamos es<b>Quebrada de Palmira,</b>un lugar lleno de cañones, barrancos formando paredes de tierra arcillosa roja y montañas rojas verticales como<b>La Puerta del Diablo,</b>donde se alzan orgullosos mostrando su esplendor, dice la leyenda. Durante el carnaval de Tupiza el diablo se enamoró de una cholita, por lo que decidió secuestrarla. Como el carnaval llegaba a su fin y el diablo ya no podía estar entre los humanos, cargó la cholita y salió corriendo del pueblo. En esa carrera, partió en dos una enorme roca y eso fue lo que le dio nombre a esa maravilla natural.Después de pasar La Puerta del Diablo, más al norte, visitamos el<b>Valle de los Machos</b>está a 3071 metros sobre el nivel del mar. Son formaciones rocosas erosionadas por el viento llamadas por su apariencia fálica y al fondo visitaremos el<b>Cañón del Inca.</b></p>"
+      },
+      {
+        "title": "5 Horas",
+        "html": "<p>Este viaje de 5 horas puede salir en el mejor horario para ti, de 09:00 a 13:00. Durante este recorrido de 5 horas apreciaremos los lugares turísticos más impresionantes de TUPIZA, con una combinación de formaciones rocosas. Similar a la cabalgata de 3 horas, visitaremos <strong>Quebrada de Palmira, Puerta del Diablo y Valle de los Machos,</strong> pero no ingresaremos al Cañón del Inca.</p><p>En cambio, continuaremos nuestra visita al<b>Cañón del Duende,</b>quees un cañón impresionante, llamado así por la formación rocosa en su cumbre, similar a un duende. Aquí podremos caminar alrededor del cañón por un tiempo.Después de esto, regresaremos a Tupiza.</p>"
+      },
+      {
+        "title": "7 Horas",
+        "html": "<p>Este viaje de 7 horas puede salir a las 09:00 o 10:00. Durante este recorrido de 7 horas apreciaremos los lugares turísticos más impresionantes de TUPIZA, con una combinación de formaciones rocosas. Similar a la cabalgata de 5 horas, visitaremos <strong>Quebrada de Palmira, Puerta del Diablo, Valle de los Machos y Cañón del Duende.</strong>Después llegaremos a <b>Toroyoj,</b> un lugar de descanso y esparcimiento, rodeado de enormes y afiladas paredes verticales de colores rocas, a tus pies corre el río San Juan del Oro. Aquí podrás caminar por este lugar.Después de esto, continuaremos nuestro viaje cruzando el río, para llegar a <strong>La Torre</strong>, una gigantesca roca de enorme altura ubicada en el medio del valle, y finalmente, regresaremos a Tupiza. Durante nuestro camino de regreso a Tupiza,veremos un cruce de los ríos San Juan del Oro y Tupiza, comúnmente llamados <b>Entre Ríos</b> y cruzar <strong>El Angosto.</strong></p><p><strong>Nota:</strong>Durante la temporada de lluvias no es posible hacer este viaje porque el río es muy alto y no podemos cruzarlo a caballo.</p>"
+      }
+    ],
+    "itineraryKind": "tabs",
+    "gallery": [
+      {
+        "src": "/assets/img/wp/el_sillar-639.webp",
+        "alt": "El Sillar"
+      },
+      {
+        "src": "/assets/img/wp/aguas_termales-639.webp",
+        "alt": "Hot Springs"
+      },
+      {
+        "src": "/assets/img/wp/desierto_dali-639.webp",
+        "alt": "Desierto Dalí"
+      },
+      {
+        "src": "/assets/img/wp/geysers_2-639.webp",
+        "alt": "Geysers"
+      },
+      {
+        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+        "alt": "Laguna Colorada"
+      },
+      {
+        "src": "/assets/img/wp/laguna_honda-639.webp",
+        "alt": "Laguna Honda"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+        "alt": "Salar de Uyuni"
+      }
+    ],
+    "groups": [
+      {
+        "key": "2",
+        "plans": [
+          {
+            "name": "3 Horas",
+            "note": "",
+            "currency": "$",
+            "price": 35,
+            "period": "Por persona",
+            "features": [
+              "Caballo y Equipo",
+              "Salida Garantizada desde 2 personas",
+              "Guía en Español"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "5 Hours",
+            "note": "",
+            "currency": "$",
+            "price": 55,
+            "period": "Por persona",
+            "features": [
+              "Caballo y Equipo",
+              "Salida Garantizada desde 2 personas",
+              "Guía en Español",
+              "Agua Mineral"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "7 Hours",
+            "note": "",
+            "currency": "$",
+            "price": 75,
+            "period": "Por persona",
+            "features": [
+              "Caballo y Equipo",
+              "Salida Garantizada desde 2 personas",
+              "Guía en Español",
+              "Agua Mineral",
+              "Box Lunch",
+              "Snacks y Frutas"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {},
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {
+      "private": "https://book.latorretours-tupiza.com/horses"
+    },
+    "extras": [
+      {
+        "title": "NO INCLUYE",
+        "html": "<ul><li><strong>Guía en inglés,</strong>desafortunadamente, no tenemos guía en inglés para estos viajes.</li><li><strong>Alimentos y bebidas</strong>, para viajes de 3 o 5 horas</li><li><strong>Propinas</strong> esto es totalmente opcional y no hay un monto mínimo o máximo.</li></ul><p><strong>Nota:</strong>Debes usar pantalones largos, zapatillas cómodas o botas de montar.</p>"
+      }
+    ]
+  }
+}

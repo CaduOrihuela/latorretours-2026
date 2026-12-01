@@ -1,0 +1,138 @@
+{
+  "key": "tours-in-tupiza",
+  "path": "/tours-in-tupiza/",
+  "lang": "pt",
+  "type": "hub",
+  "section": "tupiza",
+  "meta": {
+    "title": "Tours in Tupiza"
+  },
+  "h1": "PASSEIOS EM TUPIZA",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "PASSEIOS EM TUPIZA"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "A JOIA BELA DA BOLIVIA"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Transformando sonhos em histórias reais para contar"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ARREDORES DE TUPIZA"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/jeep_tour-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "PASSEIO EM CARROMEIO DIA E DIA INTEIRO"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 35"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Uma maneira confortável de visitar nossos belos lugares, Tupiza é um vale encantado caracterizado por colinas vermelhas que cercam a cidade e seus cânions e paisagens multicoloridas...</p>"
+    },
+    {
+      "type": "button",
+      "text": "LEIA MAIS",
+      "href": "/pt/tours-in-tupiza/jeep-tours-around-tupiza/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/la_torre_tupiza-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "PASSEIOS A CAVALODESDE 3 HORAS ATÉ 3 DIAS"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 35"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Uma opção de aventura para visitar nossas belas paisagens ao redor de Tupiza, apreciando a natureza, a flora e a fauna, você terá uma experiência inesquecível no velho oeste boliviano...</p>"
+    },
+    {
+      "type": "button",
+      "text": "LEIA MAIS",
+      "href": "/pt/tours-in-tupiza/horse-tours-around-tupiza/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/toroyoj-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "TRIATHLONDIA INTEIRO"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 80"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Uma bela combinação de 3 atividades para visitar nossas belas paisagens, você terá 3 horas de carro, 3 horas de cavalo e 1 hora de bike ou trilha...</p>"
+    },
+    {
+      "type": "button",
+      "text": "LEIA MAIS",
+      "href": "/pt/tours-in-tupiza/triathlon-in-tupiza/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "PASSEIO EM CARRO",
+      "subtitle": "MEIO DIA E DIA INTEIRO",
+      "priceFrom": "from USD 35",
+      "text": "Uma maneira confortável de visitar nossos belos lugares, Tupiza é um vale encantado caracterizado por colinas vermelhas que cercam a cidade e seus cânions e paisagens multicoloridas...",
+      "href": "/pt/tours-in-tupiza/jeep-tours-around-tupiza/",
+      "image": "/assets/img/wp/jeep_tour-444.jpg",
+      "cat": []
+    },
+    {
+      "title": "PASSEIOS A CAVALO",
+      "subtitle": "DESDE 3 HORAS ATÉ 3 DIAS",
+      "priceFrom": "from USD 35",
+      "text": "Uma opção de aventura para visitar nossas belas paisagens ao redor de Tupiza, apreciando a natureza, a flora e a fauna, você terá uma experiência inesquecível no velho oeste boliviano...",
+      "href": "/pt/tours-in-tupiza/horse-tours-around-tupiza/",
+      "image": "/assets/img/wp/la_torre_tupiza-444.jpg",
+      "cat": []
+    },
+    {
+      "title": "TRIATHLON",
+      "subtitle": "DIA INTEIRO",
+      "priceFrom": "from USD 80",
+      "text": "Uma bela combinação de 3 atividades para visitar nossas belas paisagens, você terá 3 horas de carro, 3 horas de cavalo e 1 hora de bike ou trilha...",
+      "href": "/pt/tours-in-tupiza/triathlon-in-tupiza/",
+      "image": "/assets/img/wp/toroyoj-444.jpg",
+      "cat": []
+    }
+  ]
+}

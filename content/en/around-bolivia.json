@@ -1,0 +1,138 @@
+{
+  "key": "around-bolivia",
+  "path": "/around-bolivia/",
+  "lang": "en",
+  "type": "hub",
+  "section": "bolivia",
+  "meta": {
+    "title": "Around Bolivia"
+  },
+  "h1": "TOURS AROUND BOLIVIA",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "TOURS AROUND BOLIVIA"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "THE HEART OF SOUTH AMERICA"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Turning dreams into real stories to tell"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "TOURS AROUND BOLIVIA"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/desierto_dali-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "ALTIPLANO TOUR10 DAY TRIP"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 1600"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>An amazing tour to visit the whole Altiplano in Bolivia. With this tour you will visit the Lípez Area, the Eduardo Abaroa National Reserve, where you will see the colored lagoons, geysers and deserts, Salar de Uyuni, the world’s largest salt flat, the Sajama National Reserve, La Paz city and Titicaca Lake.</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/around-bolivia/10-days-tupiza-la-paz-altiplano-tour/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/copacabana-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "CITIES AND NATURE10 DAY TRIP"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 1800"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>A nice combinationto visit part of the Altiplano in Bolivia and main touristics cities. With this tour you will visit the Lípez Area, the Eduardo Abaroa National Reserve, where you will see the colored lagoons, geysers and deserts, Salar de Uyuni, the world’s largest salt flat, the colonial cities of Potosí and Sucre, La Paz city and Titicaca Lake.</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/around-bolivia/10-days-tupiza-la-paz-cities-and-nature/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/laguna_colorada_2-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "EXPLORE BOLIVIA18 DAY TRIP"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 2600"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>If you are looking a more complete experience in Bolivia, certainly this is a good option, where we will visit some cities like La Paz, Sucre, Potosí, Tupiza, but also some amazing places like Eduardo Abaroa National Reserve, Sajama National Park, Titicaca Lake and more…</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/around-bolivia/18-days-explore-bolivia/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "ALTIPLANO TOUR",
+      "subtitle": "10 DAY TRIP",
+      "priceFrom": "from USD 1600",
+      "text": "An amazing tour to visit the whole Altiplano in Bolivia. With this tour you will visit the Lípez Area, the Eduardo Abaroa National Reserve, where you will see the colored lagoons, geysers and deserts, Salar de Uyuni, the world’s largest salt flat, the Sajama National Reserve, La Paz city and Titicaca Lake.",
+      "href": "/around-bolivia/10-days-tupiza-la-paz-altiplano-tour/",
+      "image": "/assets/img/wp/desierto_dali-444.jpg",
+      "cat": []
+    },
+    {
+      "title": "CITIES AND NATURE",
+      "subtitle": "10 DAY TRIP",
+      "priceFrom": "from USD 1800",
+      "text": "A nice combinationto visit part of the Altiplano in Bolivia and main touristics cities. With this tour you will visit the Lípez Area, the Eduardo Abaroa National Reserve, where you will see the colored lagoons, geysers and deserts, Salar de Uyuni, the world’s largest salt flat, the colonial cities of Potosí and Sucre, La Paz city and Titicaca Lake.",
+      "href": "/around-bolivia/10-days-tupiza-la-paz-cities-and-nature/",
+      "image": "/assets/img/wp/copacabana-444.jpg",
+      "cat": []
+    },
+    {
+      "title": "EXPLORE BOLIVIA",
+      "subtitle": "18 DAY TRIP",
+      "priceFrom": "from USD 2600",
+      "text": "If you are looking a more complete experience in Bolivia, certainly this is a good option, where we will visit some cities like La Paz, Sucre, Potosí, Tupiza, but also some amazing places like Eduardo Abaroa National Reserve, Sajama National Park, Titicaca Lake and more…",
+      "href": "/around-bolivia/18-days-explore-bolivia/",
+      "image": "/assets/img/wp/laguna_colorada_2-444.jpg",
+      "cat": []
+    }
+  ]
+}

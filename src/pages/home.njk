@@ -1,0 +1,103 @@
+---
+pagination:
+  data: catalog.homePages
+  size: 1
+  alias: p
+permalink: "{{ p.url }}"
+layout: base.njk
+---
+{%- from "parts.njk" import rating, reviewsWidget -%}
+{%- set t = ui[p.lang] -%}
+{%- set H = t.home -%}
+{%- set star = p.star -%}
+{%- set sc = star.i18n[p.lang] -%}
+<section class="hero">
+  <img class="hero-img" src="/assets/img/hero-salar.jpg" alt="" width="1280" height="720" fetchpriority="high">
+  <div class="wrap hero-in">
+    <p class="eyebrow">{{ t.c.since }}</p>
+    <h1>{{ H.h1 }}</h1>
+    <p class="lead">{{ H.lead }}</p>
+    {{ rating(site, t) }}
+    <div class="where">
+      <p class="where-q">{{ H.where }}</p>
+      <div class="where-btns">
+        {%- for o in p.origins %}
+        <a class="btn{% if not loop.first %} btn-light{% endif %}" href="{{ o.path | loc(p.lang) }}">{{ t.origins[o.key].name }}</a>
+        {%- endfor %}
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>{{ H.originsTitle }}</h2>
+    <div class="origins">
+      {%- for o in p.origins %}
+      <a class="origin" href="{{ o.path | loc(p.lang) }}">
+        <img src="{{ o.image }}" alt="" loading="lazy" width="444" height="296">
+        <div class="origin-body">
+          <h3>{{ t.origins[o.key].nav }}</h3>
+          <p class="muted">{{ o.count }} {% if o.count == 1 %}{{ t.c.route }}{% else %}{{ t.c.routes }}{% endif %} · {% if o.daysMin == o.daysMax %}{{ o.daysMin }}{% else %}{{ o.daysMin }}–{{ o.daysMax }}{% endif %} {{ t.c.days }}</p>
+          <p class="price"><small>{{ t.c.from }}</small> {{ o.minPrice | usd }}</p>
+        </div>
+      </a>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band band-alt">
+  <div class="wrap">
+    <h2>{{ H.starTitle }}</h2>
+    <a class="feature" href="{{ star.path | loc(p.lang) }}">
+      <img src="{{ sc.gallery[4].src if sc.gallery[4] else star.image }}" alt="" loading="lazy" width="639" height="426">
+      <div class="feature-body">
+        <h3>{{ sc.name }}</h3>
+        <div class="chips"><span class="chip">{{ star.days }} {{ t.c.days }}</span><span class="chip">{{ t.origins.tupiza.nav }}</span></div>
+        <p>{{ sc.cardText }}</p>
+        <ul class="mini-prices">
+          {%- for pl in sc.modes[0].groups[0].plans %}
+          <li><span>{{ pl.name }}</span><strong>{{ pl.price | usd }}</strong></li>
+          {%- endfor %}
+        </ul>
+        <span class="btn">{{ t.c.seeTour }}</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>{{ H.whyTitle }}</h2>
+    <div class="why">
+      {%- for w in H.why %}
+      <div class="why-item"><h3>{{ w[0] }}</h3><p>{{ w[1] }}</p></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+<section class="band band-alt">
+  <div class="wrap">
+    <h2>{{ H.moreTitle }}</h2>
+    <div class="origins origins-2">
+      <a class="origin" href="{{ '/tours-in-tupiza/' | loc(p.lang) }}">
+        <img src="/assets/img/wp/el_sillar-639.webp" alt="" loading="lazy" width="639" height="426">
+        <div class="origin-body"><h3>{{ H.tupizaTitle }}</h3><p class="muted">{{ H.tupizaText }}</p></div>
+      </a>
+      <a class="origin" href="{{ '/around-bolivia/' | loc(p.lang) }}">
+        <img src="/assets/img/wp/copacabana-444.jpg" alt="" loading="lazy" width="444" height="296">
+        <div class="origin-body"><h3>{{ H.boliviaTitle }}</h3><p class="muted">{{ H.boliviaText }}</p></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>{{ t.tour.reviews }}</h2>
+    {{ rating(site, t) }}
+    {{ reviewsWidget(site, t) }}
+  </div>
+</section>

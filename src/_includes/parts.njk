@@ -1,0 +1,73 @@
+{#- Piezas reutilizables. Las macros no ven los datos de la página: todo llega por parámetro. -#}
+
+{#- Tarjeta de tour: en móvil es una fila compacta, en pantallas anchas una tarjeta con foto arriba. -#}
+{% macro card(tour, lang, t) %}
+{%- set c = tour.i18n[lang] -%}
+<a class="card" href="{{ tour.path | loc(lang) }}">
+  <img class="card-img" src="{{ tour.image }}" alt="" loading="lazy" width="444" height="296">
+  <div class="card-body">
+    <div class="chips">
+      {%- if tour.days %}<span class="chip">{{ tour.days }} {{ t.c.days }}</span>{% endif %}
+      {%- if tour.tag %}<span class="chip chip-alt">{{ t.tags[tour.tag] }}</span>{% endif %}
+      {%- if not tour.days and c.cardSubtitle %}<span class="chip">{{ c.cardSubtitle }}</span>{% endif %}
+    </div>
+    <h3 class="card-title">{{ c.cardTitle }}</h3>
+    {%- if c.cardText %}<p class="card-text">{{ c.cardText }}</p>{% endif %}
+    <p class="price"><small>{{ t.c.from }}</small> {{ tour.minPrice | usd }} <small>{{ t.c.perPerson }}</small></p>
+  </div>
+</a>
+{% endmacro %}
+
+{% macro cards(list, lang, t) %}
+<div class="cards">
+  {%- for tour in list %}{{ card(tour, lang, t) }}{% endfor %}
+</div>
+{% endmacro %}
+
+{#- Nota con su fuente. Es la del tour de 4 días en Viator: no se usa como nota de toda la empresa. -#}
+{% macro rating(site, t) %}
+<p class="rating"><span class="stars" aria-hidden="true">★</span> {{ t.rating.line | fill({ 'v': site.rating.value, 'n': site.rating.count }) }}</p>
+{% endmacro %}
+
+{#- Widget de reseñas que ya usa la web actual (TripAdvisor vía Elfsight). -#}
+{% macro reviewsWidget(site, t) %}
+<p class="muted">{{ t.rating.widget }}</p>
+<div class="elfsight-app-{{ site.elfsight }}" data-elfsight-app-lazy></div>
+<script src="https://static.elfsight.com/platform/platform.js" async></script>
+{% endmacro %}
+
+{#- Tabla comparativa de rutas. Solo se muestra en pantallas anchas. -#}
+{% macro compare(list, lang, t) %}
+<div class="compare">
+  <table>
+    <thead><tr><th>{{ t.salar.colRoute }}</th><th>{{ t.salar.colDays }}</th><th>{{ t.salar.colType }}</th><th>{{ t.salar.colFrom }}</th></tr></thead>
+    <tbody>
+      {%- for tour in list %}
+      <tr><td><a href="{{ tour.path | loc(lang) }}">{{ tour.i18n[lang].name }}</a></td><td>{{ tour.days }}</td><td>{{ t.tags[tour.tag] }}</td><td>{{ tour.minPrice | usd }}</td></tr>
+      {%- endfor %}
+    </tbody>
+  </table>
+</div>
+{% endmacro %}
+
+{#- Selector de punto de partida. -#}
+{% macro originTabs(origins, current, lang, t) %}
+<nav class="tabs" aria-label="{{ t.home.where }}">
+  {%- for o in origins %}
+  <a href="{{ o.path | loc(lang) }}"{% if o.key == current %} aria-current="page"{% endif %}>{{ t.origins[o.key].name }} <small>{{ o.count }}</small></a>
+  {%- endfor %}
+</nav>
+{% endmacro %}
+
+{#- Bloques genéricos de las páginas de información. -#}
+{% macro blocks(list) %}
+{%- for b in list %}
+  {%- if b.type == 'heading' %}<h2>{{ b.text }}</h2>
+  {%- elif b.type == 'text-editor' %}<div class="prose">{{ b.html | safe }}</div>
+  {%- elif b.type == 'icon-list' %}<ul class="list">{% for i in b.items %}<li>{{ i.text }}</li>{% endfor %}</ul>
+  {%- elif b.type == 'slides' %}<div class="gal">{% for i in b.images %}<a class="gal-item" href="{{ i.src }}"><img src="{{ i.src }}" alt="" loading="lazy" width="639" height="426"></a>{% endfor %}</div>
+  {%- elif b.type == 'image' and b.src %}<img class="block-img" src="{{ b.src }}" alt="{{ b.alt }}" loading="lazy">
+  {%- elif b.type == 'toggle' or b.type == 'tabs' %}{% for i in b.items %}<details class="day"><summary>{{ i.title }}</summary><div class="prose">{{ i.html | safe }}</div></details>{% endfor %}
+  {%- endif %}
+{%- endfor %}
+{% endmacro %}

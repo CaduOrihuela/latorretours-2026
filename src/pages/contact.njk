@@ -1,0 +1,29 @@
+---
+pagination:
+  data: catalog.contactPages
+  size: 1
+  alias: p
+permalink: "{{ p.url }}"
+layout: base.njk
+---
+{%- set t = ui[p.lang] -%}
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
+    <h1>{{ t.contact.title }}</h1>
+    <p class="lead">{{ t.contact.lead }}</p>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="contact-list">
+      <a class="contact-item" href="{{ t.wa.generic | wa }}"><small>{{ t.contact.whatsapp }}</small><strong>{{ site.whatsappLabel }}</strong></a>
+      <a class="contact-item" href="{{ site.phoneHref }}"><small>{{ t.contact.phone }}</small><strong>{{ site.phone }}</strong></a>
+      <a class="contact-item" href="mailto:{{ site.email }}"><small>{{ t.contact.email }}</small><strong>{{ site.email }}</strong></a>
+      <a class="contact-item" href="{{ site.instagram }}" rel="noopener"><small>Instagram</small><strong>{{ site.instagramLabel }}</strong></a>
+      <a class="contact-item" href="{{ site.facebook }}" rel="noopener"><small>Facebook</small><strong>{{ site.facebookLabel }}</strong></a>
+    </div>
+    <p class="muted">{{ t.c.since }}</p>
+  </div>
+</section>

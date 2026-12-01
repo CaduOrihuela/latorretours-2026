@@ -1,0 +1,39 @@
+---
+pagination:
+  data: catalog.planPages
+  size: 1
+  alias: p
+permalink: "{{ p.url }}"
+layout: base.njk
+---
+{%- set t = ui[p.lang] -%}
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
+    <h1>{{ t.plan.title }}</h1>
+    <p class="lead">{{ t.plan.lead }}</p>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    <div class="links">
+      <a class="link-card" href="{{ '/how-to-arrive-tupiza/' | loc(p.lang) }}"><h2>{{ t.info['how-to-arrive-tupiza'].title }}</h2><p>{{ t.info['how-to-arrive-tupiza'].desc }}</p></a>
+      <a class="link-card" href="{{ '/bassic-accommodation/' | loc(p.lang) }}"><h2>{{ t.info['bassic-accommodation'].title }}</h2><p>{{ t.info['bassic-accommodation'].desc }}</p></a>
+      <a class="link-card" href="{{ '/terms-and-conditions/' | loc(p.lang) }}"><h2>{{ t.nav.terms }}</h2><p>{{ t.info['terms-and-conditions'].desc }}</p></a>
+    </div>
+  </div>
+</section>
+
+{%- if p.extras.length %}
+<section class="band band-alt">
+  <div class="wrap">
+    <p class="muted">{{ t.plan.bringNote }}</p>
+    <div class="extras">
+      {%- for e in p.extras %}
+      <div class="extra"><h2>{{ e.title }}</h2><div class="prose">{{ e.html | safe }}</div></div>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+{%- endif %}

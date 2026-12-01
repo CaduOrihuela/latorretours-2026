@@ -1,0 +1,156 @@
+---
+pagination:
+  data: catalog.tourPages
+  size: 1
+  alias: p
+permalink: "{{ p.url }}"
+layout: base.njk
+---
+{%- from "parts.njk" import cards, rating, reviewsWidget -%}
+{%- set t = ui[p.lang] -%}
+{%- set T = t.tour -%}
+{%- set tour = p.tour -%}
+{%- set c = p.c -%}
+{%- set first = c.modes[0] -%}
+<article class="tour">
+  <header class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="breadcrumb">
+        <a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a>
+        {%- if tour.section == 'salar' %}
+        <a href="{{ '/salar-de-uyuni/' | loc(p.lang) }}">{{ t.nav.salar }}</a>
+        {%- if p.origin %}<a href="{{ p.origin.path | loc(p.lang) }}">{{ t.origins[p.origin.key].nav }}</a>{% endif %}
+        {%- elif tour.section == 'tupiza' %}
+        <a href="{{ '/tours-in-tupiza/' | loc(p.lang) }}">{{ t.hubs.tupiza.title }}</a>
+        {%- else %}
+        <a href="{{ '/around-bolivia/' | loc(p.lang) }}">{{ t.hubs.bolivia.title }}</a>
+        {%- endif %}
+      </nav>
+      <h1>{{ c.title }}{% if c.subtitle %} <span class="h1-sub">{{ c.subtitle }}</span>{% endif %}</h1>
+      <div class="chips">
+        {%- if tour.days %}<span class="chip">{{ tour.days }} {{ t.c.days }}</span>{% endif %}
+        {%- if p.origin %}<span class="chip">{{ t.origins[p.origin.key].nav }}</span>{% endif %}
+        {%- if tour.tag %}<span class="chip chip-alt">{{ t.tags[tour.tag] }}</span>{% endif %}
+      </div>
+      {%- if tour.star %}{{ rating(site, t) }}{% endif %}
+      <p class="head-price"><small>{{ t.c.from }}</small> <strong>{{ tour.minPrice | usd }}</strong> <small>{{ t.c.perPerson }}</small></p>
+    </div>
+  </header>
+
+  <div class="wrap tour-grid">
+    {%- if c.gallery.length %}
+    <section class="t-gallery" aria-label="{{ T.gallery }}">
+      <div class="gal">
+        {%- for g in c.gallery %}
+        <a class="gal-item" href="{{ g.src }}"><img src="{{ g.src }}" alt="{{ g.alt or T.photo }}" loading="{% if loop.index <= 2 %}eager{% else %}lazy{% endif %}" width="639" height="426">{% if g.alt %}<span>{{ g.alt }}</span>{% endif %}</a>
+        {%- endfor %}
+      </div>
+    </section>
+    {%- endif %}
+
+    <section class="t-itin" id="itinerary">
+      <h2>{{ T.itinerary }}</h2>
+      {%- if c.routeIntro %}<div class="prose">{{ c.routeIntro | safe }}</div>{% endif %}
+      {%- for s in c.itinerary %}
+      <details class="day" data-day="{{ loop.index }}"{% if loop.first %} open{% endif %}>
+        <summary>{{ s.title }}</summary>
+        <div class="prose">{{ s.html | safe }}</div>
+      </details>
+      {%- endfor %}
+    </section>
+
+    {%- if c.routeImage or tour.star %}
+    <section class="t-route" id="route">
+      <h2>{{ T.route }}</h2>
+      {%- if tour.star %}
+      <div class="map" id="route-map" data-map="4d" aria-label="{{ T.map }}"></div>
+      {%- endif %}
+      {%- if c.routeImage %}
+      <a class="route-img{% if tour.star %} map-fallback{% endif %}" href="{{ c.routeImage.src }}"><img src="{{ c.routeImage.src }}" alt="{{ T.map }}" loading="lazy"></a>
+      {%- endif %}
+    </section>
+    {%- endif %}
+
+    <section class="t-book book" id="book" data-booking data-tour="{{ c.name }}" data-wa="{{ site.whatsapp }}" data-wa-text="{{ t.wa.tour }}"{% if tour.star %} data-sheet="4-day-tupiza-uyuni" data-sheet-url="{{ site.sheetCsv }}"{% endif %}>
+      <h2>{{ T.prices }}</h2>
+      {%- if c.modes.length > 1 %}
+      <div class="seg" role="group" aria-label="{{ T.prices }}">
+        {%- for m in c.modes %}
+        <button type="button" class="seg-btn{% if loop.first %} on{% endif %}" data-mode="{{ m.key }}" aria-pressed="{% if loop.first %}true{% else %}false{% endif %}">{{ m.label }}</button>
+        {%- endfor %}
+      </div>
+      {%- endif %}
+      {%- for m in c.modes %}
+      <div class="mode{% if loop.first %} on{% endif %}" data-panel="mode" data-key="{{ m.key }}" data-label="{{ m.label }}"{% if m.book and m.book.href %} data-book="{{ m.book.href }}"{% endif %}>
+        {%- if m.intro %}<div class="mode-intro prose">{{ m.intro | safe }}</div>{% endif %}
+        {%- if m.groups.length > 1 %}
+        <p class="lbl">{{ T.travellers }}</p>
+        <div class="seg seg-sm" role="group" aria-label="{{ T.travellers }}">
+          {%- for g in m.groups %}
+          <button type="button" class="seg-btn{% if loop.first %} on{% endif %}" data-group="{{ g.key }}" aria-pressed="{% if loop.first %}true{% else %}false{% endif %}">{{ g.label or g.key }}</button>
+          {%- endfor %}
+        </div>
+        {%- endif %}
+        {%- for g in m.groups %}
+        <div class="group{% if loop.first %} on{% endif %}" data-panel="group" data-key="{{ g.key }}" data-label="{{ g.label }}">
+          {%- for pl in g.plans %}
+          <label class="plan">
+            <input type="radio" name="plan-{{ m.key }}-{{ g.key }}" value="{{ pl.price }}" data-name="{{ pl.name }}"{% if loop.first %} checked{% endif %}{% if pl.sheetKey %} data-sheet-key="{{ pl.sheetKey }}"{% endif %}>
+            <span class="plan-top">
+              <span class="plan-name">{{ pl.name }}{% if pl.ribbon %} <em>{{ pl.ribbon }}</em>{% endif %}</span>
+              <span class="plan-price" data-price>{{ pl.price | usd }}</span>
+            </span>
+            {%- if pl.note %}<span class="plan-note">{{ pl.note }}</span>{% endif %}
+            {%- if pl.features.length %}
+            <details class="plan-more">
+              <summary>{{ T.included }}</summary>
+              <ul>{% for f in pl.features %}<li>{{ f }}</li>{% endfor %}</ul>
+            </details>
+            {%- endif %}
+          </label>
+          {%- endfor %}
+        </div>
+        {%- endfor %}
+      </div>
+      {%- endfor %}
+      <div class="book-total"><span>{{ T.total }}</span><strong data-total>{{ first.groups[0].plans[0].price | usd }}</strong></div>
+      <a class="btn btn-block" data-book-btn href="{% if first.book and first.book.href %}{{ first.book.href }}{% else %}{{ p.wa | wa }}{% endif %}"{% if not (first.book and first.book.href) %} hidden{% endif %}>{{ T.book }}</a>
+      <a class="btn btn-wa btn-block" data-wa-btn href="{{ p.wa | wa }}">{{ T.ask }}</a>
+    </section>
+
+    {%- if c.extras.length %}
+    <section class="t-extras" id="info">
+      <h2>{{ T.info }}</h2>
+      <div class="extras">
+        {%- for e in c.extras %}
+        <div class="extra"><h3>{{ e.title }}</h3><div class="prose">{{ e.html | safe }}</div></div>
+        {%- endfor %}
+      </div>
+    </section>
+    {%- endif %}
+
+    <section class="t-reviews" id="reviews">
+      <h2>{{ T.reviews }}</h2>
+      {%- if tour.star %}{{ rating(site, t) }}{% endif %}
+      {{ reviewsWidget(site, t) }}
+    </section>
+  </div>
+
+  {%- if p.related.length %}
+  <section class="band">
+    <div class="wrap">
+      <h2>{{ T.more }}</h2>
+      {{ cards(p.related, p.lang, t) }}
+    </div>
+  </section>
+  {%- endif %}
+</article>
+
+<div class="bar" data-bar>
+  <div class="bar-price"><small>{{ t.c.from }}</small><strong data-bar-total>{{ tour.minPrice | usd }}</strong></div>
+  <a class="btn" href="#book">{{ T.seePrices }}</a>
+  <a class="bar-wa" href="{{ p.wa | wa }}" aria-label="{{ t.wa.label }}">WhatsApp</a>
+</div>
+{%- if tour.star %}
+<script src="/assets/js/map-4d.js" defer></script>
+{%- endif %}

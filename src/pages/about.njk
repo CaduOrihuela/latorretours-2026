@@ -1,0 +1,25 @@
+---
+pagination:
+  data: catalog.aboutPages
+  size: 1
+  alias: p
+permalink: "{{ p.url }}"
+layout: base.njk
+---
+{%- set t = ui[p.lang] -%}
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
+    <h1>{{ t.about.title }}</h1>
+    <p class="lead">{{ t.about.lead }}</p>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap narrow">
+    <ul class="list">
+      {%- for point in t.about.points %}<li>{{ point }}</li>{% endfor %}
+    </ul>
+    <p><a class="btn btn-wa" href="{{ t.wa.generic | wa }}">{{ t.wa.label }}</a></p>
+  </div>
+</section>

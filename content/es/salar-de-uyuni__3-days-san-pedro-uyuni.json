@@ -1,0 +1,750 @@
+{
+  "key": "salar-de-uyuni__3-days-san-pedro-uyuni",
+  "path": "/salar-de-uyuni/3-days-san-pedro-uyuni/",
+  "lang": "es",
+  "type": "tour",
+  "section": "salar",
+  "meta": {
+    "title": "3 Day Trip from San Pedro to Uyuni"
+  },
+  "h1": "Tour de 3 días de San Pedro a Uyuni o Tupiza",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Tour de 3 días de San Pedro a Uyuni o Tupiza"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "RUTA DE TU EXPERIENCIA"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- DÍA 1"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- DÍA 2"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- DÍA 3"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/3-days-san-pedro-uyuni-original-2-e1682817720581.jpeg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ITINERARIO DE TU EXPERIENCIA"
+    },
+    {
+      "type": "toggle",
+      "items": [
+        {
+          "title": "DAY 1: SAN PEDRO - LAGUNA VERDE - LAGUNA COLORADA - HUAYLLAJARA",
+          "html": "<p>Saldrás de <strong>San Pedro de Atacama</strong> alrededor de las 6-7 am y viaje a la frontera. Toma solo 1 hora, pero debes esperar en la oficina de migración chilena alrededor de 1-1.5 horas. Alrededor de las 09:30 llegarás a Bolivia y comenzaremos nuestro recorrido. Empezaremos a visitar <strong>Laguna Blanca</strong> y <strong>Laguna Verde.</strong> Luego conduciremos durante unos 40 minutos y visitaremos el Desierto de Dalí. Cerca del mediodía, llegaremos a <strong>Polques, aguas termales,</strong> where you can swim while we prepare the lunch. Around 13:30 – 14:00 we will drive for 30 minutes to arrive to <strong>Geisers \"Sol de Mañana\"</strong>, este es el punto más alto de todo el circuito, 5000 m.s.n.m. aproximadamente. Después de visitar este increíble lugar, iremos a <strong>Laguna colorada</strong> and stay there for around. 1hour. Finally, we will stay close to the lagoon, in Huayllajara.</p>"
+        },
+        {
+          "title": "DAY 2: SILOLI - KACHI/KARA LAGUNA - LAGUNA NEGRA - CANDELARIA",
+          "html": "<p>After the breakfast, you will leave Huayllajara at 07:30 to go to <strong>Desierto de Siloli</strong>, we will go to visit the famous <strong>Arbol de Piedra</strong>, one of the most visited tourist attractions in the area. After visiting Árbol de Piedra, we will drive for a while in order to arrive to <strong>Laguna Kara and Laguna Kachi</strong>, which are two beautiful andean lagoons. After that, we will go to the north and arrive to <strong>Laguna Turquiri or Laguna Negra</strong>, where tou will be able to see black andean ducks. Finally, we will cross two small towns, <strong>Julaca and Alota</strong> in order to arrive to Candelaria, where we will sleep. At the end of the afternoon, we will enter to the <strong>Uyuni salt flat to see the sunset</strong> there, then we will return to the accommodation.</p><p><strong>Note 1:</strong> During rainy season (normally from January to April), if the salt flat has a lot of water, we can not stay in Villa Candelaria. From Alota, we will go to Uyuni or Colchani to stay there.</p>"
+        },
+        {
+          "title": "DÍA 3: CANDELARIA - ISLA INCAHUASI - CEMENTERIO DE TRENES - UYUNI",
+          "html": "<p>Hoy cruzaremos el inmenso <b>Salar de Uyuni</b> (3650 m.s.n.m.) temprano en la mañana para ver el <b>Amanecer en el Salar de Uyuni</b> Con 12,000 km2, el Salar de Uyuni es la llanura de sal más grande del mundo y se extiende en todas direcciones hasta donde alcanza la vista. Desde aquí se puede ver el volcán Tunupa sobresaliendo de manera impresionante. Las salinas están formadas por 11 capas separadas con un espesor que oscila entre 2 y 10 m. La profundidad del salar es de 120 metros y con ello es la mayor reserva de minerales como litio, magnesio, potasio, nitrógeno, fósforo y bórax del mundo. Tiene 14 islas pequeñas, la más importante es la <b>Isla Incahuasi</b>. Alrededor de la isla, puedes ver <b>Ojos de Agua</b>, estos son manantiales que actúan como poros de las salinas. Dejando el salar, visitaremos <b>Colchani</b>, el pueblo donde se procesa la sal. Aquí hay varios souvenirs de sal y ropa de lana de alpaca o llama. Finalmente, iremos a ver el <b>Cementerio de Trenes</b>, donde verás muchos trenes antiguos. Luego iremos a la parte central de la ciudad para terminar el recorrido alrededor de la 1-2pm.</p><p><strong>Note 1:</strong> Si deseas terminar en Tupiza, es posible, después de terminar el recorrido en Uyuni, manejaremos alrededor de 3 horas más para llegar a Tupiza.<br><strong>Note 2:</strong> During rainy season (normally from January to April) if the salt flat has a lot of water, we can not visit the Incahuasi island.</p>"
+        }
+      ]
+    },
+    {
+      "type": "image-carousel",
+      "images": [
+        {
+          "src": "/assets/img/wp/el_sillar-639.webp",
+          "alt": "El Sillar"
+        },
+        {
+          "src": "/assets/img/wp/aguas_termales-639.webp",
+          "alt": "Hot Springs"
+        },
+        {
+          "src": "/assets/img/wp/desierto_dali-639.webp",
+          "alt": "Desierto Dalí"
+        },
+        {
+          "src": "/assets/img/wp/geysers_2-639.webp",
+          "alt": "Geysers"
+        },
+        {
+          "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+          "alt": "Laguna Colorada"
+        },
+        {
+          "src": "/assets/img/wp/laguna_honda-639.webp",
+          "alt": "Laguna Honda"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+          "alt": "Salar de Uyuni"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+          "alt": "Salar de Uyuni"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PRECIOS DE ESTA EXPERIENCIA"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Seleccione si está buscando un tour compartido o privado."
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "TOUR COMPARTIDO"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "TOUR PRIVADO"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Un <strong>tour compartido</strong> es la mejor opción si viajas solo o si quieres conocer a otras personas durante esta increíble aventura. Completaremos el grupo con otras personas, así que no tienes que preocuparte por eso.</p>"
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "BÁSICO",
+        "note": "5 personas máximo por coche",
+        "currency": "$US",
+        "price": 327,
+        "period": "Por persona",
+        "features": [
+          "Transporte en 4x4",
+          "Oxígeno para emergencias",
+          "Conductor-Guía y Cocinera en Español",
+          "Toda la comida durante el tour",
+          "2 Noches en Hospedajes Básicos",
+          "Bolsas de dormir",
+          "Pick up from any accommodation in San Pedro",
+          "Dormitorio-5 camas con baño compartido",
+          "Ducha como servicio extra (si disponible)"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "COMFORT",
+        "note": "5 personas máximo por coche",
+        "currency": "$US",
+        "price": 397,
+        "period": "Por persona",
+        "features": [
+          "Transporte en 4x4",
+          "Oxígeno para emergencias",
+          "Conductor-Guía y Cocinera en Español",
+          "Toda la comida durante el tour",
+          "2 Noches en Hospedajes Básicos",
+          "Bolsas de dormir",
+          "Pick up from any accommodation in San Pedro",
+          "Cuarto privado (doble o matrimonial, para 2 personas)*USD 33 extra for single room supplement",
+          "Ducha caliente dentro la habitación"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "button",
+      "text": "QUIERO RESERVAR ESTA EXPERIENCIA",
+      "href": "https://book.latorretours-tupiza.com/3d-sp-uyuni-s"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Un <strong>tour privado</strong> es la mejor opción si quieres viajar con más comodidad y te gusta viajar por tu cuenta sin seguir tiempos estándar para paradas y fotografías.</p>"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "POR FAVOR, SELECCIONA EL TAMAÑO DE TU GRUPO"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2 PERSONAS"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3 PERSONAS"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4 PERSONAS"
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "BÁSICO",
+        "note": "Basado en 2 personas",
+        "currency": "$US",
+        "price": 700,
+        "period": "Por persona",
+        "features": [
+          "Transporte en 4x4",
+          "Salida Garantizada",
+          "Oxígeno para emergencias",
+          "Conductor-Guía y Cocinera en Español",
+          "Toda la comida durante el tour",
+          "Bolsas de dormir",
+          "Pick up from any accommodation in San Pedro",
+          "2 Noches en Hospedajes Básicos",
+          "Doble con baño compartido",
+          "Ducha como servicio extra (si disponible)"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "COMFORT",
+        "note": "Basado en 2 personas",
+        "currency": "$US",
+        "price": 750,
+        "period": "Por persona",
+        "features": [
+          "Transporte en 4x4",
+          "Salida Garantizada",
+          "Oxígeno para emergencias",
+          "Conductor-Guía y Cocinera en Español",
+          "Toda la comida durante el tour",
+          "Bolsas de dormir",
+          "Pick up from any accommodation in San Pedro",
+          "2 Noches en Hospedajes Básicos",
+          "Doble o Matrimonial con baño privado",
+          "Ducha caliente dentro la habitación"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "DELUXE",
+        "note": "Basado en 2 personas",
+        "currency": "$US",
+        "price": 1250,
+        "period": "Por persona",
+        "features": [
+          "Transporte en 4x4",
+          "Salida Garantizada",
+          "Oxígeno para emergencias",
+          "Conductor-Guía y Cocinera en Español",
+          "Toda la comida durante el tour",
+          "Bolsas de dormir",
+          "Pick up from any accommodation in San Pedro",
+          "1 Noche en Hotel Mallku Cueva o similar",
+          "1 Noche en Hotel Palacio de Sal o similar",
+          "Doble o Matrimonial con baño privado",
+          "Ducha caliente dentro la habitación"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "BÁSICO",
+        "note": "Basado en 3 personas",
+        "currency": "$US",
+        "price": 500,
+        "period": "Por persona",
+        "features": [
+          "Transporte en 4x4",
+          "Salida Garantizada",
+          "Oxígeno para emergencias",
+          "Conductor-Guía y Cocinera en Español",
+          "Toda la comida durante el tour",
+          "Bolsas de dormir",
+          "Pick up from any accommodation in San Pedro",
+          "2 Noches en Hospedajes Básicos",
+          "Triple con baño compartido",
+          "Ducha como servicio extra (si disponible)"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "COMFORT",
+        "note": "Basado en 3 personas",
+        "currency": "$US",
+        "price": 550,
+        "period": "Por persona",
+        "features": [
+          "Transporte en 4x4",
+          "Salida Garantizada",
+          "Oxígeno para emergencias",
+          "Conductor-Guía y Cocinera en Español",
+          "Toda la comida durante el tour",
+          "Bolsas de dormir",
+          "Pick up from any accommodation in San Pedro",
+          "2 Noches en Hospedajes Básicos",
+          "Triple con baño privado",
+          "Ducha caliente dentro la habitación"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "DELUXE",
+        "note": "Basado en 3 personas",
+        "currency": "$US",
+        "price": 900,
+        "period": "Por persona",
+        "features": [
+          "Transporte en 4x4",
+          "Salida Garantizada",
+          "Oxígeno para emergencias",
+          "Conductor-Guía y Cocinera en Español",
+          "Toda la comida durante el tour",
+          "Bolsas de dormir",
+          "Pick up from any accommodation in San Pedro",
+          "1 Noche en Hotel Tayka Desierto o similar",
+          "1 Noche en Hotel Luna Salada o similar",
+          "Triple con baño privado",
+          "Ducha caliente dentro la habitación"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "BÁSICO",
+        "note": "Basado en 4 personas",
+        "currency": "$US",
+        "price": 400,
+        "period": "Por persona",
+        "features": [
+          "Transporte en 4x4",
+          "Salida Garantizada",
+          "Oxígeno para emergencias",
+          "Conductor-Guía y Cocinera en Español",
+          "Toda la comida durante el tour",
+          "Bolsas de dormir",
+          "Pick up from any accommodation in San Pedro",
+          "2 Noches en Hospedajes Básicos",
+          "Cuádruple con baño compartido",
+          "Ducha como servicio extra (si disponible)"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "COMFORT",
+        "note": "Basado en 4 personas",
+        "currency": "$US",
+        "price": 450,
+        "period": "Por persona",
+        "features": [
+          "Transporte en 4x4",
+          "Salida Garantizada",
+          "Oxígeno para emergencias",
+          "Conductor-Guía y Cocinera en Español",
+          "Toda la comida durante el tour",
+          "Bolsas de dormir",
+          "Pick up from any accommodation in San Pedro",
+          "2 Noches en Hospedajes Básicos",
+          "2 Dobles o Matrimoniales con baño privado",
+          "Ducha caliente dentro la habitación"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "DELUXE",
+        "note": "Basado en 4 personas",
+        "currency": "$US",
+        "price": 900,
+        "period": "Por persona",
+        "features": [
+          "Transporte en 4x4",
+          "Salida Garantizada",
+          "Oxígeno para emergencias",
+          "Conductor-Guía y Cocinera en Español",
+          "Toda la comida durante el tour",
+          "Bolsas de dormir",
+          "Pick up from any accommodation in San Pedro",
+          "1 Noche en Hotel Mallku Cueva o similar",
+          "1 Noche en Hotel Palacio de Sal o similar",
+          "2 Dobles o Matrimoniales con baño privado",
+          "Ducha caliente dentro la habitación"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "button",
+      "text": "QUIERO RESERVAR ESTA EXPERIENCIA",
+      "href": "https://book.latorretours-tupiza.com/3d-sp-uyuni-p"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p><b>NO INCLUYE</b></p><ul><li><strong>Ingresos a los atractivos, USD 32 por persona:</strong> hay muchas tarifas de entrada durante el recorrido, pero en total para todo el viaje es Bs 221 (USD 32 aprox.). *Necesitas tener este monto en pesos bolivianos.</li><li><strong>English guide, USD 260 per group:</strong> Este costo es por todo el viaje y por todo el grupo y es totalmente opcional *En caso de que realice un recorrido compartido y los otros miembros de su grupo no necesiten guía en inglés, deberá pagar el monto total para tomar este servicio.</li><li><strong>Uso de baños públicos</strong>, cuando disponible. Alrededor de Bs 5-7 (1 USD) por uso</li><li><strong>Ducha caliente</strong>, para opción Básica en tours compartido o privado</li><li><strong>Propinas</strong> esto es totalmente opcional y no hay un monto mínimo o máximo.</li></ul>"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p><b>NECESITAS LLEVAR</b></p><ul><li>Warm clothes</li><li>Zapatos confortables</li><li>Protector Solar</li><li>Lentes de sol</li><li>Papel higiénico</li><li>Toalla</li><li>Productos de cuidado personal</li></ul>"
+    }
+  ],
+  "tour": {
+    "title": "Tour de 3 días de San Pedro a Uyuni o Tupiza",
+    "subtitle": "",
+    "routeImage": {
+      "src": "/assets/img/wp/3-days-san-pedro-uyuni-original-2-e1682817720581.jpeg",
+      "alt": ""
+    },
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "DAY 1: SAN PEDRO - LAGUNA VERDE - LAGUNA COLORADA - HUAYLLAJARA",
+        "html": "<p>Saldrás de <strong>San Pedro de Atacama</strong> alrededor de las 6-7 am y viaje a la frontera. Toma solo 1 hora, pero debes esperar en la oficina de migración chilena alrededor de 1-1.5 horas. Alrededor de las 09:30 llegarás a Bolivia y comenzaremos nuestro recorrido. Empezaremos a visitar <strong>Laguna Blanca</strong> y <strong>Laguna Verde.</strong> Luego conduciremos durante unos 40 minutos y visitaremos el Desierto de Dalí. Cerca del mediodía, llegaremos a <strong>Polques, aguas termales,</strong> where you can swim while we prepare the lunch. Around 13:30 – 14:00 we will drive for 30 minutes to arrive to <strong>Geisers \"Sol de Mañana\"</strong>, este es el punto más alto de todo el circuito, 5000 m.s.n.m. aproximadamente. Después de visitar este increíble lugar, iremos a <strong>Laguna colorada</strong> and stay there for around. 1hour. Finally, we will stay close to the lagoon, in Huayllajara.</p>"
+      },
+      {
+        "title": "DAY 2: SILOLI - KACHI/KARA LAGUNA - LAGUNA NEGRA - CANDELARIA",
+        "html": "<p>After the breakfast, you will leave Huayllajara at 07:30 to go to <strong>Desierto de Siloli</strong>, we will go to visit the famous <strong>Arbol de Piedra</strong>, one of the most visited tourist attractions in the area. After visiting Árbol de Piedra, we will drive for a while in order to arrive to <strong>Laguna Kara and Laguna Kachi</strong>, which are two beautiful andean lagoons. After that, we will go to the north and arrive to <strong>Laguna Turquiri or Laguna Negra</strong>, where tou will be able to see black andean ducks. Finally, we will cross two small towns, <strong>Julaca and Alota</strong> in order to arrive to Candelaria, where we will sleep. At the end of the afternoon, we will enter to the <strong>Uyuni salt flat to see the sunset</strong> there, then we will return to the accommodation.</p><p><strong>Note 1:</strong> During rainy season (normally from January to April), if the salt flat has a lot of water, we can not stay in Villa Candelaria. From Alota, we will go to Uyuni or Colchani to stay there.</p>"
+      },
+      {
+        "title": "DÍA 3: CANDELARIA - ISLA INCAHUASI - CEMENTERIO DE TRENES - UYUNI",
+        "html": "<p>Hoy cruzaremos el inmenso <b>Salar de Uyuni</b> (3650 m.s.n.m.) temprano en la mañana para ver el <b>Amanecer en el Salar de Uyuni</b> Con 12,000 km2, el Salar de Uyuni es la llanura de sal más grande del mundo y se extiende en todas direcciones hasta donde alcanza la vista. Desde aquí se puede ver el volcán Tunupa sobresaliendo de manera impresionante. Las salinas están formadas por 11 capas separadas con un espesor que oscila entre 2 y 10 m. La profundidad del salar es de 120 metros y con ello es la mayor reserva de minerales como litio, magnesio, potasio, nitrógeno, fósforo y bórax del mundo. Tiene 14 islas pequeñas, la más importante es la <b>Isla Incahuasi</b>. Alrededor de la isla, puedes ver <b>Ojos de Agua</b>, estos son manantiales que actúan como poros de las salinas. Dejando el salar, visitaremos <b>Colchani</b>, el pueblo donde se procesa la sal. Aquí hay varios souvenirs de sal y ropa de lana de alpaca o llama. Finalmente, iremos a ver el <b>Cementerio de Trenes</b>, donde verás muchos trenes antiguos. Luego iremos a la parte central de la ciudad para terminar el recorrido alrededor de la 1-2pm.</p><p><strong>Note 1:</strong> Si deseas terminar en Tupiza, es posible, después de terminar el recorrido en Uyuni, manejaremos alrededor de 3 horas más para llegar a Tupiza.<br><strong>Note 2:</strong> During rainy season (normally from January to April) if the salt flat has a lot of water, we can not visit the Incahuasi island.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/wp/el_sillar-639.webp",
+        "alt": "El Sillar"
+      },
+      {
+        "src": "/assets/img/wp/aguas_termales-639.webp",
+        "alt": "Hot Springs"
+      },
+      {
+        "src": "/assets/img/wp/desierto_dali-639.webp",
+        "alt": "Desierto Dalí"
+      },
+      {
+        "src": "/assets/img/wp/geysers_2-639.webp",
+        "alt": "Geysers"
+      },
+      {
+        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+        "alt": "Laguna Colorada"
+      },
+      {
+        "src": "/assets/img/wp/laguna_honda-639.webp",
+        "alt": "Laguna Honda"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+        "alt": "Salar de Uyuni"
+      }
+    ],
+    "groups": [
+      {
+        "key": "shared",
+        "plans": [
+          {
+            "name": "BÁSICO",
+            "note": "5 personas máximo por coche",
+            "currency": "$US",
+            "price": 327,
+            "period": "Por persona",
+            "features": [
+              "Transporte en 4x4",
+              "Oxígeno para emergencias",
+              "Conductor-Guía y Cocinera en Español",
+              "Toda la comida durante el tour",
+              "2 Noches en Hospedajes Básicos",
+              "Bolsas de dormir",
+              "Pick up from any accommodation in San Pedro",
+              "Dormitorio-5 camas con baño compartido",
+              "Ducha como servicio extra (si disponible)"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "COMFORT",
+            "note": "5 personas máximo por coche",
+            "currency": "$US",
+            "price": 397,
+            "period": "Por persona",
+            "features": [
+              "Transporte en 4x4",
+              "Oxígeno para emergencias",
+              "Conductor-Guía y Cocinera en Español",
+              "Toda la comida durante el tour",
+              "2 Noches en Hospedajes Básicos",
+              "Bolsas de dormir",
+              "Pick up from any accommodation in San Pedro",
+              "Cuarto privado (doble o matrimonial, para 2 personas)*USD 33 extra for single room supplement",
+              "Ducha caliente dentro la habitación"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "2",
+        "plans": [
+          {
+            "name": "BÁSICO",
+            "note": "Basado en 2 personas",
+            "currency": "$US",
+            "price": 700,
+            "period": "Por persona",
+            "features": [
+              "Transporte en 4x4",
+              "Salida Garantizada",
+              "Oxígeno para emergencias",
+              "Conductor-Guía y Cocinera en Español",
+              "Toda la comida durante el tour",
+              "Bolsas de dormir",
+              "Pick up from any accommodation in San Pedro",
+              "2 Noches en Hospedajes Básicos",
+              "Doble con baño compartido",
+              "Ducha como servicio extra (si disponible)"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "COMFORT",
+            "note": "Basado en 2 personas",
+            "currency": "$US",
+            "price": 750,
+            "period": "Por persona",
+            "features": [
+              "Transporte en 4x4",
+              "Salida Garantizada",
+              "Oxígeno para emergencias",
+              "Conductor-Guía y Cocinera en Español",
+              "Toda la comida durante el tour",
+              "Bolsas de dormir",
+              "Pick up from any accommodation in San Pedro",
+              "2 Noches en Hospedajes Básicos",
+              "Doble o Matrimonial con baño privado",
+              "Ducha caliente dentro la habitación"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Basado en 2 personas",
+            "currency": "$US",
+            "price": 1250,
+            "period": "Por persona",
+            "features": [
+              "Transporte en 4x4",
+              "Salida Garantizada",
+              "Oxígeno para emergencias",
+              "Conductor-Guía y Cocinera en Español",
+              "Toda la comida durante el tour",
+              "Bolsas de dormir",
+              "Pick up from any accommodation in San Pedro",
+              "1 Noche en Hotel Mallku Cueva o similar",
+              "1 Noche en Hotel Palacio de Sal o similar",
+              "Doble o Matrimonial con baño privado",
+              "Ducha caliente dentro la habitación"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "3",
+        "plans": [
+          {
+            "name": "BÁSICO",
+            "note": "Basado en 3 personas",
+            "currency": "$US",
+            "price": 500,
+            "period": "Por persona",
+            "features": [
+              "Transporte en 4x4",
+              "Salida Garantizada",
+              "Oxígeno para emergencias",
+              "Conductor-Guía y Cocinera en Español",
+              "Toda la comida durante el tour",
+              "Bolsas de dormir",
+              "Pick up from any accommodation in San Pedro",
+              "2 Noches en Hospedajes Básicos",
+              "Triple con baño compartido",
+              "Ducha como servicio extra (si disponible)"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "COMFORT",
+            "note": "Basado en 3 personas",
+            "currency": "$US",
+            "price": 550,
+            "period": "Por persona",
+            "features": [
+              "Transporte en 4x4",
+              "Salida Garantizada",
+              "Oxígeno para emergencias",
+              "Conductor-Guía y Cocinera en Español",
+              "Toda la comida durante el tour",
+              "Bolsas de dormir",
+              "Pick up from any accommodation in San Pedro",
+              "2 Noches en Hospedajes Básicos",
+              "Triple con baño privado",
+              "Ducha caliente dentro la habitación"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Basado en 3 personas",
+            "currency": "$US",
+            "price": 900,
+            "period": "Por persona",
+            "features": [
+              "Transporte en 4x4",
+              "Salida Garantizada",
+              "Oxígeno para emergencias",
+              "Conductor-Guía y Cocinera en Español",
+              "Toda la comida durante el tour",
+              "Bolsas de dormir",
+              "Pick up from any accommodation in San Pedro",
+              "1 Noche en Hotel Tayka Desierto o similar",
+              "1 Noche en Hotel Luna Salada o similar",
+              "Triple con baño privado",
+              "Ducha caliente dentro la habitación"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "BÁSICO",
+            "note": "Basado en 4 personas",
+            "currency": "$US",
+            "price": 400,
+            "period": "Por persona",
+            "features": [
+              "Transporte en 4x4",
+              "Salida Garantizada",
+              "Oxígeno para emergencias",
+              "Conductor-Guía y Cocinera en Español",
+              "Toda la comida durante el tour",
+              "Bolsas de dormir",
+              "Pick up from any accommodation in San Pedro",
+              "2 Noches en Hospedajes Básicos",
+              "Cuádruple con baño compartido",
+              "Ducha como servicio extra (si disponible)"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "COMFORT",
+            "note": "Basado en 4 personas",
+            "currency": "$US",
+            "price": 450,
+            "period": "Por persona",
+            "features": [
+              "Transporte en 4x4",
+              "Salida Garantizada",
+              "Oxígeno para emergencias",
+              "Conductor-Guía y Cocinera en Español",
+              "Toda la comida durante el tour",
+              "Bolsas de dormir",
+              "Pick up from any accommodation in San Pedro",
+              "2 Noches en Hospedajes Básicos",
+              "2 Dobles o Matrimoniales con baño privado",
+              "Ducha caliente dentro la habitación"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Basado en 4 personas",
+            "currency": "$US",
+            "price": 900,
+            "period": "Por persona",
+            "features": [
+              "Transporte en 4x4",
+              "Salida Garantizada",
+              "Oxígeno para emergencias",
+              "Conductor-Guía y Cocinera en Español",
+              "Toda la comida durante el tour",
+              "Bolsas de dormir",
+              "Pick up from any accommodation in San Pedro",
+              "1 Noche en Hotel Mallku Cueva o similar",
+              "1 Noche en Hotel Palacio de Sal o similar",
+              "2 Dobles o Matrimoniales con baño privado",
+              "Ducha caliente dentro la habitación"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {
+      "2": "2 PERSONAS",
+      "3": "3 PERSONAS",
+      "4": "4 PERSONAS"
+    },
+    "modeLabels": {
+      "shared": "TOUR COMPARTIDO",
+      "private": "TOUR PRIVADO"
+    },
+    "sharedIntro": "<p>Un <strong>tour compartido</strong> es la mejor opción si viajas solo o si quieres conocer a otras personas durante esta increíble aventura. Completaremos el grupo con otras personas, así que no tienes que preocuparte por eso.</p>",
+    "privateIntro": "<p>Un <strong>tour privado</strong> es la mejor opción si quieres viajar con más comodidad y te gusta viajar por tu cuenta sin seguir tiempos estándar para paradas y fotografías.</p>",
+    "book": {
+      "shared": "https://book.latorretours-tupiza.com/3d-sp-uyuni-s",
+      "private": "https://book.latorretours-tupiza.com/3d-sp-uyuni-p"
+    },
+    "extras": [
+      {
+        "title": "NO INCLUYE",
+        "html": "<ul><li><strong>Ingresos a los atractivos, USD 32 por persona:</strong> hay muchas tarifas de entrada durante el recorrido, pero en total para todo el viaje es Bs 221 (USD 32 aprox.). *Necesitas tener este monto en pesos bolivianos.</li><li><strong>English guide, USD 260 per group:</strong> Este costo es por todo el viaje y por todo el grupo y es totalmente opcional *En caso de que realice un recorrido compartido y los otros miembros de su grupo no necesiten guía en inglés, deberá pagar el monto total para tomar este servicio.</li><li><strong>Uso de baños públicos</strong>, cuando disponible. Alrededor de Bs 5-7 (1 USD) por uso</li><li><strong>Ducha caliente</strong>, para opción Básica en tours compartido o privado</li><li><strong>Propinas</strong> esto es totalmente opcional y no hay un monto mínimo o máximo.</li></ul>"
+      },
+      {
+        "title": "NECESITAS LLEVAR",
+        "html": "<ul><li>Warm clothes</li><li>Zapatos confortables</li><li>Protector Solar</li><li>Lentes de sol</li><li>Papel higiénico</li><li>Toalla</li><li>Productos de cuidado personal</li></ul>"
+      }
+    ]
+  }
+}

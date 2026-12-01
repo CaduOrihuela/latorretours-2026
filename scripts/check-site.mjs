@@ -1,0 +1,65 @@
+// Comprueba el sitio generado en dist/.
+// Uso: npm run build && node scripts/check-site.mjs
+
+import { readFile, readdir, access } from 'node:fs/promises';
+import { dirname, join } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import * as cheerio from 'cheerio';
+import { LANGS, PAGES } from './pages.mjs';
+
+const DIST = join(dirname(fileURLToPath(import.meta.url)), '..', 'dist');
+const exists = (p) => access(p).then(() => true, () => false);
+const FORBIDDEN = [/best price/i, /mejor precio garantizado/i, /847/, /vaccinat|vacunad|vacinad/i, /48 hours|48 horas/i, /24\/7/, /\b(15|18|22)\+? (years|años|anos)\b/i];
+const errors = [];
+
+async function walk(dir) {
+  const out = [];
+  for (const e of await readdir(dir, { withFileTypes: true })) {
+    if (e.isDirectory()) out.push(...(await walk(join(dir, e.name))));
+    else if (e.name.endsWith('.html')) out.push(join(dir, e.name));
+  }
+  return out;
+}
+
+// Una ruta interna existe si hay archivo o carpeta con index.html.
+async function resolves(url) {
+  const path = decodeURIComponent(url.split('#')[0].split('?')[0]);
+  if (!path) return true;
+  return (await exists(join(DIST, path, 'index.html'))) || (/\.[a-z0-9]+$/i.test(path) && (await exists(join(DIST, path))));
+}
+
+// 1. Las rutas del sitio actual siguen existiendo en los tres idiomas.
+let legacy = 0;
+for (const lang of LANGS) for (const page of PAGES) {
+  if (await exists(join(DIST, lang.prefix, page.path, 'index.html'))) legacy++;
+  else errors.push(`falta la ruta heredada ${lang.prefix}${page.path}`);
+}
+
+// 2. Cada página, una por una.
+const files = await walk(DIST);
+const linkCache = new Map();
+for (const file of files) {
+  const rel = file.slice(DIST.length).replace(/index\.html$/, '');
+  const html = await readFile(file, 'utf8');
+  const $ = cheerio.load(html);
+  if ($('h1').length !== 1) errors.push(`${rel}: ${$('h1').length} títulos h1`);
+  if (!$('meta[name="viewport"]').length) errors.push(`${rel}: sin meta viewport`);
+  if (!$('title').text().trim() || !$('meta[name="description"]').attr('content')) errors.push(`${rel}: sin título o descripción`);
+  if ($('link[rel="alternate"][hreflang]').length !== 4) errors.push(`${rel}: hreflang incompleto`);
+  if (html.includes('wp-content')) errors.push(`${rel}: referencia a wp-content`);
+  const text = $('body').text();
+  for (const re of FORBIDDEN) { const m = text.match(re); if (m) errors.push(`${rel}: texto vetado "${m[0]}"`); }
+  const refs = new Set([...$('a[href^="/"]').map((_, a) => $(a).attr('href')).get(), ...$('img[src^="/"], script[src^="/"], link[rel="stylesheet"][href^="/"]').map((_, e) => $(e).attr('src') || $(e).attr('href')).get()]);
+  for (const ref of refs) {
+    if (!linkCache.has(ref)) linkCache.set(ref, await resolves(ref));
+    if (!linkCache.get(ref)) errors.push(`${rel}: enlace o archivo que no existe: ${ref}`);
+  }
+}
+
+console.log(`rutas heredadas: ${legacy} de ${LANGS.length * PAGES.length} · páginas revisadas: ${files.length} · enlaces y archivos distintos: ${linkCache.size}`);
+if (errors.length) {
+  const shown = errors.slice(0, 40);
+  console.log(`problemas (${errors.length}):\n` + shown.join('\n') + (errors.length > shown.length ? `\n… y ${errors.length - shown.length} más` : ''));
+  process.exit(1);
+}
+console.log('sin problemas');

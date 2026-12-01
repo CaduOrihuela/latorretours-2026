@@ -1,0 +1,34 @@
+---
+pagination:
+  data: catalog.hubPages
+  size: 1
+  alias: p
+permalink: "{{ p.url }}"
+layout: base.njk
+---
+{%- from "parts.njk" import cards -%}
+{%- set t = ui[p.lang] -%}
+{%- set H = t.hubs[p.hub] -%}
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
+    <h1>{{ H.title }}</h1>
+    <p class="lead">{{ H.lead }}</p>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    {{ cards(p.tours, p.lang, t) }}
+    {%- if p.hub == 'tupiza' %}
+    <p class="more-link"><a href="{{ '/how-to-arrive-tupiza/' | loc(p.lang) }}">{{ H.arrive }} →</a></p>
+    {%- endif %}
+  </div>
+</section>
+
+<section class="band band-alt">
+  <div class="wrap cta">
+    <p class="lead-sm">{{ t.contact.lead }}</p>
+    <a class="btn btn-wa" href="{{ t.wa.generic | wa }}">{{ t.wa.label }}</a>
+  </div>
+</section>

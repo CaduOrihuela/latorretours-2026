@@ -1,0 +1,36 @@
+---
+pagination:
+  data: catalog.salarPages
+  size: 1
+  alias: p
+permalink: "{{ p.url }}"
+layout: base.njk
+---
+{%- from "parts.njk" import cards, compare, originTabs -%}
+{%- set t = ui[p.lang] -%}
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
+    <h1>{{ t.salar.title }}</h1>
+    <p class="lead">{{ t.salar.lead }}</p>
+    <p class="lbl">{{ t.home.where }}</p>
+    {{ originTabs(p.origins, '', p.lang, t) }}
+  </div>
+</header>
+
+{%- for o in p.origins %}
+<section class="band{% if loop.index is even %} band-alt{% endif %}" id="{{ o.slug }}">
+  <div class="wrap">
+    <h2><a href="{{ o.path | loc(p.lang) }}">{{ t.origins[o.key].nav }}</a></h2>
+    <p class="lead-sm">{{ t.origins[o.key].lead }}</p>
+    {{ cards(o.tours, p.lang, t) }}
+  </div>
+</section>
+{%- endfor %}
+
+<section class="band">
+  <div class="wrap">
+    <h2>{{ t.salar.compare }}</h2>
+    {{ compare(p.tours, p.lang, t) }}
+  </div>
+</section>

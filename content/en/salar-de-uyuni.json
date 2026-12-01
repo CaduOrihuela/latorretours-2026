@@ -1,0 +1,474 @@
+{
+  "key": "salar-de-uyuni",
+  "path": "/salar-de-uyuni/",
+  "lang": "en",
+  "type": "hub",
+  "section": "salar",
+  "meta": {
+    "title": "Salar de Uyuni"
+  },
+  "h1": "SALAR DE UYUNI",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "SALAR DE UYUNI"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "WHERE EARTH MEETS THE SKY"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Turning dreams into real stories to tell"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PLEASE SELECT A CATEGORY"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "STANDARD TOURS"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "VOLCANOES TOURS"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "OUTSTANDING TOURS"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "STANDARD TRIPS TO SALAR DE UYUNI"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Visit the Salar de Uyuni with standard routes from Tupiza, Uyuni or San Pedro de Atacama.</p>"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/salar_agua-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4 day trip tupiza to uyuniStandard Trip"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 297"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Discover the biggest world Salt Flat with 10,582 square kilometers located in southwest of Bolivia.This semidesertic region, of volcanic lands encloses in its interior natural resources of extraordinary beauty united by a surprising characteristic: the color. The Uyuni Salt Flat and the Heavenly, Green, and Red lakes are its better exponents.</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/salar-de-uyuni/4-days-tupiza-uyuni/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/geysers-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3 day trip from san pedroStandard Trip"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 327"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>If you are coming form Chile, this is the right trip for you, you will join the standard 4 day trip Tupiza – Uyuni, from second day not missing any main attraction, you will visit the biggest salt flat of the world, colored lagoons, geysers, hot springs and more…</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/salar-de-uyuni/3-days-san-pedro-uyuni/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/laguna_verde-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3 day trip tupiza/uyuni to san pedroStandard trip"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 307"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>If your next destination is Chile, this is the best option for you, you will visit the main attractions of the region like Salar de Uyuni, the colored lagoons, geysers, deserts and at the end of the tour, you will cross the border and go to San Pedro de Atacama.</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/salar-de-uyuni/3-days-uyuni-san-pedro/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/isla_incahuasi-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3 day trip Uyuni to UyuniStandard Trip"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 277"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>This is the standard 3 day trip from Uyuni to Uyuni, where you see the biggest world Salt Flat with 10,582 square kilometers located in southwest of Bolivia. The Eduardo Abaroa National Reserve is another main attraction of this tour, where you will see Laguna Verde, Laguna colorada and more …</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/salar-de-uyuni/3-days-uyuni-uyuni/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "TOURS TO SALAR DE UYUNI CLIMBING VOLCANOES"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Visit the Salar de Uyuni and climb one or more of the amazing volcanoes of this region.</p>"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/volcan_uturuncu-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "uturuncu volcano5 day trip"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 297"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>This is the standard salt flat tour to Uyuni, adding the Uturuncu volcano climbing (6008m.a.s.l.), once in the top, you will see a beautifull view of the Sky-Blue Lagoon and all Lipez area, this volcano is the highest one of the region, it is easy to climb it, but the altitude can make it hard.</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-uturuncu/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/volcan_licancabur_4-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "licancabur volcano5 day trip"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 297"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>This is the standard salt flat tour to Uyuni, adding the Licancabur volcano climbing (5916m.a.s.l.), once in the top, you will see a beautifull view of the Green Lagoon and the White Lagoon, this is the most difficult volcano to climb.</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-licancabur/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/volcan_tunupa-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "tunupa volcano5 day trip"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 297"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>This is the standard salt flat tour, adding the Tunupa volcano climbing (5432m.a.s.l.), once in the top, you will see a beautifull view of the both biggest salt flats of Bolivia, Uyuni Salt Flat and Coipasa Salt Flat, this is the easiest volcano to climb.</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-tunupa/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/volcan_licancabur_2-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "volcano lovers7 day trip"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 447"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>If the standard salt flat tour is not enough and if you are a climbing lover, then we combine the stardard salt falt tour with the three volcanoes of the region, Uturuncu, Licancabur and Tunupa.</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/salar-de-uyuni/7-days-tupiza-uyuni-climbing-lovers/"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "SPECIAL TOURS AROUND LÍPEZ AND SALAR DE UYUNI"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Visit the Salar de Uyuni as few people do, visiting less common attractions or through unconventional routes.</p>"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/laguna_celeste-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "laguna celeste and ciudad de roma5 day trip"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 297"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>This is the standard salt falt tour to Uyuni, adding the espectacular Ciudad de Roma and the Sky-Blue Lagoon. Also you will be able to see the Uturuncu Volcano, small towns and much more…</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/ciudad_de_roma-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "full lipez tour6 day trip"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 397"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>If you want to visit all the places around the Uyuni salt flat, you must take this tour, adding to the standard tour,you will visit all Lipez area, including Ciudad del Encanto, Ciudad de Roma, the Sky – Blue Lagoon, Black Lagoon and more (we can include one volcano if you are interested).</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/salar-de-uyuni/6-day-trip-tupiza-uyuni-full-lipez-tour/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/geysers_2-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "atacama and salar de uyuni6 day trip"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 597"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>If you want to visit Bolivia and a part of Chile in your way, we combine the standard salt falt tour with the main attractions of San Pedro de Atacama like Tatio Geysers, Valle de la Luna and Laguna Cejar. In this tour you will spend one day and half in San Pedro and after that you will continue with the salt flat tour until Uyuni.</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/salar-de-uyuni/6-days-tupiza-san-pedro-atacama-uyuni/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "4 day trip tupiza to uyuni",
+      "subtitle": "Standard Trip",
+      "priceFrom": "from USD 297",
+      "text": "Discover the biggest world Salt Flat with 10,582 square kilometers located in southwest of Bolivia.This semidesertic region, of volcanic lands encloses in its interior natural resources of extraordinary beauty united by a surprising characteristic: the color. The Uyuni Salt Flat and the Heavenly, Green, and Red lakes are its better exponents.",
+      "href": "/salar-de-uyuni/4-days-tupiza-uyuni/",
+      "image": "/assets/img/wp/salar_agua-444.jpg",
+      "cat": [
+        "standard"
+      ]
+    },
+    {
+      "title": "3 day trip from san pedro",
+      "subtitle": "Standard Trip",
+      "priceFrom": "from USD 327",
+      "text": "If you are coming form Chile, this is the right trip for you, you will join the standard 4 day trip Tupiza – Uyuni, from second day not missing any main attraction, you will visit the biggest salt flat of the world, colored lagoons, geysers, hot springs and more…",
+      "href": "/salar-de-uyuni/3-days-san-pedro-uyuni/",
+      "image": "/assets/img/wp/geysers-444.jpg",
+      "cat": [
+        "standard"
+      ]
+    },
+    {
+      "title": "3 day trip tupiza/uyuni to san pedro",
+      "subtitle": "Standard trip",
+      "priceFrom": "from USD 307",
+      "text": "If your next destination is Chile, this is the best option for you, you will visit the main attractions of the region like Salar de Uyuni, the colored lagoons, geysers, deserts and at the end of the tour, you will cross the border and go to San Pedro de Atacama.",
+      "href": "/salar-de-uyuni/3-days-uyuni-san-pedro/",
+      "image": "/assets/img/wp/laguna_verde-444.jpg",
+      "cat": [
+        "standard"
+      ]
+    },
+    {
+      "title": "3 day trip Uyuni to Uyuni",
+      "subtitle": "Standard Trip",
+      "priceFrom": "from USD 277",
+      "text": "This is the standard 3 day trip from Uyuni to Uyuni, where you see the biggest world Salt Flat with 10,582 square kilometers located in southwest of Bolivia. The Eduardo Abaroa National Reserve is another main attraction of this tour, where you will see Laguna Verde, Laguna colorada and more …",
+      "href": "/salar-de-uyuni/3-days-uyuni-uyuni/",
+      "image": "/assets/img/wp/isla_incahuasi-444.jpg",
+      "cat": [
+        "standard"
+      ]
+    },
+    {
+      "title": "uturuncu volcano",
+      "subtitle": "5 day trip",
+      "priceFrom": "from USD 297",
+      "text": "This is the standard salt flat tour to Uyuni, adding the Uturuncu volcano climbing (6008m.a.s.l.), once in the top, you will see a beautifull view of the Sky-Blue Lagoon and all Lipez area, this volcano is the highest one of the region, it is easy to climb it, but the altitude can make it hard.",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-uturuncu/",
+      "image": "/assets/img/wp/volcan_uturuncu-444.jpg",
+      "cat": [
+        "volcanoes"
+      ]
+    },
+    {
+      "title": "licancabur volcano",
+      "subtitle": "5 day trip",
+      "priceFrom": "from USD 297",
+      "text": "This is the standard salt flat tour to Uyuni, adding the Licancabur volcano climbing (5916m.a.s.l.), once in the top, you will see a beautifull view of the Green Lagoon and the White Lagoon, this is the most difficult volcano to climb.",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-licancabur/",
+      "image": "/assets/img/wp/volcan_licancabur_4-444.jpg",
+      "cat": [
+        "volcanoes"
+      ]
+    },
+    {
+      "title": "tunupa volcano",
+      "subtitle": "5 day trip",
+      "priceFrom": "from USD 297",
+      "text": "This is the standard salt flat tour, adding the Tunupa volcano climbing (5432m.a.s.l.), once in the top, you will see a beautifull view of the both biggest salt flats of Bolivia, Uyuni Salt Flat and Coipasa Salt Flat, this is the easiest volcano to climb.",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-tunupa/",
+      "image": "/assets/img/wp/volcan_tunupa-444.jpg",
+      "cat": [
+        "volcanoes"
+      ]
+    },
+    {
+      "title": "volcano lovers",
+      "subtitle": "7 day trip",
+      "priceFrom": "from USD 447",
+      "text": "If the standard salt flat tour is not enough and if you are a climbing lover, then we combine the stardard salt falt tour with the three volcanoes of the region, Uturuncu, Licancabur and Tunupa.",
+      "href": "/salar-de-uyuni/7-days-tupiza-uyuni-climbing-lovers/",
+      "image": "/assets/img/wp/volcan_licancabur_2-444.jpg",
+      "cat": [
+        "volcanoes"
+      ]
+    },
+    {
+      "title": "laguna celeste and ciudad de roma",
+      "subtitle": "5 day trip",
+      "priceFrom": "from USD 297",
+      "text": "This is the standard salt falt tour to Uyuni, adding the espectacular Ciudad de Roma and the Sky-Blue Lagoon. Also you will be able to see the Uturuncu Volcano, small towns and much more…",
+      "href": "/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/",
+      "image": "/assets/img/wp/laguna_celeste-444.jpg",
+      "cat": [
+        "special"
+      ]
+    },
+    {
+      "title": "full lipez tour",
+      "subtitle": "6 day trip",
+      "priceFrom": "from USD 397",
+      "text": "If you want to visit all the places around the Uyuni salt flat, you must take this tour, adding to the standard tour,you will visit all Lipez area, including Ciudad del Encanto, Ciudad de Roma, the Sky – Blue Lagoon, Black Lagoon and more (we can include one volcano if you are interested).",
+      "href": "/salar-de-uyuni/6-day-trip-tupiza-uyuni-full-lipez-tour/",
+      "image": "/assets/img/wp/ciudad_de_roma-444.jpg",
+      "cat": [
+        "special"
+      ]
+    },
+    {
+      "title": "atacama and salar de uyuni",
+      "subtitle": "6 day trip",
+      "priceFrom": "from USD 597",
+      "text": "If you want to visit Bolivia and a part of Chile in your way, we combine the standard salt falt tour with the main attractions of San Pedro de Atacama like Tatio Geysers, Valle de la Luna and Laguna Cejar. In this tour you will spend one day and half in San Pedro and after that you will continue with the salt flat tour until Uyuni.",
+      "href": "/salar-de-uyuni/6-days-tupiza-san-pedro-atacama-uyuni/",
+      "image": "/assets/img/wp/geysers_2-444.jpg",
+      "cat": [
+        "special"
+      ]
+    }
+  ]
+}

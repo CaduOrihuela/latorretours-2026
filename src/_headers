@@ -1,0 +1,7 @@
+# Cloudflare Pages: las direcciones *.pages.dev son de prueba y no deben aparecer en buscadores.
+# El dominio real no se ve afectado por estas reglas.
+https://:project.pages.dev/*
+  X-Robots-Tag: noindex
+
+https://:version.:project.pages.dev/*
+  X-Robots-Tag: noindex

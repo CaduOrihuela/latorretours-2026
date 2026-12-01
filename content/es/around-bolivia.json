@@ -1,0 +1,138 @@
+{
+  "key": "around-bolivia",
+  "path": "/around-bolivia/",
+  "lang": "es",
+  "type": "hub",
+  "section": "bolivia",
+  "meta": {
+    "title": "Around Bolivia"
+  },
+  "h1": "TOURS ALREDEDOR DE BOLÍVIA",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "TOURS ALREDEDOR DE BOLÍVIA"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "EL CORAZÓN DE SUDAMÉRICA"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Convirtiendo sueños en historias reales para contar"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "TOURS ALREDEDOR DE BOLÍVIA"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/desierto_dali-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "TOUR ALTIPLÁNICO10 DÍAS DE TOUR"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 1600"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Un recorrido increíble para visitar todo el Altiplano en Bolivia. Con este tour visitarás la Zona de Los Lípez, la Reserva Nacional Eduardo Abaroa, donde verás las lagunas de colores, géiseres y desiertos, el Salar de Uyuni, el salar más grande del mundo, la Reserva Nacional Sajama, la ciudad de La Paz y el Lago Titicaca.</p>"
+    },
+    {
+      "type": "button",
+      "text": "LEER MÁS",
+      "href": "/es/around-bolivia/10-days-tupiza-la-paz-altiplano-tour/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/copacabana-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "CIUDADES Y NATURALEZA10 DÍAS DE TOUR"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 1800"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Una buena combinación para visitar parte del Altiplano de Bolivia y las principales ciudades turísticas. Con este tour visitarás la región de Los Lípez, la Reserva Nacional Eduardo Abaroa, donde verás las lagunas de colores, géiseres y desiertos, el Salar de Uyuni, el salar más grande del mundo, las ciudades coloniales de Potosí y Sucre, la ciudad de La Paz y Lago Titicaca.</p>"
+    },
+    {
+      "type": "button",
+      "text": "LEER MÁS",
+      "href": "/es/around-bolivia/10-days-tupiza-la-paz-cities-and-nature/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/laguna_colorada_2-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "EXPLORA BOLÍVIA18 DÍAS DE TOUR"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 2600"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Si está buscando una experiencia más completa en Bolivia, sin duda esta es una buena opción, donde visitaremos algunas ciudades como La Paz, Sucre, Potosí, Tupiza, pero también algunos lugares increíbles como la Reserva Nacional Eduardo Abaroa, Parque Nacional Sajama, Titicaca lago y mas...</p>"
+    },
+    {
+      "type": "button",
+      "text": "LEER MÁS",
+      "href": "/es/around-bolivia/18-days-explore-bolivia/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "TOUR ALTIPLÁNICO",
+      "subtitle": "10 DÍAS DE TOUR",
+      "priceFrom": "from USD 1600",
+      "text": "Un recorrido increíble para visitar todo el Altiplano en Bolivia. Con este tour visitarás la Zona de Los Lípez, la Reserva Nacional Eduardo Abaroa, donde verás las lagunas de colores, géiseres y desiertos, el Salar de Uyuni, el salar más grande del mundo, la Reserva Nacional Sajama, la ciudad de La Paz y el Lago Titicaca.",
+      "href": "/es/around-bolivia/10-days-tupiza-la-paz-altiplano-tour/",
+      "image": "/assets/img/wp/desierto_dali-444.jpg",
+      "cat": []
+    },
+    {
+      "title": "CIUDADES Y NATURALEZA",
+      "subtitle": "10 DÍAS DE TOUR",
+      "priceFrom": "from USD 1800",
+      "text": "Una buena combinación para visitar parte del Altiplano de Bolivia y las principales ciudades turísticas. Con este tour visitarás la región de Los Lípez, la Reserva Nacional Eduardo Abaroa, donde verás las lagunas de colores, géiseres y desiertos, el Salar de Uyuni, el salar más grande del mundo, las ciudades coloniales de Potosí y Sucre, la ciudad de La Paz y Lago Titicaca.",
+      "href": "/es/around-bolivia/10-days-tupiza-la-paz-cities-and-nature/",
+      "image": "/assets/img/wp/copacabana-444.jpg",
+      "cat": []
+    },
+    {
+      "title": "EXPLORA BOLÍVIA",
+      "subtitle": "18 DÍAS DE TOUR",
+      "priceFrom": "from USD 2600",
+      "text": "Si está buscando una experiencia más completa en Bolivia, sin duda esta es una buena opción, donde visitaremos algunas ciudades como La Paz, Sucre, Potosí, Tupiza, pero también algunos lugares increíbles como la Reserva Nacional Eduardo Abaroa, Parque Nacional Sajama, Titicaca lago y mas...",
+      "href": "/es/around-bolivia/18-days-explore-bolivia/",
+      "image": "/assets/img/wp/laguna_colorada_2-444.jpg",
+      "cat": []
+    }
+  ]
+}

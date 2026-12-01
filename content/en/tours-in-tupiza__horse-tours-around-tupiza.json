@@ -1,0 +1,295 @@
+{
+  "key": "tours-in-tupiza__horse-tours-around-tupiza",
+  "path": "/tours-in-tupiza/horse-tours-around-tupiza/",
+  "lang": "en",
+  "type": "tour",
+  "section": "tupiza",
+  "meta": {
+    "title": "Horse Tours Around Tupiza"
+  },
+  "h1": "Horse Tours around tupiza",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "Horse Tours around tupiza"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ROUTE OF YOUR EXPERIENCE"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>The 5 hours trip includes attractions from the 3 hours horse trip. And in the 7 hours horse trip we add some attractions to the 5 hours trip itinerary. <br><strong>Longer tours of 2, 3 and 4 days are available and quoted under request.</strong></p>"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- 3 Hours"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- 5 Hours"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- 7 Hours"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/horse-trips-around-tupiza-original-e1682958730535.jpeg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ITINERARY OF YOUR EXPERIENCE"
+    },
+    {
+      "type": "tabs",
+      "items": [
+        {
+          "title": "3 Hours",
+          "html": "<p>This 3 hours trip can depart at the best time for you, from 09:00 to 15:00. During this 3 hours tourwe will appreciate the most impressive tourist places of TUPIZA, with a combination of rock formations.The first place we visit is<b>Quebrada de Palmira,</b>a place full of canyons, ravines forming walls of red clay soil and vertical red mountains such as<b>La Puerta del Diablo,</b>where they stand proud showing their splendor, the legend says. During the carnival of Tupiza the devil fell in love with a cholita, so he decided to kidnap her. As the carnival came to an end and the devil could no longer be among the humans, he loaded the cholita and ran out of town. In that race, split in two a huge rock and that is what gave name to that natural wonder.After passing La Puerta del Diablo, further north, we visit the<b>Valle de los Machos</b>is 3071 meters above sea level. They are rock formations eroded by the wind called by their phallic appearance and in the background we will visit<b>Cañon del Inca.</b></p>"
+        },
+        {
+          "title": "5 hours",
+          "html": "<p>This 5 hours trip can depart at the best time for you, from 09:00 to 13:00. During this 5 hours tour we will appreciate the most impressive tourist places of TUPIZA, with a combination of rock formations. Similar to the 3 hours horse trip, we will visit <strong>Quebrada de Palmira, Puerta del Diablo and Valle de los Machos,</strong> but we will not enter to Cañón del Inca.</p><p>Instead, we will continue our visit to<b>Cañon del Duende,</b>whichis an impressive canyon, named for the rock formation on its summit, similar to an elf. Here we will be able to walk around the canyon for some time.After this, we will go back to Tupiza.</p>"
+        },
+        {
+          "title": "7 hours",
+          "html": "<p>This 7 hours trip can depart at 09:00 or 10:00. During this 7 hours tour we will appreciate the most impressive tourist places of TUPIZA, with a combination of rock formations. Similar to the 5 hours horse trip, we will visit <strong>Quebrada de Palmira, Puerta del Diablo, Valle de los Machos and Cañón del Duende.</strong>After that, we will reach <b>Toroyoj,</b> a place of rest and recreation, surrounded by huge and sharp vertical colored rocks, at your feet runs the San Juan del Oro River. Here you will be able to walk around this place.After this, we will continue our trip crossing the river, to reach <strong>La Torre</strong>, a gigantic rock of enormous height located in the middle of the valley, and finally, we will return to Tupiza. During our way back to Tupiza,we will see a junction of the San Juan del Oro and Tupiza Rivers, commonly called<b>Entre Ríos</b>and cross <strong>El Angosto.</strong></p><p><strong>Note:</strong>During rainy season it is not possible to do this trip because the river is so high and we can not cross it by horse.</p>"
+        }
+      ]
+    },
+    {
+      "type": "image-carousel",
+      "images": [
+        {
+          "src": "/assets/img/wp/el_sillar-639.webp",
+          "alt": "El Sillar"
+        },
+        {
+          "src": "/assets/img/wp/aguas_termales-639.webp",
+          "alt": "Hot Springs"
+        },
+        {
+          "src": "/assets/img/wp/desierto_dali-639.webp",
+          "alt": "Desierto Dalí"
+        },
+        {
+          "src": "/assets/img/wp/geysers_2-639.webp",
+          "alt": "Geysers"
+        },
+        {
+          "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+          "alt": "Laguna Colorada"
+        },
+        {
+          "src": "/assets/img/wp/laguna_honda-639.webp",
+          "alt": "Laguna Honda"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+          "alt": "Salar de Uyuni"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+          "alt": "Salar de Uyuni"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PRICES FOR THIS EXPERIENCE"
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "3 Hours",
+        "note": "",
+        "currency": "$",
+        "price": 35,
+        "period": "Per person",
+        "features": [
+          "Horse and Equipment",
+          "Guaranteed Departure from 2 people",
+          "Spanish Speaking Guide"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "5 Hours",
+        "note": "",
+        "currency": "$",
+        "price": 55,
+        "period": "Per person",
+        "features": [
+          "Horse and Equipment",
+          "Guaranteed Departure from 2 people",
+          "Spanish Speaking Guide",
+          "Mineral Water"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "7 Hours",
+        "note": "",
+        "currency": "$",
+        "price": 75,
+        "period": "Per person",
+        "features": [
+          "Horse and Equipment",
+          "Guaranteed Departure from 2 people",
+          "Spanish Speaking Guide",
+          "Mineral Water",
+          "Box Lunch",
+          "Snacks and Fruits"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "button",
+      "text": "I WANT TO BOOK THIS EXPERIENCE",
+      "href": "https://book.latorretours-tupiza.com/horses"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p><b>EXCLUDINGS</b></p><ul><li><strong>English guide,</strong>unfortunately, we do not have english guide for this trips.</li><li><strong>Food and beverage</strong>, for 3 or 5 hours trips</li><li><strong>Tips,</strong> this is totally optional and there is not a minimum nor maximum amount.</li></ul><p><strong>Note:</strong>You need to wear long pants, comfortable sneakers or horse back ridding boots.</p>"
+    }
+  ],
+  "tour": {
+    "title": "Horse Tours around tupiza",
+    "subtitle": "",
+    "routeImage": {
+      "src": "/assets/img/wp/horse-trips-around-tupiza-original-e1682958730535.jpeg",
+      "alt": ""
+    },
+    "routeIntro": "<p>The 5 hours trip includes attractions from the 3 hours horse trip. And in the 7 hours horse trip we add some attractions to the 5 hours trip itinerary. <br><strong>Longer tours of 2, 3 and 4 days are available and quoted under request.</strong></p>",
+    "itinerary": [
+      {
+        "title": "3 Hours",
+        "html": "<p>This 3 hours trip can depart at the best time for you, from 09:00 to 15:00. During this 3 hours tourwe will appreciate the most impressive tourist places of TUPIZA, with a combination of rock formations.The first place we visit is<b>Quebrada de Palmira,</b>a place full of canyons, ravines forming walls of red clay soil and vertical red mountains such as<b>La Puerta del Diablo,</b>where they stand proud showing their splendor, the legend says. During the carnival of Tupiza the devil fell in love with a cholita, so he decided to kidnap her. As the carnival came to an end and the devil could no longer be among the humans, he loaded the cholita and ran out of town. In that race, split in two a huge rock and that is what gave name to that natural wonder.After passing La Puerta del Diablo, further north, we visit the<b>Valle de los Machos</b>is 3071 meters above sea level. They are rock formations eroded by the wind called by their phallic appearance and in the background we will visit<b>Cañon del Inca.</b></p>"
+      },
+      {
+        "title": "5 hours",
+        "html": "<p>This 5 hours trip can depart at the best time for you, from 09:00 to 13:00. During this 5 hours tour we will appreciate the most impressive tourist places of TUPIZA, with a combination of rock formations. Similar to the 3 hours horse trip, we will visit <strong>Quebrada de Palmira, Puerta del Diablo and Valle de los Machos,</strong> but we will not enter to Cañón del Inca.</p><p>Instead, we will continue our visit to<b>Cañon del Duende,</b>whichis an impressive canyon, named for the rock formation on its summit, similar to an elf. Here we will be able to walk around the canyon for some time.After this, we will go back to Tupiza.</p>"
+      },
+      {
+        "title": "7 hours",
+        "html": "<p>This 7 hours trip can depart at 09:00 or 10:00. During this 7 hours tour we will appreciate the most impressive tourist places of TUPIZA, with a combination of rock formations. Similar to the 5 hours horse trip, we will visit <strong>Quebrada de Palmira, Puerta del Diablo, Valle de los Machos and Cañón del Duende.</strong>After that, we will reach <b>Toroyoj,</b> a place of rest and recreation, surrounded by huge and sharp vertical colored rocks, at your feet runs the San Juan del Oro River. Here you will be able to walk around this place.After this, we will continue our trip crossing the river, to reach <strong>La Torre</strong>, a gigantic rock of enormous height located in the middle of the valley, and finally, we will return to Tupiza. During our way back to Tupiza,we will see a junction of the San Juan del Oro and Tupiza Rivers, commonly called<b>Entre Ríos</b>and cross <strong>El Angosto.</strong></p><p><strong>Note:</strong>During rainy season it is not possible to do this trip because the river is so high and we can not cross it by horse.</p>"
+      }
+    ],
+    "itineraryKind": "tabs",
+    "gallery": [
+      {
+        "src": "/assets/img/wp/el_sillar-639.webp",
+        "alt": "El Sillar"
+      },
+      {
+        "src": "/assets/img/wp/aguas_termales-639.webp",
+        "alt": "Hot Springs"
+      },
+      {
+        "src": "/assets/img/wp/desierto_dali-639.webp",
+        "alt": "Desierto Dalí"
+      },
+      {
+        "src": "/assets/img/wp/geysers_2-639.webp",
+        "alt": "Geysers"
+      },
+      {
+        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+        "alt": "Laguna Colorada"
+      },
+      {
+        "src": "/assets/img/wp/laguna_honda-639.webp",
+        "alt": "Laguna Honda"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+        "alt": "Salar de Uyuni"
+      }
+    ],
+    "groups": [
+      {
+        "key": "2",
+        "plans": [
+          {
+            "name": "3 Hours",
+            "note": "",
+            "currency": "$",
+            "price": 35,
+            "period": "Per person",
+            "features": [
+              "Horse and Equipment",
+              "Guaranteed Departure from 2 people",
+              "Spanish Speaking Guide"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "5 Hours",
+            "note": "",
+            "currency": "$",
+            "price": 55,
+            "period": "Per person",
+            "features": [
+              "Horse and Equipment",
+              "Guaranteed Departure from 2 people",
+              "Spanish Speaking Guide",
+              "Mineral Water"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "7 Hours",
+            "note": "",
+            "currency": "$",
+            "price": 75,
+            "period": "Per person",
+            "features": [
+              "Horse and Equipment",
+              "Guaranteed Departure from 2 people",
+              "Spanish Speaking Guide",
+              "Mineral Water",
+              "Box Lunch",
+              "Snacks and Fruits"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {},
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {
+      "private": "https://book.latorretours-tupiza.com/horses"
+    },
+    "extras": [
+      {
+        "title": "EXCLUDINGS",
+        "html": "<ul><li><strong>English guide,</strong>unfortunately, we do not have english guide for this trips.</li><li><strong>Food and beverage</strong>, for 3 or 5 hours trips</li><li><strong>Tips,</strong> this is totally optional and there is not a minimum nor maximum amount.</li></ul><p><strong>Note:</strong>You need to wear long pants, comfortable sneakers or horse back ridding boots.</p>"
+      }
+    ]
+  }
+}

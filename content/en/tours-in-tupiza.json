@@ -1,0 +1,138 @@
+{
+  "key": "tours-in-tupiza",
+  "path": "/tours-in-tupiza/",
+  "lang": "en",
+  "type": "hub",
+  "section": "tupiza",
+  "meta": {
+    "title": "Tours in Tupiza"
+  },
+  "h1": "TOURS AROUND TUPIZA",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "TOURS AROUND TUPIZA"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "THE BEAUTIFUL JEWEL OF BOLIVIA"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Turning dreams into real stories to tell"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "SURROUNDINGS OF TUPIZA"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/jeep_tour-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "JEEP TOURSHALF AND FULL DAY"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 35"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>A comfortable way to visit our beautiful places, Tupiza is a delighted valley characterized by red hills that surround the city and its multicolored canyons and landscapes…</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/tours-in-tupiza/jeep-tours-around-tupiza/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/la_torre_tupiza-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "HORSE BACK RIDDINGFROM 3 HOURS TO 3 DAYS"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 35"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>An adventure option to visit our beautiful landscapes around Tupiza enjoying nature, flora and fauna, you will have an unforgetable experience around the bolivian old west…</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/tours-in-tupiza/horse-tours-around-tupiza/"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/toroyoj-444.jpg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "TRIATHLONFULL DAY TRIP"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "from USD 80"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>A nice combination of 3 activities to visit our beautiful landscapes around Tupiza, you will have 3 hours by jeep, 3 hours by horse and 1 hour of biking or trecking…</p>"
+    },
+    {
+      "type": "button",
+      "text": "READ MORE",
+      "href": "/tours-in-tupiza/triathlon-in-tupiza/"
+    }
+  ],
+  "cards": [
+    {
+      "title": "JEEP TOURS",
+      "subtitle": "HALF AND FULL DAY",
+      "priceFrom": "from USD 35",
+      "text": "A comfortable way to visit our beautiful places, Tupiza is a delighted valley characterized by red hills that surround the city and its multicolored canyons and landscapes…",
+      "href": "/tours-in-tupiza/jeep-tours-around-tupiza/",
+      "image": "/assets/img/wp/jeep_tour-444.jpg",
+      "cat": []
+    },
+    {
+      "title": "HORSE BACK RIDDING",
+      "subtitle": "FROM 3 HOURS TO 3 DAYS",
+      "priceFrom": "from USD 35",
+      "text": "An adventure option to visit our beautiful landscapes around Tupiza enjoying nature, flora and fauna, you will have an unforgetable experience around the bolivian old west…",
+      "href": "/tours-in-tupiza/horse-tours-around-tupiza/",
+      "image": "/assets/img/wp/la_torre_tupiza-444.jpg",
+      "cat": []
+    },
+    {
+      "title": "TRIATHLON",
+      "subtitle": "FULL DAY TRIP",
+      "priceFrom": "from USD 80",
+      "text": "A nice combination of 3 activities to visit our beautiful landscapes around Tupiza, you will have 3 hours by jeep, 3 hours by horse and 1 hour of biking or trecking…",
+      "href": "/tours-in-tupiza/triathlon-in-tupiza/",
+      "image": "/assets/img/wp/toroyoj-444.jpg",
+      "cat": []
+    }
+  ]
+}

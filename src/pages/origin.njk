@@ -1,0 +1,40 @@
+---
+pagination:
+  data: catalog.originPages
+  size: 1
+  alias: p
+permalink: "{{ p.url }}"
+layout: base.njk
+---
+{%- from "parts.njk" import cards, compare, originTabs -%}
+{%- set t = ui[p.lang] -%}
+{%- set o = p.origin -%}
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb">
+      <a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a>
+      <a href="{{ '/salar-de-uyuni/' | loc(p.lang) }}">{{ t.nav.salar }}</a>
+    </nav>
+    <h1>{{ t.origins[o.key].title }}</h1>
+    <p class="lead">{{ t.origins[o.key].lead }}</p>
+    {{ originTabs(p.origins, o.key, p.lang, t) }}
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap">
+    {{ cards(o.tours, p.lang, t) }}
+    {%- if o.key == 'tupiza' %}
+    <p class="more-link"><a href="{{ '/how-to-arrive-tupiza/' | loc(p.lang) }}">{{ t.hubs.tupiza.arrive }} →</a></p>
+    {%- endif %}
+  </div>
+</section>
+
+{%- if o.tours.length > 1 %}
+<section class="band band-alt">
+  <div class="wrap">
+    <h2>{{ t.salar.compare }}</h2>
+    {{ compare(o.tours, p.lang, t) }}
+  </div>
+</section>
+{%- endif %}

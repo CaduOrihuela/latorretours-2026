@@ -1,0 +1,25 @@
+---
+pagination:
+  data: catalog.reviewsPages
+  size: 1
+  alias: p
+permalink: "{{ p.url }}"
+layout: base.njk
+---
+{%- from "parts.njk" import rating, reviewsWidget -%}
+{%- set t = ui[p.lang] -%}
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
+    <h1>{{ t.reviews.title }}</h1>
+    <p class="lead">{{ t.reviews.lead }}</p>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap narrow">
+    {{ rating(site, t) }}
+    <p><a href="{{ site.rating.url }}" rel="noopener">{{ t.reviews.source }} →</a></p>
+    {{ reviewsWidget(site, t) }}
+  </div>
+</section>

@@ -1,0 +1,25 @@
+---
+pagination:
+  data: catalog.infoPages
+  size: 1
+  alias: p
+permalink: "{{ p.url }}"
+layout: base.njk
+---
+{%- from "parts.njk" import blocks -%}
+{%- set t = ui[p.lang] -%}
+<header class="page-head">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="breadcrumb">
+      <a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a>
+      {%- if p.key == 'how-to-arrive-tupiza' or p.key == 'bassic-accommodation' %}<a href="{{ '/plan-your-trip/' | loc(p.lang) }}">{{ t.nav.plan }}</a>{% endif %}
+    </nav>
+    <h1>{{ p.title }}</h1>
+  </div>
+</header>
+
+<section class="band">
+  <div class="wrap narrow article">
+    {{ blocks(p.blocks) }}
+  </div>
+</section>

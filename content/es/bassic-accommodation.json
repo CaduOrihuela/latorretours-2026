@@ -1,0 +1,129 @@
+{
+  "key": "bassic-accommodation",
+  "path": "/bassic-accommodation/",
+  "lang": "es",
+  "type": "info",
+  "section": null,
+  "meta": {
+    "title": "Bassic Accommodation"
+  },
+  "h1": "LISTO PARA LA AVENTURA?",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "LISTO PARA LA AVENTURA?"
+    },
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "VEN Y ÚNETE A NOSOTROS"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Convirtiendo sueños en historias reales para contar"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "QUETENA"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Quetena is a small village where live around 500 people, the altitude is around 4.191 m.a.s.l. The temperature in winter (Jun – Aug) at night can be -25 c.</p><p><b>BASIC SERVICES:</b>The basic service are really limited, for example, the electricity only works until 10 p.m. For other hand, if you want to take shower you should consider to take as soon as you arrive around 6pm – 7pm. Because, the water pipes usually freeze in the morning and it is not possible to take a hot shower before 8 am.</p><p><b>HEATING:</b> There is no heating in this kind of accommodation.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [],
+      "items": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "POLQUES"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>The Aguas Termales de Polques are hot spring in National Park Eduardo Abaroa. In this place, there are around five basic accommodations, the altitude is 4.396 m.a.s.l.</p><p><b>BASIC SERVICES:</b> The basic service are really limited, for example, the electricity only works until 10 p.m. if you want to take shower you should consider to take after you arrive to this town around 6pm – 7pm. Because, the water pipes usually freeze in the morning and it is not possible to take a hot shower before 8 am</p><p><b>HEATING:</b>There is heating in the private room with private bathroom that works with natural gas and sometimes it smell not nicely.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [],
+      "items": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "HUAYLLAJARA"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Huayllajara is a village located at about 5 km from the Laguna Colorada. This is where settlements for stays in Lipez are located. The altitude is 4.242 m.a.s.l.</p><p><b>BASIC SERVICES:</b> The basic service are really limited, for example, the electricity only works until 10 p.m. if you want to take shower you should consider to take after you arrive to this town around 6pm – 7pm. Because, the water pipes usually freeze in the morning and it is not possible to take a hot shower before 8 am</p><p><b>HEATING:</b>There is NO heating in the room.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [],
+      "items": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "VILLAMAR"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Villa Mar is a village in Lipez Area and has about 346 residents and an elevation of 4,017 m.a.s.l.</p><p><b>BASIC SERVICES:</b> There is electricity 24 hrs in this village. But is is also recommendable to take shower you after you arrive to this town around 6pm – 7pm. Because, the water pipes usually freeze in the morning and it is not possible to take a hot shower before 8 am</p><p><b>HEATING:</b>There is heating in the private rooms with private bathrooms.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [],
+      "items": []
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "VILLA CANDELARIA - SALT HOSTAL"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>Villa Candelaria is a village in Colcha K municipality and has about 125 residents and an elevation of 3,700 m.a.s.l.</p><p><b>BASIC SERVICES:</b> There is electricity 24 hrs in this village. But is is also recommendable to take shower you after you arrive to this town around 6pm – 7pm. Because, the water pipes usually freeze in the morning and it is not possible to take a hot shower before 8 am</p><p><b>HEATING:</b>There is NO heating in the rooms with private bathrooms.</p>"
+    },
+    {
+      "type": "slides",
+      "images": [],
+      "items": []
+    },
+    {
+      "type": "icon-box",
+      "title": "[email protected]",
+      "text": "",
+      "href": "https://book.latorretours-tupiza.com/mail"
+    },
+    {
+      "type": "icon-box",
+      "title": "+591 26942633",
+      "text": "",
+      "href": "https://book.latorretours-tupiza.com/tel"
+    },
+    {
+      "type": "icon-box",
+      "title": "+591 76751355",
+      "text": "",
+      "href": "http://book.latorretours-tupiza.com/wp"
+    },
+    {
+      "type": "icon-box",
+      "title": "@torretours",
+      "text": "",
+      "href": "https://book.latorretours-tupiza.com/ig"
+    },
+    {
+      "type": "icon-box",
+      "title": "@latorretours",
+      "text": "",
+      "href": "https://book.latorretours-tupiza.com/fb"
+    }
+  ]
+}

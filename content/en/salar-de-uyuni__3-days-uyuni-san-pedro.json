@@ -1,0 +1,790 @@
+{
+  "key": "salar-de-uyuni__3-days-uyuni-san-pedro",
+  "path": "/salar-de-uyuni/3-days-uyuni-san-pedro/",
+  "lang": "en",
+  "type": "tour",
+  "section": "salar",
+  "meta": {
+    "title": "3 Day Trip from Uyuni to San Pedro"
+  },
+  "h1": "3 day trip from Tupiza or Uyuni to San Pedro",
+  "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
+  "blocks": [
+    {
+      "type": "heading",
+      "level": 1,
+      "text": "3 day trip from Tupiza or Uyuni to San Pedro"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ROUTE OF YOUR EXPERIENCE"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- DAY 1"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- DAY 2"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "-- DAY 3"
+    },
+    {
+      "type": "image",
+      "src": "/assets/img/wp/3-days-uyuni-uyuni-original-2.jpeg",
+      "alt": "",
+      "href": ""
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "ITINERARY OF YOUR EXPERIENCE"
+    },
+    {
+      "type": "toggle",
+      "items": [
+        {
+          "title": "DAY 1: TRAIN CEMETERY - ISLA INCAHUASI - SALAR DE UYUNI - CANDELARIA",
+          "html": "<p>We will pick you up from any point in Uyuni at 10:30am to start our tour (in case you are in Tupiza, we will depart at 7:00am). Just 10 minutes from Uyuni is located <strong>Cementerio de trenes</strong>, where you will see a lot of ancient trains. Then, we will travel to <strong>Colchani</strong>, the village where the salt is processed and where you will find some salt handicrafts and some clothes made of llama wool. After 20 minutes of driving on the salt flat, we will arrive to <strong>Escaleras de Sal</strong> (salt staircase), where you will see some salt blocks. Close to this place we will find <strong>Ojos del Salar</strong>and<strong>Montones de Sal.</strong>Around 13:00 we will arrive to the first salt hotel (now it is a museum), which is approximately in the middle of the salt flat, here we will have our lunch. After that, we will drive a little more to find a perfect place for the famous crazy photos in the Uyuni salt flat, we will spend around 1 hour taking this photos. During the afternoon, we will visit <strong>Isla Incahuasi,</strong> where you will find the giant cactus (this island is visit only during dry season). At the end of the afternoon, we will drive close to the border to appreciate a nice <strong>sunset in the amazing Salar de Uyuni.</strong>Finally, we will go to our Salt Accommodation to spend the first night.</p><p><strong>Note 1:</strong> During rainy season (normally from January to April), if the salt flat has a lot of water, we can not stay in Villa Candelaria, we will return to Colchani or Uyuni.<br><strong>Note 2:</strong> During rainy season, if the salt flat has a lot of water, we can not visit the Incahuasi island.</p>"
+        },
+        {
+          "title": "DAY 2: CANDELARIA - ANDEAN LAGOONS - LAGUNA COLORADA",
+          "html": "<p>We will depart from accommodation around 07:30, we will cross small towns like <strong>Julaca and Alota</strong>, after that you will arrive to <strong>Laguna Turquiri or Laguna Negra</strong>, here you will be able to see andean black ducks. Then we will continue traveling and arrive to <strong>Laguna Kara and Laguna Kachi</strong>, 2 beautiful andean lagoons. Then, we will drive for some time and arrive to <strong>Desierto de Siloli</strong>, where we will see a nice combination of colors in the mountains, before we arrive to <strong>Árbol de Piedra</strong>, (Stone Tree), here you will find many rocks formations. Around 15:00 – 16:00, we will arrive to <strong>Laguna Colorada</strong>, here we will spend around 1 hours to walk around the lagoon and see the flamingoes. We will stay in Huayllajara, just some minutes from the lagoon.</p>"
+        },
+        {
+          "title": "DAY 3: LAGUNA VERDE - HITO CAJON - SAN PEDRO DE ATACAMA",
+          "html": "<p>Early in the morning, we will go to see the sunrise at the <strong>Geysers and Fumarolas</strong> and then we ill drive to <strong>Polques</strong>, where the hot springs are located, unfortunately, you will not be able to swim here, because we need to be at the border at 08:30. Then, we will drive for 15 min to arrive to <b>Desierto de Dalí</b>, a place with mountains of surrealist colors, reminiscent of the photos of Salvador Dalí and rock formations of petrified lava. Then we will visit <b>Laguna Verde</b> (4250 m.a.s.l.), which presents an emerald green coloration due to arsenic and magnesium content in its waters. It is located at the feet of Volcano Licancabur (5868m), which represents the border between Chile and Bolivia. Finally, we will travel to the border, we need to be there at 08:30 – 09:00 to take a shared minivan to San Pedro. The transfer takes just 1 hour, but migration in Chile could take 1-2 hours sometimes, so you should be in San Pedro around midday.</p>"
+        }
+      ]
+    },
+    {
+      "type": "image-carousel",
+      "images": [
+        {
+          "src": "/assets/img/wp/el_sillar-639.webp",
+          "alt": "El Sillar"
+        },
+        {
+          "src": "/assets/img/wp/aguas_termales-639.webp",
+          "alt": "Hot Springs"
+        },
+        {
+          "src": "/assets/img/wp/desierto_dali-639.webp",
+          "alt": "Desierto Dalí"
+        },
+        {
+          "src": "/assets/img/wp/geysers_2-639.webp",
+          "alt": "Geysers"
+        },
+        {
+          "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+          "alt": "Laguna Colorada"
+        },
+        {
+          "src": "/assets/img/wp/laguna_honda-639.webp",
+          "alt": "Laguna Honda"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+          "alt": "Salar de Uyuni"
+        },
+        {
+          "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+          "alt": "Salar de Uyuni"
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "PRICES FOR THIS EXPERIENCE"
+    },
+    {
+      "type": "heading",
+      "level": 3,
+      "text": "Please select if you are looking for a shared or private tour"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "SHARED TOUR"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "PRIVATE TOUR"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>A <strong>shared tour</strong> is the best option if you are traveling alone or if you want to meet other people during this amazing adventure. We will complete the group with other people, so you do not have to worry about that.</p>"
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "BASIC",
+        "note": "5 people maximum per car",
+        "currency": "$US",
+        "price": 307,
+        "period": "Per person",
+        "features": [
+          "Transportation in a 4x4",
+          "Oxygen for emergencies",
+          "Spanish Speaking Driver-Guide and Cook",
+          "All food during the tour",
+          "Shared Minivan from border to San Pedro",
+          "2 Nights in Basic Accommodations",
+          "Sleeping bags",
+          "5-bed dorm with shared bathroom",
+          "Shower as extra service (when available)"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "COMFORT",
+        "note": "5 people maximum per car",
+        "currency": "$US",
+        "price": 377,
+        "period": "Per person",
+        "features": [
+          "Transportation in a 4x4",
+          "Oxygen for emergencies",
+          "Spanish Speaking Driver-Guide and Cook",
+          "All food during the tour",
+          "Shared Minivan from border to San Pedro",
+          "2 Nights in Basic Accommodations",
+          "Sleeping bags",
+          "Private room (twin or double room for 2 people)*USD 33 extra for single room supplement",
+          "Hot shower in the room",
+          "We help to buy your bus tickets to Tupiza",
+          "Pick up from any accommodation in Tupiza"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "button",
+      "text": "I WANT TO BOOK THIS EXPERIENCE",
+      "href": "https://book.latorretours-tupiza.com/3d-uyuni-sp-s"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p>A <strong>private tour</strong> is the best option if you want to travel with more comfort and like to travel on your own without following standard times for stops and photographies.</p>"
+    },
+    {
+      "type": "heading",
+      "level": 4,
+      "text": "PLEASE, SELECT THE SIZE OF YOUR GROUP"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "2 PEOPLE"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "3 PEOPLE"
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "4 PEOPLE"
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "BASIC",
+        "note": "Based in 2 people",
+        "currency": "$US",
+        "price": 700,
+        "period": "Per person",
+        "features": [
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Oxygen for emergencies",
+          "Spanish Speaking Driver-Guide and Cook",
+          "All food during the tour",
+          "Sleeping bags",
+          "We help to buy your bus tickets to Tupiza",
+          "Pick up from any accommodation in Tupiza",
+          "Shared Minivan from border to San Pedro",
+          "2 Nights in Basic Accommodations",
+          "Twin with shared bathroom",
+          "Shower as extra service (when available)"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "COMFORT",
+        "note": "Based in 2 people",
+        "currency": "$US",
+        "price": 750,
+        "period": "Per person",
+        "features": [
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Oxygen for emergencies",
+          "Spanish Speaking Driver-Guide and Cook",
+          "All food during the tour",
+          "Sleeping bags",
+          "We help to buy your bus tickets to Tupiza",
+          "Pick up from any accommodation in Tupiza",
+          "Shared Minivan from border to San Pedro",
+          "2 Nights in Basic Accommodations",
+          "Twin or Double room with private bathroom",
+          "Hot shower in the room"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "DELUXE",
+        "note": "Based in 2 people",
+        "currency": "$US",
+        "price": 1250,
+        "period": "Per person",
+        "features": [
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Oxygen for emergencies",
+          "Spanish Speaking Driver-Guide and Cook",
+          "All food during the tour",
+          "Sleeping bags",
+          "We help to buy your bus tickets to Tupiza",
+          "Pick up from any accommodation in Tupiza",
+          "Private Minivan from border to San Pedro",
+          "1 Night in Palacio de Sal Hotel or similar",
+          "1 Night in Mallku Cueva Hotel or similar",
+          "Twin or Double room with private bathroom",
+          "Hot shower in the room"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "BASIC",
+        "note": "Based in 3 people",
+        "currency": "$US",
+        "price": 500,
+        "period": "Per person",
+        "features": [
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Oxygen for emergencies",
+          "Spanish Speaking Driver-Guide and Cook",
+          "All food during the tour",
+          "Sleeping bags",
+          "We help to buy your bus tickets to Tupiza",
+          "Pick up from any accommodation in Tupiza",
+          "Shared Minivan from border to San Pedro",
+          "2 Nights in Basic Accommodations",
+          "Triple with shared bathroom",
+          "Shower as extra service (when available)"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "COMFORT",
+        "note": "Based in 3 people",
+        "currency": "$US",
+        "price": 550,
+        "period": "Per person",
+        "features": [
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Oxygen for emergencies",
+          "Spanish Speaking Driver-Guide and Cook",
+          "All food during the tour",
+          "Sleeping bags",
+          "We help to buy your bus tickets to Tupiza",
+          "Pick up from any accommodation in Tupiza",
+          "Shared Minivan from border to San Pedro",
+          "2 Nights in Basic Accommodations",
+          "Triple room with private bathroom",
+          "Hot shower in the room"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "DELUXE",
+        "note": "Based in 3 people",
+        "currency": "$US",
+        "price": 900,
+        "period": "Per person",
+        "features": [
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Oxygen for emergencies",
+          "Spanish Speaking Driver-Guide and Cook",
+          "All food during the tour",
+          "Sleeping bags",
+          "We help to buy your bus tickets to Tupiza",
+          "Pick up from any accommodation in Tupiza",
+          "Private Minivan from border to San Pedro",
+          "1 Night in Luna Salada Hotel or similar",
+          "1 Night in Tayka Desierto Hotel or similar",
+          "Triple room with private bathroom",
+          "Hot shower in the room"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "BASIC",
+        "note": "Based in 4 people",
+        "currency": "$US",
+        "price": 400,
+        "period": "Per person",
+        "features": [
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Oxygen for emergencies",
+          "Spanish Speaking Driver-Guide and Cook",
+          "All food during the tour",
+          "Sleeping bags",
+          "We help to buy your bus tickets to Tupiza",
+          "Pick up from any accommodation in Tupiza",
+          "Shared Minivan from border to San Pedro",
+          "2 Nights in Basic Accommodations",
+          "Quadruple with shared bathroom",
+          "Shower as extra service (when available)"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "COMFORT",
+        "note": "Based in 4 people",
+        "currency": "$US",
+        "price": 450,
+        "period": "Per person",
+        "features": [
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Oxygen for emergencies",
+          "Spanish Speaking Driver-Guide and Cook",
+          "All food during the tour",
+          "Sleeping bags",
+          "We help to buy your bus tickets to Tupiza",
+          "Pick up from any accommodation in Tupiza",
+          "Shared Minivan from border to San Pedro",
+          "2 Nights in Basic Accommodations",
+          "2 Twin or Double room with private bathroom",
+          "Hot shower in the room"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "price-table",
+      "plan": {
+        "name": "DELUXE",
+        "note": "Based in 4 people",
+        "currency": "$US",
+        "price": 900,
+        "period": "Per person",
+        "features": [
+          "Transportation in a 4x4",
+          "Guaranteed Departure",
+          "Oxygen for emergencies",
+          "Spanish Speaking Driver-Guide and Cook",
+          "All food during the tour",
+          "Sleeping bags",
+          "We help to buy your bus tickets to Tupiza",
+          "Pick up from any accommodation in Tupiza",
+          "Private Minivan from border to San Pedro",
+          "1 Night in Palacio de Sal Hotel or similar",
+          "1 Night in Mallku Cueva Hotel or similar",
+          "2 Twin or Double room with private bathroom",
+          "Hot shower in the room"
+        ],
+        "ribbon": ""
+      }
+    },
+    {
+      "type": "button",
+      "text": "I WANT TO BOOK THIS EXPERIENCE",
+      "href": "https://book.latorretours-tupiza.com/3d-uyuni-sp-p"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p><b>EXCLUDINGS</b></p><ul><li><strong>Entrance fees, USD 28 per person:</strong> there are many entrance fees during the tour, but in total for the whole trip is Bs 190 (USD 28 approx.). *You need to have this amount in bolivian pesos.</li><li><strong>English guide, USD 260 per group:</strong> This cost is for the whole trip and whole group and it is totally optional. *In case you are taking a shared tour and the other members of your group don’t need english guide, you would have to pay the full amount in order to take this service.</li><li><strong>Private transfer to San Pedro, USD 150 extra per group:</strong> in case you want to visit in a better way and time all the attractions, a private transfer is necessary, we will take it at 14:30 from border. *Only available for private tours, for Deluxe options this cost is already included in the price.</li><li><strong>Use of public bathrooms</strong>, when available. Around Bs 5-7 (1 USD) per use.</li><li><strong>Hot shower</strong>, for Basic option in shared or private tours.</li><li><strong>Tips,</strong> this is totally optional and there is not a minimum nor maximum amount.</li></ul>"
+    },
+    {
+      "type": "text-editor",
+      "html": "<p><b>NEED TO BRING</b></p><ul><li>Warm clothes</li><li>Comfortable shoes</li><li>Sun cream</li><li>Sun glasses</li><li>Toilet paper</li><li>Towel</li><li>Personal care products</li></ul>"
+    }
+  ],
+  "tour": {
+    "title": "3 day trip from Tupiza or Uyuni to San Pedro",
+    "subtitle": "",
+    "routeImage": {
+      "src": "/assets/img/wp/3-days-uyuni-uyuni-original-2.jpeg",
+      "alt": ""
+    },
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "DAY 1: TRAIN CEMETERY - ISLA INCAHUASI - SALAR DE UYUNI - CANDELARIA",
+        "html": "<p>We will pick you up from any point in Uyuni at 10:30am to start our tour (in case you are in Tupiza, we will depart at 7:00am). Just 10 minutes from Uyuni is located <strong>Cementerio de trenes</strong>, where you will see a lot of ancient trains. Then, we will travel to <strong>Colchani</strong>, the village where the salt is processed and where you will find some salt handicrafts and some clothes made of llama wool. After 20 minutes of driving on the salt flat, we will arrive to <strong>Escaleras de Sal</strong> (salt staircase), where you will see some salt blocks. Close to this place we will find <strong>Ojos del Salar</strong>and<strong>Montones de Sal.</strong>Around 13:00 we will arrive to the first salt hotel (now it is a museum), which is approximately in the middle of the salt flat, here we will have our lunch. After that, we will drive a little more to find a perfect place for the famous crazy photos in the Uyuni salt flat, we will spend around 1 hour taking this photos. During the afternoon, we will visit <strong>Isla Incahuasi,</strong> where you will find the giant cactus (this island is visit only during dry season). At the end of the afternoon, we will drive close to the border to appreciate a nice <strong>sunset in the amazing Salar de Uyuni.</strong>Finally, we will go to our Salt Accommodation to spend the first night.</p><p><strong>Note 1:</strong> During rainy season (normally from January to April), if the salt flat has a lot of water, we can not stay in Villa Candelaria, we will return to Colchani or Uyuni.<br><strong>Note 2:</strong> During rainy season, if the salt flat has a lot of water, we can not visit the Incahuasi island.</p>"
+      },
+      {
+        "title": "DAY 2: CANDELARIA - ANDEAN LAGOONS - LAGUNA COLORADA",
+        "html": "<p>We will depart from accommodation around 07:30, we will cross small towns like <strong>Julaca and Alota</strong>, after that you will arrive to <strong>Laguna Turquiri or Laguna Negra</strong>, here you will be able to see andean black ducks. Then we will continue traveling and arrive to <strong>Laguna Kara and Laguna Kachi</strong>, 2 beautiful andean lagoons. Then, we will drive for some time and arrive to <strong>Desierto de Siloli</strong>, where we will see a nice combination of colors in the mountains, before we arrive to <strong>Árbol de Piedra</strong>, (Stone Tree), here you will find many rocks formations. Around 15:00 – 16:00, we will arrive to <strong>Laguna Colorada</strong>, here we will spend around 1 hours to walk around the lagoon and see the flamingoes. We will stay in Huayllajara, just some minutes from the lagoon.</p>"
+      },
+      {
+        "title": "DAY 3: LAGUNA VERDE - HITO CAJON - SAN PEDRO DE ATACAMA",
+        "html": "<p>Early in the morning, we will go to see the sunrise at the <strong>Geysers and Fumarolas</strong> and then we ill drive to <strong>Polques</strong>, where the hot springs are located, unfortunately, you will not be able to swim here, because we need to be at the border at 08:30. Then, we will drive for 15 min to arrive to <b>Desierto de Dalí</b>, a place with mountains of surrealist colors, reminiscent of the photos of Salvador Dalí and rock formations of petrified lava. Then we will visit <b>Laguna Verde</b> (4250 m.a.s.l.), which presents an emerald green coloration due to arsenic and magnesium content in its waters. It is located at the feet of Volcano Licancabur (5868m), which represents the border between Chile and Bolivia. Finally, we will travel to the border, we need to be there at 08:30 – 09:00 to take a shared minivan to San Pedro. The transfer takes just 1 hour, but migration in Chile could take 1-2 hours sometimes, so you should be in San Pedro around midday.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/wp/el_sillar-639.webp",
+        "alt": "El Sillar"
+      },
+      {
+        "src": "/assets/img/wp/aguas_termales-639.webp",
+        "alt": "Hot Springs"
+      },
+      {
+        "src": "/assets/img/wp/desierto_dali-639.webp",
+        "alt": "Desierto Dalí"
+      },
+      {
+        "src": "/assets/img/wp/geysers_2-639.webp",
+        "alt": "Geysers"
+      },
+      {
+        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+        "alt": "Laguna Colorada"
+      },
+      {
+        "src": "/assets/img/wp/laguna_honda-639.webp",
+        "alt": "Laguna Honda"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+        "alt": "Salar de Uyuni"
+      }
+    ],
+    "groups": [
+      {
+        "key": "shared",
+        "plans": [
+          {
+            "name": "BASIC",
+            "note": "5 people maximum per car",
+            "currency": "$US",
+            "price": 307,
+            "period": "Per person",
+            "features": [
+              "Transportation in a 4x4",
+              "Oxygen for emergencies",
+              "Spanish Speaking Driver-Guide and Cook",
+              "All food during the tour",
+              "Shared Minivan from border to San Pedro",
+              "2 Nights in Basic Accommodations",
+              "Sleeping bags",
+              "5-bed dorm with shared bathroom",
+              "Shower as extra service (when available)"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "COMFORT",
+            "note": "5 people maximum per car",
+            "currency": "$US",
+            "price": 377,
+            "period": "Per person",
+            "features": [
+              "Transportation in a 4x4",
+              "Oxygen for emergencies",
+              "Spanish Speaking Driver-Guide and Cook",
+              "All food during the tour",
+              "Shared Minivan from border to San Pedro",
+              "2 Nights in Basic Accommodations",
+              "Sleeping bags",
+              "Private room (twin or double room for 2 people)*USD 33 extra for single room supplement",
+              "Hot shower in the room",
+              "We help to buy your bus tickets to Tupiza",
+              "Pick up from any accommodation in Tupiza"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "2",
+        "plans": [
+          {
+            "name": "BASIC",
+            "note": "Based in 2 people",
+            "currency": "$US",
+            "price": 700,
+            "period": "Per person",
+            "features": [
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Oxygen for emergencies",
+              "Spanish Speaking Driver-Guide and Cook",
+              "All food during the tour",
+              "Sleeping bags",
+              "We help to buy your bus tickets to Tupiza",
+              "Pick up from any accommodation in Tupiza",
+              "Shared Minivan from border to San Pedro",
+              "2 Nights in Basic Accommodations",
+              "Twin with shared bathroom",
+              "Shower as extra service (when available)"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "COMFORT",
+            "note": "Based in 2 people",
+            "currency": "$US",
+            "price": 750,
+            "period": "Per person",
+            "features": [
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Oxygen for emergencies",
+              "Spanish Speaking Driver-Guide and Cook",
+              "All food during the tour",
+              "Sleeping bags",
+              "We help to buy your bus tickets to Tupiza",
+              "Pick up from any accommodation in Tupiza",
+              "Shared Minivan from border to San Pedro",
+              "2 Nights in Basic Accommodations",
+              "Twin or Double room with private bathroom",
+              "Hot shower in the room"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Based in 2 people",
+            "currency": "$US",
+            "price": 1250,
+            "period": "Per person",
+            "features": [
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Oxygen for emergencies",
+              "Spanish Speaking Driver-Guide and Cook",
+              "All food during the tour",
+              "Sleeping bags",
+              "We help to buy your bus tickets to Tupiza",
+              "Pick up from any accommodation in Tupiza",
+              "Private Minivan from border to San Pedro",
+              "1 Night in Palacio de Sal Hotel or similar",
+              "1 Night in Mallku Cueva Hotel or similar",
+              "Twin or Double room with private bathroom",
+              "Hot shower in the room"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "3",
+        "plans": [
+          {
+            "name": "BASIC",
+            "note": "Based in 3 people",
+            "currency": "$US",
+            "price": 500,
+            "period": "Per person",
+            "features": [
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Oxygen for emergencies",
+              "Spanish Speaking Driver-Guide and Cook",
+              "All food during the tour",
+              "Sleeping bags",
+              "We help to buy your bus tickets to Tupiza",
+              "Pick up from any accommodation in Tupiza",
+              "Shared Minivan from border to San Pedro",
+              "2 Nights in Basic Accommodations",
+              "Triple with shared bathroom",
+              "Shower as extra service (when available)"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "COMFORT",
+            "note": "Based in 3 people",
+            "currency": "$US",
+            "price": 550,
+            "period": "Per person",
+            "features": [
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Oxygen for emergencies",
+              "Spanish Speaking Driver-Guide and Cook",
+              "All food during the tour",
+              "Sleeping bags",
+              "We help to buy your bus tickets to Tupiza",
+              "Pick up from any accommodation in Tupiza",
+              "Shared Minivan from border to San Pedro",
+              "2 Nights in Basic Accommodations",
+              "Triple room with private bathroom",
+              "Hot shower in the room"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Based in 3 people",
+            "currency": "$US",
+            "price": 900,
+            "period": "Per person",
+            "features": [
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Oxygen for emergencies",
+              "Spanish Speaking Driver-Guide and Cook",
+              "All food during the tour",
+              "Sleeping bags",
+              "We help to buy your bus tickets to Tupiza",
+              "Pick up from any accommodation in Tupiza",
+              "Private Minivan from border to San Pedro",
+              "1 Night in Luna Salada Hotel or similar",
+              "1 Night in Tayka Desierto Hotel or similar",
+              "Triple room with private bathroom",
+              "Hot shower in the room"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "BASIC",
+            "note": "Based in 4 people",
+            "currency": "$US",
+            "price": 400,
+            "period": "Per person",
+            "features": [
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Oxygen for emergencies",
+              "Spanish Speaking Driver-Guide and Cook",
+              "All food during the tour",
+              "Sleeping bags",
+              "We help to buy your bus tickets to Tupiza",
+              "Pick up from any accommodation in Tupiza",
+              "Shared Minivan from border to San Pedro",
+              "2 Nights in Basic Accommodations",
+              "Quadruple with shared bathroom",
+              "Shower as extra service (when available)"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "COMFORT",
+            "note": "Based in 4 people",
+            "currency": "$US",
+            "price": 450,
+            "period": "Per person",
+            "features": [
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Oxygen for emergencies",
+              "Spanish Speaking Driver-Guide and Cook",
+              "All food during the tour",
+              "Sleeping bags",
+              "We help to buy your bus tickets to Tupiza",
+              "Pick up from any accommodation in Tupiza",
+              "Shared Minivan from border to San Pedro",
+              "2 Nights in Basic Accommodations",
+              "2 Twin or Double room with private bathroom",
+              "Hot shower in the room"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Based in 4 people",
+            "currency": "$US",
+            "price": 900,
+            "period": "Per person",
+            "features": [
+              "Transportation in a 4x4",
+              "Guaranteed Departure",
+              "Oxygen for emergencies",
+              "Spanish Speaking Driver-Guide and Cook",
+              "All food during the tour",
+              "Sleeping bags",
+              "We help to buy your bus tickets to Tupiza",
+              "Pick up from any accommodation in Tupiza",
+              "Private Minivan from border to San Pedro",
+              "1 Night in Palacio de Sal Hotel or similar",
+              "1 Night in Mallku Cueva Hotel or similar",
+              "2 Twin or Double room with private bathroom",
+              "Hot shower in the room"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {
+      "2": "2 PEOPLE",
+      "3": "3 PEOPLE",
+      "4": "4 PEOPLE"
+    },
+    "modeLabels": {
+      "shared": "SHARED TOUR",
+      "private": "PRIVATE TOUR"
+    },
+    "sharedIntro": "<p>A <strong>shared tour</strong> is the best option if you are traveling alone or if you want to meet other people during this amazing adventure. We will complete the group with other people, so you do not have to worry about that.</p>",
+    "privateIntro": "<p>A <strong>private tour</strong> is the best option if you want to travel with more comfort and like to travel on your own without following standard times for stops and photographies.</p>",
+    "book": {
+      "shared": "https://book.latorretours-tupiza.com/3d-uyuni-sp-s",
+      "private": "https://book.latorretours-tupiza.com/3d-uyuni-sp-p"
+    },
+    "extras": [
+      {
+        "title": "EXCLUDINGS",
+        "html": "<ul><li><strong>Entrance fees, USD 28 per person:</strong> there are many entrance fees during the tour, but in total for the whole trip is Bs 190 (USD 28 approx.). *You need to have this amount in bolivian pesos.</li><li><strong>English guide, USD 260 per group:</strong> This cost is for the whole trip and whole group and it is totally optional. *In case you are taking a shared tour and the other members of your group don’t need english guide, you would have to pay the full amount in order to take this service.</li><li><strong>Private transfer to San Pedro, USD 150 extra per group:</strong> in case you want to visit in a better way and time all the attractions, a private transfer is necessary, we will take it at 14:30 from border. *Only available for private tours, for Deluxe options this cost is already included in the price.</li><li><strong>Use of public bathrooms</strong>, when available. Around Bs 5-7 (1 USD) per use.</li><li><strong>Hot shower</strong>, for Basic option in shared or private tours.</li><li><strong>Tips,</strong> this is totally optional and there is not a minimum nor maximum amount.</li></ul>"
+      },
+      {
+        "title": "NEED TO BRING",
+        "html": "<ul><li>Warm clothes</li><li>Comfortable shoes</li><li>Sun cream</li><li>Sun glasses</li><li>Toilet paper</li><li>Towel</li><li>Personal care products</li></ul>"
+      }
+    ]
+  }
+}

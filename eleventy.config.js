@@ -1,0 +1,24 @@
+// Configuración de Eleventy: src/ -> dist/
+import site from './src/_data/site.js';
+
+const PREFIX = Object.fromEntries(site.langs.map((l) => [l.code, l.prefix]));
+
+export default function (cfg) {
+  cfg.addPassthroughCopy({ 'src/assets': 'assets' });
+  cfg.addPassthroughCopy({ 'src/_headers': '_headers' });
+  cfg.addWatchTarget('content/');
+  cfg.addGlobalData('year', new Date().getFullYear());
+
+  // Ruta en el idioma de la página: {{ '/contact-us/' | loc(p.lang) }}
+  cfg.addFilter('loc', (path, lang) => (PREFIX[lang] || '') + path);
+  cfg.addFilter('usd', (n) => 'US$' + Number(n).toLocaleString('en-US'));
+  cfg.addFilter('fill', (s, map) => Object.entries(map || {}).reduce((out, [k, v]) => out.replaceAll(`{${k}}`, v), s || ''));
+  cfg.addFilter('wa', (text) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text || '')}`);
+  cfg.addFilter('json', (v) => JSON.stringify(v).replace(/</g, '\\u003c'));
+
+  return {
+    dir: { input: 'src', output: 'dist', includes: '_includes', data: '_data' },
+    templateFormats: ['njk'],
+    htmlTemplateEngine: 'njk',
+  };
+}
