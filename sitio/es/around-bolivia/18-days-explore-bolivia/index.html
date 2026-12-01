@@ -28,6 +28,7 @@
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="k-tour" data-close="Cerrar" data-prev="Foto anterior" data-next="Foto siguiente">
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><!-- Icons: Font Awesome Free (fontawesome.com), CC BY 4.0 --><symbol id="i-clock" viewBox="0 0 512 512"><path d="M256 0a256 256 0 1 1 0 512A256 256 0 1 1 256 0zM232 120l0 136c0 8 4 15.5 10.7 20l96 64c11 7.4 25.9 4.4 33.3-6.7s4.4-25.9-6.7-33.3L280 243.2 280 120c0-13.3-10.7-24-24-24s-24 10.7-24 24z"></path></symbol><symbol id="i-flag-checkered" viewBox="0 0 448 512"><path d="M32 0C49.7 0 64 14.3 64 32l0 16 69-17.2c38.1-9.5 78.3-5.1 113.5 12.5c46.3 23.2 100.8 23.2 147.1 0l9.6-4.8C423.8 28.1 448 43.1 448 66.1l0 279.7c0 13.3-8.3 25.3-20.8 30l-34.7 13c-46.2 17.3-97.6 14.6-141.7-7.4c-37.9-19-81.3-23.7-122.5-13.4L64 384l0 96c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-80 0-66L0 64 0 32C0 14.3 14.3 0 32 0zM64 187.1l64-13.9 0 65.5L64 252.6 64 318l48.8-12.2c5.1-1.3 10.1-2.4 15.2-3.3l0-63.9 38.9-8.4c8.3-1.8 16.7-2.5 25.1-2.1l0-64c13.6 .4 27.2 2.6 40.4 6.4l23.6 6.9 0 66.7-41.7-12.3c-7.3-2.1-14.8-3.4-22.3-3.8l0 71.4c21.8 1.9 43.3 6.7 64 14.4l0-69.8 22.7 6.7c13.5 4 27.3 6.4 41.3 7.4l0-64.2c-7.8-.8-15.6-2.3-23.2-4.5l-40.8-12 0-62c-13-3.8-25.8-8.8-38.2-15c-8.2-4.1-16.9-7-25.8-8.8l0 72.4c-13-.4-26 .8-38.7 3.6L128 173.2 128 98 64 114l0 73.1zM320 335.7c16.8 1.5 33.9-.7 50-6.8l14-5.2 0-71.7-7.9 1.8c-18.4 4.3-37.3 5.7-56.1 4.5l0 77.4zm64-149.4l0-70.8c-20.9 6.1-42.4 9.1-64 9.1l0 69.4c13.9 1.4 28 .5 41.7-2.6l22.3-5.2z"></path></symbol><symbol id="i-route" viewBox="0 0 512 512"><path d="M512 96c0 50.2-59.1 125.1-84.6 155c-3.8 4.4-9.4 6.1-14.5 5L320 256c-17.7 0-32 14.3-32 32s14.3 32 32 32l96 0c53 0 96 43 96 96s-43 96-96 96l-276.4 0c8.7-9.9 19.3-22.6 30-36.8c6.3-8.4 12.8-17.6 19-27.2L416 448c17.7 0 32-14.3 32-32s-14.3-32-32-32l-96 0c-53 0-96-43-96-96s43-96 96-96l39.8 0c-21-31.5-39.8-67.7-39.8-96c0-53 43-96 96-96s96 43 96 96zM117.1 489.1c-3.8 4.3-7.2 8.1-10.1 11.3l-1.8 2-.2-.2c-6 4.6-14.6 4-20-1.8C59.8 473 0 402.5 0 352c0-53 43-96 96-96s96 43 96 96c0 30-21.1 67-43.5 97.9c-10.7 14.7-21.7 28-30.8 38.5l-.6 .7zM128 352a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zM416 128a32 32 0 1 0 0-64 32 32 0 1 0 0 64z"></path></symbol><symbol id="i-mountain" viewBox="0 0 512 512"><path d="M256 32c12.5 0 24.1 6.4 30.8 17L503.4 394.4c5.6 8.9 8.6 19.2 8.6 29.7c0 30.9-25 55.9-55.9 55.9L55.9 480C25 480 0 455 0 424.1c0-10.5 3-20.8 8.6-29.7L225.2 49c6.6-10.6 18.3-17 30.8-17zm65 192L256 120.4 176.9 246.5l18.3 24.4c6.4 8.5 19.2 8.5 25.6 0l25.6-34.1c6-8.1 15.5-12.8 25.6-12.8l49 0z"></path></symbol><symbol id="i-moon" viewBox="0 0 384 512"><path d="M223.5 32C100 32 0 132.3 0 256S100 480 223.5 480c60.6 0 115.5-24.2 155.8-63.4c5-4.9 6.3-12.5 3.1-18.7s-10.1-9.7-17-8.5c-9.8 1.7-19.8 2.6-30.1 2.6c-96.9 0-175.5-78.8-175.5-176c0-65.8 36-123.1 89.3-153.3c6.1-3.5 9.2-10.5 7.7-17.3s-7.3-11.9-14.3-12.5c-6.3-.5-12.6-.8-19-.8z"></path></symbol><symbol id="i-check" viewBox="0 0 448 512"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"></path></symbol><symbol id="i-circle-plus" viewBox="0 0 512 512"><path d="M256 512A256 256 0 1 0 256 0a256 256 0 1 0 0 512zM232 344l0-64-64 0c-13.3 0-24-10.7-24-24s10.7-24 24-24l64 0 0-64c0-13.3 10.7-24 24-24s24 10.7 24 24l0 64 64 0c13.3 0 24 10.7 24 24s-10.7 24-24 24l-64 0 0 64c0 13.3-10.7 24-24 24s-24-10.7-24-24z"></path></symbol><symbol id="i-ticket-simple" viewBox="0 0 576 512"><path d="M0 128C0 92.7 28.7 64 64 64l448 0c35.3 0 64 28.7 64 64l0 64c0 8.8-7.4 15.7-15.7 18.6C541.5 217.1 528 235 528 256s13.5 38.9 32.3 45.4c8.3 2.9 15.7 9.8 15.7 18.6l0 64c0 35.3-28.7 64-64 64L64 448c-35.3 0-64-28.7-64-64l0-64c0-8.8 7.4-15.7 15.7-18.6C34.5 294.9 48 277 48 256s-13.5-38.9-32.3-45.4C7.4 207.7 0 200.8 0 192l0-64z"></path></symbol><symbol id="i-language" viewBox="0 0 640 512"><path d="M0 128C0 92.7 28.7 64 64 64l192 0 48 0 16 0 256 0c35.3 0 64 28.7 64 64l0 256c0 35.3-28.7 64-64 64l-256 0-16 0-48 0L64 448c-35.3 0-64-28.7-64-64L0 128zm320 0l0 256 256 0 0-256-256 0zM178.3 175.9c-3.2-7.2-10.4-11.9-18.3-11.9s-15.1 4.7-18.3 11.9l-64 144c-4.5 10.1 .1 21.9 10.2 26.4s21.9-.1 26.4-10.2l8.9-20.1 73.6 0 8.9 20.1c4.5 10.1 16.3 14.6 26.4 10.2s14.6-16.3 10.2-26.4l-64-144zM160 233.2L179 276l-38 0 19-42.8zM448 164c11 0 20 9 20 20l0 4 44 0 16 0c11 0 20 9 20 20s-9 20-20 20l-2 0-1.6 4.5c-8.9 24.4-22.4 46.6-39.6 65.4c.9 .6 1.8 1.1 2.7 1.6l18.9 11.3c9.5 5.7 12.5 18 6.9 27.4s-18 12.5-27.4 6.9l-18.9-11.3c-4.5-2.7-8.8-5.5-13.1-8.5c-10.6 7.5-21.9 14-34 19.4l-3.6 1.6c-10.1 4.5-21.9-.1-26.4-10.2s.1-21.9 10.2-26.4l3.6-1.6c6.4-2.9 12.6-6.1 18.5-9.8l-12.2-12.2c-7.8-7.8-7.8-20.5 0-28.3s20.5-7.8 28.3 0l14.6 14.6 .5 .5c12.4-13.1 22.5-28.3 29.8-45L448 228l-72 0c-11 0-20-9-20-20s9-20 20-20l52 0 0-4c0-11 9-20 20-20z"></path></symbol><symbol id="i-restroom" viewBox="0 0 640 512"><path d="M80 48a48 48 0 1 1 96 0A48 48 0 1 1 80 48zm40 304l0 128c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-154.8c-8.1 9.2-21.1 13.2-33.5 9.4c-16.9-5.3-26.3-23.2-21-40.1l30.9-99.1C44.9 155.3 82 128 124 128l8 0c42 0 79.1 27.3 91.6 67.4l30.9 99.1c5.3 16.9-4.1 34.8-21 40.1c-12.4 3.9-25.4-.2-33.5-9.4L200 480c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-128-16 0zM320 0c13.3 0 24 10.7 24 24l0 464c0 13.3-10.7 24-24 24s-24-10.7-24-24l0-464c0-13.3 10.7-24 24-24zM464 48a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zM440 480l0-96-17.8 0c-10.9 0-18.6-10.7-15.2-21.1l9-26.9c-3.2 0-6.4-.5-9.5-1.5c-16.9-5.3-26.3-23.2-21-40.1l29.7-95.2C428.4 156.9 467.6 128 512 128s83.6 28.9 96.8 71.2l29.7 95.2c5.3 16.9-4.1 34.8-21 40.1c-3.2 1-6.4 1.5-9.5 1.5l9 26.9c3.5 10.4-4.3 21.1-15.2 21.1L584 384l0 96c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-96-16 0 0 96c0 17.7-14.3 32-32 32s-32-14.3-32-32z"></path></symbol><symbol id="i-wifi" viewBox="0 0 640 512"><path d="M54.2 202.9C123.2 136.7 216.8 96 320 96s196.8 40.7 265.8 106.9c12.8 12.2 33 11.8 45.2-.9s11.8-33-.9-45.2C549.7 79.5 440.4 32 320 32S90.3 79.5 9.8 156.7C-2.9 169-3.3 189.2 8.9 202s32.5 13.2 45.2 .9zM320 256c56.8 0 108.6 21.1 148.2 56c13.3 11.7 33.5 10.4 45.2-2.8s10.4-33.5-2.8-45.2C459.8 219.2 393 192 320 192s-139.8 27.2-190.5 72c-13.3 11.7-14.5 31.9-2.8 45.2s31.9 14.5 45.2 2.8c39.5-34.9 91.3-56 148.2-56zm64 160a64 64 0 1 0 -128 0 64 64 0 1 0 128 0z"></path></symbol><symbol id="i-shower" viewBox="0 0 512 512"><path d="M64 131.9C64 112.1 80.1 96 99.9 96c9.5 0 18.6 3.8 25.4 10.5l16.2 16.2c-21 38.9-17.4 87.5 10.9 123L151 247c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0L345 121c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-1.3 1.3c-35.5-28.3-84.2-31.9-123-10.9L170.5 61.3C151.8 42.5 126.4 32 99.9 32C44.7 32 0 76.7 0 131.9L0 448c0 17.7 14.3 32 32 32s32-14.3 32-32l0-316.1zM256 352a32 32 0 1 0 0-64 32 32 0 1 0 0 64zm64 64a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zm0-128a32 32 0 1 0 0-64 32 32 0 1 0 0 64zm64 64a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zm0-128a32 32 0 1 0 0-64 32 32 0 1 0 0 64zm64 64a32 32 0 1 0 -64 0 32 32 0 1 0 64 0zm32-32a32 32 0 1 0 0-64 32 32 0 1 0 0 64z"></path></symbol><symbol id="i-hand-holding-heart" viewBox="0 0 576 512"><path d="M163.9 136.9c-29.4-29.8-29.4-78.2 0-108s77-29.8 106.4 0l17.7 18 17.7-18c29.4-29.8 77-29.8 106.4 0s29.4 78.2 0 108L310.5 240.1c-6.2 6.3-14.3 9.4-22.5 9.4s-16.3-3.1-22.5-9.4L163.9 136.9zM568.2 336.3c13.1 17.8 9.3 42.8-8.5 55.9L433.1 485.5c-23.4 17.2-51.6 26.5-80.7 26.5L192 512 32 512c-17.7 0-32-14.3-32-32l0-64c0-17.7 14.3-32 32-32l36.8 0 44.9-36c22.7-18.2 50.9-28 80-28l78.3 0 16 0 64 0c17.7 0 32 14.3 32 32s-14.3 32-32 32l-64 0-16 0c-8.8 0-16 7.2-16 16s7.2 16 16 16l120.6 0 119.7-88.2c17.8-13.1 42.8-9.3 55.9 8.5zM193.6 384c0 0 0 0 0 0l-.9 0c.3 0 .6 0 .9 0z"></path></symbol><symbol id="i-person-hiking" viewBox="0 0 384 512"><path d="M192 48a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zm51.3 182.7L224.2 307l49.7 49.7c9 9 14.1 21.2 14.1 33.9l0 89.4c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-82.7-73.9-73.9c-15.8-15.8-22.2-38.6-16.9-60.3l20.4-84c8.3-34.1 42.7-54.9 76.7-46.4c19 4.8 35.6 16.4 46.4 32.7L305.1 208l30.9 0 0-24c0-13.3 10.7-24 24-24s24 10.7 24 24l0 55.8c0 .1 0 .2 0 .2s0 .2 0 .2L384 488c0 13.3-10.7 24-24 24s-24-10.7-24-24l0-216-39.4 0c-16 0-31-8-39.9-21.4l-13.3-20zM81.1 471.9L117.3 334c3 4.2 6.4 8.2 10.1 11.9l41.9 41.9L142.9 488.1c-4.5 17.1-22 27.3-39.1 22.8s-27.3-22-22.8-39.1zm55.5-346L101.4 266.5c-3 12.1-14.9 19.9-27.2 17.9l-47.9-8c-14-2.3-22.9-16.3-19.2-30L31.9 155c9.5-34.8 41.1-59 77.2-59l4.2 0c15.6 0 27.1 14.7 23.3 29.8z"></path></symbol><symbol id="i-van-shuttle" viewBox="0 0 640 512"><path d="M64 104l0 88 96 0 0-96L72 96c-4.4 0-8 3.6-8 8zm482 88L465.1 96 384 96l0 96 162 0zm-226 0l0-96-96 0 0 96 96 0zM592 384l-16 0c0 53-43 96-96 96s-96-43-96-96l-128 0c0 53-43 96-96 96s-96-43-96-96l-16 0c-26.5 0-48-21.5-48-48L0 104C0 64.2 32.2 32 72 32l120 0 160 0 113.1 0c18.9 0 36.8 8.3 49 22.8L625 186.5c9.7 11.5 15 26.1 15 41.2L640 336c0 26.5-21.5 48-48 48zm-64 0a48 48 0 1 0 -96 0 48 48 0 1 0 96 0zM160 432a48 48 0 1 0 0-96 48 48 0 1 0 0 96z"></path></symbol><symbol id="i-utensils" viewBox="0 0 448 512"><path d="M416 0C400 0 288 32 288 176l0 112c0 35.3 28.7 64 64 64l32 0 0 128c0 17.7 14.3 32 32 32s32-14.3 32-32l0-128 0-112 0-208c0-17.7-14.3-32-32-32zM64 16C64 7.8 57.9 1 49.7 .1S34.2 4.6 32.4 12.5L2.1 148.8C.7 155.1 0 161.5 0 167.9c0 45.9 35.1 83.6 80 87.7L80 480c0 17.7 14.3 32 32 32s32-14.3 32-32l0-224.4c44.9-4.1 80-41.8 80-87.7c0-6.4-.7-12.8-2.1-19.1L191.6 12.5c-1.8-8-9.3-13.3-17.4-12.4S160 7.8 160 16l0 134.2c0 5.4-4.4 9.8-9.8 9.8c-5.1 0-9.3-3.9-9.8-9L127.9 14.6C127.2 6.3 120.3 0 112 0s-15.2 6.3-15.9 14.6L83.7 151c-.5 5.1-4.7 9-9.8 9c-5.4 0-9.8-4.4-9.8-9.8L64 16zm48.3 152l-.3 0-.3 0 .3-.7 .3 .7z"></path></symbol><symbol id="i-shield-halved" viewBox="0 0 512 512"><path d="M256 0c4.6 0 9.2 1 13.4 2.9L457.7 82.8c22 9.3 38.4 31 38.3 57.2c-.5 99.2-41.3 280.7-213.6 363.2c-16.7 8-36.1 8-52.8 0C57.3 420.7 16.5 239.2 16 140c-.1-26.2 16.3-47.9 38.3-57.2L242.7 2.9C246.8 1 251.4 0 256 0zm0 66.8l0 378.1C394 378 431.1 230.1 432 141.4L256 66.8s0 0 0 0z"></path></symbol><symbol id="i-mitten" viewBox="0 0 448 512"><path d="M352 384L64 384 5.4 178.9C1.8 166.4 0 153.4 0 140.3C0 62.8 62.8 0 140.3 0l3.4 0c66 0 123.5 44.9 139.5 108.9l31.4 125.8 17.6-20.1C344.8 200.2 362.9 192 382 192l2.8 0c34.9 0 63.3 28.3 63.3 63.3c0 15.9-6 31.2-16.8 42.9L352 384zM32 448c0-17.7 14.3-32 32-32l288 0c17.7 0 32 14.3 32 32l0 32c0 17.7-14.3 32-32 32L64 512c-17.7 0-32-14.3-32-32l0-32z"></path></symbol><symbol id="i-shoe-prints" viewBox="0 0 640 512"><path d="M416 0C352.3 0 256 32 256 32l0 128c48 0 76 16 104 32s56 32 104 32c56.4 0 176-16 176-96S512 0 416 0zM128 96c0 35.3 28.7 64 64 64l32 0 0-128-32 0c-35.3 0-64 28.7-64 64zM288 512c96 0 224-48 224-128s-119.6-96-176-96c-48 0-76 16-104 32s-56 32-104 32l0 128s96.3 32 160 32zM0 416c0 35.3 28.7 64 64 64l32 0 0-128-32 0c-35.3 0-64 28.7-64 64z"></path></symbol><symbol id="i-sun" viewBox="0 0 512 512"><path d="M361.5 1.2c5 2.1 8.6 6.6 9.6 11.9L391 121l107.9 19.8c5.3 1 9.8 4.6 11.9 9.6s1.5 10.7-1.6 15.2L446.9 256l62.3 90.3c3.1 4.5 3.7 10.2 1.6 15.2s-6.6 8.6-11.9 9.6L391 391 371.1 498.9c-1 5.3-4.6 9.8-9.6 11.9s-10.7 1.5-15.2-1.6L256 446.9l-90.3 62.3c-4.5 3.1-10.2 3.7-15.2 1.6s-8.6-6.6-9.6-11.9L121 391 13.1 371.1c-5.3-1-9.8-4.6-11.9-9.6s-1.5-10.7 1.6-15.2L65.1 256 2.8 165.7c-3.1-4.5-3.7-10.2-1.6-15.2s6.6-8.6 11.9-9.6L121 121 140.9 13.1c1-5.3 4.6-9.8 9.6-11.9s10.7-1.5 15.2 1.6L256 65.1 346.3 2.8c4.5-3.1 10.2-3.7 15.2-1.6zM160 256a96 96 0 1 1 192 0 96 96 0 1 1 -192 0zm224 0a128 128 0 1 0 -256 0 128 128 0 1 0 256 0z"></path></symbol><symbol id="i-camera" viewBox="0 0 512 512"><path d="M149.1 64.8L138.7 96 64 96C28.7 96 0 124.7 0 160L0 416c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-256c0-35.3-28.7-64-64-64l-74.7 0L362.9 64.8C356.4 45.2 338.1 32 317.4 32L194.6 32c-20.7 0-39 13.2-45.5 32.8zM256 192a96 96 0 1 1 0 192 96 96 0 1 1 0-192z"></path></symbol><symbol id="i-toilet-paper" viewBox="0 0 640 512"><path d="M444.2 0C397.2 49.6 384 126.5 384 192c0 158.8-27.3 247-42.7 283.9c-10 24-33.2 36.1-55.4 36.1L48 512c-11.5 0-22.2-6.2-27.8-16.2s-5.6-22.3 .4-32.2c9.8-17.7 15.4-38.2 20.5-57.7C52.3 362.8 64 293.5 64 192C64 86 107 0 160 0L444.2 0zM512 384c-53 0-96-86-96-192S459 0 512 0s96 86 96 192s-43 192-96 192zm0-128c17.7 0 32-28.7 32-64s-14.3-64-32-64s-32 28.7-32 64s14.3 64 32 64zM144 208a16 16 0 1 0 -32 0 16 16 0 1 0 32 0zm64 0a16 16 0 1 0 -32 0 16 16 0 1 0 32 0zm48 16a16 16 0 1 0 0-32 16 16 0 1 0 0 32zm80-16a16 16 0 1 0 -32 0 16 16 0 1 0 32 0z"></path></symbol><symbol id="i-pills" viewBox="0 0 576 512"><path d="M112 96c-26.5 0-48 21.5-48 48l0 112 96 0 0-112c0-26.5-21.5-48-48-48zM0 144C0 82.1 50.1 32 112 32s112 50.1 112 112l0 224c0 61.9-50.1 112-112 112S0 429.9 0 368L0 144zM554.9 399.4c-7.1 12.3-23.7 13.1-33.8 3.1L333.5 214.9c-10-10-9.3-26.7 3.1-33.8C360 167.7 387.1 160 416 160c88.4 0 160 71.6 160 160c0 28.9-7.7 56-21.1 79.4zm-59.5 59.5C472 472.3 444.9 480 416 480c-88.4 0-160-71.6-160-160c0-28.9 7.7-56 21.1-79.4c7.1-12.3 23.7-13.1 33.8-3.1L498.5 425.1c10 10 9.3 26.7-3.1 33.8z"></path></symbol></svg>
 <a class="skip" href="#main">Inicio ↓</a>
 
 <header class="hdr">
@@ -88,201 +89,237 @@
       <h2>Itinerario</h2>
       <ol class="days">
         <li class="dayx dc0">
-          <details class="day" data-day="1" open="">
+          <div class="day-marker"><span class="day-n">1</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="1" open="">
             <summary>
-              <span class="day-n">1</span>
               <span class="day-h">
                 <span class="day-t">Vuelo de Santa Cruz a Sucre</span>
               </span>
             </summary>
-            <div class="prose"><p>Tomará un vuelo de Santa Cruz a Sucre y luego será transportado a su alojamiento en Sucre (toma casi 1 hora para llegar a la parte central de la ciudad).<br><br><br></p></div>
+            <div class="day-body">
+              <div class="prose"><p>Tomará un vuelo de Santa Cruz a Sucre y luego será transportado a su alojamiento en Sucre (toma casi 1 hora para llegar a la parte central de la ciudad).<br><br><br></p></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc1">
-          <details class="day" data-day="2">
+          <div class="day-marker"><span class="day-n">2</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="2">
             <summary>
-              <span class="day-n">2</span>
               <span class="day-h">
                 <span class="day-t">Full Day en Sucre</span>
               </span>
             </summary>
-            <div class="prose"><p>Después del desayuno, iremos a visitar el <strong>Palacio de la Glorieta</strong> y el <strong>cementerio local</strong>. Luego, tendremos tiempo para almorzar. Posteriormente, iremos a visitar el <strong>Parque Cretácico</strong> o <strong>Casa de la Libertad</strong> y el <strong>Mercado local</strong>. Al final del día, nos dirigiremos a <strong>La Recoleta</strong>, donde tendrá una linda vista durante el atardecer. Luego, retornaremos a nuestro hospedaje.<br><br><br></p></div>
+            <div class="day-body">
+              <div class="prose"><p>Después del desayuno, iremos a visitar el <strong>Palacio de la Glorieta</strong> y el <strong>cementerio local</strong>. Luego, tendremos tiempo para almorzar. Posteriormente, iremos a visitar el <strong>Parque Cretácico</strong> o <strong>Casa de la Libertad</strong> y el <strong>Mercado local</strong>. Al final del día, nos dirigiremos a <strong>La Recoleta</strong>, donde tendrá una linda vista durante el atardecer. Luego, retornaremos a nuestro hospedaje.<br><br><br></p></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc2">
-          <details class="day" data-day="3">
+          <div class="day-marker"><span class="day-n">3</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="3">
             <summary>
-              <span class="day-n">3</span>
               <span class="day-h">
                 <span class="day-t">Viaje a Potosí + Casa de la Moneda</span>
               </span>
             </summary>
-            <div class="prose"><p>Después del desayuno, viajaremos a Potosí (toma alrededor de 3 horas), allí almorzaremos y por la tarde nos dirigiremos a la <strong>Casa de la Moneda</strong>, luego tendrá tiempo libre. para caminar por esta ciudad colonial. <br><br></p></div>
+            <div class="day-body">
+              <div class="prose"><p>Después del desayuno, viajaremos a Potosí (toma alrededor de 3 horas), allí almorzaremos y por la tarde nos dirigiremos a la <strong>Casa de la Moneda</strong>, luego tendrá tiempo libre. para caminar por esta ciudad colonial. <br><br></p></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc3">
-          <details class="day" data-day="4">
+          <div class="day-marker"><span class="day-n">4</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="4">
             <summary>
-              <span class="day-n">4</span>
               <span class="day-h">
                 <span class="day-t">Tour a las Minas + Viaje a Sucre</span>
               </span>
             </summary>
-            <div class="prose"><p>Temprano en la mañana (alrededor de las 07:00), haremos el <strong>viaje minero para visitar el Cerro Rico de Potosí</strong>, durante este viaje ingresarás a la mina y verás cómo es el trabajo por dentro. Después de eso, veremos un poco sobre el proceso del mineral una vez que es sacado de la mina. Este viaje dura alrededor de 5 a 6 horas, después de eso, iremos a almorzar.</p><p>Después del almuerzo, viajaremos a Tupiza y nos quedaremos allí, toma alrededor de 3.5 horas.</p></div>
+            <div class="day-body">
+              <div class="prose"><p>Temprano en la mañana (alrededor de las 07:00), haremos el <strong>viaje minero para visitar el Cerro Rico de Potosí</strong>, durante este viaje ingresarás a la mina y verás cómo es el trabajo por dentro. Después de eso, veremos un poco sobre el proceso del mineral una vez que es sacado de la mina. Este viaje dura alrededor de 5 a 6 horas, después de eso, iremos a almorzar.</p><p>Después del almuerzo, viajaremos a Tupiza y nos quedaremos allí, toma alrededor de 3.5 horas.</p></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc4">
-          <details class="day" data-day="5">
+          <div class="day-marker"><span class="day-n">5</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="5">
             <summary>
-              <span class="day-n">5</span>
               <span class="day-h">
                 <span class="day-t">Full Day en los Cañones de Tupiza</span>
               </span>
             </summary>
-            <div class="prose"><p>Después del desayuno, visitaremos los alrededores de este bonito pueblo, rodeado de montañas de colores. Al sur de la ciudad se encuentran <strong>Puerta del Diablo, Valle de los machos y Cañón del Inca</strong>, que son formaciones rocosas a las que se les llama el viejo oeste boliviano por el color de las rocas. y las peculiares formaciones que se pueden observar. Una buena forma de visitar estos atractivos es a caballo, es una experiencia increíble, pero si prefieres hacerlo en auto, también podemos hacerlo.</p><p>Luego haremos un agradable trekking al <strong>Cañón del Duende</strong>,donde verás muchas formaciones rocosas, pero especialmente la entrada de este cañón. que parece un Arco del Triunfo natural.</p><p>Luego nos dirigiremos a visitar <strong>Toroyoj, La Torre y Entre Ríos</strong>, donde verás muchas formaciones rocosas, ríos y lindos escenarios para caminar y tomar fotos.</p><p>Finalmente, regresaremos a Tupiza al final del día, para pasar la noche.</p><br></div>
+            <div class="day-body">
+              <div class="prose"><p>Después del desayuno, visitaremos los alrededores de este bonito pueblo, rodeado de montañas de colores. Al sur de la ciudad se encuentran <strong>Puerta del Diablo, Valle de los machos y Cañón del Inca</strong>, que son formaciones rocosas a las que se les llama el viejo oeste boliviano por el color de las rocas. y las peculiares formaciones que se pueden observar. Una buena forma de visitar estos atractivos es a caballo, es una experiencia increíble, pero si prefieres hacerlo en auto, también podemos hacerlo.</p><p>Luego haremos un agradable trekking al <strong>Cañón del Duende</strong>,donde verás muchas formaciones rocosas, pero especialmente la entrada de este cañón. que parece un Arco del Triunfo natural.</p><p>Luego nos dirigiremos a visitar <strong>Toroyoj, La Torre y Entre Ríos</strong>, donde verás muchas formaciones rocosas, ríos y lindos escenarios para caminar y tomar fotos.</p><p>Finalmente, regresaremos a Tupiza al final del día, para pasar la noche.</p><br></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc5">
-          <details class="day" data-day="6">
+          <div class="day-marker"><span class="day-n">6</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="6">
             <summary>
-              <span class="day-n">6</span>
               <span class="day-h">
                 <span class="day-t">Tupiza → Sillar → Ciudad del Encanto → Ciudad de Roma → Guadalupe</span>
               </span>
             </summary>
-            <div class="prose">Hoy visitarás la <b>Quebrada de Palala</b>, una espectacular formación rocosa irregular, formada durante muchos años por la intensa erosión de la ladera de la montaña. Después de esto, se dirigirá a <b>El Sillar</b> donde tendrá unos minutos para salir y disfrutar de este espectacular paisaje antes de continuar a través de Nazarenito, una pequeña comunidad minera de oro. Luego nos dirigiremos a visitar <b>Ciudad del Encanto</b>, donde verá impresionantes formaciones rocosas. Luego llegará a <b>San Pablo de Lípez (4250m)</b>, después iremos a visitar <strong>Palacio Quemado</strong>, antes de llegar a <strong>Guadalupe</strong>, donde pasaremos la noche. Durante la tarde, veremos <strong>Ciudad de Roma</strong>, desde un mirador, donde encontrarán muchas formaciones rocosas.<strong>Opciones Comfort y Deluxe:</strong> Regresaremos a San Pablo de Lípez para alojarnos allí en un Hospedaje Básico con baño privado. <br><br></div>
+            <div class="day-body">
+              <div class="prose">Hoy visitarás la <b>Quebrada de Palala</b>, una espectacular formación rocosa irregular, formada durante muchos años por la intensa erosión de la ladera de la montaña. Después de esto, se dirigirá a <b>El Sillar</b> donde tendrá unos minutos para salir y disfrutar de este espectacular paisaje antes de continuar a través de Nazarenito, una pequeña comunidad minera de oro. Luego nos dirigiremos a visitar <b>Ciudad del Encanto</b>, donde verá impresionantes formaciones rocosas. Luego llegará a <b>San Pablo de Lípez (4250m)</b>, después iremos a visitar <strong>Palacio Quemado</strong>, antes de llegar a <strong>Guadalupe</strong>, donde pasaremos la noche. Durante la tarde, veremos <strong>Ciudad de Roma</strong>, desde un mirador, donde encontrarán muchas formaciones rocosas.<strong>Opciones Comfort y Deluxe:</strong> Regresaremos a San Pablo de Lípez para alojarnos allí en un Hospedaje Básico con baño privado. <br><br></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc6">
-          <details class="day" data-day="7">
+          <div class="day-marker"><span class="day-n">7</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="7">
             <summary>
-              <span class="day-n">7</span>
               <span class="day-h">
                 <span class="day-t">Guadalupe → Laguna Amarilla → Laguna Celeste → Quetena</span>
               </span>
             </summary>
-            <div class="prose">Después del desayuno, regresaremos a San Pablo de Lípez y luego nos dirigiremos a Relave, un pequeño pueblo de la región. Luego nos dirigiremos a la <strong>Laguna Amarilla</strong> y a la <strong>Laguna Celeste</strong>, que se encuentra a los pies del Volcán Uturuncu. Después del almuerzo, viajaremos alrededor de 2 horas para llegar a Quetena y pasar nuestra segunda noche.</div>
+            <div class="day-body">
+              <div class="prose">Después del desayuno, regresaremos a San Pablo de Lípez y luego nos dirigiremos a Relave, un pequeño pueblo de la región. Luego nos dirigiremos a la <strong>Laguna Amarilla</strong> y a la <strong>Laguna Celeste</strong>, que se encuentra a los pies del Volcán Uturuncu. Después del almuerzo, viajaremos alrededor de 2 horas para llegar a Quetena y pasar nuestra segunda noche.</div>
+            </div>
           </details>
         </li>
         <li class="dayx dc0">
-          <details class="day" data-day="8">
+          <div class="day-marker"><span class="day-n">8</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="8">
             <summary>
-              <span class="day-n">8</span>
               <span class="day-h">
                 <span class="day-t">Quetena → Laguna Kollpa → Laguna Verde → Laguna Colorada</span>
               </span>
             </summary>
-            <div class="prose">Después del desayuno, continuaremos nuestro viaje cruzando dos pequeñas lagunas, <strong>Laguna Hedionda</strong> y <strong>Laguna Kollpa</strong>. Luego, llegaremos a <strong>Polques, las aguas termales</strong> donde podrá nadar un rato. Luego, conduciremos durante 15 min para llegar al <b>Desierto de Dalí</b>, un lugar con montañas de colores surrealistas, que recuerdan a las fotos de Salvador Dalí y formaciones rocosas de lava petrificada. Luego visitaremos la <b>Laguna Verde</b> (4250 m.s.n.m.), la cual presenta una coloración verde esmeralda debido al contenido de arsénico y magnesio en sus aguas. Se encuentra a los pies del Volcán Licancabur (5868m), que representa la frontera entre Chile y Bolivia. Luego, viajaremos de regreso a las aguas termales para almorzar (toma alrededor de 1 hora). Después del almuerzo, nos dirigiremos a los <b>Géiseres “Sol de Mañana”</b> (5000m sobre el nivel del mar). Luego pasaremos alrededor de 1 hora en <b>Laguna Colorada</b> y finalmente nos quedaremos allí.</div>
+            <div class="day-body">
+              <div class="prose">Después del desayuno, continuaremos nuestro viaje cruzando dos pequeñas lagunas, <strong>Laguna Hedionda</strong> y <strong>Laguna Kollpa</strong>. Luego, llegaremos a <strong>Polques, las aguas termales</strong> donde podrá nadar un rato. Luego, conduciremos durante 15 min para llegar al <b>Desierto de Dalí</b>, un lugar con montañas de colores surrealistas, que recuerdan a las fotos de Salvador Dalí y formaciones rocosas de lava petrificada. Luego visitaremos la <b>Laguna Verde</b> (4250 m.s.n.m.), la cual presenta una coloración verde esmeralda debido al contenido de arsénico y magnesio en sus aguas. Se encuentra a los pies del Volcán Licancabur (5868m), que representa la frontera entre Chile y Bolivia. Luego, viajaremos de regreso a las aguas termales para almorzar (toma alrededor de 1 hora). Después del almuerzo, nos dirigiremos a los <b>Géiseres “Sol de Mañana”</b> (5000m sobre el nivel del mar). Luego pasaremos alrededor de 1 hora en <b>Laguna Colorada</b> y finalmente nos quedaremos allí.</div>
+            </div>
           </details>
         </li>
         <li class="dayx dc1">
-          <details class="day" data-day="9">
+          <div class="day-marker"><span class="day-n">9</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="9">
             <summary>
-              <span class="day-n">9</span>
               <span class="day-h">
                 <span class="day-t">Laguna Colorada → Lagunas Altiplánicas → Ollague → Villamar</span>
               </span>
             </summary>
-            <div class="prose">Después del desayuno, saldrá de Huayllajara a las 07:30 para dirigirse al Desierto de Siloli, iremos a visitar el famoso <strong>Árbol de Piedra</strong>, uno de los atractivos turísticos más visitados de la zona. Luego de visitar Árbol de Piedra, a unos 20 minutos de allí, llegaremos a <strong>Laguna Honda</strong> (4170 msnm), que ofrece un panorama espectacular. LA siguiente es <strong>Laguna Hedionda</strong> a 4250 MASL; las aguas saturadas de azufre de la laguna desprenden un olor increíble que se puede oler a varios kilómetros a la redonda. Luego de esto pasaremos por la <strong>Laguna Cañapa</strong> (4265 msnm), ubicada al pie del Nevado Cañapa; es la más pequeña y profunda de las lagunas circundantes y será la última laguna que vamos a visitar. Luego, alrededor del mediodía llegaremos a un antiguo flujo de lava y al <strong>mirador del Volcán Ollague</strong> (5865 msnm), un volcán cuyo cráter libera constantemente pequeñas cantidades de humo. Finalmente, nos dirigiremos a Villamar, para quedarnos allí.</div>
+            <div class="day-body">
+              <div class="prose">Después del desayuno, saldrá de Huayllajara a las 07:30 para dirigirse al Desierto de Siloli, iremos a visitar el famoso <strong>Árbol de Piedra</strong>, uno de los atractivos turísticos más visitados de la zona. Luego de visitar Árbol de Piedra, a unos 20 minutos de allí, llegaremos a <strong>Laguna Honda</strong> (4170 msnm), que ofrece un panorama espectacular. LA siguiente es <strong>Laguna Hedionda</strong> a 4250 MASL; las aguas saturadas de azufre de la laguna desprenden un olor increíble que se puede oler a varios kilómetros a la redonda. Luego de esto pasaremos por la <strong>Laguna Cañapa</strong> (4265 msnm), ubicada al pie del Nevado Cañapa; es la más pequeña y profunda de las lagunas circundantes y será la última laguna que vamos a visitar. Luego, alrededor del mediodía llegaremos a un antiguo flujo de lava y al <strong>mirador del Volcán Ollague</strong> (5865 msnm), un volcán cuyo cráter libera constantemente pequeñas cantidades de humo. Finalmente, nos dirigiremos a Villamar, para quedarnos allí.</div>
+            </div>
           </details>
         </li>
         <li class="dayx dc2">
-          <details class="day" data-day="10">
+          <div class="day-marker"><span class="day-n">10</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="10">
             <summary>
-              <span class="day-n">10</span>
               <span class="day-h">
                 <span class="day-t">Villamar → Italia Perdida → Laguna Catal → Candelaria</span>
               </span>
             </summary>
-            <div class="prose">Después del desayuno, comenzaremos a visitar <b>Valle de Rocas</b>, donde verá muchas formaciones rocosas como la <b>Copa del Mundo</b> y <b>El Camello</b>. Luego iremos a <b>Italia Perdida</b>, dónde tendrás tiempo para caminar alrededor de las rocas. Luego nos dirigiremos a <b>Laguna Catal o Laguna Negra</b>. A continuación se encuentra el <b>Cañón de la Anaconda</b> que es un cañón por donde corre el río Anaconda. Algunos pueblos como <b>San Agustín y Julaca</b> serán atravesados para llegar a <b>Villa Candelaria</b> para dormir ahí. Esta noche te alojarás en un alojamiento básico de sal. <br><br></div>
+            <div class="day-body">
+              <div class="prose">Después del desayuno, comenzaremos a visitar <b>Valle de Rocas</b>, donde verá muchas formaciones rocosas como la <b>Copa del Mundo</b> y <b>El Camello</b>. Luego iremos a <b>Italia Perdida</b>, dónde tendrás tiempo para caminar alrededor de las rocas. Luego nos dirigiremos a <b>Laguna Catal o Laguna Negra</b>. A continuación se encuentra el <b>Cañón de la Anaconda</b> que es un cañón por donde corre el río Anaconda. Algunos pueblos como <b>San Agustín y Julaca</b> serán atravesados para llegar a <b>Villa Candelaria</b> para dormir ahí. Esta noche te alojarás en un alojamiento básico de sal. <br><br></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc3">
-          <details class="day" data-day="11">
+          <div class="day-marker"><span class="day-n">11</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="11">
             <summary>
-              <span class="day-n">11</span>
               <span class="day-h">
                 <span class="day-t">Candelaria → Isla Incahuasi → Garci Mendoza</span>
               </span>
             </summary>
-            <div class="prose">Hoy cruzaremos el inmenso <b>Salar de Uyuni</b> (3650 m.s.n.m.) temprano en la mañana para ver el <b>Amanecer en el Salar de Uyuni</b> Con 12,000 km2, el Salar de Uyuni es la llanura de sal más grande del mundo y se extiende en todas direcciones hasta donde alcanza la vista. Desde aquí se puede ver el volcán Tunupa sobresaliendo de manera impresionante. Las salinas están formadas por 11 capas separadas con un espesor que oscila entre 2 y 10 m. La profundidad del salar es de 120 metros y con ello es la mayor reserva de minerales como litio, magnesio, potasio, nitrógeno, fósforo y bórax del mundo. Tiene 14 islas pequeñas, la más importante es la <b>Isla Incahuasi</b>. Alrededor de la isla, puedes ver <b>Ojos de Agua</b>, estos son manantiales que actúan como poros de las salinas. Dejando el salar, iremos a la parte norte del salar para ir a <strong>Garci Mendoza</strong> para dormir ahí. <br><br></div>
+            <div class="day-body">
+              <div class="prose">Hoy cruzaremos el inmenso <b>Salar de Uyuni</b> (3650 m.s.n.m.) temprano en la mañana para ver el <b>Amanecer en el Salar de Uyuni</b> Con 12,000 km2, el Salar de Uyuni es la llanura de sal más grande del mundo y se extiende en todas direcciones hasta donde alcanza la vista. Desde aquí se puede ver el volcán Tunupa sobresaliendo de manera impresionante. Las salinas están formadas por 11 capas separadas con un espesor que oscila entre 2 y 10 m. La profundidad del salar es de 120 metros y con ello es la mayor reserva de minerales como litio, magnesio, potasio, nitrógeno, fósforo y bórax del mundo. Tiene 14 islas pequeñas, la más importante es la <b>Isla Incahuasi</b>. Alrededor de la isla, puedes ver <b>Ojos de Agua</b>, estos son manantiales que actúan como poros de las salinas. Dejando el salar, iremos a la parte norte del salar para ir a <strong>Garci Mendoza</strong> para dormir ahí. <br><br></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc4">
-          <details class="day" data-day="12">
+          <div class="day-marker"><span class="day-n">12</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="12">
             <summary>
-              <span class="day-n">12</span>
               <span class="day-h">
                 <span class="day-t">Garci Mendoza → Chipaya → Sajama</span>
               </span>
             </summary>
-            <div class="prose"><p>A las 7:30 luego del desayuno nos dirigiremos al mirador de <b>Coipasa</b> (Coipasa la segunda sal de Bolivia con aproximadamente 2500 km2 de la misma época del Salar de Uyuni).</p><p>Continuando el recorrido nos dirigimos al antiguo pueblo de <b>Chipayas</b>, el arribo a este lugar nos tomará una hora y 20 minutos aproximadamente, en el lugar apreciaremos las casas de esta cultura la cual tiene una similitud de hornos Aquí haremos una parada de 30 minutos para tomar fotografías.</p><p>Después de esto, conduciremos alrededor de dos horas y 30 minutos hasta Río Lauca, donde apreciaremos la laguna <b>Sakewa.</b></p><p>Como segunda parada en Río Lauca serán los <b>Chullpares</b> de culturas milenarias, nos tomará 20 minutos llegar a este lugar donde tendremos 15 minutos de fotografía, continuando hacia el norte iremos ver la segunda laguna denominada <b>Macaya</b> de las mismas características de la primera pero con una extensión de 6km2.</p><p>Finalmente nos llevará alrededor de 2,5 horas llegar a <strong>Pueblo de Sajama</strong>.</p><br></div>
+            <div class="day-body">
+              <div class="prose"><p>A las 7:30 luego del desayuno nos dirigiremos al mirador de <b>Coipasa</b> (Coipasa la segunda sal de Bolivia con aproximadamente 2500 km2 de la misma época del Salar de Uyuni).</p><p>Continuando el recorrido nos dirigimos al antiguo pueblo de <b>Chipayas</b>, el arribo a este lugar nos tomará una hora y 20 minutos aproximadamente, en el lugar apreciaremos las casas de esta cultura la cual tiene una similitud de hornos Aquí haremos una parada de 30 minutos para tomar fotografías.</p><p>Después de esto, conduciremos alrededor de dos horas y 30 minutos hasta Río Lauca, donde apreciaremos la laguna <b>Sakewa.</b></p><p>Como segunda parada en Río Lauca serán los <b>Chullpares</b> de culturas milenarias, nos tomará 20 minutos llegar a este lugar donde tendremos 15 minutos de fotografía, continuando hacia el norte iremos ver la segunda laguna denominada <b>Macaya</b> de las mismas características de la primera pero con una extensión de 6km2.</p><p>Finalmente nos llevará alrededor de 2,5 horas llegar a <strong>Pueblo de Sajama</strong>.</p><br></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc5">
-          <details class="day" data-day="13">
+          <div class="day-marker"><span class="day-n">13</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="13">
             <summary>
-              <span class="day-n">13</span>
               <span class="day-h">
                 <span class="day-t">Sajama National Park</span>
               </span>
             </summary>
-            <div class="prose"><p>Luego del desayuno, exploraremos las maravillas del <b>Parque Nacional Sajama</b> y sus alrededores, donde se extiende el nevado volcán Sajama, (la montaña más alta de Bolivia ubicada a 6542 msnm).</p><p>Nos tomará 30 minutos llegar a ver la <b>laguna de Huayna Kota</b> donde nos detendremos por 15 minutos para observar los flamencos alimentándose en la laguna andina y las vicuñas. Aquí podemos tomar algunas fotos de este hermoso paisaje.</p><p>Continuando nuestro viaje hacia las <b>aguas termales</b> que se encuentran a 40 minutos, nos detendremos aquí durante aproximadamente una hora, para que tenga tiempo de nadar y almorzar.</p><p>Después del almuerzo, conduciremos aproximadamente una hora a los <b>géiseres</b>, en nuestro camino podremos ver los camélidos andinos como alpacas y llamas y también los gemelos nevados “Parinacota” y “Pomerape”. Llegando a los géiseres veremos la vaporización de las fumarolas, luego realizaremos una caminata hasta el <b>mirador de Huallaqueri</b>(4410m) desde donde tendremos una maravillosa panorámica del parque y el Sajama Volcán, donde tendremos un tiempo de 30 minutos para fotografías.</p><p>Continuando el recorrido nos dirigimos al <b>Bosque de las Queñuas</b>, la llegada a este lugar nos tomará 30 minutos aproximadamente, una subespecie endémica de la región, que es el tallo que crece a mayor altura del mundo, y disfrutaremos observando la vida silvestre de camélidos (vicuñas, llamas, alpacas). Aquí tendremos una pequeña caminata apreciando el hermoso paisaje. Finalmente regresaremos a nuestro alojamiento.</p></div>
+            <div class="day-body">
+              <div class="prose"><p>Luego del desayuno, exploraremos las maravillas del <b>Parque Nacional Sajama</b> y sus alrededores, donde se extiende el nevado volcán Sajama, (la montaña más alta de Bolivia ubicada a 6542 msnm).</p><p>Nos tomará 30 minutos llegar a ver la <b>laguna de Huayna Kota</b> donde nos detendremos por 15 minutos para observar los flamencos alimentándose en la laguna andina y las vicuñas. Aquí podemos tomar algunas fotos de este hermoso paisaje.</p><p>Continuando nuestro viaje hacia las <b>aguas termales</b> que se encuentran a 40 minutos, nos detendremos aquí durante aproximadamente una hora, para que tenga tiempo de nadar y almorzar.</p><p>Después del almuerzo, conduciremos aproximadamente una hora a los <b>géiseres</b>, en nuestro camino podremos ver los camélidos andinos como alpacas y llamas y también los gemelos nevados “Parinacota” y “Pomerape”. Llegando a los géiseres veremos la vaporización de las fumarolas, luego realizaremos una caminata hasta el <b>mirador de Huallaqueri</b>(4410m) desde donde tendremos una maravillosa panorámica del parque y el Sajama Volcán, donde tendremos un tiempo de 30 minutos para fotografías.</p><p>Continuando el recorrido nos dirigimos al <b>Bosque de las Queñuas</b>, la llegada a este lugar nos tomará 30 minutos aproximadamente, una subespecie endémica de la región, que es el tallo que crece a mayor altura del mundo, y disfrutaremos observando la vida silvestre de camélidos (vicuñas, llamas, alpacas). Aquí tendremos una pequeña caminata apreciando el hermoso paisaje. Finalmente regresaremos a nuestro alojamiento.</p></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc6">
-          <details class="day" data-day="14">
+          <div class="day-marker"><span class="day-n">14</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="14">
             <summary>
-              <span class="day-n">14</span>
               <span class="day-h">
                 <span class="day-t">Curahuara de Carangas → la Paz</span>
               </span>
             </summary>
-            <div class="prose"><p>Después del desayuno, a las 8:00 continuaremos nuestro viaje y viajaremos a la ciudad de La Paz, en el camino visitaremos la iglesia colonial de <b>Curahuara de Carangas</b>, (nos llevará dos horas llegar ) considerada como la “Capilla Sixtina del Altiplano” debido a la calidad de las obras de arte que se encuentran en su interior como las pinturas que llenan las paredes y en varios de los frescos se representan escenas bíblicas. Nos detendremos durante 30 minutos y tomaremos algunas fotografías.</p><p>Luego conduciremos alrededor de 40 minutos hasta <b>Rocas Volcánicas</b>, estas rocas tienen un tipo de lava silícea y oxidación roja, su forma se debe a la erosión del viento. Aquí haremos un descanso para un almuerzo campestre.</p><p>Continuando por la carretera internacional Patacamaya-Tambo Quemado podemos observar construcciones rectangulares de adobe denominadas <b>Chullpares de Pataj Chullpa</b>, donde encontrarás restos óseos de momias; A la vez se aprecian vestigios de las ropas con que los pobladores enterraban a sus muertos.</p><p>Finalmente, llegaremos a La Paz alrededor de las 16:00 para quedarnos allí.</p></div>
+            <div class="day-body">
+              <div class="prose"><p>Después del desayuno, a las 8:00 continuaremos nuestro viaje y viajaremos a la ciudad de La Paz, en el camino visitaremos la iglesia colonial de <b>Curahuara de Carangas</b>, (nos llevará dos horas llegar ) considerada como la “Capilla Sixtina del Altiplano” debido a la calidad de las obras de arte que se encuentran en su interior como las pinturas que llenan las paredes y en varios de los frescos se representan escenas bíblicas. Nos detendremos durante 30 minutos y tomaremos algunas fotografías.</p><p>Luego conduciremos alrededor de 40 minutos hasta <b>Rocas Volcánicas</b>, estas rocas tienen un tipo de lava silícea y oxidación roja, su forma se debe a la erosión del viento. Aquí haremos un descanso para un almuerzo campestre.</p><p>Continuando por la carretera internacional Patacamaya-Tambo Quemado podemos observar construcciones rectangulares de adobe denominadas <b>Chullpares de Pataj Chullpa</b>, donde encontrarás restos óseos de momias; A la vez se aprecian vestigios de las ropas con que los pobladores enterraban a sus muertos.</p><p>Finalmente, llegaremos a La Paz alrededor de las 16:00 para quedarnos allí.</p></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc0">
-          <details class="day" data-day="15">
+          <div class="day-marker"><span class="day-n">15</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="15">
             <summary>
-              <span class="day-n">15</span>
               <span class="day-h">
                 <span class="day-t">City Tour en la Paz</span>
               </span>
             </summary>
-            <div class="prose"><p>Hoy haremos un city tour por La Paz, durante el recorrido visitarás el <b>Mirador Killi Killi</b>, desde donde podrás apreciar extraordinarias vistas de la ciudad de La Paz.</p><p>Luego, haremos una parada en la <b>Plaza Murillo</b> que se encuentra en el centro de la ciudad de La Paz, en ella se encuentra el Palacio Presidencial también conocido como Palacio Quemado (palacio quemado), debido a la cantidad de veces que fue quemado. Luego continuaremos visitando la <b>Plaza Mayor de San Francisco</b> está ubicada en el centro de la ciudad de La Paz. Es un atrio urbano que se despliega frente a la Basílica de San Francisco y el Centro Cultural Museo de San Francisco.</p><p>Después nos dirigiremos al <b>Mercado de las Brujas</b> es un mercadillo situado en la calle Linares en el centro de la ciudad, en las inmediaciones de la Basílica de San Francisco. Entre las principales mercancías que se venden en el Mercado de las Brujas, dirigido por hechiceros locales conocidos como yatiris, se incluyen pócimas, ranas secas, plantas medicinales como la escoba y armadillos utilizados en los rituales andinos.</p><p>Durante la tarde, haremos un viaje de ida y vuelta a El Alto en <b>Teleférico</b> (teleférico), donde tendrá lindas vistas de la ciudad desde una perspectiva diferente.</p></div>
+            <div class="day-body">
+              <div class="prose"><p>Hoy haremos un city tour por La Paz, durante el recorrido visitarás el <b>Mirador Killi Killi</b>, desde donde podrás apreciar extraordinarias vistas de la ciudad de La Paz.</p><p>Luego, haremos una parada en la <b>Plaza Murillo</b> que se encuentra en el centro de la ciudad de La Paz, en ella se encuentra el Palacio Presidencial también conocido como Palacio Quemado (palacio quemado), debido a la cantidad de veces que fue quemado. Luego continuaremos visitando la <b>Plaza Mayor de San Francisco</b> está ubicada en el centro de la ciudad de La Paz. Es un atrio urbano que se despliega frente a la Basílica de San Francisco y el Centro Cultural Museo de San Francisco.</p><p>Después nos dirigiremos al <b>Mercado de las Brujas</b> es un mercadillo situado en la calle Linares en el centro de la ciudad, en las inmediaciones de la Basílica de San Francisco. Entre las principales mercancías que se venden en el Mercado de las Brujas, dirigido por hechiceros locales conocidos como yatiris, se incluyen pócimas, ranas secas, plantas medicinales como la escoba y armadillos utilizados en los rituales andinos.</p><p>Durante la tarde, haremos un viaje de ida y vuelta a El Alto en <b>Teleférico</b> (teleférico), donde tendrá lindas vistas de la ciudad desde una perspectiva diferente.</p></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc1">
-          <details class="day" data-day="16">
+          <div class="day-marker"><span class="day-n">16</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="16">
             <summary>
-              <span class="day-n">16</span>
               <span class="day-h">
                 <span class="day-t">la Paz → Tiwanaku → Copacabana</span>
               </span>
             </summary>
-            <div class="prose"><p>Después del desayuno, viajaremos al centro arqueológico de <strong>Tiahuanaco-Tiwanaku</strong>. El tiempo de viaje de La Paz a Tiahuanaco – Tiwanaku es de 2 horas aproximadamente.</p><p>Con la entrada a Tiwanaku se pueden visitar dos museos dentro del recinto. No se permiten fotografías dentro de los museos.</p><p>En el interior del Museo Lítico podemos admirar el monumental <b>Monolito Bennett</b>, erróneamente llamado «de la Pachamama». La <b>Pirámide de Akapana</b> era una pirámide de 800 m. de perímetro y 18 m. de altura formado por 7 terrazas aterrazadas. <b>Puerta del Sol</b> es el atractivo más importante de Tiahuanaco, tiene una imagen del Dios Sol sosteniendo un cetro con figuras de pájaros en cada mano. <b>Kalasasaya</b> o Templo de los Altos de Piedra, tiene un diseño exacto ligado a la astrología, desde este sitio se comprobaban con la duración del año solar y el cambio de cada estación. El <b>Monolito Ponce</b> lleva el nombre del arqueólogo boliviano (Carlos Ponce) que lo descubrió en 1957. Es una de las figuras mejor logradas y conservadas de todo Tiahuanaco.</p><p>Al finalizar nuestra visita al centro arqueológico, podremos disfrutar de un almuerzo. Continuaremos nuestro viaje hacia Copacabana, que nos llevará aproximadamente 3 horas de viaje. Una vez allí, visitaremos la <b>Catedral de Copacabana</b>y<b>El calvario</b>quese encuentra en la cima de una colina a 900 metros del centro de Copacabana, la subida es una tradición que tienen los romeros especialmente por Semana Santa o el día de la Virgen.</p></div>
+            <div class="day-body">
+              <div class="prose"><p>Después del desayuno, viajaremos al centro arqueológico de <strong>Tiahuanaco-Tiwanaku</strong>. El tiempo de viaje de La Paz a Tiahuanaco – Tiwanaku es de 2 horas aproximadamente.</p><p>Con la entrada a Tiwanaku se pueden visitar dos museos dentro del recinto. No se permiten fotografías dentro de los museos.</p><p>En el interior del Museo Lítico podemos admirar el monumental <b>Monolito Bennett</b>, erróneamente llamado «de la Pachamama». La <b>Pirámide de Akapana</b> era una pirámide de 800 m. de perímetro y 18 m. de altura formado por 7 terrazas aterrazadas. <b>Puerta del Sol</b> es el atractivo más importante de Tiahuanaco, tiene una imagen del Dios Sol sosteniendo un cetro con figuras de pájaros en cada mano. <b>Kalasasaya</b> o Templo de los Altos de Piedra, tiene un diseño exacto ligado a la astrología, desde este sitio se comprobaban con la duración del año solar y el cambio de cada estación. El <b>Monolito Ponce</b> lleva el nombre del arqueólogo boliviano (Carlos Ponce) que lo descubrió en 1957. Es una de las figuras mejor logradas y conservadas de todo Tiahuanaco.</p><p>Al finalizar nuestra visita al centro arqueológico, podremos disfrutar de un almuerzo. Continuaremos nuestro viaje hacia Copacabana, que nos llevará aproximadamente 3 horas de viaje. Una vez allí, visitaremos la <b>Catedral de Copacabana</b>y<b>El calvario</b>quese encuentra en la cima de una colina a 900 metros del centro de Copacabana, la subida es una tradición que tienen los romeros especialmente por Semana Santa o el día de la Virgen.</p></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc2">
-          <details class="day" data-day="17">
+          <div class="day-marker"><span class="day-n">17</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="17">
             <summary>
-              <span class="day-n">17</span>
               <span class="day-h">
                 <span class="day-t">Lago Titicaca</span>
               </span>
             </summary>
-            <div class="prose"><p>El lago Titicaca es el lago navegable más alto del mundo, ubicado en el altiplano andino de los Andes centrales, con una altitud promedio de 3812 msnm. entre los territorios de Perú y Bolivia. Su profundidad máxima se estima en 281 my su profundidad media se calcula en 107 m. Su nivel es irregular y aumenta durante el verano austral.</p><p>Después del desayuno, comenzamos nuestro recorrido hacia la <b>Isla del Sol</b>, cruzando el lago durante aproximadamente una hora y media hasta llegar a la parte sur de la Isla del Sol, donde visitamos el <b>Museo Arqueológico Restos de</b><b>Pilkokaina -Templo del Inca</b>, es un centro religioso. Luego una pequeña caminata por las <b>escaleras de Yumani</b> construidas por nuestros antepasados hasta llegar a la <b>fuente de la Juventud</b>, allí uno puede purificarse tomando un poco de agua sagrada, es Se cree que esta fuente es la fuente de la eterna juventud, también disfrutaremos de la belleza de ese hermoso <b>jardín Inca</b>, y nos quedaremos a pasar la noche en la Isla.</p></div>
+            <div class="day-body">
+              <div class="prose"><p>El lago Titicaca es el lago navegable más alto del mundo, ubicado en el altiplano andino de los Andes centrales, con una altitud promedio de 3812 msnm. entre los territorios de Perú y Bolivia. Su profundidad máxima se estima en 281 my su profundidad media se calcula en 107 m. Su nivel es irregular y aumenta durante el verano austral.</p><p>Después del desayuno, comenzamos nuestro recorrido hacia la <b>Isla del Sol</b>, cruzando el lago durante aproximadamente una hora y media hasta llegar a la parte sur de la Isla del Sol, donde visitamos el <b>Museo Arqueológico Restos de</b><b>Pilkokaina -Templo del Inca</b>, es un centro religioso. Luego una pequeña caminata por las <b>escaleras de Yumani</b> construidas por nuestros antepasados hasta llegar a la <b>fuente de la Juventud</b>, allí uno puede purificarse tomando un poco de agua sagrada, es Se cree que esta fuente es la fuente de la eterna juventud, también disfrutaremos de la belleza de ese hermoso <b>jardín Inca</b>, y nos quedaremos a pasar la noche en la Isla.</p></div>
+            </div>
           </details>
         </li>
         <li class="dayx dc3">
-          <details class="day" data-day="18">
+          <div class="day-marker"><span class="day-n">18</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="18">
             <summary>
-              <span class="day-n">18</span>
               <span class="day-h">
                 <span class="day-t">Retorno para la Paz o Viaje a Puno</span>
               </span>
             </summary>
-            <div class="prose"><p>Después del desayuno, regresaremos a Copacabana y luego regresaremos a La Paz o en caso de que desee continuar a Perú, podemos organizar el transporte a Puno.</p></div>
+            <div class="day-body">
+              <div class="prose"><p>Después del desayuno, regresaremos a Copacabana y luego regresaremos a La Paz o en caso de que desee continuar a Perú, podemos organizar el transporte a Puno.</p></div>
+            </div>
           </details>
         </li>
       </ol>
@@ -386,45 +423,58 @@
     </section>
 
     
-<section class="t-extra t-extra-excluded">
+<section class="t-extra" id="not-included">
   <h2>No incluido</h2>
   <div class="xcards">
     <div class="xcard">
-      <span class="xcard-ico"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v8M8 12h8"></path></svg></span>
-      <div class="xcard-body"><h3>Alimentos en Ciudades</h3><p>Alimentos no incluidos en Tupiza, Potosí, Sucre, La Paz, Copacabana y Titicaca</p>
-      </div>
+      <span class="xcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-utensils"></use></svg></span>
+      <h3>Alimentos en Ciudades</h3><p>Alimentos no incluidos en Tupiza, Potosí, Sucre, La Paz, Copacabana y Titicaca</p>
     </div>
     <div class="xcard">
-      <span class="xcard-ico"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v8M8 12h8"></path></svg></span>
-      <div class="xcard-body"><h3>Guía Inglés</h3><span class="xcard-amt">USD 1200 por grupo</span><p>Este costo es por todo el viaje y por todo el grupo y es totalmente opcional</p>
-      </div>
+      <span class="xcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-language"></use></svg></span>
+      <h3>Guía en inglés</h3><p>Este costo es por todo el viaje y por todo el grupo y es totalmente opcional</p><span class="xcard-badge">$1200 / grupo</span>
     </div>
     <div class="xcard">
-      <span class="xcard-ico"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v8M8 12h8"></path></svg></span>
-      <div class="xcard-body"><h3>Uso de baños públicos</h3><p>Cuando disponible. Alrededor de Bs 5-7 (1 USD) por uso</p>
-      </div>
+      <span class="xcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-restroom"></use></svg></span>
+      <h3>Baños públicos</h3><p>Cuando disponible. Alrededor de Bs 5-7 (1 USD) por uso</p>
     </div>
     <div class="xcard">
-      <span class="xcard-ico"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v8M8 12h8"></path></svg></span>
-      <div class="xcard-body"><h3>Propinas</h3><p>Esto es totalmente opcional y no hay un monto mínimo o máximo.</p>
-      </div>
+      <span class="xcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-hand-holding-heart"></use></svg></span>
+      <h3>Propinas</h3><p>Esto es totalmente opcional y no hay un monto mínimo o máximo.</p>
     </div>
     <div class="xcard">
-      <span class="xcard-ico"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 8v8M8 12h8"></path></svg></span>
-      <div class="xcard-body"><h3>Seguro de Viaje</h3>
-      </div>
+      <span class="xcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-shield-halved"></use></svg></span>
+      <h3>Seguro de Viaje</h3>
     </div>
   </div>
 </section>
-<section class="t-extra t-extra-bring">
+<section class="t-extra" id="what-to-bring">
   <h2>Qué llevar</h2>
-  <div class="tiles">
-    <div class="tile"><span class="tile-ico"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span>Warm clothes</span></div>
-    <div class="tile"><span class="tile-ico"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span>Zapatos confortables</span></div>
-    <div class="tile"><span class="tile-ico"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span>Protector Solar</span></div>
-    <div class="tile"><span class="tile-ico"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span>Lentes de sol</span></div>
-    <div class="tile"><span class="tile-ico"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span>Toalla</span></div>
-    <div class="tile"><span class="tile-ico"><svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"></path></svg></span><span>Productos de cuidado personal</span></div>
+  <div class="bcards">
+    <div class="bcard">
+      <span class="bcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-mitten"></use></svg></span>
+      <div><h3>Ropa abrigada</h3><p>Chaqueta de plumas, ropa térmica, guantes y gorro. En invierno las noches bajan a −25 °C.</p></div>
+    </div>
+    <div class="bcard">
+      <span class="bcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-shoe-prints"></use></svg></span>
+      <div><h3>Calzado para caminar</h3><p>Resistente, cerrado y con buen agarre. Nada de sandalias.</p></div>
+    </div>
+    <div class="bcard">
+      <span class="bcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-sun"></use></svg></span>
+      <div><h3>Protección solar</h3><p>Protector SPF 50+ y gafas polarizadas. La radiación es fuerte en altura y la sal refleja como un espejo.</p></div>
+    </div>
+    <div class="bcard">
+      <span class="bcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-camera"></use></svg></span>
+      <div><h3>Electrónica y energía</h3><p>Batería externa de gran capacidad y baterías de repuesto para la cámara. Solo hay electricidad unas horas por la noche.</p></div>
+    </div>
+    <div class="bcard">
+      <span class="bcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-toilet-paper"></use></svg></span>
+      <div><h3>Kit de higiene</h3><p>Papel higiénico, gel desinfectante, una toalla pequeña y tus artículos de aseo.</p></div>
+    </div>
+    <div class="bcard">
+      <span class="bcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-pills"></use></svg></span>
+      <div><h3>Medicación para la altura</h3><p>La ruta llega a 5.000 m. Consulta a tu médico antes del viaje; el mate de coca también ayuda.</p></div>
+    </div>
   </div>
 </section>
 
