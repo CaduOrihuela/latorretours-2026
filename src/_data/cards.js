@@ -1,0 +1,149 @@
+// Tarjetas de "No incluido" y "Qué llevar", con el contenido de la landing resumido y en los cinco idiomas.
+// Los importes no viven aquí: salen de lo que cada tour dice en la web actual.
+// Los iconos son nombres de Font Awesome (ver la lista ICONS en eleventy.config.js).
+export default {
+  units: {
+    en: { person: 'person', group: 'group', use: 'use' },
+    es: { person: 'persona', group: 'grupo', use: 'uso' },
+    pt: { person: 'pessoa', group: 'grupo', use: 'uso' },
+    fr: { person: 'personne', group: 'groupe', use: 'utilisation' },
+    it: { person: 'persona', group: 'gruppo', use: 'utilizzo' },
+  },
+
+  // Equivalente en bolivianos de las entradas, por importe en dólares (dato del dueño, 30-11-2026).
+  feesBs: { 32: '300–350' },
+
+  // Temas reconocidos en la lista "no incluido" de cada tour.
+  excluded: {
+    fees: {
+      icon: 'ticket-simple',
+      title: { en: 'Entrance fees', es: 'Entradas', pt: 'Entradas', fr: 'Droits d’entrée', it: 'Ingressi' },
+      text: {
+        en: 'Paid in cash along the route, in bolivianos. There are no ATMs: withdraw before you leave.',
+        es: 'Se pagan en efectivo durante la ruta, en bolivianos. No hay cajeros: retira antes de salir.',
+        pt: 'Pagas em dinheiro durante o roteiro, em bolivianos. Não há caixas eletrônicos: saque antes de sair.',
+        fr: 'À payer en espèces en cours de route, en bolivianos. Pas de distributeur : retirez de l’argent avant le départ.',
+        it: 'Si pagano in contanti lungo il percorso, in bolivianos. Non ci sono bancomat: prelevate prima di partire.',
+      },
+    },
+    english: {
+      icon: 'language',
+      title: { en: 'English-speaking guide', es: 'Guía en inglés', pt: 'Guia em inglês', fr: 'Guide anglophone', it: 'Guida in inglese' },
+      text: {
+        en: 'Your driver-guide speaks Spanish. English narration is optional, at a flat fee for the whole group.',
+        es: 'Tu conductor-guía habla español. La explicación en inglés es opcional, con una tarifa única para todo el grupo.',
+        pt: 'Seu motorista-guia fala espanhol. A explicação em inglês é opcional, com uma tarifa única para todo o grupo.',
+        fr: 'Votre chauffeur-guide parle espagnol. Les explications en anglais sont en option, à un tarif unique pour tout le groupe.',
+        it: 'L’autista-guida parla spagnolo. La spiegazione in inglese è facoltativa, con una tariffa unica per tutto il gruppo.',
+      },
+    },
+    bathrooms: {
+      icon: 'restroom',
+      badge: '~$1 / {use}',
+      title: { en: 'Public bathrooms', es: 'Baños públicos', pt: 'Banheiros públicos', fr: 'Toilettes publiques', it: 'Bagni pubblici' },
+      text: {
+        en: 'Scarce along the route. Carry toilet paper and coins (Bs 5–10).',
+        es: 'Hay pocos en la ruta. Lleva papel higiénico y monedas (Bs 5–10).',
+        pt: 'São poucos no roteiro. Leve papel higiênico e moedas (Bs 5–10).',
+        fr: 'Rares sur le parcours. Prévoyez du papier toilette et de la monnaie (Bs 5–10).',
+        it: 'Pochi lungo il percorso. Portate carta igienica e monete (Bs 5–10).',
+      },
+    },
+    wifi: {
+      icon: 'wifi',
+      soft: { en: 'Mostly offline', es: 'Casi sin conexión', pt: 'Quase sem conexão', fr: 'Presque hors ligne', it: 'Quasi sempre offline' },
+      title: { en: 'WiFi & mobile signal', es: 'WiFi y señal móvil', pt: 'WiFi e sinal de celular', fr: 'WiFi et réseau mobile', it: 'WiFi e segnale mobile' },
+      text: {
+        en: 'No coverage for most of the route. A few lodges sell WiFi (≈ Bs 20). Download offline maps before you go.',
+        es: 'Sin cobertura en casi toda la ruta. Algunos alojamientos venden WiFi (≈ Bs 20). Descarga mapas sin conexión antes de salir.',
+        pt: 'Sem cobertura em quase todo o roteiro. Algumas hospedagens vendem WiFi (≈ Bs 20). Baixe mapas offline antes de sair.',
+        fr: 'Pas de réseau sur la majeure partie du parcours. Quelques hébergements vendent du WiFi (≈ Bs 20). Téléchargez des cartes hors ligne avant de partir.',
+        it: 'Nessuna copertura per gran parte del percorso. Alcuni alloggi vendono il WiFi (≈ Bs 20). Scaricate le mappe offline prima di partire.',
+      },
+    },
+    shower: {
+      icon: 'shower',
+      soft: { en: 'Basic only', es: 'Solo en Básico', pt: 'Só no Básico', fr: 'Basic uniquement', it: 'Solo in Basic' },
+      title: { en: 'Hot shower', es: 'Ducha caliente', pt: 'Banho quente', fr: 'Douche chaude', it: 'Doccia calda' },
+      text: {
+        en: 'Included in Comfort and Deluxe. On Basic, some lodges charge extra and it is not always available.',
+        es: 'Incluida en Comfort y Deluxe. En Básico, algunos alojamientos la cobran aparte y no siempre hay.',
+        pt: 'Incluído em Comfort e Deluxe. No Básico, algumas hospedagens cobram à parte e nem sempre há.',
+        fr: 'Incluse en Comfort et Deluxe. En Basic, certains hébergements la facturent en supplément et elle n’est pas toujours disponible.',
+        it: 'Inclusa in Comfort e Deluxe. In Basic, alcuni alloggi la fanno pagare a parte e non sempre è disponibile.',
+      },
+    },
+    tips: {
+      icon: 'hand-holding-heart',
+      soft: { en: 'Optional', es: 'Opcional', pt: 'Opcional', fr: 'Facultatif', it: 'Facoltativo' },
+      title: { en: 'Tips', es: 'Propinas', pt: 'Gorjetas', fr: 'Pourboires', it: 'Mance' },
+      text: {
+        en: 'Not expected, always appreciated. A common reference is 10–15% of the tour price, shared between guide and cook.',
+        es: 'No son obligatorias, siempre se agradecen. Una referencia habitual es el 10–15 % del precio del tour, a repartir entre el guía y el cocinero.',
+        pt: 'Não são obrigatórias, mas são sempre bem-vindas. Uma referência comum é 10–15% do preço do tour, dividida entre o guia e o cozinheiro.',
+        fr: 'Ils ne sont pas obligatoires, mais toujours appréciés. Comptez en général 10 à 15 % du prix du circuit, à partager entre le guide et le cuisinier.',
+        it: 'Non sono obbligatorie, ma sempre gradite. Di solito il 10–15% del prezzo del tour, da dividere tra guida e cuoco.',
+      },
+    },
+  },
+
+  // Iconos de los temas que conservan el texto propio de cada tour.
+  icons: { localGuide: 'person-hiking', transfer: 'van-shuttle', food: 'utensils', insurance: 'shield-halved', other: 'circle-plus' },
+
+  bring: [
+    { icon: 'mitten',
+      title: { en: 'Warm clothes', es: 'Ropa abrigada', pt: 'Roupas quentes', fr: 'Vêtements chauds', it: 'Abbigliamento caldo' },
+      text: {
+        en: 'Down jacket, thermals, gloves and hat. Winter nights drop to −25 °C.',
+        es: 'Chaqueta de plumas, ropa térmica, guantes y gorro. En invierno las noches bajan a −25 °C.',
+        pt: 'Jaqueta de plumas, roupa térmica, luvas e gorro. No inverno as noites chegam a −25 °C.',
+        fr: 'Doudoune, sous-vêtements thermiques, gants et bonnet. En hiver, les nuits descendent à −25 °C.',
+        it: 'Piumino, intimo termico, guanti e berretto. In inverno le notti scendono a −25 °C.',
+      } },
+    { icon: 'shoe-prints',
+      title: { en: 'Walking shoes', es: 'Calzado para caminar', pt: 'Calçado para caminhar', fr: 'Chaussures de marche', it: 'Scarpe da cammino' },
+      text: {
+        en: 'Sturdy, closed-toe, with good grip. No sandals.',
+        es: 'Resistente, cerrado y con buen agarre. Nada de sandalias.',
+        pt: 'Resistente, fechado e com boa aderência. Nada de sandálias.',
+        fr: 'Solides, fermées et avec une bonne adhérence. Pas de sandales.',
+        it: 'Robuste, chiuse e con buona aderenza. Niente sandali.',
+      } },
+    { icon: 'sun',
+      title: { en: 'Sun protection', es: 'Protección solar', pt: 'Proteção solar', fr: 'Protection solaire', it: 'Protezione solare' },
+      text: {
+        en: 'SPF 50+ sunscreen and polarised sunglasses. UV is intense at altitude and the salt reflects like a mirror.',
+        es: 'Protector SPF 50+ y gafas polarizadas. La radiación es fuerte en altura y la sal refleja como un espejo.',
+        pt: 'Protetor FPS 50+ e óculos polarizados. A radiação é forte na altitude e o sal reflete como um espelho.',
+        fr: 'Crème solaire SPF 50+ et lunettes polarisées. Les UV sont intenses en altitude et le sel réfléchit comme un miroir.',
+        it: 'Crema solare SPF 50+ e occhiali polarizzati. I raggi UV sono intensi in quota e il sale riflette come uno specchio.',
+      } },
+    { icon: 'camera',
+      title: { en: 'Electronics & power', es: 'Electrónica y energía', pt: 'Eletrônicos e energia', fr: 'Électronique et énergie', it: 'Elettronica ed energia' },
+      text: {
+        en: 'A high-capacity power bank and spare camera batteries. Electricity is only available for a few hours at night.',
+        es: 'Batería externa de gran capacidad y baterías de repuesto para la cámara. Solo hay electricidad unas horas por la noche.',
+        pt: 'Bateria externa de alta capacidade e baterias extras para a câmera. Só há eletricidade por algumas horas à noite.',
+        fr: 'Une batterie externe de grande capacité et des batteries de rechange pour l’appareil photo. L’électricité n’est disponible que quelques heures le soir.',
+        it: 'Power bank capiente e batterie di ricambio per la fotocamera. La corrente c’è solo per qualche ora la sera.',
+      } },
+    { icon: 'toilet-paper',
+      title: { en: 'Hygiene kit', es: 'Kit de higiene', pt: 'Kit de higiene', fr: 'Trousse d’hygiène', it: 'Kit igiene' },
+      text: {
+        en: 'Toilet paper, hand sanitiser, a small towel and your toiletries.',
+        es: 'Papel higiénico, gel desinfectante, una toalla pequeña y tus artículos de aseo.',
+        pt: 'Papel higiênico, álcool em gel, uma toalha pequena e seus itens de higiene.',
+        fr: 'Papier toilette, gel hydroalcoolique, une petite serviette et vos affaires de toilette.',
+        it: 'Carta igienica, gel igienizzante, un piccolo asciugamano e i vostri prodotti per l’igiene.',
+      } },
+    { icon: 'pills',
+      title: { en: 'Altitude medication', es: 'Medicación para la altura', pt: 'Medicação para a altitude', fr: 'Médicaments contre le mal d’altitude', it: 'Farmaci per l’altitudine' },
+      text: {
+        en: 'The route reaches 5,000 m. Ask your doctor before the trip; coca tea also helps.',
+        es: 'La ruta llega a 5.000 m. Consulta a tu médico antes del viaje; el mate de coca también ayuda.',
+        pt: 'O roteiro chega a 5.000 m. Consulte seu médico antes da viagem; o chá de coca também ajuda.',
+        fr: 'Le parcours atteint 5 000 m. Demandez conseil à votre médecin avant le départ ; le maté de coca aide aussi.',
+        it: 'Il percorso arriva a 5.000 m. Chiedete al vostro medico prima del viaggio; anche il tè di coca aiuta.',
+      } },
+  ],
+};

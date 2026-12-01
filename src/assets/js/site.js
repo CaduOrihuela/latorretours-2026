@@ -91,6 +91,19 @@
     }
   }
 
+  // ── Itinerario: solo un día abierto a la vez ──
+  // Los navegadores recientes ya lo hacen con el atributo name; esto cubre a los demás
+  // y evita que el día recién abierto quede fuera de la pantalla al cerrarse el anterior.
+  const days = [...document.querySelectorAll('.days details.day')];
+  days.forEach((d) => d.addEventListener('toggle', () => {
+    if (!d.open) return;
+    days.forEach((o) => { if (o !== d) o.open = false; });
+    requestAnimationFrame(() => {
+      const top = d.closest('.dayx').getBoundingClientRect().top;
+      if (top < 70) window.scrollBy({ top: top - 84, behavior: 'auto' });
+    });
+  }));
+
   // ── Galería: visor para recorrer las fotos con flechas, teclado o deslizando ──
   const galleries = document.querySelectorAll('[data-gallery]');
   if (galleries.length) {

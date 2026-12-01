@@ -6,7 +6,7 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
-{%- from "parts.njk" import cards, rating, reviewsWidget, icon, extras -%}
+{%- from "parts.njk" import cards, rating, reviewsWidget, icon, infoCards -%}
 {%- set t = ui[p.lang] -%}
 {%- set T = t.tour -%}
 {%- set tour = p.tour -%}
@@ -61,9 +61,9 @@ layout: base.njk
       <ol class="days">
         {%- for s in c.itinerary %}
         <li class="dayx dc{{ loop.index0 % 7 }}">
-          <details class="day" data-day="{{ loop.index }}"{% if loop.first %} open{% endif %}>
+          <div class="day-marker"><span class="day-n">{{ s.n or loop.index }}</span><span class="day-line" aria-hidden="true"></span></div>
+          <details class="day" name="itinerary" data-day="{{ loop.index }}"{% if loop.first %} open{% endif %}>
             <summary>
-              <span class="day-n">{{ s.n or loop.index }}</span>
               <span class="day-h">
                 <span class="day-t">{{ s.title }}</span>
                 {%- if s.meta.length %}
@@ -73,7 +73,10 @@ layout: base.njk
                 {%- endif %}
               </span>
             </summary>
-            <div class="prose">{{ s.html | safe }}</div>
+            <div class="day-body{% if s.image %} has-img{% endif %}">
+              <div class="prose">{{ s.html | safe }}</div>
+              {%- if s.image %}<img class="day-img" src="{{ s.image }}" alt="" loading="lazy" width="639" height="426">{% endif %}
+            </div>
           </details>
         </li>
         {%- endfor %}
@@ -148,7 +151,7 @@ layout: base.njk
       <a class="btn btn-wa btn-block" data-wa-btn href="{{ p.wa | wa }}">{{ T.ask }}</a>
     </section>
 
-    {{ extras(c.extras) }}
+    {{ infoCards(c.excluded, c.bring, T) }}
 
     <section class="t-reviews" id="reviews">
       <h2>{{ T.reviews }}</h2>

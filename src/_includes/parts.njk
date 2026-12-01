@@ -1,17 +1,8 @@
 {#- Piezas reutilizables. Las macros no ven los datos de la página: todo llega por parámetro. -#}
 
-{#- Iconos de línea, dibujados a mano para no cargar una librería. -#}
+{#- Icono de Font Awesome. La hoja de símbolos se incrusta en base.njk (ver ICONS en eleventy.config.js). -#}
 {% macro icon(name) -%}
-<svg class="ico" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-{%- if name == 'clock' %}<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
-{%- elif name == 'flag' %}<path d="M5 21V4"/><path d="M5 4h12l-2.5 4 2.5 4H5"/>
-{%- elif name == 'route' %}<circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M8 19h7a3.5 3.5 0 0 0 0-7H9a3.5 3.5 0 0 1 0-7h7"/>
-{%- elif name == 'mountain' %}<path d="M3 19l6-10 4 6 2-3 6 7z"/>
-{%- elif name == 'moon' %}<path d="M20 14.5A8 8 0 1 1 9.5 4a7.5 7.5 0 0 0 10.5 10.5z"/>
-{%- elif name == 'check' %}<path d="M5 12l5 5 9-10"/>
-{%- elif name == 'plus' %}<circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8"/>
-{%- endif -%}
-</svg>
+<svg class="ico" aria-hidden="true"><use href="#i-{{ name }}"></use></svg>
 {%- endmacro %}
 
 {#- Tarjeta de tour: en móvil es una fila compacta, en pantallas anchas una tarjeta con foto arriba. -#}
@@ -75,34 +66,36 @@
 </nav>
 {% endmacro %}
 
-{#- "No incluido" como tarjetas con importe y "Qué llevar" como fichas con visto. -#}
-{% macro extras(list) %}
-{%- for e in list %}
-<section class="t-extra t-extra-{{ e.kind }}">
-  <h2>{{ e.title }}</h2>
-  {%- if e.items.length and e.kind == 'excluded' %}
+{#- "No incluido" (tarjetas con icono e importe) y "Qué llevar" (filas con icono), como en la landing. -#}
+{% macro infoCards(excluded, bring, T) %}
+{%- if excluded.length %}
+<section class="t-extra" id="not-included">
+  <h2>{{ T.notIncluded }}</h2>
   <div class="xcards">
-    {%- for it in e.items %}
+    {%- for c in excluded %}
     <div class="xcard">
-      <span class="xcard-ico">{{ icon('plus') }}</span>
-      <div class="xcard-body">
-        {%- if it.title %}<h3>{{ it.title }}</h3>{% endif %}
-        {%- if it.amount %}<span class="xcard-amt">{{ it.amount }}</span>{% endif %}
-        {%- if it.html %}<p>{{ it.html | safe }}</p>{% endif %}
-      </div>
+      <span class="xcard-ico">{{ icon(c.icon) }}</span>
+      <h3>{{ c.title }}</h3>
+      {%- if c.text %}<p>{{ c.text | safe }}</p>{% endif %}
+      {%- if c.badge %}<span class="xcard-badge{% if c.soft %} soft{% endif %}">{{ c.badge }}</span>{% endif %}
     </div>
     {%- endfor %}
   </div>
-  {%- elif e.items.length %}
-  <div class="tiles">
-    {%- for it in e.items %}
-    <div class="tile"><span class="tile-ico">{{ icon('check') }}</span><span>{% if it.title %}<strong>{{ it.title }}</strong> {% endif %}{{ it.html | safe }}</span></div>
+</section>
+{%- endif %}
+{%- if bring.length %}
+<section class="t-extra" id="what-to-bring">
+  <h2>{{ T.bring }}</h2>
+  <div class="bcards">
+    {%- for c in bring %}
+    <div class="bcard">
+      <span class="bcard-ico">{{ icon(c.icon) }}</span>
+      <div><h3>{{ c.title }}</h3><p>{{ c.text }}</p></div>
+    </div>
     {%- endfor %}
   </div>
-  {%- endif %}
-  {%- if e.rest %}<div class="prose">{{ e.rest | safe }}</div>{% endif %}
 </section>
-{%- endfor %}
+{%- endif %}
 {% endmacro %}
 
 {#- Bloques genéricos de las páginas de información. -#}

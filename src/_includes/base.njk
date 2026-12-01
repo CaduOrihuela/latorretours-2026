@@ -28,7 +28,8 @@
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body class="k-{{ p.kind }}" data-close="{{ t.tour.close }}" data-prev="{{ t.tour.prev }}" data-next="{{ t.tour.next }}">
-<a class="skip" href="#main">{{ t.c.home }} ↓</a>
+{% if p.kind == 'tour' or p.kind == 'plan' %}{{ iconSprite | safe }}
+{% endif %}<a class="skip" href="#main">{{ t.c.home }} ↓</a>
 
 <header class="hdr">
   <div class="wrap hdr-in">

@@ -2,7 +2,9 @@
   "name": "latorretours-site",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=20" },
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "snapshot": "node scripts/snapshot.mjs",
     "extract": "node scripts/extract.mjs",
@@ -16,6 +18,7 @@
   },
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
+    "@fortawesome/fontawesome-free": "^6.7.2",
     "cheerio": "^1.2.0"
   }
 }

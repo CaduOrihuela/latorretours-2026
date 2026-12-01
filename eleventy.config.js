@@ -1,9 +1,24 @@
 // Configuración de Eleventy: src/ -> dist/
+import { readFileSync } from 'node:fs';
 import { EleventyHtmlBasePlugin } from '@11ty/eleventy';
 import site from './src/_data/site.js';
 import { num } from './scripts/format.mjs';
 
 const PREFIX = Object.fromEntries(site.langs.map((l) => [l.code, l.prefix]));
+
+// Iconos de Font Awesome Free (los mismos de la landing), reunidos en una hoja de símbolos
+// que se incrusta en las páginas que los usan. Para añadir uno, ponlo en esta lista.
+const ICONS = ['clock', 'flag-checkered', 'route', 'mountain', 'moon', 'check', 'circle-plus', 'ticket-simple', 'language', 'restroom', 'wifi', 'shower', 'hand-holding-heart', 'person-hiking', 'van-shuttle', 'utensils', 'shield-halved', 'mitten', 'shoe-prints', 'sun', 'camera', 'toilet-paper', 'pills'];
+function iconSprite() {
+  const dir = new URL('./node_modules/@fortawesome/fontawesome-free/svgs/solid/', import.meta.url);
+  const symbols = ICONS.map((name) => {
+    const svg = readFileSync(new URL(name + '.svg', dir), 'utf8');
+    const viewBox = svg.match(/viewBox="([^"]+)"/)[1];
+    const path = svg.match(/<path[^>]*\/>/)[0];
+    return '<symbol id="i-' + name + '" viewBox="' + viewBox + '">' + path + '</symbol>';
+  }).join('');
+  return '<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><!-- Icons: Font Awesome Free (fontawesome.com), CC BY 4.0 -->' + symbols + '</svg>';
+}
 
 export default function (cfg) {
   cfg.addPassthroughCopy({ 'src/assets': 'assets' });
@@ -16,6 +31,7 @@ export default function (cfg) {
   // El plugin antepone PATH_PREFIX a todos los enlaces internos; con "/" no cambia nada.
   cfg.addPlugin(EleventyHtmlBasePlugin);
   cfg.addGlobalData('noindex', !!process.env.NOINDEX);
+  cfg.addGlobalData('iconSprite', iconSprite());
 
   // Ruta en el idioma de la página: {{ '/contact-us/' | loc(p.lang) }}
   cfg.addFilter('loc', (path, lang) => (PREFIX[lang] || '') + path);

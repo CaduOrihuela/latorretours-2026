@@ -6,7 +6,7 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
-{%- from "parts.njk" import extras -%}
+{%- from "parts.njk" import infoCards -%}
 {%- set t = ui[p.lang] -%}
 <header class="page-head">
   <div class="wrap">
@@ -26,12 +26,12 @@ layout: base.njk
   </div>
 </section>
 
-{%- if p.extras.length %}
+{%- if p.excluded.length or p.bring.length %}
 <section class="band band-alt">
   <div class="wrap">
     <p class="muted">{{ t.plan.bringNote }}</p>
     <div class="plan-extras">
-      {{ extras(p.extras) }}
+      {{ infoCards(p.excluded, p.bring, t.tour) }}
     </div>
   </div>
 </section>

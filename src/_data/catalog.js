@@ -7,6 +7,7 @@ import { fileURLToPath } from 'node:url';
 import { PAGES, LANGS, fileKey } from '../../scripts/pages.mjs';
 import ui from './ui.js';
 import facts from './facts.js';
+import cards from './cards.js';
 import { num } from '../../scripts/format.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -69,9 +70,9 @@ function step(s, i, lang, f) {
     if (d.altitude) meta.push({ icon: 'mountain', text: T.maxAlt.replace('{a}', num(d.altitude, lang) + ' m') });
     if (d.night) meta.push({ icon: 'moon', text: T.night.replace('{p}', d.night) });
     if (d.nightNear) meta.push({ icon: 'moon', text: T.nightNear.replace('{p}', d.nightNear) });
-    if (d.arrive) meta.push({ icon: 'flag', text: T.arriveAt.replace('{p}', d.arrive).replace('{t}', hour(d.arriveTime, lang)).trim() });
+    if (d.arrive) meta.push({ icon: 'flag-checkered', text: T.arriveAt.replace('{p}', d.arrive).replace('{t}', hour(d.arriveTime, lang)).trim() });
   }
-  return { n, title, html: s.html, meta };
+  return { n, title, html: s.html, meta, image: (d && d.image) || '' };
 }
 
 // Datos clave del encabezado: punto de encuentro, llegada y distancia.
@@ -79,7 +80,7 @@ function headFacts(p, lang, f) {
   const T = ui[lang].tour;
   const out = [];
   if (p.start) out.push({ icon: 'clock', label: T.meet, value: f.meetTime ? T.timeIn.replace('{t}', hour(f.meetTime, lang)).replace('{p}', p.start) : p.start });
-  if (p.end) out.push(f.arriveTime ? { icon: 'flag', label: T.arriveIn.replace('{p}', p.end), value: hour(f.arriveTime, lang) } : { icon: 'flag', label: T.endsIn, value: p.end });
+  if (p.end) out.push(f.arriveTime ? { icon: 'flag-checkered', label: T.arriveIn.replace('{p}', p.end), value: hour(f.arriveTime, lang) } : { icon: 'flag-checkered', label: T.endsIn, value: p.end });
   if (f.distanceKm) out.push({ icon: 'route', label: T.distance, value: '~' + num(f.distanceKm, lang) + ' km' });
   return out;
 }
@@ -94,15 +95,70 @@ function extraItems(html) {
     const head = li.match(/^<(strong|b)>(.*?)<\/\1>\s*(.*)$/s);
     if (!head) return { title: '', amount: '', html: li };
     const label = plain(head[2]).replace(/\s*[:：]\s*$/, '');
-    const comma = label.indexOf(',');
+    // El importe es lo que sigue a la última coma cuando empieza por una moneda: "…, USD 335 per group".
+    const money = label.match(/^(.*),\s*((?:USD|US\$|\$|Bs)\s*\d.*)$/);
     return {
-      title: comma > 0 ? label.slice(0, comma).trim() : label,
-      amount: comma > 0 ? label.slice(comma + 1).trim() : '',
+      title: money ? money[1].trim() : label.replace(/[,\s]+$/, ''),
+      amount: money ? money[2].trim() : '',
       html: head[3].replace(/^[\s:,]+/, '').replace(/^\p{Ll}/u, (ch) => ch.toUpperCase()),
     };
   });
   return { items, rest: html.replace(list[0], '').trim() };
 }
+
+// Tema de cada punto de "no incluido", reconocido por su título en inglés.
+function topic(title) {
+  const t = (title || '').toLowerCase();
+  if (t.includes('entrance fee')) return 'fees';
+  if (t.includes('english guide')) return 'english';
+  if (t.includes('local guide')) return 'localGuide';
+  if (t.includes('bathroom')) return 'bathrooms';
+  if (t.includes('shower')) return 'shower';
+  if (t.startsWith('tips')) return 'tips';
+  if (t.includes('transfer')) return 'transfer';
+  if (t.includes('food')) return 'food';
+  if (t.includes('insurance')) return 'insurance';
+  return 'other';
+}
+
+// "USD 32 per person" pasa a "$32 / persona". Si el importe no es así de simple, se deja el texto del tour.
+const SIMPLE_AMOUNT = /^USD\s*(\d+)\s*(?:extra\s*)?per\s*(person|group)[,.]?$/i;
+function badge(enAmount, ownAmount, lang) {
+  const m = (enAmount || '').match(SIMPLE_AMOUNT);
+  return m ? '$' + m[1] + ' / ' + cards.units[lang][m[2].toLowerCase()] : ownAmount || '';
+}
+
+// Tarjetas de "No incluido": el diseño y los iconos son los de la landing; el importe es el de cada tour.
+// En las rutas del salar los temas conocidos usan el texto resumido de la landing; el resto, el del tour.
+function excludedCards(p, lang, enItems, items) {
+  const units = cards.units[lang];
+  const salar = p.section === 'salar';
+  const out = [];
+  enItems.forEach((en, i) => {
+    const own = items[i] || en;
+    const key = topic(en.title);
+    const known = cards.excluded[key];
+    const card = { icon: known ? known.icon : cards.icons[key] || cards.icons.other, title: own.title, text: own.html, badge: badge(en.amount, own.amount, lang), soft: false };
+    if (known) card.title = known.title[lang];
+    if (known && salar) {
+      card.text = known.text[lang];
+      if (known.soft) { card.badge = known.soft[lang]; card.soft = true; }
+      else if (known.badge) card.badge = known.badge.replace('{use}', units.use);
+    }
+    if (key === 'fees') {
+      const m = (en.amount || '').match(SIMPLE_AMOUNT);
+      if (m && m[2].toLowerCase() === 'person' && cards.feesBs[m[1]]) card.badge = '$' + m[1] + ' (' + cards.feesBs[m[1]] + ' Bs) / ' + units.person;
+    }
+    out.push(card);
+    if (key === 'bathrooms' && salar) {
+      const w = cards.excluded.wifi;
+      out.push({ icon: w.icon, title: w.title[lang], text: w.text[lang], badge: w.soft[lang], soft: true });
+    }
+  });
+  return out;
+}
+
+const bringCards = (lang) => cards.bring.map((b) => ({ icon: b.icon, title: b.title[lang], text: b.text[lang] }));
 
 // Para comparar niveles: lo común a todos y lo que distingue a cada uno.
 function withDiffs(group) {
@@ -117,6 +173,7 @@ function tourLang(p, lang) {
   const key = fileKey(p.path);
   const f = facts[key] || {};
   const t = load(lang, key).tour;
+  const en = lang === 'en' ? t : load('en', key).tour;
   const card = cardIndex[lang][p.path] || {};
   const group = (g) => ({
     key: g.key,
@@ -159,7 +216,8 @@ function tourLang(p, lang) {
     routeImage: t.routeImage,
     routeIntro: t.routeIntro,
     modes,
-    extras: t.extras.map((e, i) => ({ kind: i === 0 ? 'excluded' : 'bring', title: i === 0 ? T.notIncluded : T.bring, ...extraItems(e.html) })),
+    excluded: t.extras[0] ? excludedCards(p, lang, extraItems(en.extras[0].html).items, extraItems(t.extras[0].html).items) : [],
+    bring: t.extras[1] ? bringCards(lang) : [],
   };
 }
 
@@ -231,7 +289,7 @@ for (const p of PAGES.filter((x) => x.type === 'info')) for (const lang of CODES
 }
 
 const contactPages = CODES.map((lang) => page(lang, '/contact-us/', ui[lang].contact.title, ui[lang].contact.desc, { kind: 'contact' }));
-const planPages = CODES.map((lang) => page(lang, '/plan-your-trip/', ui[lang].plan.title, ui[lang].plan.desc, { kind: 'plan', extras: star.i18n[lang].extras }));
+const planPages = CODES.map((lang) => page(lang, '/plan-your-trip/', ui[lang].plan.title, ui[lang].plan.desc, { kind: 'plan', excluded: star.i18n[lang].excluded, bring: star.i18n[lang].bring }));
 const reviewsPages = CODES.map((lang) => page(lang, '/reviews/', ui[lang].reviews.title, ui[lang].reviews.desc, { kind: 'reviews' }));
 const aboutPages = CODES.map((lang) => page(lang, '/about-us/', ui[lang].about.title, ui[lang].about.desc, { kind: 'about' }));
 const agenciesPages = CODES.map((lang) => page(lang, '/agencies/', ui[lang].agencies.title, ui[lang].agencies.desc, { kind: 'agencies' }));
