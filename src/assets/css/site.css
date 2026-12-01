@@ -287,12 +287,7 @@ body.lb-open { overflow: hidden; }
 .day-meta .ico { color: var(--teal); }
 .day-body { padding: 6px 0 4px; }
 .dayx .day .prose { padding: 0; color: #4a5560; }
-.day-img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: 12px; margin: 6px 0 4px; }
 .dayx .day.is-active .day-t { color: var(--dc); }
-@media (min-width: 700px) {
-  .day-body.has-img { display: grid; grid-template-columns: minmax(0, 1fr) 230px; gap: 20px; align-items: start; }
-  .day-img { margin: 4px 0 0; }
-}
 
 .prose { color: #2c3340; }
 .prose p { margin: 0 0 .8em; }

@@ -72,7 +72,7 @@ function step(s, i, lang, f) {
     if (d.nightNear) meta.push({ icon: 'moon', text: T.nightNear.replace('{p}', d.nightNear) });
     if (d.arrive) meta.push({ icon: 'flag-checkered', text: T.arriveAt.replace('{p}', d.arrive).replace('{t}', hour(d.arriveTime, lang)).trim() });
   }
-  return { n, title, html: s.html, meta, image: (d && d.image) || '' };
+  return { n, title, html: s.html, meta };
 }
 
 // Datos clave del encabezado: punto de encuentro, llegada y distancia.
@@ -96,7 +96,8 @@ function extraItems(html) {
     if (!head) return { title: '', amount: '', html: li };
     const label = plain(head[2]).replace(/\s*[:：]\s*$/, '');
     // El importe es lo que sigue a la última coma cuando empieza por una moneda: "…, USD 335 per group".
-    const money = label.match(/^(.*),\s*((?:USD|US\$|\$|Bs)\s*\d.*)$/);
+    // La moneda puede ir delante ("USD 20 per group") o detrás ("20 USD par groupe").
+    const money = label.match(/^(.*),\s*((?:(?:USD|US\$|\$|Bs)\s*\d|\d[\d.,\s]*(?:USD|US\$|\$|Bs)).*)$/);
     return {
       title: money ? money[1].trim() : label.replace(/[,\s]+$/, ''),
       amount: money ? money[2].trim() : '',
@@ -121,11 +122,11 @@ function topic(title) {
   return 'other';
 }
 
-// "USD 32 per person" pasa a "$32 / persona". Si el importe no es así de simple, se deja el texto del tour.
+// "USD 260 per group" pasa a "260 USD/grupo". Si el importe no es así de simple, se deja el texto del tour.
 const SIMPLE_AMOUNT = /^USD\s*(\d+)\s*(?:extra\s*)?per\s*(person|group)[,.]?$/i;
 function badge(enAmount, ownAmount, lang) {
   const m = (enAmount || '').match(SIMPLE_AMOUNT);
-  return m ? '$' + m[1] + ' / ' + cards.units[lang][m[2].toLowerCase()] : ownAmount || '';
+  return m ? m[1] + ' USD/' + cards.units[lang][m[2].toLowerCase()] : ownAmount || '';
 }
 
 // Tarjetas de "No incluido": el diseño y los iconos son los de la landing; el importe es el de cada tour.
@@ -146,8 +147,25 @@ function excludedCards(p, lang, enItems, items) {
       else if (known.badge) card.badge = known.badge.replace('{use}', units.use);
     }
     if (key === 'fees') {
+      // Las entradas son un importe aproximado: "~32 USD/persona". El total en bolivianos va en el texto.
       const m = (en.amount || '').match(SIMPLE_AMOUNT);
-      if (m && m[2].toLowerCase() === 'person' && cards.feesBs[m[1]]) card.badge = '$' + m[1] + ' (' + cards.feesBs[m[1]] + ' Bs) / ' + units.person;
+      // Rutas que cruzan a Chile: una tarjeta por país, y la de Chile sin el texto sobre bolivianos.
+      const byCountry = (en.amount || '').match(/^USD\s*(\d+)\s*per\s*person\s+in\s+(Bolivia|Chile)[,.]?$/i);
+      const usd = m && m[2].toLowerCase() === 'person' ? m[1] : byCountry && byCountry[2].toLowerCase() === 'bolivia' ? byCountry[1] : '';
+      const bs = usd ? cards.feesBs[usd] : '';
+      if (m) card.badge = '~' + card.badge;
+      if (salar) card.text = card.text.replace('{bs}', bs ? known.bsNote[lang].replace('{n}', bs) : '');
+      if (byCountry) {
+        const country = byCountry[2].toLowerCase();
+        card.title = known.title[lang] + ' · ' + cards.countries[country][lang];
+        card.badge = '~' + byCountry[1] + ' USD/' + units.person;
+        if (country === 'chile') card.text = '';
+      }
+    }
+    // Un importe que no cabe en una etiqueta corta pasa al texto de la tarjeta.
+    if (!card.soft && card.badge.length > 28) {
+      card.text = card.badge + (card.text ? '. ' + card.text : '');
+      card.badge = '';
     }
     out.push(card);
     if (key === 'bathrooms' && salar) {

@@ -73,9 +73,8 @@ layout: base.njk
                 {%- endif %}
               </span>
             </summary>
-            <div class="day-body{% if s.image %} has-img{% endif %}">
+            <div class="day-body">
               <div class="prose">{{ s.html | safe }}</div>
-              {%- if s.image %}<img class="day-img" src="{{ s.image }}" alt="" loading="lazy" width="639" height="426">{% endif %}
             </div>
           </details>
         </li>
