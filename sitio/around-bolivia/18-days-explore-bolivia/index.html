@@ -338,7 +338,8 @@
           <button type="button" class="seg-btn" data-group="3" aria-pressed="false">3 People</button>
           <button type="button" class="seg-btn" data-group="4" aria-pressed="false">4 People</button>
         </div>
-        <div class="group on" data-panel="group" data-key="2" data-label="2 People"><p class="lbl">Choose your level</p><div class="cmp cmp-2" data-sel="0">
+        <div class="group on" data-panel="group" data-key="2" data-label="2 People"><p class="lbl">Choose your level</p>
+          <div class="levels levels-2">
             <label class="level">
               <input type="radio" name="plan-private-2" value="3900" data-name="Comfort" data-i="0" checked="">
               <span class="level-name">Comfort</span>
@@ -349,55 +350,22 @@
               <span class="level-name">Deluxe</span>
               <span class="level-price" data-price="">US$4,600</span>
             </label>
-            <p class="cmp-feat">9 Nights in Hostels</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1" aria-label="Deluxe: not included">–</span>
-            <p class="cmp-feat">8 Nights in Basic Accommodations</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1" aria-label="Deluxe: not included">–</span>
-            <p class="cmp-feat">11 Nights in Hotels</p>
-            <span class="cmp-mark c0" aria-label="Comfort: not included">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">2 Nights in Hostels</p>
-            <span class="cmp-mark c0" aria-label="Comfort: not included">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">4 Nights in Basic Accommodations</p>
-            <span class="cmp-mark c0" aria-label="Comfort: not included">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-sub">Included in every level</p>
-            <p class="cmp-feat">Flight from Santa Cruz to Sucre</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Private Land Cruiser 4x4 or similar</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Guaranteed Departure</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Oxygen for emergencies</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Sleeping bags</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Spanish Speaking Driver-Guide and Cook</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Entrance fees</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Complete food from Day 6 to lunch of Day 14</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Twin or Double room with private bathroom</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Hot shower in the room</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
           </div>
+          <div class="level-panel on" data-level="0">
+            <p class="lbl lbl-accent">What makes this level different: Comfort</p>
+            <ul class="feat feat-diff"><li>9 Nights in Hostels</li><li>8 Nights in Basic Accommodations</li></ul>
+          </div>
+          <div class="level-panel" data-level="1">
+            <p class="lbl lbl-accent">What makes this level different: Deluxe</p>
+            <ul class="feat feat-diff"><li>11 Nights in Hotels</li><li>2 Nights in Hostels</li><li>4 Nights in Basic Accommodations</li></ul>
+          </div>
+          <details class="common">
+            <summary>Included in every level <small>10</small></summary>
+            <ul class="feat"><li>Flight from Santa Cruz to Sucre</li><li>Private Land Cruiser 4x4 or similar</li><li>Guaranteed Departure</li><li>Oxygen for emergencies</li><li>Sleeping bags</li><li>Spanish Speaking Driver-Guide and Cook</li><li>Entrance fees</li><li>Complete food from Day 6 to lunch of Day 14</li><li>Twin or Double room with private bathroom</li><li>Hot shower in the room</li></ul>
+          </details>
         </div>
-        <div class="group" data-panel="group" data-key="3" data-label="3 People"><p class="lbl">Choose your level</p><div class="cmp cmp-2" data-sel="0">
+        <div class="group" data-panel="group" data-key="3" data-label="3 People"><p class="lbl">Choose your level</p>
+          <div class="levels levels-2">
             <label class="level">
               <input type="radio" name="plan-private-3" value="2900" data-name="Comfort" data-i="0" checked="">
               <span class="level-name">Comfort</span>
@@ -408,55 +376,22 @@
               <span class="level-name">Deluxe</span>
               <span class="level-price" data-price="">US$3,600</span>
             </label>
-            <p class="cmp-feat">9 Nights in Hostels</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1" aria-label="Deluxe: not included">–</span>
-            <p class="cmp-feat">8 Nights in Basic Accommodations</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1" aria-label="Deluxe: not included">–</span>
-            <p class="cmp-feat">11 Nights in Hotels</p>
-            <span class="cmp-mark c0" aria-label="Comfort: not included">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">2 Nights in Hostels</p>
-            <span class="cmp-mark c0" aria-label="Comfort: not included">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">4 Nights in Basic Accommodations</p>
-            <span class="cmp-mark c0" aria-label="Comfort: not included">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-sub">Included in every level</p>
-            <p class="cmp-feat">Flight from Santa Cruz to Sucre</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Private Land Cruiser 4x4 or similar</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Guaranteed Departure</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Oxygen for emergencies</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Sleeping bags</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Spanish Speaking Driver-Guide and Cook</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Entrance fees</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Complete food from Day 6 to lunch of Day 14</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Triple room with private bathroom</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Hot shower in the room</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
           </div>
+          <div class="level-panel on" data-level="0">
+            <p class="lbl lbl-accent">What makes this level different: Comfort</p>
+            <ul class="feat feat-diff"><li>9 Nights in Hostels</li><li>8 Nights in Basic Accommodations</li></ul>
+          </div>
+          <div class="level-panel" data-level="1">
+            <p class="lbl lbl-accent">What makes this level different: Deluxe</p>
+            <ul class="feat feat-diff"><li>11 Nights in Hotels</li><li>2 Nights in Hostels</li><li>4 Nights in Basic Accommodations</li></ul>
+          </div>
+          <details class="common">
+            <summary>Included in every level <small>10</small></summary>
+            <ul class="feat"><li>Flight from Santa Cruz to Sucre</li><li>Private Land Cruiser 4x4 or similar</li><li>Guaranteed Departure</li><li>Oxygen for emergencies</li><li>Sleeping bags</li><li>Spanish Speaking Driver-Guide and Cook</li><li>Entrance fees</li><li>Complete food from Day 6 to lunch of Day 14</li><li>Triple room with private bathroom</li><li>Hot shower in the room</li></ul>
+          </details>
         </div>
-        <div class="group" data-panel="group" data-key="4" data-label="4 People"><p class="lbl">Choose your level</p><div class="cmp cmp-2" data-sel="0">
+        <div class="group" data-panel="group" data-key="4" data-label="4 People"><p class="lbl">Choose your level</p>
+          <div class="levels levels-2">
             <label class="level">
               <input type="radio" name="plan-private-4" value="2600" data-name="Comfort" data-i="0" checked="">
               <span class="level-name">Comfort</span>
@@ -467,53 +402,19 @@
               <span class="level-name">Deluxe</span>
               <span class="level-price" data-price="">US$3,300</span>
             </label>
-            <p class="cmp-feat">9 Nights in Hostels</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1" aria-label="Deluxe: not included">–</span>
-            <p class="cmp-feat">8 Nights in Basic Accommodations</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1" aria-label="Deluxe: not included">–</span>
-            <p class="cmp-feat">11 Nights in Hotels</p>
-            <span class="cmp-mark c0" aria-label="Comfort: not included">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">2 Nights in Hostels</p>
-            <span class="cmp-mark c0" aria-label="Comfort: not included">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">4 Nights in Basic Accommodations</p>
-            <span class="cmp-mark c0" aria-label="Comfort: not included">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-sub">Included in every level</p>
-            <p class="cmp-feat">Flight from Santa Cruz to Sucre</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Private Land Cruiser 4x4 or similar</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Guaranteed Departure</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Oxygen for emergencies</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Sleeping bags</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Spanish Speaking Driver-Guide and Cook</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Entrance fees</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Complete food from Day 6 to lunch of Day 14</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">2 Twin or Double rooms with private bathroom</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
-            <p class="cmp-feat">Hot shower in the room</p>
-            <span class="cmp-mark c0 yes" aria-label="Comfort: included">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Deluxe: included">✓</span>
           </div>
+          <div class="level-panel on" data-level="0">
+            <p class="lbl lbl-accent">What makes this level different: Comfort</p>
+            <ul class="feat feat-diff"><li>9 Nights in Hostels</li><li>8 Nights in Basic Accommodations</li></ul>
+          </div>
+          <div class="level-panel" data-level="1">
+            <p class="lbl lbl-accent">What makes this level different: Deluxe</p>
+            <ul class="feat feat-diff"><li>11 Nights in Hotels</li><li>2 Nights in Hostels</li><li>4 Nights in Basic Accommodations</li></ul>
+          </div>
+          <details class="common">
+            <summary>Included in every level <small>10</small></summary>
+            <ul class="feat"><li>Flight from Santa Cruz to Sucre</li><li>Private Land Cruiser 4x4 or similar</li><li>Guaranteed Departure</li><li>Oxygen for emergencies</li><li>Sleeping bags</li><li>Spanish Speaking Driver-Guide and Cook</li><li>Entrance fees</li><li>Complete food from Day 6 to lunch of Day 14</li><li>2 Twin or Double rooms with private bathroom</li><li>Hot shower in the room</li></ul>
+          </details>
         </div>
       </div>
       <div class="book-total"><span>Per person</span><strong data-total="">US$3,900</strong></div>

@@ -196,7 +196,8 @@
         <button type="button" class="seg-btn" data-mode="private" aria-pressed="false">Tour Privado</button>
       </div>
       <div class="mode on" data-panel="mode" data-key="shared" data-label="Tour Compartido">
-        <div class="group on" data-panel="group" data-key="shared" data-label=""><p class="lbl">Elige tu nivel</p><div class="cmp cmp-2" data-sel="0">
+        <div class="group on" data-panel="group" data-key="shared" data-label=""><p class="lbl">Elige tu nivel</p>
+          <div class="levels levels-2">
             <label class="level">
               <input type="radio" name="plan-shared-shared" value="597" data-name="Básico" data-i="0" checked="">
               <span class="level-name">Básico</span>
@@ -207,53 +208,19 @@
               <span class="level-name">Comfort</span>
               <span class="level-price" data-price="">US$897</span>
             </label>
-            <p class="cmp-feat">5 personas máximo por coche</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <p class="cmp-feat">2 Noches en un Hostal (Chile)</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <p class="cmp-feat">Dormitorio-5 camas con baño compartido</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <p class="cmp-feat">Ducha como servicio extra (si disponible)</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <p class="cmp-feat">2 Noches en Poblado Kimal o similar (Chile)</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <p class="cmp-feat">Cuarto privado (doble o matrimonial, para 2 personas)</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <p class="cmp-feat">Ducha caliente dentro la habitación</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <p class="cmp-feat">Te ayudamos a comprar tus tickets de bus a Tupiza</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <p class="cmp-feat">Recojo desde cualquier alojamiento en Tupiza</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <p class="cmp-sub">Incluido en todos los niveles</p>
-            <p class="cmp-feat">Transporte en 4x4</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <p class="cmp-feat">Oxígeno para emergencias</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <p class="cmp-feat">Conductor-Guía y Cocinera en Español</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <p class="cmp-feat">Toda la comida durante el tour</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <p class="cmp-feat">Bolsas de dormir</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <p class="cmp-feat">3 Noches en Hospedajes Básicos</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
           </div>
+          <div class="level-panel on" data-level="0">
+            <p class="lbl lbl-accent">Lo que distingue a este nivel: Básico</p>
+            <ul class="feat feat-diff"><li>5 personas máximo por coche</li><li>2 Noches en un Hostal (Chile)</li><li>Dormitorio-5 camas con baño compartido</li><li>Ducha como servicio extra (si disponible)</li></ul>
+          </div>
+          <div class="level-panel" data-level="1">
+            <p class="lbl lbl-accent">Lo que distingue a este nivel: Comfort</p>
+            <ul class="feat feat-diff"><li>5 personas máximo por coche</li><li>2 Noches en Poblado Kimal o similar (Chile)</li><li>Cuarto privado (doble o matrimonial, para 2 personas)</li><li>Ducha caliente dentro la habitación</li><li>Te ayudamos a comprar tus tickets de bus a Tupiza</li><li>Recojo desde cualquier alojamiento en Tupiza</li></ul>
+          </div>
+          <details class="common">
+            <summary>Incluido en todos los niveles <small>6</small></summary>
+            <ul class="feat"><li>Transporte en 4x4</li><li>Oxígeno para emergencias</li><li>Conductor-Guía y Cocinera en Español</li><li>Toda la comida durante el tour</li><li>Bolsas de dormir</li><li>3 Noches en Hospedajes Básicos</li></ul>
+          </details>
         </div><div class="mode-intro prose"><p>Un <strong>tour compartido</strong> es la mejor opción si viajas solo o si quieres conocer a otras personas durante esta increíble aventura. Completaremos el grupo con otras personas, así que no tienes que preocuparte por eso.</p></div>
       </div>
       <div class="mode" data-panel="mode" data-key="private" data-label="Tour Privado" data-book="https://book.latorretours-tupiza.com/6d-atacama-p">
@@ -263,7 +230,8 @@
           <button type="button" class="seg-btn" data-group="3" aria-pressed="false">3 Personas</button>
           <button type="button" class="seg-btn" data-group="4" aria-pressed="false">4 Personas</button>
         </div>
-        <div class="group on" data-panel="group" data-key="2" data-label="2 Personas"><p class="lbl">Elige tu nivel</p><div class="cmp cmp-3" data-sel="0">
+        <div class="group on" data-panel="group" data-key="2" data-label="2 Personas"><p class="lbl">Elige tu nivel</p>
+          <div class="levels levels-3">
             <label class="level">
               <input type="radio" name="plan-private-2" value="1250" data-name="Básico" data-i="0" checked="">
               <span class="level-name">Básico</span>
@@ -279,86 +247,26 @@
               <span class="level-name">Deluxe</span>
               <span class="level-price" data-price="">US$2,350</span>
             </label>
-            <p class="cmp-feat">3 Noches en Hospedajes Básicos</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">2 Noches en un Hostal (Chile)</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">Doble con baño compartido</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">Ducha como servicio extra (si disponible)</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">2 Noches en Poblado Kimal o similar (Chile)</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">Doble o Matrimonial con baño privado</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Ducha caliente dentro la habitación</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">1 Noche en Hospedaje Bâsico</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">1 Noche en Hotel Mallku Cueva o similar</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">1 Noche en Hotel Palacio de Sal o similar</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">2 Noches en Cumbres de Atacama o similar</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-sub">Incluido en todos los niveles</p>
-            <p class="cmp-feat">Transporte en 4x4</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Salida Garantizada</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Oxígeno para emergencias</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Conductor-Guía y Cocinera en Español</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Toda la comida durante el tour</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Bolsas de dormir</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Te ayudamos a comprar tus tickets de bus a Tupiza</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Recojo desde cualquier alojamiento en Tupiza</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
           </div>
+          <div class="level-panel on" data-level="0">
+            <p class="lbl lbl-accent">Lo que distingue a este nivel: Básico</p>
+            <ul class="feat feat-diff"><li>3 Noches en Hospedajes Básicos</li><li>2 Noches en un Hostal (Chile)</li><li>Doble con baño compartido</li><li>Ducha como servicio extra (si disponible)</li></ul>
+          </div>
+          <div class="level-panel" data-level="1">
+            <p class="lbl lbl-accent">Lo que distingue a este nivel: Comfort</p>
+            <ul class="feat feat-diff"><li>3 Noches en Hospedajes Básicos</li><li>2 Noches en Poblado Kimal o similar (Chile)</li><li>Doble o Matrimonial con baño privado</li><li>Ducha caliente dentro la habitación</li></ul>
+          </div>
+          <div class="level-panel" data-level="2">
+            <p class="lbl lbl-accent">Lo que distingue a este nivel: Deluxe</p>
+            <ul class="feat feat-diff"><li>1 Noche en Hospedaje Bâsico</li><li>1 Noche en Hotel Mallku Cueva o similar</li><li>1 Noche en Hotel Palacio de Sal o similar</li><li>2 Noches en Cumbres de Atacama o similar</li><li>Doble o Matrimonial con baño privado</li><li>Ducha caliente dentro la habitación</li></ul>
+          </div>
+          <details class="common">
+            <summary>Incluido en todos los niveles <small>8</small></summary>
+            <ul class="feat"><li>Transporte en 4x4</li><li>Salida Garantizada</li><li>Oxígeno para emergencias</li><li>Conductor-Guía y Cocinera en Español</li><li>Toda la comida durante el tour</li><li>Bolsas de dormir</li><li>Te ayudamos a comprar tus tickets de bus a Tupiza</li><li>Recojo desde cualquier alojamiento en Tupiza</li></ul>
+          </details>
         </div>
-        <div class="group" data-panel="group" data-key="3" data-label="3 Personas"><p class="lbl">Elige tu nivel</p><div class="cmp cmp-3" data-sel="0">
+        <div class="group" data-panel="group" data-key="3" data-label="3 Personas"><p class="lbl">Elige tu nivel</p>
+          <div class="levels levels-3">
             <label class="level">
               <input type="radio" name="plan-private-3" value="850" data-name="Básico" data-i="0" checked="">
               <span class="level-name">Básico</span>
@@ -374,86 +282,26 @@
               <span class="level-name">Deluxe</span>
               <span class="level-price" data-price="">US$1,900</span>
             </label>
-            <p class="cmp-feat">3 Noches en Hospedajes Básicos</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">2 Noches en un Hostal (Chile)</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">Triple con baño compartido</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">Ducha como servicio extra (si disponible)</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">2 Noches en Poblado Kimal o similar (Chile)</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">Triple con baño privado</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Ducha caliente dentro la habitación</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">1 Noche en Hospedaje Bâsico</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">1 Noche en Hotel Mallku Cueva o similar</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">1 Noche en Hotel Palacio de Sal o similar</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">2 Noches en Cumbres de Atacama o similar</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-sub">Incluido en todos los niveles</p>
-            <p class="cmp-feat">Transporte en 4x4</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Salida Garantizada</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Oxígeno para emergencias</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Conductor-Guía y Cocinera en Español</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Toda la comida durante el tour</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Bolsas de dormir</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Te ayudamos a comprar tus tickets de bus a Tupiza</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Recojo desde cualquier alojamiento en Tupiza</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
           </div>
+          <div class="level-panel on" data-level="0">
+            <p class="lbl lbl-accent">Lo que distingue a este nivel: Básico</p>
+            <ul class="feat feat-diff"><li>3 Noches en Hospedajes Básicos</li><li>2 Noches en un Hostal (Chile)</li><li>Triple con baño compartido</li><li>Ducha como servicio extra (si disponible)</li></ul>
+          </div>
+          <div class="level-panel" data-level="1">
+            <p class="lbl lbl-accent">Lo que distingue a este nivel: Comfort</p>
+            <ul class="feat feat-diff"><li>3 Noches en Hospedajes Básicos</li><li>2 Noches en Poblado Kimal o similar (Chile)</li><li>Triple con baño privado</li><li>Ducha caliente dentro la habitación</li></ul>
+          </div>
+          <div class="level-panel" data-level="2">
+            <p class="lbl lbl-accent">Lo que distingue a este nivel: Deluxe</p>
+            <ul class="feat feat-diff"><li>1 Noche en Hospedaje Bâsico</li><li>1 Noche en Hotel Mallku Cueva o similar</li><li>1 Noche en Hotel Palacio de Sal o similar</li><li>2 Noches en Cumbres de Atacama o similar</li><li>Triple con baño privado</li><li>Ducha caliente dentro la habitación</li></ul>
+          </div>
+          <details class="common">
+            <summary>Incluido en todos los niveles <small>8</small></summary>
+            <ul class="feat"><li>Transporte en 4x4</li><li>Salida Garantizada</li><li>Oxígeno para emergencias</li><li>Conductor-Guía y Cocinera en Español</li><li>Toda la comida durante el tour</li><li>Bolsas de dormir</li><li>Te ayudamos a comprar tus tickets de bus a Tupiza</li><li>Recojo desde cualquier alojamiento en Tupiza</li></ul>
+          </details>
         </div>
-        <div class="group" data-panel="group" data-key="4" data-label="4 Personas"><p class="lbl">Elige tu nivel</p><div class="cmp cmp-3" data-sel="0">
+        <div class="group" data-panel="group" data-key="4" data-label="4 Personas"><p class="lbl">Elige tu nivel</p>
+          <div class="levels levels-3">
             <label class="level">
               <input type="radio" name="plan-private-4" value="750" data-name="Básico" data-i="0" checked="">
               <span class="level-name">Básico</span>
@@ -469,84 +317,23 @@
               <span class="level-name">Deluxe</span>
               <span class="level-price" data-price="">US$1,850</span>
             </label>
-            <p class="cmp-feat">3 Noches en Hospedajes Básicos</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">2 Noches en un Hostal (Chile)</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">Cuádruple con baño compartido</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">Ducha como servicio extra (si disponible)</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">2 Noches en Poblado Kimal o similar (Chile)</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2" aria-label="Deluxe: no incluido">–</span>
-            <p class="cmp-feat">2 Dobles o Matrimoniales con baño privado</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Ducha caliente dentro la habitación</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">1 Noche en Hospedaje Bâsico</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">1 Noche en Hotel Mallku Cueva o similar</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">1 Noche en Hotel Palacio de Sal o similar</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">2 Noches en Cumbres de Atacama o similar</p>
-            <span class="cmp-mark c0" aria-label="Básico: no incluido">–</span>
-            <span class="cmp-mark c1" aria-label="Comfort: no incluido">–</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-sub">Incluido en todos los niveles</p>
-            <p class="cmp-feat">Transporte en 4x4</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Salida Garantizada</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Oxígeno para emergencias</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Conductor-Guía y Cocinera en Español</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Toda la comida durante el tour</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Bolsas de dormir</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Te ayudamos a comprar tus tickets de bus a Tupiza</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
-            <p class="cmp-feat">Recojo desde cualquier alojamiento en Tupiza</p>
-            <span class="cmp-mark c0 yes" aria-label="Básico: incluido">✓</span>
-            <span class="cmp-mark c1 yes" aria-label="Comfort: incluido">✓</span>
-            <span class="cmp-mark c2 yes" aria-label="Deluxe: incluido">✓</span>
           </div>
+          <div class="level-panel on" data-level="0">
+            <p class="lbl lbl-accent">Lo que distingue a este nivel: Básico</p>
+            <ul class="feat feat-diff"><li>3 Noches en Hospedajes Básicos</li><li>2 Noches en un Hostal (Chile)</li><li>Cuádruple con baño compartido</li><li>Ducha como servicio extra (si disponible)</li></ul>
+          </div>
+          <div class="level-panel" data-level="1">
+            <p class="lbl lbl-accent">Lo que distingue a este nivel: Comfort</p>
+            <ul class="feat feat-diff"><li>3 Noches en Hospedajes Básicos</li><li>2 Noches en Poblado Kimal o similar (Chile)</li><li>2 Dobles o Matrimoniales con baño privado</li><li>Ducha caliente dentro la habitación</li></ul>
+          </div>
+          <div class="level-panel" data-level="2">
+            <p class="lbl lbl-accent">Lo que distingue a este nivel: Deluxe</p>
+            <ul class="feat feat-diff"><li>1 Noche en Hospedaje Bâsico</li><li>1 Noche en Hotel Mallku Cueva o similar</li><li>1 Noche en Hotel Palacio de Sal o similar</li><li>2 Noches en Cumbres de Atacama o similar</li><li>2 Dobles o Matrimoniales con baño privado</li><li>Ducha caliente dentro la habitación</li></ul>
+          </div>
+          <details class="common">
+            <summary>Incluido en todos los niveles <small>8</small></summary>
+            <ul class="feat"><li>Transporte en 4x4</li><li>Salida Garantizada</li><li>Oxígeno para emergencias</li><li>Conductor-Guía y Cocinera en Español</li><li>Toda la comida durante el tour</li><li>Bolsas de dormir</li><li>Te ayudamos a comprar tus tickets de bus a Tupiza</li><li>Recojo desde cualquier alojamiento en Tupiza</li></ul>
+          </details>
         </div><div class="mode-intro prose"><p>Un <strong>tour privado</strong> es la mejor opción si quieres viajar con más comodidad y te gusta viajar por tu cuenta sin seguir tiempos estándar para paradas y fotografías.</p></div>
       </div>
       <div class="book-total"><span>Por persona</span><strong data-total="">US$597</strong></div>
