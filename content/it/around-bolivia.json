@@ -39,12 +39,12 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "ALTIPLANO TOUR 10 GIORNI DI VIAGGIO"
+      "text": "ALTIPLANO TOUR 10 GIORNI"
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "da USD 1600"
+      "text": "da 1600 USD"
     },
     {
       "type": "text-editor",
@@ -52,7 +52,7 @@
     },
     {
       "type": "button",
-      "text": "SCOPRI DI PIÙ",
+      "text": "SCOPRITE DI PIÙ",
       "href": "/around-bolivia/10-days-tupiza-la-paz-altiplano-tour/"
     },
     {
@@ -64,12 +64,12 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "CITTÀ E NATURA 10 GIORNI DI VIAGGIO"
+      "text": "CITTÀ E NATURA 10 GIORNI"
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "da USD 1800"
+      "text": "da 1800 USD"
     },
     {
       "type": "text-editor",
@@ -77,7 +77,7 @@
     },
     {
       "type": "button",
-      "text": "SCOPRI DI PIÙ",
+      "text": "SCOPRITE DI PIÙ",
       "href": "/around-bolivia/10-days-tupiza-la-paz-cities-and-nature/"
     },
     {
@@ -89,12 +89,12 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "ESPLORA LA BOLIVIA 18 GIORNI DI VIAGGIO"
+      "text": "ESPLORA LA BOLIVIA 18 GIORNI"
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "da USD 2600"
+      "text": "da 2600 USD"
     },
     {
       "type": "text-editor",
@@ -102,15 +102,15 @@
     },
     {
       "type": "button",
-      "text": "SCOPRI DI PIÙ",
+      "text": "SCOPRITE DI PIÙ",
       "href": "/around-bolivia/18-days-explore-bolivia/"
     }
   ],
   "cards": [
     {
       "title": "ALTIPLANO TOUR",
-      "subtitle": "10 GIORNI DI VIAGGIO",
-      "priceFrom": "da USD 1600",
+      "subtitle": "10 GIORNI",
+      "priceFrom": "da 1600 USD",
       "text": "Un tour straordinario per scoprire tutto l’Altiplano boliviano. Con questo tour visiterete l’area del Lípez, la Riserva Nazionale Eduardo Abaroa, dove vedrete lagune colorate, geyser e deserti, il Salar de Uyuni, la più grande distesa di sale del mondo, la Riserva Nazionale Sajama, la città di La Paz e il lago Titicaca.",
       "href": "/around-bolivia/10-days-tupiza-la-paz-altiplano-tour/",
       "image": "/assets/img/wp/desierto_dali-444.jpg",
@@ -118,8 +118,8 @@
     },
     {
       "title": "CITTÀ E NATURA",
-      "subtitle": "10 GIORNI DI VIAGGIO",
-      "priceFrom": "da USD 1800",
+      "subtitle": "10 GIORNI",
+      "priceFrom": "da 1800 USD",
       "text": "Una bella combinazione per visitare parte dell’Altiplano boliviano e le principali città turistiche. Con questo tour visiterete l’area del Lípez, la Riserva Nazionale Eduardo Abaroa, dove vedrete lagune colorate, geyser e deserti, il Salar de Uyuni, la più grande distesa di sale del mondo, le città coloniali di Potosí e Sucre, la città di La Paz e il lago Titicaca.",
       "href": "/around-bolivia/10-days-tupiza-la-paz-cities-and-nature/",
       "image": "/assets/img/wp/copacabana-444.jpg",
@@ -127,8 +127,8 @@
     },
     {
       "title": "ESPLORA LA BOLIVIA",
-      "subtitle": "18 GIORNI DI VIAGGIO",
-      "priceFrom": "da USD 2600",
+      "subtitle": "18 GIORNI",
+      "priceFrom": "da 2600 USD",
       "text": "Se cercate un’esperienza più completa in Bolivia, questa è sicuramente un’ottima opzione: visiteremo città come La Paz, Sucre, Potosí e Tupiza, ma anche luoghi straordinari come la Riserva Nazionale Eduardo Abaroa, il Parco Nazionale Sajama, il lago Titicaca e molto altro…",
       "href": "/around-bolivia/18-days-explore-bolivia/",
       "image": "/assets/img/wp/laguna_colorada_2-444.jpg",

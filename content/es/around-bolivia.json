@@ -5,7 +5,7 @@
   "type": "hub",
   "section": "bolivia",
   "meta": {
-    "title": "Around Bolivia"
+    "title": "Alrededor de Bolivia"
   },
   "h1": "TOURS ALREDEDOR DE BOLÍVIA",
   "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
@@ -44,7 +44,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "from USD 1600"
+      "text": "desde USD 1600"
     },
     {
       "type": "text-editor",
@@ -69,7 +69,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "from USD 1800"
+      "text": "desde USD 1800"
     },
     {
       "type": "text-editor",
@@ -94,7 +94,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "from USD 2600"
+      "text": "desde USD 2600"
     },
     {
       "type": "text-editor",
@@ -110,7 +110,7 @@
     {
       "title": "TOUR ALTIPLÁNICO",
       "subtitle": "10 DÍAS DE TOUR",
-      "priceFrom": "from USD 1600",
+      "priceFrom": "desde USD 1600",
       "text": "Un recorrido increíble para visitar todo el Altiplano en Bolivia. Con este tour visitarás la Zona de Los Lípez, la Reserva Nacional Eduardo Abaroa, donde verás las lagunas de colores, géiseres y desiertos, el Salar de Uyuni, el salar más grande del mundo, la Reserva Nacional Sajama, la ciudad de La Paz y el Lago Titicaca.",
       "href": "/es/around-bolivia/10-days-tupiza-la-paz-altiplano-tour/",
       "image": "/assets/img/wp/desierto_dali-444.jpg",
@@ -119,7 +119,7 @@
     {
       "title": "CIUDADES Y NATURALEZA",
       "subtitle": "10 DÍAS DE TOUR",
-      "priceFrom": "from USD 1800",
+      "priceFrom": "desde USD 1800",
       "text": "Una buena combinación para visitar parte del Altiplano de Bolivia y las principales ciudades turísticas. Con este tour visitarás la región de Los Lípez, la Reserva Nacional Eduardo Abaroa, donde verás las lagunas de colores, géiseres y desiertos, el Salar de Uyuni, el salar más grande del mundo, las ciudades coloniales de Potosí y Sucre, la ciudad de La Paz y Lago Titicaca.",
       "href": "/es/around-bolivia/10-days-tupiza-la-paz-cities-and-nature/",
       "image": "/assets/img/wp/copacabana-444.jpg",
@@ -128,7 +128,7 @@
     {
       "title": "EXPLORA BOLÍVIA",
       "subtitle": "18 DÍAS DE TOUR",
-      "priceFrom": "from USD 2600",
+      "priceFrom": "desde USD 2600",
       "text": "Si está buscando una experiencia más completa en Bolivia, sin duda esta es una buena opción, donde visitaremos algunas ciudades como La Paz, Sucre, Potosí, Tupiza, pero también algunos lugares increíbles como la Reserva Nacional Eduardo Abaroa, Parque Nacional Sajama, Titicaca lago y mas...",
       "href": "/es/around-bolivia/18-days-explore-bolivia/",
       "image": "/assets/img/wp/laguna_colorada_2-444.jpg",

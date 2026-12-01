@@ -35,7 +35,7 @@ export default {
     },
     english: {
       icon: 'language',
-      title: { en: 'English-speaking guide', es: 'Guía en inglés', pt: 'Guia em inglês', fr: 'Guide anglophone', it: 'Guida in inglese' },
+      title: { en: 'English-speaking guide', es: 'Guía en inglés', pt: 'Guia em inglês', fr: 'Guide anglophone', it: 'Guida in lingua inglese' },
       text: {
         en: 'Your driver-guide speaks Spanish. English narration is optional, at a flat fee for the whole group.',
         es: 'Tu conductor-guía habla español. La explicación en inglés es opcional, con una tarifa única para todo el grupo.',
@@ -58,7 +58,7 @@ export default {
     },
     wifi: {
       icon: 'wifi',
-      soft: { en: 'Mostly offline', es: 'Casi sin conexión', pt: 'Quase sem conexão', fr: 'Presque hors ligne', it: 'Quasi sempre offline' },
+      soft: { en: 'Mostly offline', es: 'Casi sin conexión', pt: 'Quase sem conexão', fr: 'Peu de réseau', it: 'Quasi sempre offline' },
       title: { en: 'WiFi & mobile signal', es: 'WiFi y señal móvil', pt: 'WiFi e sinal de celular', fr: 'WiFi et réseau mobile', it: 'WiFi e segnale mobile' },
       text: {
         en: 'No coverage for most of the route. A few lodges sell WiFi (≈ Bs 20). Download offline maps before you go.',
@@ -108,7 +108,7 @@ export default {
         it: 'Piumino, intimo termico, guanti e berretto. In inverno le notti scendono a −25 °C.',
       } },
     { icon: 'shoe-prints',
-      title: { en: 'Walking shoes', es: 'Calzado para caminar', pt: 'Calçado para caminhar', fr: 'Chaussures de marche', it: 'Scarpe da cammino' },
+      title: { en: 'Walking shoes', es: 'Calzado para caminar', pt: 'Calçado para caminhar', fr: 'Chaussures de marche', it: 'Scarpe da trekking' },
       text: {
         en: 'Sturdy, closed-toe, with good grip. No sandals.',
         es: 'Resistente, cerrado y con buen agarre. Nada de sandalias.',
@@ -126,7 +126,7 @@ export default {
         it: 'Crema solare SPF 50+ e occhiali polarizzati. I raggi UV sono intensi in quota e il sale riflette come uno specchio.',
       } },
     { icon: 'camera',
-      title: { en: 'Electronics & power', es: 'Electrónica y energía', pt: 'Eletrônicos e energia', fr: 'Électronique et énergie', it: 'Elettronica ed energia' },
+      title: { en: 'Electronics & power', es: 'Electrónica y energía', pt: 'Eletrônicos e energia', fr: 'Appareils et batteries', it: 'Elettronica ed energia' },
       text: {
         en: 'A high-capacity power bank and spare camera batteries. Electricity is only available for a few hours at night.',
         es: 'Batería externa de gran capacidad y baterías de repuesto para la cámara. Solo hay electricidad unas horas por la noche.',
@@ -135,7 +135,7 @@ export default {
         it: 'Power bank capiente e batterie di ricambio per la fotocamera. La corrente c’è solo per qualche ora la sera.',
       } },
     { icon: 'toilet-paper',
-      title: { en: 'Hygiene kit', es: 'Kit de higiene', pt: 'Kit de higiene', fr: 'Trousse d’hygiène', it: 'Kit igiene' },
+      title: { en: 'Hygiene kit', es: 'Kit de higiene', pt: 'Kit de higiene', fr: 'Trousse de toilette', it: 'Kit per l’igiene' },
       text: {
         en: 'Toilet paper, hand sanitiser, a small towel and your toiletries.',
         es: 'Papel higiénico, gel desinfectante, una toalla pequeña y tus artículos de aseo.',

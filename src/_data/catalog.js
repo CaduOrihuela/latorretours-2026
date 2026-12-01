@@ -24,13 +24,61 @@ const hour = (o, lang) => (o ? (lang === 'en' ? o.en : o.x) : '');
 
 // Los títulos llegan con mayúsculas y minúsculas mezcladas; aquí se normalizan.
 const SMALL = new Set(['a', 'al', 'and', 'around', 'au', 'aux', 'by', 'com', 'con', 'da', 'dal', 'das', 'de', 'del', 'des', 'di', 'do', 'dos', 'du', 'e', 'ed', 'el', 'em', 'en', 'et', 'from', 'il', 'in', 'la', 'las', 'le', 'les', 'los', 'na', 'no', 'o', 'of', 'or', 'ou', 'para', 'per', 'por', 'the', 'to', 'with', 'y', 'à']);
-function titleCase(s) {
+// En inglés cada palabra del título lleva mayúscula. En español, portugués, francés e italiano solo la
+// primera palabra de cada tramo y los nombres propios. COMMON son las palabras corrientes de esos idiomas
+// que van en minúscula; lo que no figure aquí se trata como nombre propio, así un lugar nunca queda en minúscula.
+const COMMON = new Set(`
+  aguas alrededor alrededores amante amantes andinas aventura bella bicicleta buscando básico básicos cabalgatas caballo
+  carro categoría cañones cielo ciudades coche compartido completo condiciones contar contáctanos convirtiendo corazón cómo
+  desde día días dónde encuentra entero escalada escalando especiales esta está estándar experiencia explora favor grande
+  grupo géiseres hasta hacia historias horas hospedaje hospedajes hostal incluido incluye itinerario joya leer listo llegar
+  llevar medio minas mundo más naturaleza necesitas noche noches nosotros nuestros paseos personas política populares precios
+  privacidad privado quiero reales reservar retorno ruta sal selecciona seleccione si sin sobre sueños tamaño termales tierra
+  triatlón tu términos un una ven viaje visitando volcanes vuelo últimos únete
+  ao aos arredores até bela bike básica básicas carromeio categoria cavalo chegar cidades como compartilhado condições conosco
+  contato coração cânions cânyons céu deseja deserto dia dias encontra entre especiais essa experiência explore fontes
+  gêiseres histórias hospedagem hospedagens hostel inclui inteiro joia junte leia levar maior mais mineira natureza nas noite
+  noites nos nosso nossos não nós num numa onde paixão partir passeio passeios pela pelas pelo pelos pessoas precisa preços
+  privacidade privativo pronto quero reais região rota saindo se selecione seu sonhos sua tamanho termais termos terra
+  transformando triathlon um uma usa venha viagem voo vulcão vulcões às
+  amoureux andines ascension auberge auberges autour avec aventure basique basiques canyons catégorie cette chaudes cheval
+  chez ciel cimetière circuit circuits comment complet complète confidentialité contactez cœur dans demi depuis dernière
+  désert emporter environs est exception excursion excursions explorer expérience générales grand groupe heures histoires
+  hébergement hébergements inclus indiquer itinéraire je jeep jour journée jours joyau lac lagunes là magnifique mine monde
+  national nature non notre nous nuit nuits où parc partagé passionnés personnes plus politique populaires pour privé prix
+  programme prêts publication que qui raconter rejoignez rencontre rendre retour route réserver rêves sans savoir sel
+  souhaitez sources sous spéciaux standard sur sélectionner taille terre trains transformer travers une vers veuillez veux
+  ville villes visite voiture vol volcan volcans vos votre vous vélo véritables
+  agli ai alla alle allo alloggi alloggio andine arrivare auto avventura bellissimo bici canyon cavallo cimitero città col
+  come condiviso condizioni contattateci cosa cuore dalla dalle degli dei della delle dello dintorni distesa dove escursione
+  escursioni esperienza esplora gioiello giornata giorni giorno giro incluso incontra informativa intera intorno lago lagune
+  mezza miniere mondo natura nei nel nella noi nostri nostro notte notti numero ore ostelli ostello percorso persone più
+  portare post preferite prenotare prezzi privacy privato pronti questa raccontare richiesti ritorno sale salita scalate scegliete
+  scoprite selezionate semplice semplici sogni sorgenti speciali storie su sui sul sulla termali termini treni ultimo venite
+  vere viaggio visita voglio volo vostra vulcani vulcano
+`.split(/\s+/).filter(Boolean));
+// Nombres que empiezan por artículo: el artículo también va en mayúscula.
+const FIXED = ['La Paz', 'El Sillar', 'El Alto', 'La Torre', 'La Poronga', 'La Quiaca'];
+const cap = (w) => w.charAt(0).toUpperCase() + w.slice(1);
+function titleCase(s, lang = 'en') {
   if (!s) return '';
-  return s.toLowerCase().split(/(\s+|-|\/|:)/).map((w, i) => {
-    if (!w.trim() || /^[-/:]$/.test(w)) return w;
-    if (i > 0 && SMALL.has(w)) return w;
-    return w.charAt(0).toUpperCase() + w.slice(1);
-  }).join('').replace(/\bUsd\b/g, 'USD');
+  const local = lang !== 'en';
+  const lower = (w) => SMALL.has(w) || (local && COMMON.has(w));
+  let first = true; // primera palabra del título o de un tramo (después de ":", "+" o de un guion entre espacios)
+  let spaced = false; // el elemento anterior era un espacio
+  const out = s.toLowerCase().split(/(\s+|[-/:–+])/).map((w) => {
+    if (!w) return w;
+    if (!w.trim()) { spaced = true; return w; }
+    if (/^[-/:–+]$/.test(w)) { if (w !== '/' && (w !== '-' || spaced)) first = true; spaced = false; return w; }
+    const start = first;
+    first = false;
+    spaced = false;
+    // Elisión (d’Uyuni, l’Altiplano, all’Uturuncu): el artículo va en minúscula y lo que sigue se decide aparte.
+    const m = local && w.match(/^(\p{L}{1,4})([’'])(.+)$/u);
+    if (m) return (start ? cap(m[1]) : m[1]) + m[2] + (lower(m[3]) ? m[3] : cap(m[3]));
+    return start || !lower(w) ? cap(w) : w;
+  }).join('');
+  return FIXED.reduce((t, name) => t.replace(new RegExp('\\b' + name + '\\b', 'gi'), name), out).replace(/\bUsd\b/g, 'USD');
 }
 
 const HTML_LANG = Object.fromEntries(LANGS.map((l) => [l.code, l.code === 'pt' ? 'pt-BR' : l.code]));
@@ -58,7 +106,7 @@ function bookLink(href) {
 const DAY_RE = /^(day|d[ií]a|jour|giorno)\s*(\d+)\s*[:.\-–]?\s*/i;
 function step(s, i, lang, f) {
   const T = ui[lang].tour;
-  let title = titleCase(s.title);
+  let title = titleCase(s.title, lang);
   let n = null;
   const m = title.match(DAY_RE);
   if (m) { n = Number(m[2]); title = title.slice(m[0].length); }
@@ -206,13 +254,13 @@ function tourLang(p, lang) {
   const card = cardIndex[lang][p.path] || {};
   const group = (g) => ({
     key: g.key,
-    label: titleCase(t.groupLabels[g.key] || ''),
+    label: titleCase(t.groupLabels[g.key] || '', lang),
     plans: g.plans.map((pl, i) => ({
-      name: titleCase(pl.name),
+      name: titleCase(pl.name, lang),
       note: g.key === 'shared' ? pl.note : '',
       price: pl.price,
       features: pl.features,
-      ribbon: titleCase(pl.ribbon),
+      ribbon: titleCase(pl.ribbon, lang),
       sheetKey: p.star ? (g.key === 'shared' ? SHEET_PLANS.shared[i] : `private_${g.key}_${SHEET_PLANS.private[i]}`) : '',
     })),
   });
@@ -228,16 +276,16 @@ function tourLang(p, lang) {
   priv.forEach(withDiffs);
 
   const modes = [];
-  if (shared.length) modes.push({ key: 'shared', label: titleCase(t.modeLabels.shared) || T.shared, intro: t.sharedIntro, groups: shared, book: bookLink(t.book.shared) });
-  if (priv.length) modes.push({ key: 'private', label: shared.length ? titleCase(t.modeLabels.private) || T.private : '', intro: shared.length ? t.privateIntro : '', groups: priv, book: bookLink(t.book.private || t.book.shared) });
+  if (shared.length) modes.push({ key: 'shared', label: titleCase(t.modeLabels.shared, lang) || T.shared, intro: t.sharedIntro, groups: shared, book: bookLink(t.book.shared) });
+  if (priv.length) modes.push({ key: 'private', label: shared.length ? titleCase(t.modeLabels.private, lang) || T.private : '', intro: shared.length ? t.privateIntro : '', groups: priv, book: bookLink(t.book.private || t.book.shared) });
 
-  const title = titleCase(t.title);
-  const subtitle = titleCase(t.subtitle);
+  const title = titleCase(t.title, lang);
+  const subtitle = titleCase(t.subtitle, lang);
   return {
     title, subtitle,
     name: subtitle ? `${title}: ${subtitle}` : title,
-    cardTitle: titleCase(card.title) || title,
-    cardSubtitle: titleCase(card.subtitle),
+    cardTitle: titleCase(card.title, lang) || title,
+    cardSubtitle: titleCase(card.subtitle, lang),
     cardText: card.text || '',
     facts: headFacts(p, lang, f),
     itinerary: t.itinerary.map((s, i) => step(s, i, lang, f)),
@@ -308,7 +356,7 @@ function infoBlocks(d) {
   if (b.length && b[0].type === 'heading' && b[0].level !== 2) b.shift();
   return b
     .filter((x) => !['icon-box', 'html', 'button'].includes(x.type) && !(x.type === 'slides' && !(x.images || []).length))
-    .map((x) => (x.type === 'heading' ? { ...x, text: titleCase(x.text) } : x));
+    .map((x) => (x.type === 'heading' ? { ...x, text: titleCase(x.text, d.lang) } : x));
 }
 const infoPages = [];
 for (const p of PAGES.filter((x) => x.type === 'info')) for (const lang of CODES) {

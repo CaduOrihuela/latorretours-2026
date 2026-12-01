@@ -39,11 +39,11 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "In autobus: ci sono autobus tutti i giorni, con partenza alle 19:30 o alle 20:00 e arrivo verso le 6:30 o le 7:00. Alcune compagnie sono: Expreso Tupiza, Trans Illimani, Panamericana Bus, Trans del Sur 1. Chiedete un autobus cama, leito o Suite. La migliore è Expreso Tupiza: potete prenotare online su questo sito: https://www.ticketsbolivia.com/, scegliendo come partenza La Paz e come destinazione Villazon (confine con l’Argentina). L’ultima fermata o città è Villazon, mentre Tupiza è una fermata prima. L’autobus Suite costa generalmente circa 37 USD, l’autobus Cama circa 27 USD e l’autobus Normal circa 15 USD.",
+          "text": "In autobus: partenze tutti i giorni alle 19:30 o alle 20:00, con arrivo verso le 6:30 o le 7:00. Alcune compagnie sono: Expreso Tupiza, Trans Illimani, Panamericana Bus, Trans del Sur 1. Chiedete un autobus cama, leito o Suite. La migliore è Expreso Tupiza; potete prenotare online su questo sito: https://www.ticketsbolivia.com/, scegliendo come partenza La Paz e come destinazione Villazón (confine con l’Argentina). Villazón è il capolinea, Tupiza è la fermata precedente. L’autobus Suite costa in genere circa 37 USD, il Cama circa 27 USD e il Normal circa 15 USD.",
           "href": "https://www.ticketsbolivia.com/"
         },
         {
-          "text": "In aereo + autobus: potete prendere il volo da La Paz a Uyuni. Su questo sito potete acquistare il biglietto aereo: https://www.boa.bo/ e poi un autobus per Tupiza oppure un taxi collettivo, chiamato in Bolivia “rapiditos”. A volte, quando abbiamo un tour che termina il viaggio quel giorno, possiamo passare a prendervi alla stazione degli autobus di Uyuni alle 14:00 e portarvi a Tupiza (con arrivo verso le 17 – 18); questo trasferimento costa 15 USD.",
+          "text": "In aereo + autobus: potete prendere un volo da La Paz a Uyuni; il biglietto aereo si acquista su questo sito: https://www.boa.bo/. Da Uyuni si prosegue con un autobus per Tupiza oppure con un taxi collettivo, in Bolivia chiamato “rapiditos”. A volte, quando abbiamo un tour che termina quel giorno, possiamo venire a prendervi alla stazione degli autobus di Uyuni alle 14:00 e portarvi a Tupiza (con arrivo verso le 17:00-18:00); questo trasferimento costa 15 USD.",
           "href": ""
         }
       ]
@@ -51,21 +51,21 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "DA VILLAZON"
+      "text": "DA VILLAZÓN"
     },
     {
       "type": "icon-list",
       "items": [
         {
-          "text": "In autobus: ci sono autobus tutti i giorni alle 10:00, alle 14:00 e alle 18:00, con arrivo verso le 6:30 o le 7:00. Alcune compagnie sono: ATL, Trans Segovia, Expreso Tupiza, Trans Illimani, Panamericana Bus, Trans del Sur 1. Il biglietto costa generalmente circa 3 USD. Non è possibile prenotare online, solo allo sportello.",
+          "text": "In autobus: partenze tutti i giorni alle 10:00, alle 14:00 e alle 18:00, con arrivo verso le 6:30 o le 7:00. Alcune compagnie sono: ATL, Trans Segovia, Expreso Tupiza, Trans Illimani, Panamericana Bus, Trans del Sur 1. Il biglietto costa in genere circa 3 USD. Non è possibile prenotare online: i biglietti si acquistano solo allo sportello.",
           "href": ""
         },
         {
-          "text": "In furgone collettivo o “rapiditos”: dovete recarvi alla vecchia stazione degli autobus di Villazon e potete prendere un taxi collettivo (chiamato in Bolivia “Rapiditos”). Partono quasi ogni mezz’ora, devono avere un gruppo di 6 passeggeri per partire e di solito ci vuole circa mezz’ora per riunire 6 persone; completeranno loro l’auto, non vi preoccupate. Il biglietto costa generalmente circa 3-4 USD. Non è possibile prenotare online, solo allo sportello.",
+          "text": "In minibus collettivo o “rapiditos”: dovete recarvi all’ex stazione degli autobus di Villazón, dove potete prendere un taxi collettivo (in Bolivia chiamato “Rapiditos”). Partono quasi ogni mezz’ora, non appena hanno un gruppo di 6 passeggeri: di solito ci vuole circa mezz’ora per riunire 6 persone. A completare l’auto ci pensano loro, non preoccupatevi. Il biglietto costa in genere circa 3-4 USD. Non è possibile prenotare online: i biglietti si acquistano solo allo sportello.",
           "href": ""
         },
         {
-          "text": "In auto privata: possiamo venire a prendervi con un trasferimento privato. Costa 50 USD per l’auto, con una capienza da 1 a 5 passeggeri.",
+          "text": "In auto privata: possiamo venire a prendervi con un trasferimento privato. Il costo è di 50 USD ad auto (da 1 a 5 passeggeri).",
           "href": ""
         }
       ]
@@ -73,21 +73,21 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "DA POTOSI"
+      "text": "DA POTOSÍ"
     },
     {
       "type": "icon-list",
       "items": [
         {
-          "text": "In autobus: ci sono autobus tutti i giorni alle 8:00, alle 12:00 e alle 21:00. Il viaggio dura 5 ore. Alcune compagnie sono: Expreso Tupiza, Oglobo, Panamericana Bus. Il biglietto costa generalmente circa 8-10 USD. Non è possibile prenotare online, solo allo sportello.",
+          "text": "In autobus: partenze tutti i giorni alle 8:00, alle 12:00 e alle 21:00. Il viaggio dura 5 ore. Alcune compagnie sono: Expreso Tupiza, Oglobo, Panamericana Bus. Il biglietto costa in genere circa 8-10 USD. Non è possibile prenotare online: i biglietti si acquistano solo allo sportello.",
           "href": ""
         },
         {
-          "text": "In furgone collettivo o “rapiditos”: dovete recarvi alla vecchia stazione degli autobus di Potosí e potete prendere un taxi collettivo (chiamato in Bolivia “Rapiditos”). Partono non appena hanno un gruppo completo di 6 passeggeri e di solito ci vogliono circa 2 - 3 ore per riunire 6 persone; completeranno loro l’auto, non vi preoccupate. Il biglietto costa generalmente circa 12 USD.",
+          "text": "In minibus collettivo o “rapiditos”: dovete recarvi all’ex stazione degli autobus di Potosí, dove potete prendere un taxi collettivo (in Bolivia chiamato “Rapiditos”). Partono non appena hanno un gruppo completo di 6 passeggeri: di solito ci vogliono circa 2 - 3 ore per riunire 6 persone. A completare l’auto ci pensano loro, non preoccupatevi. Il biglietto costa in genere circa 12 USD.",
           "href": ""
         },
         {
-          "text": "In auto privata: possiamo venire a prendervi con un trasferimento privato. Costa 200 USD per l’auto, con una capienza da 1 a 5 passeggeri.",
+          "text": "In auto privata: possiamo venire a prendervi con un trasferimento privato. Il costo è di 200 USD ad auto (da 1 a 5 passeggeri).",
           "href": ""
         }
       ]
@@ -101,11 +101,11 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "In autobus: ci sono autobus tutti i giorni alle 18:00 e alle 21:00. Il viaggio dura 8 ore. Alcune compagnie sono: 6 de Octubre Bus, El Inca Bus. Il biglietto costa generalmente circa 15-20 USD. Potete prenotare online: https://www.ticketsbolivia.com/. Se desiderate viaggiare di giorno, dovete andare da Sucre a Potosi e poi da Potosi a Tupiza.",
+          "text": "In autobus: partenze tutti i giorni alle 18:00 e alle 21:00. Il viaggio dura 8 ore. Alcune compagnie sono: 6 de Octubre Bus, El Inca Bus. Il biglietto costa in genere circa 15-20 USD. Potete prenotare online: https://www.ticketsbolivia.com/. Se desiderate viaggiare di giorno, dovete andare da Sucre a Potosí e poi da Potosí a Tupiza.",
           "href": "https://www.ticketsbolivia.com/"
         },
         {
-          "text": "In auto privata: possiamo venire a prendervi con un trasferimento privato. Costa 300 USD per l’auto, con una capienza da 1 a 5 passeggeri.",
+          "text": "In auto privata: possiamo venire a prendervi con un trasferimento privato. Il costo è di 300 USD ad auto (da 1 a 5 passeggeri).",
           "href": ""
         }
       ]
@@ -119,11 +119,11 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "In autobus: ci sono autobus tutti i giorni alle 9:00 e alle 21:00. Il viaggio dura 5 ore. Alcune compagnie sono: Trans Juarez, Trans SAMA e Narvaez Bus. Il biglietto costa generalmente circa 8 - 12 USD. Potete prenotare online: https://www.ticketsbolivia.com/.",
+          "text": "In autobus: partenze tutti i giorni alle 9:00 e alle 21:00. Il viaggio dura 5 ore. Alcune compagnie sono: Trans Juarez, Trans SAMA e Narvaez Bus. Il biglietto costa in genere circa 8 - 12 USD. Potete prenotare online: https://www.ticketsbolivia.com/.",
           "href": "https://www.ticketsbolivia.com/"
         },
         {
-          "text": "In auto privata: possiamo venire a prendervi con un trasferimento privato. Costa 200 USD per l’auto, con una capienza da 1 a 5 passeggeri.",
+          "text": "In auto privata: possiamo venire a prendervi con un trasferimento privato. Il costo è di 200 USD ad auto (da 1 a 5 passeggeri).",
           "href": ""
         }
       ]

@@ -43,6 +43,14 @@ export default function (cfg) {
   cfg.addFilter('wa', (text) => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(text || '')}`);
   cfg.addFilter('json', (v) => JSON.stringify(v).replace(/</g, '\\u003c'));
 
+  // Tipografía francesa: el espacio que va antes de : ; ! ? » y después de « es de no separación,
+  // para que el signo no quede solo al empezar una línea. Solo toca el texto visible de las páginas en francés.
+  cfg.addTransform('fr-typo', function (content) {
+    if (!(this.page.outputPath || '').endsWith('.html') || !/<html[^>]*\blang="fr"/.test(content)) return content;
+    return content.replace(/(<(script|style)\b[\s\S]*?<\/\2>)|>([^<]+)</g, (all, skip, _tag, text) =>
+      skip ? all : '>' + text.replace(/ ([:;!?»])/g, ' $1').replace(/« /g, '« ') + '<');
+  });
+
   return {
     pathPrefix: process.env.PATH_PREFIX || '/',
     dir: { input: 'src', output: process.env.OUT_DIR || 'dist', includes: '_includes', data: '_data' },

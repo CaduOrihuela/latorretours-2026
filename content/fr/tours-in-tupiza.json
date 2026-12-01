@@ -7,13 +7,13 @@
   "meta": {
     "title": "Excursions à Tupiza"
   },
-  "h1": "EXCURSIONS AUX ENVIRONS DE TUPIZA",
+  "h1": "EXCURSIONS AUTOUR DE TUPIZA",
   "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
   "blocks": [
     {
       "type": "heading",
       "level": 1,
-      "text": "EXCURSIONS AUX ENVIRONS DE TUPIZA"
+      "text": "EXCURSIONS AUTOUR DE TUPIZA"
     },
     {
       "type": "heading",
@@ -39,7 +39,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "TOURS EN JEEP DEMI-JOURNÉE ET JOURNÉE COMPLÈTE"
+      "text": "EXCURSIONS EN JEEP DEMI-JOURNÉE ET JOURNÉE COMPLÈTE"
     },
     {
       "type": "heading",
@@ -48,7 +48,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Une façon confortable de découvrir nos magnifiques paysages : Tupiza est une vallée enchanteresse, caractérisée par les collines rouges qui entourent la ville, ses canyons multicolores et ses paysages…</p>"
+      "html": "<p>Une façon confortable de découvrir nos plus beaux sites : Tupiza est une charmante vallée, caractérisée par les collines rouges qui entourent la ville et par ses canyons et ses paysages multicolores…</p>"
     },
     {
       "type": "button",
@@ -64,7 +64,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "BALADES À CHEVAL DE 3 HEURES À 3 JOURS"
+      "text": "EXCURSIONS À CHEVAL DE 3 HEURES À 3 JOURS"
     },
     {
       "type": "heading",
@@ -73,7 +73,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Une option d’aventure pour découvrir nos magnifiques paysages autour de Tupiza en profitant de la nature, de la flore et de la faune ; vous vivrez une expérience inoubliable dans le far west bolivien…</p>"
+      "html": "<p>Une formule aventure pour découvrir nos magnifiques paysages autour de Tupiza en profitant de la nature, de la flore et de la faune : vous vivrez une expérience inoubliable dans le Far West bolivien…</p>"
     },
     {
       "type": "button",
@@ -94,7 +94,7 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "à partir de USD 80"
+      "text": "à partir de 80 USD"
     },
     {
       "type": "text-editor",
@@ -108,19 +108,19 @@
   ],
   "cards": [
     {
-      "title": "TOURS EN JEEP",
+      "title": "EXCURSIONS EN JEEP",
       "subtitle": "DEMI-JOURNÉE ET JOURNÉE COMPLÈTE",
       "priceFrom": "à partir de 35 USD",
-      "text": "Une façon confortable de découvrir nos magnifiques paysages : Tupiza est une vallée enchanteresse, caractérisée par les collines rouges qui entourent la ville, ses canyons multicolores et ses paysages…",
+      "text": "Une façon confortable de découvrir nos plus beaux sites : Tupiza est une charmante vallée, caractérisée par les collines rouges qui entourent la ville et par ses canyons et ses paysages multicolores…",
       "href": "/tours-in-tupiza/jeep-tours-around-tupiza/",
       "image": "/assets/img/wp/jeep_tour-444.jpg",
       "cat": []
     },
     {
-      "title": "BALADES À CHEVAL",
+      "title": "EXCURSIONS À CHEVAL",
       "subtitle": "DE 3 HEURES À 3 JOURS",
       "priceFrom": "à partir de 35 USD",
-      "text": "Une option d’aventure pour découvrir nos magnifiques paysages autour de Tupiza en profitant de la nature, de la flore et de la faune ; vous vivrez une expérience inoubliable dans le far west bolivien…",
+      "text": "Une formule aventure pour découvrir nos magnifiques paysages autour de Tupiza en profitant de la nature, de la flore et de la faune : vous vivrez une expérience inoubliable dans le Far West bolivien…",
       "href": "/tours-in-tupiza/horse-tours-around-tupiza/",
       "image": "/assets/img/wp/la_torre_tupiza-444.jpg",
       "cat": []
@@ -128,7 +128,7 @@
     {
       "title": "TRIATHLON",
       "subtitle": "EXCURSION D’UNE JOURNÉE",
-      "priceFrom": "à partir de USD 80",
+      "priceFrom": "à partir de 80 USD",
       "text": "Une belle combinaison de 3 activités pour découvrir nos magnifiques paysages autour de Tupiza : 3 heures en jeep, 3 heures à cheval et 1 heure de vélo ou de randonnée…",
       "href": "/tours-in-tupiza/triathlon-in-tupiza/",
       "image": "/assets/img/wp/toroyoj-444.jpg",

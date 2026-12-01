@@ -5,15 +5,15 @@
   "type": "hub",
   "section": "tupiza",
   "meta": {
-    "title": "Tour a Tupiza"
+    "title": "Escursioni a Tupiza"
   },
-  "h1": "TOUR NEI DINTORNI DI TUPIZA",
+  "h1": "ESCURSIONI NEI DINTORNI DI TUPIZA",
   "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
   "blocks": [
     {
       "type": "heading",
       "level": 1,
-      "text": "TOUR NEI DINTORNI DI TUPIZA"
+      "text": "ESCURSIONI NEI DINTORNI DI TUPIZA"
     },
     {
       "type": "heading",
@@ -39,12 +39,12 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "TOUR IN JEEP MEZZA GIORNATA E GIORNATA INTERA"
+      "text": "ESCURSIONI IN JEEP MEZZA GIORNATA E GIORNATA INTERA"
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "da USD 35"
+      "text": "da 35 USD"
     },
     {
       "type": "text-editor",
@@ -52,7 +52,7 @@
     },
     {
       "type": "button",
-      "text": "SCOPRI DI PIÙ",
+      "text": "SCOPRITE DI PIÙ",
       "href": "/tours-in-tupiza/jeep-tours-around-tupiza/"
     },
     {
@@ -69,15 +69,15 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "da USD 35"
+      "text": "da 35 USD"
     },
     {
       "type": "text-editor",
-      "html": "<p>Un’opzione d’avventura per visitare i nostri splendidi paesaggi intorno a Tupiza godendo della natura, della flora e della fauna: vivrete un’esperienza indimenticabile nel vecchio west boliviano…</p>"
+      "html": "<p>Un’opzione avventurosa per visitare i nostri splendidi paesaggi intorno a Tupiza a contatto con la natura, la flora e la fauna: vivrete un’esperienza indimenticabile nel vecchio West boliviano…</p>"
     },
     {
       "type": "button",
-      "text": "SCOPRI DI PIÙ",
+      "text": "SCOPRITE DI PIÙ",
       "href": "/tours-in-tupiza/horse-tours-around-tupiza/"
     },
     {
@@ -89,28 +89,28 @@
     {
       "type": "heading",
       "level": 2,
-      "text": "TRIATHLON ESCURSIONE DI UN GIORNO"
+      "text": "TRIATHLON ESCURSIONE DI UNA GIORNATA INTERA"
     },
     {
       "type": "heading",
       "level": 2,
-      "text": "da USD 80"
+      "text": "da 80 USD"
     },
     {
       "type": "text-editor",
-      "html": "<p>Una bella combinazione di 3 attività per visitare i nostri splendidi paesaggi intorno a Tupiza: avrete 3 ore in jeep, 3 ore a cavallo e 1 ora di mountain bike o trekking…</p>"
+      "html": "<p>Una bella combinazione di 3 attività per visitare i nostri splendidi paesaggi intorno a Tupiza: farete 3 ore in jeep, 3 ore a cavallo e 1 ora in bici o di trekking…</p>"
     },
     {
       "type": "button",
-      "text": "SCOPRI DI PIÙ",
+      "text": "SCOPRITE DI PIÙ",
       "href": "/tours-in-tupiza/triathlon-in-tupiza/"
     }
   ],
   "cards": [
     {
-      "title": "TOUR IN JEEP",
+      "title": "ESCURSIONI IN JEEP",
       "subtitle": "MEZZA GIORNATA E GIORNATA INTERA",
-      "priceFrom": "da USD 35",
+      "priceFrom": "da 35 USD",
       "text": "Un modo comodo per visitare i nostri splendidi luoghi: Tupiza è una valle incantevole caratterizzata da colline rosse che circondano la città e da canyon e paesaggi multicolori…",
       "href": "/tours-in-tupiza/jeep-tours-around-tupiza/",
       "image": "/assets/img/wp/jeep_tour-444.jpg",
@@ -119,17 +119,17 @@
     {
       "title": "ESCURSIONI A CAVALLO",
       "subtitle": "DA 3 ORE A 3 GIORNI",
-      "priceFrom": "da USD 35",
-      "text": "Un’opzione d’avventura per visitare i nostri splendidi paesaggi intorno a Tupiza godendo della natura, della flora e della fauna: vivrete un’esperienza indimenticabile nel vecchio west boliviano…",
+      "priceFrom": "da 35 USD",
+      "text": "Un’opzione avventurosa per visitare i nostri splendidi paesaggi intorno a Tupiza a contatto con la natura, la flora e la fauna: vivrete un’esperienza indimenticabile nel vecchio West boliviano…",
       "href": "/tours-in-tupiza/horse-tours-around-tupiza/",
       "image": "/assets/img/wp/la_torre_tupiza-444.jpg",
       "cat": []
     },
     {
       "title": "TRIATHLON",
-      "subtitle": "ESCURSIONE DI UN GIORNO",
-      "priceFrom": "da USD 80",
-      "text": "Una bella combinazione di 3 attività per visitare i nostri splendidi paesaggi intorno a Tupiza: avrete 3 ore in jeep, 3 ore a cavallo e 1 ora di mountain bike o trekking…",
+      "subtitle": "ESCURSIONE DI UNA GIORNATA INTERA",
+      "priceFrom": "da 80 USD",
+      "text": "Una bella combinazione di 3 attività per visitare i nostri splendidi paesaggi intorno a Tupiza: farete 3 ore in jeep, 3 ore a cavallo e 1 ora in bici o di trekking…",
       "href": "/tours-in-tupiza/triathlon-in-tupiza/",
       "image": "/assets/img/wp/toroyoj-444.jpg",
       "cat": []

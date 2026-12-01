@@ -5,7 +5,7 @@
   "type": "tour",
   "section": "salar",
   "meta": {
-    "title": "3 Day Trip from San Pedro to Uyuni"
+    "title": "Tour de 3 días de San Pedro a Uyuni"
   },
   "h1": "Tour de 3 días de San Pedro a Uyuni o Tupiza",
   "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
@@ -50,12 +50,12 @@
       "type": "toggle",
       "items": [
         {
-          "title": "DAY 1: SAN PEDRO - LAGUNA VERDE - LAGUNA COLORADA - HUAYLLAJARA",
-          "html": "<p>Saldrás de <strong>San Pedro de Atacama</strong> alrededor de las 6-7 am y viaje a la frontera. Toma solo 1 hora, pero debes esperar en la oficina de migración chilena alrededor de 1-1.5 horas. Alrededor de las 09:30 llegarás a Bolivia y comenzaremos nuestro recorrido. Empezaremos a visitar <strong>Laguna Blanca</strong> y <strong>Laguna Verde.</strong> Luego conduciremos durante unos 40 minutos y visitaremos el Desierto de Dalí. Cerca del mediodía, llegaremos a <strong>Polques, aguas termales,</strong> where you can swim while we prepare the lunch. Around 13:30 – 14:00 we will drive for 30 minutes to arrive to <strong>Geisers \"Sol de Mañana\"</strong>, este es el punto más alto de todo el circuito, 5000 m.s.n.m. aproximadamente. Después de visitar este increíble lugar, iremos a <strong>Laguna colorada</strong> and stay there for around. 1hour. Finally, we will stay close to the lagoon, in Huayllajara.</p>"
+          "title": "DÍA 1: SAN PEDRO - LAGUNA VERDE - LAGUNA COLORADA - HUAYLLAJARA",
+          "html": "<p>Saldrás de <strong>San Pedro de Atacama</strong> alrededor de las 6-7 am y viajarás a la frontera. Toma solo 1 hora, pero debes esperar en la oficina de migración chilena alrededor de 1-1.5 horas más. Alrededor de las 09:30 llegarás a Bolivia y comenzaremos nuestro recorrido. Empezaremos a visitar <strong>Laguna Blanca</strong> y <strong>Laguna Verde.</strong> Luego conduciremos durante unos 40 minutos y visitaremos el Desierto de Dalí. Cerca del mediodía, llegaremos a <strong>Polques, aguas termales,</strong> donde puedes nadar mientras preparamos el almuerzo. Alrededor de las 13:30 – 14:00 conduciremos durante 30 minutos para llegar a <strong>Geisers \"Sol de Mañana\"</strong>, este es el punto más alto de todo el circuito, 5000 m.s.n.m. aproximadamente. Después de visitar este increíble lugar, iremos a <strong>Laguna colorada</strong> y nos quedaremos allí alrededor de 1 hora. Finalmente, nos quedaremos cerca de la laguna, en Huayllajara.</p>"
         },
         {
-          "title": "DAY 2: SILOLI - KACHI/KARA LAGUNA - LAGUNA NEGRA - CANDELARIA",
-          "html": "<p>After the breakfast, you will leave Huayllajara at 07:30 to go to <strong>Desierto de Siloli</strong>, we will go to visit the famous <strong>Arbol de Piedra</strong>, one of the most visited tourist attractions in the area. After visiting Árbol de Piedra, we will drive for a while in order to arrive to <strong>Laguna Kara and Laguna Kachi</strong>, which are two beautiful andean lagoons. After that, we will go to the north and arrive to <strong>Laguna Turquiri or Laguna Negra</strong>, where tou will be able to see black andean ducks. Finally, we will cross two small towns, <strong>Julaca and Alota</strong> in order to arrive to Candelaria, where we will sleep. At the end of the afternoon, we will enter to the <strong>Uyuni salt flat to see the sunset</strong> there, then we will return to the accommodation.</p><p><strong>Note 1:</strong> During rainy season (normally from January to April), if the salt flat has a lot of water, we can not stay in Villa Candelaria. From Alota, we will go to Uyuni or Colchani to stay there.</p>"
+          "title": "DÍA 2: SILOLI - LAGUNA KACHI/KARA - LAGUNA NEGRA - CANDELARIA",
+          "html": "<p>Después del desayuno, saldrás de Huayllajara a las 07:30 para dirigirte al <strong>Desierto de Siloli</strong>, donde visitaremos el famoso <strong>Árbol de Piedra</strong>, uno de los atractivos turísticos más visitados de la zona. Después de visitar el Árbol de Piedra, conduciremos un rato para llegar a la <strong>Laguna Kara y la Laguna Kachi</strong>, que son dos hermosas lagunas andinas. Luego iremos hacia el norte y llegaremos a la <strong>Laguna Turquiri o Laguna Negra</strong>, donde podrás ver patos negros andinos. Finalmente, cruzaremos dos pequeños pueblos, <strong>Julaca y Alota</strong>, para llegar a Candelaria, donde dormiremos. Al final de la tarde, entraremos al <strong>Salar de Uyuni para ver el atardecer</strong> y luego regresaremos al alojamiento.</p><p><strong>Nota 1:</strong> Durante la temporada de lluvias (normalmente de enero a abril), si el salar tiene mucha agua, no podemos alojarnos en Villa Candelaria. Desde Alota iremos a Uyuni o Colchani para alojarnos allí.</p>"
         },
         {
           "title": "DÍA 3: CANDELARIA - ISLA INCAHUASI - CEMENTERIO DE TRENES - UYUNI",
@@ -72,7 +72,7 @@
         },
         {
           "src": "/assets/img/wp/aguas_termales-639.webp",
-          "alt": "Hot Springs"
+          "alt": "Aguas Termales"
         },
         {
           "src": "/assets/img/wp/desierto_dali-639.webp",
@@ -139,7 +139,7 @@
           "Toda la comida durante el tour",
           "2 Noches en Hospedajes Básicos",
           "Bolsas de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Recojo desde cualquier alojamiento en San Pedro",
           "Dormitorio-5 camas con baño compartido",
           "Ducha como servicio extra (si disponible)"
         ],
@@ -161,7 +161,7 @@
           "Toda la comida durante el tour",
           "2 Noches en Hospedajes Básicos",
           "Bolsas de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Recojo desde cualquier alojamiento en San Pedro",
           "Cuarto privado (doble o matrimonial, para 2 personas)*USD 33 extra for single room supplement",
           "Ducha caliente dentro la habitación"
         ],
@@ -212,7 +212,7 @@
           "Conductor-Guía y Cocinera en Español",
           "Toda la comida durante el tour",
           "Bolsas de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Recojo desde cualquier alojamiento en San Pedro",
           "2 Noches en Hospedajes Básicos",
           "Doble con baño compartido",
           "Ducha como servicio extra (si disponible)"
@@ -235,7 +235,7 @@
           "Conductor-Guía y Cocinera en Español",
           "Toda la comida durante el tour",
           "Bolsas de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Recojo desde cualquier alojamiento en San Pedro",
           "2 Noches en Hospedajes Básicos",
           "Doble o Matrimonial con baño privado",
           "Ducha caliente dentro la habitación"
@@ -258,7 +258,7 @@
           "Conductor-Guía y Cocinera en Español",
           "Toda la comida durante el tour",
           "Bolsas de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Recojo desde cualquier alojamiento en San Pedro",
           "1 Noche en Hotel Mallku Cueva o similar",
           "1 Noche en Hotel Palacio de Sal o similar",
           "Doble o Matrimonial con baño privado",
@@ -282,7 +282,7 @@
           "Conductor-Guía y Cocinera en Español",
           "Toda la comida durante el tour",
           "Bolsas de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Recojo desde cualquier alojamiento en San Pedro",
           "2 Noches en Hospedajes Básicos",
           "Triple con baño compartido",
           "Ducha como servicio extra (si disponible)"
@@ -305,7 +305,7 @@
           "Conductor-Guía y Cocinera en Español",
           "Toda la comida durante el tour",
           "Bolsas de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Recojo desde cualquier alojamiento en San Pedro",
           "2 Noches en Hospedajes Básicos",
           "Triple con baño privado",
           "Ducha caliente dentro la habitación"
@@ -328,7 +328,7 @@
           "Conductor-Guía y Cocinera en Español",
           "Toda la comida durante el tour",
           "Bolsas de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Recojo desde cualquier alojamiento en San Pedro",
           "1 Noche en Hotel Tayka Desierto o similar",
           "1 Noche en Hotel Luna Salada o similar",
           "Triple con baño privado",
@@ -352,7 +352,7 @@
           "Conductor-Guía y Cocinera en Español",
           "Toda la comida durante el tour",
           "Bolsas de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Recojo desde cualquier alojamiento en San Pedro",
           "2 Noches en Hospedajes Básicos",
           "Cuádruple con baño compartido",
           "Ducha como servicio extra (si disponible)"
@@ -375,7 +375,7 @@
           "Conductor-Guía y Cocinera en Español",
           "Toda la comida durante el tour",
           "Bolsas de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Recojo desde cualquier alojamiento en San Pedro",
           "2 Noches en Hospedajes Básicos",
           "2 Dobles o Matrimoniales con baño privado",
           "Ducha caliente dentro la habitación"
@@ -398,7 +398,7 @@
           "Conductor-Guía y Cocinera en Español",
           "Toda la comida durante el tour",
           "Bolsas de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Recojo desde cualquier alojamiento en San Pedro",
           "1 Noche en Hotel Mallku Cueva o similar",
           "1 Noche en Hotel Palacio de Sal o similar",
           "2 Dobles o Matrimoniales con baño privado",
@@ -431,12 +431,12 @@
     "routeIntro": "",
     "itinerary": [
       {
-        "title": "DAY 1: SAN PEDRO - LAGUNA VERDE - LAGUNA COLORADA - HUAYLLAJARA",
-        "html": "<p>Saldrás de <strong>San Pedro de Atacama</strong> alrededor de las 6-7 am y viaje a la frontera. Toma solo 1 hora, pero debes esperar en la oficina de migración chilena alrededor de 1-1.5 horas. Alrededor de las 09:30 llegarás a Bolivia y comenzaremos nuestro recorrido. Empezaremos a visitar <strong>Laguna Blanca</strong> y <strong>Laguna Verde.</strong> Luego conduciremos durante unos 40 minutos y visitaremos el Desierto de Dalí. Cerca del mediodía, llegaremos a <strong>Polques, aguas termales,</strong> where you can swim while we prepare the lunch. Around 13:30 – 14:00 we will drive for 30 minutes to arrive to <strong>Geisers \"Sol de Mañana\"</strong>, este es el punto más alto de todo el circuito, 5000 m.s.n.m. aproximadamente. Después de visitar este increíble lugar, iremos a <strong>Laguna colorada</strong> and stay there for around. 1hour. Finally, we will stay close to the lagoon, in Huayllajara.</p>"
+        "title": "DÍA 1: SAN PEDRO - LAGUNA VERDE - LAGUNA COLORADA - HUAYLLAJARA",
+        "html": "<p>Saldrás de <strong>San Pedro de Atacama</strong> alrededor de las 6-7 am y viajarás a la frontera. Toma solo 1 hora, pero debes esperar en la oficina de migración chilena alrededor de 1-1.5 horas más. Alrededor de las 09:30 llegarás a Bolivia y comenzaremos nuestro recorrido. Empezaremos a visitar <strong>Laguna Blanca</strong> y <strong>Laguna Verde.</strong> Luego conduciremos durante unos 40 minutos y visitaremos el Desierto de Dalí. Cerca del mediodía, llegaremos a <strong>Polques, aguas termales,</strong> donde puedes nadar mientras preparamos el almuerzo. Alrededor de las 13:30 – 14:00 conduciremos durante 30 minutos para llegar a <strong>Geisers \"Sol de Mañana\"</strong>, este es el punto más alto de todo el circuito, 5000 m.s.n.m. aproximadamente. Después de visitar este increíble lugar, iremos a <strong>Laguna colorada</strong> y nos quedaremos allí alrededor de 1 hora. Finalmente, nos quedaremos cerca de la laguna, en Huayllajara.</p>"
       },
       {
-        "title": "DAY 2: SILOLI - KACHI/KARA LAGUNA - LAGUNA NEGRA - CANDELARIA",
-        "html": "<p>After the breakfast, you will leave Huayllajara at 07:30 to go to <strong>Desierto de Siloli</strong>, we will go to visit the famous <strong>Arbol de Piedra</strong>, one of the most visited tourist attractions in the area. After visiting Árbol de Piedra, we will drive for a while in order to arrive to <strong>Laguna Kara and Laguna Kachi</strong>, which are two beautiful andean lagoons. After that, we will go to the north and arrive to <strong>Laguna Turquiri or Laguna Negra</strong>, where tou will be able to see black andean ducks. Finally, we will cross two small towns, <strong>Julaca and Alota</strong> in order to arrive to Candelaria, where we will sleep. At the end of the afternoon, we will enter to the <strong>Uyuni salt flat to see the sunset</strong> there, then we will return to the accommodation.</p><p><strong>Note 1:</strong> During rainy season (normally from January to April), if the salt flat has a lot of water, we can not stay in Villa Candelaria. From Alota, we will go to Uyuni or Colchani to stay there.</p>"
+        "title": "DÍA 2: SILOLI - LAGUNA KACHI/KARA - LAGUNA NEGRA - CANDELARIA",
+        "html": "<p>Después del desayuno, saldrás de Huayllajara a las 07:30 para dirigirte al <strong>Desierto de Siloli</strong>, donde visitaremos el famoso <strong>Árbol de Piedra</strong>, uno de los atractivos turísticos más visitados de la zona. Después de visitar el Árbol de Piedra, conduciremos un rato para llegar a la <strong>Laguna Kara y la Laguna Kachi</strong>, que son dos hermosas lagunas andinas. Luego iremos hacia el norte y llegaremos a la <strong>Laguna Turquiri o Laguna Negra</strong>, donde podrás ver patos negros andinos. Finalmente, cruzaremos dos pequeños pueblos, <strong>Julaca y Alota</strong>, para llegar a Candelaria, donde dormiremos. Al final de la tarde, entraremos al <strong>Salar de Uyuni para ver el atardecer</strong> y luego regresaremos al alojamiento.</p><p><strong>Nota 1:</strong> Durante la temporada de lluvias (normalmente de enero a abril), si el salar tiene mucha agua, no podemos alojarnos en Villa Candelaria. Desde Alota iremos a Uyuni o Colchani para alojarnos allí.</p>"
       },
       {
         "title": "DÍA 3: CANDELARIA - ISLA INCAHUASI - CEMENTERIO DE TRENES - UYUNI",
@@ -451,7 +451,7 @@
       },
       {
         "src": "/assets/img/wp/aguas_termales-639.webp",
-        "alt": "Hot Springs"
+        "alt": "Aguas Termales"
       },
       {
         "src": "/assets/img/wp/desierto_dali-639.webp",
@@ -495,7 +495,7 @@
               "Toda la comida durante el tour",
               "2 Noches en Hospedajes Básicos",
               "Bolsas de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Recojo desde cualquier alojamiento en San Pedro",
               "Dormitorio-5 camas con baño compartido",
               "Ducha como servicio extra (si disponible)"
             ],
@@ -514,7 +514,7 @@
               "Toda la comida durante el tour",
               "2 Noches en Hospedajes Básicos",
               "Bolsas de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Recojo desde cualquier alojamiento en San Pedro",
               "Cuarto privado (doble o matrimonial, para 2 personas)*USD 33 extra for single room supplement",
               "Ducha caliente dentro la habitación"
             ],
@@ -538,7 +538,7 @@
               "Conductor-Guía y Cocinera en Español",
               "Toda la comida durante el tour",
               "Bolsas de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Recojo desde cualquier alojamiento en San Pedro",
               "2 Noches en Hospedajes Básicos",
               "Doble con baño compartido",
               "Ducha como servicio extra (si disponible)"
@@ -558,7 +558,7 @@
               "Conductor-Guía y Cocinera en Español",
               "Toda la comida durante el tour",
               "Bolsas de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Recojo desde cualquier alojamiento en San Pedro",
               "2 Noches en Hospedajes Básicos",
               "Doble o Matrimonial con baño privado",
               "Ducha caliente dentro la habitación"
@@ -578,7 +578,7 @@
               "Conductor-Guía y Cocinera en Español",
               "Toda la comida durante el tour",
               "Bolsas de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Recojo desde cualquier alojamiento en San Pedro",
               "1 Noche en Hotel Mallku Cueva o similar",
               "1 Noche en Hotel Palacio de Sal o similar",
               "Doble o Matrimonial con baño privado",
@@ -604,7 +604,7 @@
               "Conductor-Guía y Cocinera en Español",
               "Toda la comida durante el tour",
               "Bolsas de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Recojo desde cualquier alojamiento en San Pedro",
               "2 Noches en Hospedajes Básicos",
               "Triple con baño compartido",
               "Ducha como servicio extra (si disponible)"
@@ -624,7 +624,7 @@
               "Conductor-Guía y Cocinera en Español",
               "Toda la comida durante el tour",
               "Bolsas de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Recojo desde cualquier alojamiento en San Pedro",
               "2 Noches en Hospedajes Básicos",
               "Triple con baño privado",
               "Ducha caliente dentro la habitación"
@@ -644,7 +644,7 @@
               "Conductor-Guía y Cocinera en Español",
               "Toda la comida durante el tour",
               "Bolsas de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Recojo desde cualquier alojamiento en San Pedro",
               "1 Noche en Hotel Tayka Desierto o similar",
               "1 Noche en Hotel Luna Salada o similar",
               "Triple con baño privado",
@@ -670,7 +670,7 @@
               "Conductor-Guía y Cocinera en Español",
               "Toda la comida durante el tour",
               "Bolsas de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Recojo desde cualquier alojamiento en San Pedro",
               "2 Noches en Hospedajes Básicos",
               "Cuádruple con baño compartido",
               "Ducha como servicio extra (si disponible)"
@@ -690,7 +690,7 @@
               "Conductor-Guía y Cocinera en Español",
               "Toda la comida durante el tour",
               "Bolsas de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Recojo desde cualquier alojamiento en San Pedro",
               "2 Noches en Hospedajes Básicos",
               "2 Dobles o Matrimoniales con baño privado",
               "Ducha caliente dentro la habitación"
@@ -710,7 +710,7 @@
               "Conductor-Guía y Cocinera en Español",
               "Toda la comida durante el tour",
               "Bolsas de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Recojo desde cualquier alojamiento en San Pedro",
               "1 Noche en Hotel Mallku Cueva o similar",
               "1 Noche en Hotel Palacio de Sal o similar",
               "2 Dobles o Matrimoniales con baño privado",

@@ -152,7 +152,7 @@ layout: base.njk
           {%- for pl in g.plans %}
           {%- if pl.diff.length %}
           <div class="level-panel{% if loop.first %} on{% endif %}" data-level="{{ loop.index0 }}">
-            <p class="lbl lbl-accent">{% if g.common.length %}{{ T.adds }}{% else %}{{ T.included }}{% endif %}: {{ pl.name }}</p>
+            <p class="lbl lbl-accent">{% if g.common.length %}{{ T.adds }}{% else %}{{ T.included }}{% endif %}{% if p.lang == 'fr' %}&nbsp;{% endif %}: {{ pl.name }}</p>
             <ul class="feat feat-diff">{% for f in pl.diff %}<li>{{ f }}</li>{% endfor %}</ul>
           </div>
           {%- endif %}

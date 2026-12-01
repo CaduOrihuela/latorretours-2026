@@ -5,7 +5,7 @@
   "type": "tour",
   "section": "tupiza",
   "meta": {
-    "title": "Horse Tours Around Tupiza"
+    "title": "Cabalgatas alrededor de Tupiza"
   },
   "h1": "Cabalgatas alrededor de Tupiza",
   "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
@@ -76,7 +76,7 @@
         },
         {
           "src": "/assets/img/wp/aguas_termales-639.webp",
-          "alt": "Hot Springs"
+          "alt": "Aguas Termales"
         },
         {
           "src": "/assets/img/wp/desierto_dali-639.webp",
@@ -155,7 +155,7 @@
           "Salida Garantizada desde 2 personas",
           "Guía en Español",
           "Agua Mineral",
-          "Box Lunch",
+          "Almuerzo para llevar (Box Lunch)",
           "Snacks y Frutas"
         ],
         "ribbon": ""
@@ -201,7 +201,7 @@
       },
       {
         "src": "/assets/img/wp/aguas_termales-639.webp",
-        "alt": "Hot Springs"
+        "alt": "Aguas Termales"
       },
       {
         "src": "/assets/img/wp/desierto_dali-639.webp",
@@ -270,7 +270,7 @@
               "Salida Garantizada desde 2 personas",
               "Guía en Español",
               "Agua Mineral",
-              "Box Lunch",
+              "Almuerzo para llevar (Box Lunch)",
               "Snacks y Frutas"
             ],
             "ribbon": ""

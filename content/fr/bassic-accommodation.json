@@ -7,13 +7,13 @@
   "meta": {
     "title": "Hébergement basique"
   },
-  "h1": "PRÊT POUR L'AVENTURE ?",
+  "h1": "PRÊTS POUR L’AVENTURE ?",
   "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
   "blocks": [
     {
       "type": "heading",
       "level": 1,
-      "text": "PRÊT POUR L'AVENTURE ?"
+      "text": "PRÊTS POUR L’AVENTURE ?"
     },
     {
       "type": "heading",
@@ -32,7 +32,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Quetena est un petit village d'environ 500 habitants, situé à une altitude d'environ 4191 m. En hiver (juin – août), la température peut descendre à -25 °C la nuit.</p><p><b>SERVICES DE BASE :</b> Les services de base sont très limités ; par exemple, l'électricité ne fonctionne que jusqu'à 22 h. D'autre part, si vous souhaitez prendre une douche, il vaut mieux la prendre dès votre arrivée, vers 18 h – 19 h, car les canalisations d'eau gèlent généralement le matin et il n'est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Il n'y a pas de chauffage dans ce type d'hébergement.</p>"
+      "html": "<p>Quetena est un petit village d’environ 500 habitants, situé à environ 4191 m d’altitude. En hiver (de juin à août), la température peut descendre à -25 °C la nuit.</p><p><b>SERVICES DE BASE :</b> Les services de base sont très limités : l’électricité, par exemple, ne fonctionne que jusqu’à 22 h. Par ailleurs, si vous souhaitez prendre une douche, mieux vaut le faire dès votre arrivée, entre 18 h et 19 h, car les canalisations d’eau gèlent généralement le matin et il n’est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Il n’y a pas de chauffage dans ce type d’hébergement.</p>"
     },
     {
       "type": "slides",
@@ -55,7 +55,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Les Aguas Termales de Polques sont des sources chaudes situées dans le parc national Eduardo Abaroa. On y trouve environ cinq hébergements basiques, à une altitude de 4396 m.</p><p><b>SERVICES DE BASE :</b> Les services de base sont très limités ; par exemple, l'électricité ne fonctionne que jusqu'à 22 h. Si vous souhaitez prendre une douche, il vaut mieux la prendre dès votre arrivée dans ce village, vers 18 h – 19 h, car les canalisations d'eau gèlent généralement le matin et il n'est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> La chambre privée avec salle de bain privée est chauffée au gaz naturel, qui dégage parfois une odeur désagréable.</p>"
+      "html": "<p>Les Aguas Termales de Polques sont des sources chaudes situées dans le parc national Eduardo Abaroa. On y trouve environ cinq hébergements basiques, à 4396 m d’altitude.</p><p><b>SERVICES DE BASE :</b> Les services de base sont très limités : l’électricité, par exemple, ne fonctionne que jusqu’à 22 h. Si vous souhaitez prendre une douche, mieux vaut le faire dès votre arrivée sur place, entre 18 h et 19 h, car les canalisations d’eau gèlent généralement le matin et il n’est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> La chambre privée avec salle de bain privée est chauffée au gaz naturel, qui dégage parfois une odeur désagréable.</p>"
     },
     {
       "type": "slides",
@@ -82,7 +82,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Huayllajara est un village situé à environ 5 km de la Laguna Colorada. C'est là que se trouvent les hébergements pour les séjours dans le Lipez. L'altitude est de 4242 m.</p><p><b>SERVICES DE BASE :</b> Les services de base sont très limités ; par exemple, l'électricité ne fonctionne que jusqu'à 22 h. Si vous souhaitez prendre une douche, il vaut mieux la prendre dès votre arrivée dans ce village, vers 18 h – 19 h, car les canalisations d'eau gèlent généralement le matin et il n'est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Il n'y a PAS de chauffage dans la chambre.</p>"
+      "html": "<p>Huayllajara est un village situé à environ 5 km de la Laguna Colorada. C’est là que se trouvent les hébergements pour séjourner dans le Lípez. Le village se trouve à 4242 m d’altitude.</p><p><b>SERVICES DE BASE :</b> Les services de base sont très limités : l’électricité, par exemple, ne fonctionne que jusqu’à 22 h. Si vous souhaitez prendre une douche, mieux vaut le faire dès votre arrivée au village, entre 18 h et 19 h, car les canalisations d’eau gèlent généralement le matin et il n’est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Il n’y a PAS de chauffage dans la chambre.</p>"
     },
     {
       "type": "slides",
@@ -109,7 +109,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Villa Mar est un village de la région du Lipez, qui compte environ 346 habitants et se trouve à 4017 m d'altitude.</p><p><b>SERVICES DE BASE :</b> Il y a de l'électricité 24 h sur 24 dans ce village. Il est toutefois également recommandé de prendre sa douche dès votre arrivée dans ce village, vers 18 h – 19 h, car les canalisations d'eau gèlent généralement le matin et il n'est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Les chambres privées avec salle de bain privée sont chauffées.</p>"
+      "html": "<p>Villa Mar est un village de la région du Lípez, qui compte environ 346 habitants et se trouve à 4017 m d’altitude.</p><p><b>SERVICES DE BASE :</b> Ce village dispose de l’électricité 24 h sur 24. Il est toutefois recommandé, là aussi, de prendre votre douche dès votre arrivée, entre 18 h et 19 h, car les canalisations d’eau gèlent généralement le matin et il n’est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Les chambres privées avec salle de bain privée sont chauffées.</p>"
     },
     {
       "type": "slides",
@@ -136,7 +136,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Villa Candelaria est un village de la municipalité de Colcha K, qui compte environ 125 habitants et se trouve à 3700 m d'altitude.</p><p><b>SERVICES DE BASE :</b> Il y a de l'électricité 24 h sur 24 dans ce village. Il est toutefois également recommandé de prendre sa douche dès votre arrivée dans ce village, vers 18 h – 19 h, car les canalisations d'eau gèlent généralement le matin et il n'est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Il n'y a PAS de chauffage dans les chambres avec salle de bain privée.</p>"
+      "html": "<p>Villa Candelaria est un village de la municipalité de Colcha K, qui compte environ 125 habitants et se trouve à 3700 m d’altitude.</p><p><b>SERVICES DE BASE :</b> Ce village dispose de l’électricité 24 h sur 24. Il est toutefois recommandé, là aussi, de prendre votre douche dès votre arrivée, entre 18 h et 19 h, car les canalisations d’eau gèlent généralement le matin et il n’est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Il n’y a PAS de chauffage dans les chambres avec salle de bain privée.</p>"
     },
     {
       "type": "slides",

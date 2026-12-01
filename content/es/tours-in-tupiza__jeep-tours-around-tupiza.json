@@ -5,7 +5,7 @@
   "type": "tour",
   "section": "tupiza",
   "meta": {
-    "title": "Jeep Tours Around Tupiza"
+    "title": "Tours en Jeep alrededor de Tupiza"
   },
   "h1": "Tour en Jeep alrededor de Tupiza",
   "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
@@ -63,7 +63,7 @@
         },
         {
           "src": "/assets/img/wp/aguas_termales-639.webp",
-          "alt": "Hot Springs"
+          "alt": "Aguas Termales"
         },
         {
           "src": "/assets/img/wp/desierto_dali-639.webp",
@@ -128,7 +128,7 @@
           "Necesitas escoger UNA de las opciones descritas",
           "Transporte en 4x4",
           "Salida Garantizada",
-          "Spanish Speaking Driver-Guide"
+          "Conductor-Guía en Español"
         ],
         "ribbon": ""
       }
@@ -145,8 +145,8 @@
           "Combinaremos LAS DOS opciones descritas",
           "Transporte en 4x4",
           "Salida Garantizada",
-          "Spanish Speaking Driver-Guide",
-          "Box Lunch",
+          "Conductor-Guía en Español",
+          "Almuerzo para llevar (Box Lunch)",
           "Agua Mineral",
           "Snacks y Frutas"
         ],
@@ -165,7 +165,7 @@
           "Necesitas escoger UNA de las opciones descritas",
           "Transporte en 4x4",
           "Salida Garantizada",
-          "Spanish Speaking Driver-Guide"
+          "Conductor-Guía en Español"
         ],
         "ribbon": ""
       }
@@ -182,8 +182,8 @@
           "Combinaremos LAS DOS opciones descritas",
           "Transporte en 4x4",
           "Salida Garantizada",
-          "Spanish Speaking Driver-Guide",
-          "Box Lunch",
+          "Conductor-Guía en Español",
+          "Almuerzo para llevar (Box Lunch)",
           "Agua Mineral",
           "Snacks y Frutas"
         ],
@@ -194,7 +194,7 @@
       "type": "price-table",
       "plan": {
         "name": "Tour de Medio Día",
-        "note": "Based in 4-5 people",
+        "note": "Basado en 4-5 personas",
         "currency": "$",
         "price": 35,
         "period": "Por persona",
@@ -202,7 +202,7 @@
           "Necesitas escoger UNA de las opciones descritas",
           "Transporte en 4x4",
           "Salida Garantizada",
-          "Spanish Speaking Driver-Guide"
+          "Conductor-Guía en Español"
         ],
         "ribbon": ""
       }
@@ -211,7 +211,7 @@
       "type": "price-table",
       "plan": {
         "name": "Tour Día Completo",
-        "note": "Based in 4-5 people",
+        "note": "Basado en 4-5 personas",
         "currency": "$",
         "price": 60,
         "period": "Por persona",
@@ -219,8 +219,8 @@
           "Combinaremos LAS DOS opciones descritas",
           "Transporte en 4x4",
           "Salida Garantizada",
-          "Spanish Speaking Driver-Guide",
-          "Box Lunch",
+          "Conductor-Guía en Español",
+          "Almuerzo para llevar (Box Lunch)",
           "Agua Mineral",
           "Snacks y Frutas"
         ],
@@ -263,7 +263,7 @@
       },
       {
         "src": "/assets/img/wp/aguas_termales-639.webp",
-        "alt": "Hot Springs"
+        "alt": "Aguas Termales"
       },
       {
         "src": "/assets/img/wp/desierto_dali-639.webp",
@@ -304,7 +304,7 @@
               "Necesitas escoger UNA de las opciones descritas",
               "Transporte en 4x4",
               "Salida Garantizada",
-              "Spanish Speaking Driver-Guide"
+              "Conductor-Guía en Español"
             ],
             "ribbon": ""
           },
@@ -318,8 +318,8 @@
               "Combinaremos LAS DOS opciones descritas",
               "Transporte en 4x4",
               "Salida Garantizada",
-              "Spanish Speaking Driver-Guide",
-              "Box Lunch",
+              "Conductor-Guía en Español",
+              "Almuerzo para llevar (Box Lunch)",
               "Agua Mineral",
               "Snacks y Frutas"
             ],
@@ -340,7 +340,7 @@
               "Necesitas escoger UNA de las opciones descritas",
               "Transporte en 4x4",
               "Salida Garantizada",
-              "Spanish Speaking Driver-Guide"
+              "Conductor-Guía en Español"
             ],
             "ribbon": ""
           },
@@ -354,8 +354,8 @@
               "Combinaremos LAS DOS opciones descritas",
               "Transporte en 4x4",
               "Salida Garantizada",
-              "Spanish Speaking Driver-Guide",
-              "Box Lunch",
+              "Conductor-Guía en Español",
+              "Almuerzo para llevar (Box Lunch)",
               "Agua Mineral",
               "Snacks y Frutas"
             ],
@@ -368,7 +368,7 @@
         "plans": [
           {
             "name": "Tour de Medio Día",
-            "note": "Based in 4-5 people",
+            "note": "Basado en 4-5 personas",
             "currency": "$",
             "price": 35,
             "period": "Por persona",
@@ -376,13 +376,13 @@
               "Necesitas escoger UNA de las opciones descritas",
               "Transporte en 4x4",
               "Salida Garantizada",
-              "Spanish Speaking Driver-Guide"
+              "Conductor-Guía en Español"
             ],
             "ribbon": ""
           },
           {
             "name": "Tour Día Completo",
-            "note": "Based in 4-5 people",
+            "note": "Basado en 4-5 personas",
             "currency": "$",
             "price": 60,
             "period": "Por persona",
@@ -390,8 +390,8 @@
               "Combinaremos LAS DOS opciones descritas",
               "Transporte en 4x4",
               "Salida Garantizada",
-              "Spanish Speaking Driver-Guide",
-              "Box Lunch",
+              "Conductor-Guía en Español",
+              "Almuerzo para llevar (Box Lunch)",
               "Agua Mineral",
               "Snacks y Frutas"
             ],

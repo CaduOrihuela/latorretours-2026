@@ -18,7 +18,7 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "L'ITINÉRAIRE DE VOTRE EXPÉRIENCE"
+      "text": "L’ITINÉRAIRE DE VOTRE EXPÉRIENCE"
     },
     {
       "type": "heading",
@@ -51,15 +51,15 @@
       "items": [
         {
           "title": "EN VOITURE",
-          "html": "<p>Le premier lieu que nous visiterons est la <b>Quebrada de Palala,</b> une spectaculaire formation de roches irrégulières, façonnée au fil des ans par une intense érosion. Nous continuerons vers <b>Tambillo</b> à travers des saules touffus, en remontant le cours d’eau jusqu’à <b>Monterrico</b> et <b>Charahota</b>, où vous pourrez voir de grands rochers de grès érodés, des étendues de fleurs sauvages, des groupes d’oiseaux sauvages, et même <b>« La Poronga »</b>, un monument naturel unique de type phallique d’environ 50 m. Nous retournerons ensuite à Tupiza pour nous rendre dans la partie sud de la région.</p>"
+          "html": "<p>Le premier site que nous visiterons est la <b>Quebrada de Palala,</b> une spectaculaire formation de roches irrégulières, façonnée au fil des ans par une intense érosion. Nous continuerons vers <b>Tambillo</b> à travers des saules touffus, en remontant le cours d’eau jusqu’à <b>Monterrico</b> et <b>Charahota</b>, où vous pourrez voir de grands rochers de grès érodés, des étendues de fleurs sauvages, des nuées d’oiseaux sauvages, et même <b>« La Poronga »</b>, un monument naturel unique, de forme phallique, haut d’environ 50 m. Nous retournerons ensuite à Tupiza pour nous rendre dans la partie sud de la région.</p>"
         },
         {
           "title": "À VÉLO ET EN VOITURE",
-          "html": "<p>Une fois à Tupiza, nous prendrons nos vélos et roulerons vers la partie sud, pour passer de l’autre côté de la rivière ; en chemin, nous traverserons El Angosto, un étroit passage de montagne où seule la rivière Tupiza trouve sa place. Nous verrons ensuite la jonction des rivières San Juan del Oro et Tupiza, communément appelée <b>Entre Ríos.</b> Nous irons à un point de vue pour admirer tout le paysage de cet endroit ; de là, vous verrez aussi <strong>La Torre</strong>, un rocher gigantesque d’une hauteur énorme situé au milieu de la vallée.</p><p>Après notre balade à vélo, nous reprendrons la voiture pour nous rendre à Toroyoj, un lieu de repos et de détente, entouré d’immenses roches colorées verticales et acérées, à vos pieds coule la rivière San Juan del Oro. Vous pourrez vous promener dans ce lieu, et même vous baigner dans la rivière si vous le souhaitez. Nous irons ensuite à l’endroit où nos chevaux nous attendent.</p>"
+          "html": "<p>Une fois à Tupiza, nous prendrons nos vélos et roulerons vers la partie sud, pour passer de l’autre côté de la rivière ; en chemin, nous franchirons El Angosto, un étroit défilé de montagne où seule passe la rivière Tupiza. Nous verrons ensuite le confluent des rivières San Juan del Oro et Tupiza, communément appelé <b>Entre Ríos.</b> Nous irons jusqu’à un belvédère pour admirer tout le paysage ; de là, vous verrez aussi <strong>La Torre</strong>, un rocher gigantesque, d’une hauteur impressionnante, situé au milieu de la vallée.</p><p>Après notre sortie à vélo, nous reprendrons la voiture pour nous rendre à Toroyoj, un lieu de repos et de détente entouré d’immenses rochers colorés, verticaux et acérés, au pied desquels coule la rivière San Juan del Oro. Vous pourrez vous y promener, et même vous baigner dans la rivière si vous le souhaitez. Nous irons ensuite à l’endroit où nos chevaux nous attendent.</p>"
         },
         {
           "title": "À CHEVAL",
-          "html": "<p>Le premier lieu que nous visiterons est la <b>Quebrada de Palmira,</b> un endroit rempli de canyons et de ravins formant des murs de terre argileuse rouge, et de montagnes rouges verticales comme la <b>Puerta del Diablo,</b> qui se dressent fièrement en affichant leur splendeur, dit la légende. Pendant le carnaval de Tupiza, le diable tomba amoureux d’une cholita et décida de l’enlever. Comme le carnaval touchait à sa fin et que le diable ne pouvait plus rester parmi les humains, il chargea la cholita et s’enfuit de la ville. Dans cette course, il fendit en deux un immense rocher, et c’est ce qui a donné son nom à cette merveille naturelle. Après la Puerta del Diablo, plus au nord, nous visitons la <b>Valle de los Machos,</b> située à 3071 mètres d’altitude. Ce sont des formations rocheuses érodées par le vent, ainsi nommées en raison de leur aspect phallique, et à l’arrière-plan nous visiterons le <b>Cañón del Inca.</b></p><p><strong>Remarque :</strong> si vous n’aimez pas les chevaux, nous pouvons aussi faire cette partie en voiture et ajouter une randonnée jusqu’au <b>Cañón del Duende.</b></p>"
+          "html": "<p>Le premier site que nous visiterons est la <b>Quebrada de Palmira,</b> un lieu parsemé de canyons et de ravines aux parois d’argile rouge, avec des montagnes rouges verticales comme la <b>Puerta del Diablo,</b> qui se dressent fièrement dans toute leur splendeur. La légende raconte que, pendant le carnaval de Tupiza, le diable tomba amoureux d’une cholita et décida de l’enlever. Comme le carnaval touchait à sa fin et que le diable ne pouvait plus rester parmi les humains, il emporta la cholita et s’enfuit de la ville. Dans sa course, il fendit en deux un énorme rocher : c’est ce qui a donné son nom à cette merveille naturelle. Après la Puerta del Diablo, plus au nord, nous visiterons la <b>Valle de los Machos,</b> située à 3071 m d’altitude. Ce sont des formations rocheuses érodées par le vent, ainsi nommées en raison de leur aspect phallique ; tout au fond, nous visiterons le <b>Cañón del Inca.</b></p><p><strong>Remarque :</strong> si vous n’aimez pas les chevaux, nous pouvons aussi faire cette partie en voiture et ajouter une randonnée jusqu’au <b>Cañón del Duende.</b></p>"
         }
       ]
     },
@@ -92,11 +92,11 @@
         },
         {
           "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
-          "alt": "Salar de Uyuni"
+          "alt": "Salar d’Uyuni"
         },
         {
           "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
-          "alt": "Salar de Uyuni"
+          "alt": "Salar d’Uyuni"
         }
       ]
     },
@@ -169,7 +169,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p><b>NON INCLUS</b></p><ul><li><strong>Guide anglophone, 70 USD par groupe :</strong> ce prix est valable pour l’ensemble du groupe (la partie à cheval se fait uniquement avec un guide hispanophone).</li><li><strong>Pourboires :</strong> totalement optionnels, sans montant minimum ni maximum.</li></ul><p><strong>Remarque :</strong> pour la partie à cheval, vous devez porter un pantalon long, des baskets confortables ou des bottes d’équitation.</p>"
+      "html": "<p><b>NON INCLUS</b></p><ul><li><strong>Guide anglophone, 70 USD par groupe :</strong> ce prix est valable pour l’ensemble du groupe (la partie à cheval se fait uniquement avec un guide hispanophone).</li><li><strong>Pourboires :</strong> entièrement facultatifs, sans montant minimum ni maximum.</li></ul><p><strong>Remarque :</strong> pour la partie à cheval, vous devez porter un pantalon long et des baskets confortables ou des bottes d’équitation.</p>"
     }
   ],
   "tour": {
@@ -183,15 +183,15 @@
     "itinerary": [
       {
         "title": "EN VOITURE",
-        "html": "<p>Le premier lieu que nous visiterons est la <b>Quebrada de Palala,</b> une spectaculaire formation de roches irrégulières, façonnée au fil des ans par une intense érosion. Nous continuerons vers <b>Tambillo</b> à travers des saules touffus, en remontant le cours d’eau jusqu’à <b>Monterrico</b> et <b>Charahota</b>, où vous pourrez voir de grands rochers de grès érodés, des étendues de fleurs sauvages, des groupes d’oiseaux sauvages, et même <b>« La Poronga »</b>, un monument naturel unique de type phallique d’environ 50 m. Nous retournerons ensuite à Tupiza pour nous rendre dans la partie sud de la région.</p>"
+        "html": "<p>Le premier site que nous visiterons est la <b>Quebrada de Palala,</b> une spectaculaire formation de roches irrégulières, façonnée au fil des ans par une intense érosion. Nous continuerons vers <b>Tambillo</b> à travers des saules touffus, en remontant le cours d’eau jusqu’à <b>Monterrico</b> et <b>Charahota</b>, où vous pourrez voir de grands rochers de grès érodés, des étendues de fleurs sauvages, des nuées d’oiseaux sauvages, et même <b>« La Poronga »</b>, un monument naturel unique, de forme phallique, haut d’environ 50 m. Nous retournerons ensuite à Tupiza pour nous rendre dans la partie sud de la région.</p>"
       },
       {
         "title": "À VÉLO ET EN VOITURE",
-        "html": "<p>Une fois à Tupiza, nous prendrons nos vélos et roulerons vers la partie sud, pour passer de l’autre côté de la rivière ; en chemin, nous traverserons El Angosto, un étroit passage de montagne où seule la rivière Tupiza trouve sa place. Nous verrons ensuite la jonction des rivières San Juan del Oro et Tupiza, communément appelée <b>Entre Ríos.</b> Nous irons à un point de vue pour admirer tout le paysage de cet endroit ; de là, vous verrez aussi <strong>La Torre</strong>, un rocher gigantesque d’une hauteur énorme situé au milieu de la vallée.</p><p>Après notre balade à vélo, nous reprendrons la voiture pour nous rendre à Toroyoj, un lieu de repos et de détente, entouré d’immenses roches colorées verticales et acérées, à vos pieds coule la rivière San Juan del Oro. Vous pourrez vous promener dans ce lieu, et même vous baigner dans la rivière si vous le souhaitez. Nous irons ensuite à l’endroit où nos chevaux nous attendent.</p>"
+        "html": "<p>Une fois à Tupiza, nous prendrons nos vélos et roulerons vers la partie sud, pour passer de l’autre côté de la rivière ; en chemin, nous franchirons El Angosto, un étroit défilé de montagne où seule passe la rivière Tupiza. Nous verrons ensuite le confluent des rivières San Juan del Oro et Tupiza, communément appelé <b>Entre Ríos.</b> Nous irons jusqu’à un belvédère pour admirer tout le paysage ; de là, vous verrez aussi <strong>La Torre</strong>, un rocher gigantesque, d’une hauteur impressionnante, situé au milieu de la vallée.</p><p>Après notre sortie à vélo, nous reprendrons la voiture pour nous rendre à Toroyoj, un lieu de repos et de détente entouré d’immenses rochers colorés, verticaux et acérés, au pied desquels coule la rivière San Juan del Oro. Vous pourrez vous y promener, et même vous baigner dans la rivière si vous le souhaitez. Nous irons ensuite à l’endroit où nos chevaux nous attendent.</p>"
       },
       {
         "title": "À CHEVAL",
-        "html": "<p>Le premier lieu que nous visiterons est la <b>Quebrada de Palmira,</b> un endroit rempli de canyons et de ravins formant des murs de terre argileuse rouge, et de montagnes rouges verticales comme la <b>Puerta del Diablo,</b> qui se dressent fièrement en affichant leur splendeur, dit la légende. Pendant le carnaval de Tupiza, le diable tomba amoureux d’une cholita et décida de l’enlever. Comme le carnaval touchait à sa fin et que le diable ne pouvait plus rester parmi les humains, il chargea la cholita et s’enfuit de la ville. Dans cette course, il fendit en deux un immense rocher, et c’est ce qui a donné son nom à cette merveille naturelle. Après la Puerta del Diablo, plus au nord, nous visitons la <b>Valle de los Machos,</b> située à 3071 mètres d’altitude. Ce sont des formations rocheuses érodées par le vent, ainsi nommées en raison de leur aspect phallique, et à l’arrière-plan nous visiterons le <b>Cañón del Inca.</b></p><p><strong>Remarque :</strong> si vous n’aimez pas les chevaux, nous pouvons aussi faire cette partie en voiture et ajouter une randonnée jusqu’au <b>Cañón del Duende.</b></p>"
+        "html": "<p>Le premier site que nous visiterons est la <b>Quebrada de Palmira,</b> un lieu parsemé de canyons et de ravines aux parois d’argile rouge, avec des montagnes rouges verticales comme la <b>Puerta del Diablo,</b> qui se dressent fièrement dans toute leur splendeur. La légende raconte que, pendant le carnaval de Tupiza, le diable tomba amoureux d’une cholita et décida de l’enlever. Comme le carnaval touchait à sa fin et que le diable ne pouvait plus rester parmi les humains, il emporta la cholita et s’enfuit de la ville. Dans sa course, il fendit en deux un énorme rocher : c’est ce qui a donné son nom à cette merveille naturelle. Après la Puerta del Diablo, plus au nord, nous visiterons la <b>Valle de los Machos,</b> située à 3071 m d’altitude. Ce sont des formations rocheuses érodées par le vent, ainsi nommées en raison de leur aspect phallique ; tout au fond, nous visiterons le <b>Cañón del Inca.</b></p><p><strong>Remarque :</strong> si vous n’aimez pas les chevaux, nous pouvons aussi faire cette partie en voiture et ajouter une randonnée jusqu’au <b>Cañón del Duende.</b></p>"
       }
     ],
     "itineraryKind": "toggle",
@@ -222,11 +222,11 @@
       },
       {
         "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
-        "alt": "Salar de Uyuni"
+        "alt": "Salar d’Uyuni"
       },
       {
         "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
-        "alt": "Salar de Uyuni"
+        "alt": "Salar d’Uyuni"
       }
     ],
     "groups": [
@@ -294,7 +294,7 @@
     "extras": [
       {
         "title": "NON INCLUS",
-        "html": "<ul><li><strong>Guide anglophone, 70 USD par groupe :</strong> ce prix est valable pour l’ensemble du groupe (la partie à cheval se fait uniquement avec un guide hispanophone).</li><li><strong>Pourboires :</strong> totalement optionnels, sans montant minimum ni maximum.</li></ul><p><strong>Remarque :</strong> pour la partie à cheval, vous devez porter un pantalon long, des baskets confortables ou des bottes d’équitation.</p>"
+        "html": "<ul><li><strong>Guide anglophone, 70 USD par groupe :</strong> ce prix est valable pour l’ensemble du groupe (la partie à cheval se fait uniquement avec un guide hispanophone).</li><li><strong>Pourboires :</strong> entièrement facultatifs, sans montant minimum ni maximum.</li></ul><p><strong>Remarque :</strong> pour la partie à cheval, vous devez porter un pantalon long et des baskets confortables ou des bottes d’équitation.</p>"
       }
     ]
   }

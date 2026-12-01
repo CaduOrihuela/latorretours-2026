@@ -18,11 +18,11 @@
     {
       "type": "heading",
       "level": 3,
-      "text": "L'ITINÉRAIRE DE VOTRE EXPÉRIENCE"
+      "text": "L’ITINÉRAIRE DE VOTRE EXPÉRIENCE"
     },
     {
       "type": "text-editor",
-      "html": "<p>L’excursion de 5 heures comprend les attractions de l’excursion à cheval de 3 heures. Et dans l’excursion à cheval de 7 heures, nous ajoutons quelques attractions à l’itinéraire de l’excursion de 5 heures. <br><strong>Des excursions plus longues de 2, 3 et 4 jours sont disponibles et chiffrées sur demande.</strong></p>"
+      "html": "<p>L’excursion de 5 heures reprend les sites de l’excursion à cheval de 3 heures ; celle de 7 heures en ajoute quelques-uns à l’itinéraire de l’excursion de 5 heures. <br><strong>Des excursions plus longues, de 2, 3 et 4 jours, sont proposées sur devis.</strong></p>"
     },
     {
       "type": "heading",
@@ -55,15 +55,15 @@
       "items": [
         {
           "title": "3 heures",
-          "html": "<p>Cette excursion de 3 heures peut partir à l’heure qui vous convient le mieux, entre 09h00 et 15h00. Pendant cette excursion de 3 heures, nous découvrirons les lieux touristiques les plus impressionnants de TUPIZA, avec un ensemble de formations rocheuses. Le premier lieu que nous visiterons est la <b>Quebrada de Palmira,</b> un endroit rempli de canyons et de ravins formant des murs de terre argileuse rouge, et de montagnes rouges verticales comme la <b>Puerta del Diablo,</b> qui se dressent fièrement en affichant leur splendeur, dit la légende. Pendant le carnaval de Tupiza, le diable tomba amoureux d’une cholita et décida de l’enlever. Comme le carnaval touchait à sa fin et que le diable ne pouvait plus rester parmi les humains, il chargea la cholita et s’enfuit de la ville. Dans cette course, il fendit en deux un immense rocher, et c’est ce qui a donné son nom à cette merveille naturelle. Après la Puerta del Diablo, plus au nord, nous visitons la <b>Valle de los Machos,</b> située à 3071 mètres d’altitude. Ce sont des formations rocheuses érodées par le vent, ainsi nommées en raison de leur aspect phallique, et à l’arrière-plan nous visiterons le <b>Cañón del Inca.</b></p>"
+          "html": "<p>Le départ de cette excursion de 3 heures se fait à l’heure qui vous convient le mieux, entre 9 h et 15 h. Pendant ces 3 heures, nous découvrirons les sites les plus impressionnants de TUPIZA et leurs formations rocheuses variées. Le premier site que nous visiterons est la <b>Quebrada de Palmira,</b> un lieu parsemé de canyons et de ravines aux parois d’argile rouge, avec des montagnes rouges verticales comme la <b>Puerta del Diablo,</b> qui se dressent fièrement dans toute leur splendeur. La légende raconte que, pendant le carnaval de Tupiza, le diable tomba amoureux d’une cholita et décida de l’enlever. Comme le carnaval touchait à sa fin et que le diable ne pouvait plus rester parmi les humains, il emporta la cholita et s’enfuit de la ville. Dans sa course, il fendit en deux un énorme rocher : c’est ce qui a donné son nom à cette merveille naturelle. Après la Puerta del Diablo, plus au nord, nous visiterons la <b>Valle de los Machos,</b> située à 3071 m d’altitude. Ce sont des formations rocheuses érodées par le vent, ainsi nommées en raison de leur aspect phallique ; tout au fond, nous visiterons le <b>Cañón del Inca.</b></p>"
         },
         {
           "title": "5 heures",
-          "html": "<p>Cette excursion de 5 heures peut partir à l’heure qui vous convient le mieux, entre 09h00 et 13h00. Pendant cette excursion de 5 heures, nous découvrirons les lieux touristiques les plus impressionnants de TUPIZA, avec un ensemble de formations rocheuses. Comme pour l’excursion à cheval de 3 heures, nous visiterons la <strong>Quebrada de Palmira, la Puerta del Diablo et la Valle de los Machos,</strong> mais nous n’entrerons pas dans le Cañón del Inca.</p><p>À la place, nous poursuivrons notre visite jusqu’au <b>Cañón del Duende,</b> un canyon impressionnant, ainsi nommé à cause de la formation rocheuse à son sommet, qui ressemble à un lutin. Nous pourrons y marcher un moment dans le canyon. Après cela, nous retournerons à Tupiza.</p>"
+          "html": "<p>Le départ de cette excursion de 5 heures se fait à l’heure qui vous convient le mieux, entre 9 h et 13 h. Pendant ces 5 heures, nous découvrirons les sites les plus impressionnants de TUPIZA et leurs formations rocheuses variées. Comme pour l’excursion à cheval de 3 heures, nous visiterons la <strong>Quebrada de Palmira, la Puerta del Diablo et la Valle de los Machos,</strong> mais nous n’entrerons pas dans le Cañón del Inca.</p><p>À la place, nous poursuivrons notre visite jusqu’au <b>Cañón del Duende,</b> un canyon impressionnant qui doit son nom à la formation rocheuse de son sommet, semblable à un lutin. Nous pourrons nous promener un moment dans le canyon. Nous retournerons ensuite à Tupiza.</p>"
         },
         {
           "title": "7 heures",
-          "html": "<p>Cette excursion de 7 heures peut partir à 09h00 ou à 10h00. Pendant cette excursion de 7 heures, nous découvrirons les lieux touristiques les plus impressionnants de TUPIZA, avec un ensemble de formations rocheuses. Comme pour l’excursion à cheval de 5 heures, nous visiterons la <strong>Quebrada de Palmira, la Puerta del Diablo, la Valle de los Machos et le Cañón del Duende.</strong> Nous atteindrons ensuite <b>Toroyoj,</b> un lieu de repos et de détente, entouré d’immenses roches colorées verticales et acérées, à vos pieds coule la rivière San Juan del Oro. Vous pourrez vous promener dans ce lieu. Après cela, nous poursuivrons notre route en traversant la rivière pour atteindre <strong>La Torre</strong>, un rocher gigantesque d’une hauteur énorme situé au milieu de la vallée, puis nous retournerons enfin à Tupiza. Sur le chemin du retour vers Tupiza, nous verrons la jonction des rivières San Juan del Oro et Tupiza, communément appelée <b>Entre Ríos</b> et traverserons <strong>El Angosto.</strong></p><p><strong>Remarque :</strong> pendant la saison des pluies, cette excursion n’est pas possible car la rivière est trop haute et nous ne pouvons pas la traverser à cheval.</p>"
+          "html": "<p>Le départ de cette excursion de 7 heures se fait à 9 h ou à 10 h. Pendant ces 7 heures, nous découvrirons les sites les plus impressionnants de TUPIZA et leurs formations rocheuses variées. Comme pour l’excursion à cheval de 5 heures, nous visiterons la <strong>Quebrada de Palmira, la Puerta del Diablo, la Valle de los Machos et le Cañón del Duende.</strong> Nous atteindrons ensuite <b>Toroyoj,</b> un lieu de repos et de détente entouré d’immenses rochers colorés, verticaux et acérés, au pied desquels coule la rivière San Juan del Oro. Vous pourrez vous y promener. Nous poursuivrons ensuite notre route en traversant la rivière pour atteindre <strong>La Torre</strong>, un rocher gigantesque, d’une hauteur impressionnante, situé au milieu de la vallée, avant de rentrer à Tupiza. Sur le chemin du retour, nous verrons le confluent des rivières San Juan del Oro et Tupiza, communément appelé <b>Entre Ríos</b>, et traverserons <strong>El Angosto.</strong></p><p><strong>Remarque :</strong> pendant la saison des pluies, cette excursion n’est pas possible, car la rivière est trop haute et nous ne pouvons pas la traverser à cheval.</p>"
         }
       ]
     },
@@ -96,11 +96,11 @@
         },
         {
           "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
-          "alt": "Salar de Uyuni"
+          "alt": "Salar d’Uyuni"
         },
         {
           "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
-          "alt": "Salar de Uyuni"
+          "alt": "Salar d’Uyuni"
         }
       ]
     },
@@ -168,7 +168,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p><b>NON INCLUS</b></p><ul><li><strong>Guide anglophone :</strong> malheureusement, nous n’avons pas de guide anglophone pour ces excursions.</li><li><strong>Repas et boissons</strong>, pour les excursions de 3 ou 5 heures</li><li><strong>Pourboires :</strong> totalement optionnels, sans montant minimum ni maximum.</li></ul><p><strong>Remarque :</strong> vous devez porter un pantalon long, des baskets confortables ou des bottes d’équitation.</p>"
+      "html": "<p><b>NON INCLUS</b></p><ul><li><strong>Guide anglophone :</strong> malheureusement, nous n’avons pas de guide anglophone pour ces excursions.</li><li><strong>Repas et boissons</strong>, pour les excursions de 3 ou 5 heures</li><li><strong>Pourboires :</strong> entièrement facultatifs, sans montant minimum ni maximum.</li></ul><p><strong>Remarque :</strong> vous devez porter un pantalon long et des baskets confortables ou des bottes d’équitation.</p>"
     }
   ],
   "tour": {
@@ -178,19 +178,19 @@
       "src": "/assets/img/wp/horse-trips-around-tupiza-original-e1682958730535.jpeg",
       "alt": ""
     },
-    "routeIntro": "<p>L’excursion de 5 heures comprend les attractions de l’excursion à cheval de 3 heures. Et dans l’excursion à cheval de 7 heures, nous ajoutons quelques attractions à l’itinéraire de l’excursion de 5 heures. <br><strong>Des excursions plus longues de 2, 3 et 4 jours sont disponibles et chiffrées sur demande.</strong></p>",
+    "routeIntro": "<p>L’excursion de 5 heures reprend les sites de l’excursion à cheval de 3 heures ; celle de 7 heures en ajoute quelques-uns à l’itinéraire de l’excursion de 5 heures. <br><strong>Des excursions plus longues, de 2, 3 et 4 jours, sont proposées sur devis.</strong></p>",
     "itinerary": [
       {
         "title": "3 heures",
-        "html": "<p>Cette excursion de 3 heures peut partir à l’heure qui vous convient le mieux, entre 09h00 et 15h00. Pendant cette excursion de 3 heures, nous découvrirons les lieux touristiques les plus impressionnants de TUPIZA, avec un ensemble de formations rocheuses. Le premier lieu que nous visiterons est la <b>Quebrada de Palmira,</b> un endroit rempli de canyons et de ravins formant des murs de terre argileuse rouge, et de montagnes rouges verticales comme la <b>Puerta del Diablo,</b> qui se dressent fièrement en affichant leur splendeur, dit la légende. Pendant le carnaval de Tupiza, le diable tomba amoureux d’une cholita et décida de l’enlever. Comme le carnaval touchait à sa fin et que le diable ne pouvait plus rester parmi les humains, il chargea la cholita et s’enfuit de la ville. Dans cette course, il fendit en deux un immense rocher, et c’est ce qui a donné son nom à cette merveille naturelle. Après la Puerta del Diablo, plus au nord, nous visitons la <b>Valle de los Machos,</b> située à 3071 mètres d’altitude. Ce sont des formations rocheuses érodées par le vent, ainsi nommées en raison de leur aspect phallique, et à l’arrière-plan nous visiterons le <b>Cañón del Inca.</b></p>"
+        "html": "<p>Le départ de cette excursion de 3 heures se fait à l’heure qui vous convient le mieux, entre 9 h et 15 h. Pendant ces 3 heures, nous découvrirons les sites les plus impressionnants de TUPIZA et leurs formations rocheuses variées. Le premier site que nous visiterons est la <b>Quebrada de Palmira,</b> un lieu parsemé de canyons et de ravines aux parois d’argile rouge, avec des montagnes rouges verticales comme la <b>Puerta del Diablo,</b> qui se dressent fièrement dans toute leur splendeur. La légende raconte que, pendant le carnaval de Tupiza, le diable tomba amoureux d’une cholita et décida de l’enlever. Comme le carnaval touchait à sa fin et que le diable ne pouvait plus rester parmi les humains, il emporta la cholita et s’enfuit de la ville. Dans sa course, il fendit en deux un énorme rocher : c’est ce qui a donné son nom à cette merveille naturelle. Après la Puerta del Diablo, plus au nord, nous visiterons la <b>Valle de los Machos,</b> située à 3071 m d’altitude. Ce sont des formations rocheuses érodées par le vent, ainsi nommées en raison de leur aspect phallique ; tout au fond, nous visiterons le <b>Cañón del Inca.</b></p>"
       },
       {
         "title": "5 heures",
-        "html": "<p>Cette excursion de 5 heures peut partir à l’heure qui vous convient le mieux, entre 09h00 et 13h00. Pendant cette excursion de 5 heures, nous découvrirons les lieux touristiques les plus impressionnants de TUPIZA, avec un ensemble de formations rocheuses. Comme pour l’excursion à cheval de 3 heures, nous visiterons la <strong>Quebrada de Palmira, la Puerta del Diablo et la Valle de los Machos,</strong> mais nous n’entrerons pas dans le Cañón del Inca.</p><p>À la place, nous poursuivrons notre visite jusqu’au <b>Cañón del Duende,</b> un canyon impressionnant, ainsi nommé à cause de la formation rocheuse à son sommet, qui ressemble à un lutin. Nous pourrons y marcher un moment dans le canyon. Après cela, nous retournerons à Tupiza.</p>"
+        "html": "<p>Le départ de cette excursion de 5 heures se fait à l’heure qui vous convient le mieux, entre 9 h et 13 h. Pendant ces 5 heures, nous découvrirons les sites les plus impressionnants de TUPIZA et leurs formations rocheuses variées. Comme pour l’excursion à cheval de 3 heures, nous visiterons la <strong>Quebrada de Palmira, la Puerta del Diablo et la Valle de los Machos,</strong> mais nous n’entrerons pas dans le Cañón del Inca.</p><p>À la place, nous poursuivrons notre visite jusqu’au <b>Cañón del Duende,</b> un canyon impressionnant qui doit son nom à la formation rocheuse de son sommet, semblable à un lutin. Nous pourrons nous promener un moment dans le canyon. Nous retournerons ensuite à Tupiza.</p>"
       },
       {
         "title": "7 heures",
-        "html": "<p>Cette excursion de 7 heures peut partir à 09h00 ou à 10h00. Pendant cette excursion de 7 heures, nous découvrirons les lieux touristiques les plus impressionnants de TUPIZA, avec un ensemble de formations rocheuses. Comme pour l’excursion à cheval de 5 heures, nous visiterons la <strong>Quebrada de Palmira, la Puerta del Diablo, la Valle de los Machos et le Cañón del Duende.</strong> Nous atteindrons ensuite <b>Toroyoj,</b> un lieu de repos et de détente, entouré d’immenses roches colorées verticales et acérées, à vos pieds coule la rivière San Juan del Oro. Vous pourrez vous promener dans ce lieu. Après cela, nous poursuivrons notre route en traversant la rivière pour atteindre <strong>La Torre</strong>, un rocher gigantesque d’une hauteur énorme situé au milieu de la vallée, puis nous retournerons enfin à Tupiza. Sur le chemin du retour vers Tupiza, nous verrons la jonction des rivières San Juan del Oro et Tupiza, communément appelée <b>Entre Ríos</b> et traverserons <strong>El Angosto.</strong></p><p><strong>Remarque :</strong> pendant la saison des pluies, cette excursion n’est pas possible car la rivière est trop haute et nous ne pouvons pas la traverser à cheval.</p>"
+        "html": "<p>Le départ de cette excursion de 7 heures se fait à 9 h ou à 10 h. Pendant ces 7 heures, nous découvrirons les sites les plus impressionnants de TUPIZA et leurs formations rocheuses variées. Comme pour l’excursion à cheval de 5 heures, nous visiterons la <strong>Quebrada de Palmira, la Puerta del Diablo, la Valle de los Machos et le Cañón del Duende.</strong> Nous atteindrons ensuite <b>Toroyoj,</b> un lieu de repos et de détente entouré d’immenses rochers colorés, verticaux et acérés, au pied desquels coule la rivière San Juan del Oro. Vous pourrez vous y promener. Nous poursuivrons ensuite notre route en traversant la rivière pour atteindre <strong>La Torre</strong>, un rocher gigantesque, d’une hauteur impressionnante, situé au milieu de la vallée, avant de rentrer à Tupiza. Sur le chemin du retour, nous verrons le confluent des rivières San Juan del Oro et Tupiza, communément appelé <b>Entre Ríos</b>, et traverserons <strong>El Angosto.</strong></p><p><strong>Remarque :</strong> pendant la saison des pluies, cette excursion n’est pas possible, car la rivière est trop haute et nous ne pouvons pas la traverser à cheval.</p>"
       }
     ],
     "itineraryKind": "tabs",
@@ -221,11 +221,11 @@
       },
       {
         "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
-        "alt": "Salar de Uyuni"
+        "alt": "Salar d’Uyuni"
       },
       {
         "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
-        "alt": "Salar de Uyuni"
+        "alt": "Salar d’Uyuni"
       }
     ],
     "groups": [
@@ -288,7 +288,7 @@
     "extras": [
       {
         "title": "NON INCLUS",
-        "html": "<ul><li><strong>Guide anglophone :</strong> malheureusement, nous n’avons pas de guide anglophone pour ces excursions.</li><li><strong>Repas et boissons</strong>, pour les excursions de 3 ou 5 heures</li><li><strong>Pourboires :</strong> totalement optionnels, sans montant minimum ni maximum.</li></ul><p><strong>Remarque :</strong> vous devez porter un pantalon long, des baskets confortables ou des bottes d’équitation.</p>"
+        "html": "<ul><li><strong>Guide anglophone :</strong> malheureusement, nous n’avons pas de guide anglophone pour ces excursions.</li><li><strong>Repas et boissons</strong>, pour les excursions de 3 ou 5 heures</li><li><strong>Pourboires :</strong> entièrement facultatifs, sans montant minimum ni maximum.</li></ul><p><strong>Remarque :</strong> vous devez porter un pantalon long et des baskets confortables ou des bottes d’équitation.</p>"
       }
     ]
   }

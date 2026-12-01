@@ -5,7 +5,7 @@
   "type": "tour",
   "section": "salar",
   "meta": {
-    "title": "3 Day Trip from San Pedro to Uyuni"
+    "title": "Tour de 3 dias de San Pedro para Uyuni"
   },
   "h1": "Tour de 3 dias de San Pedro para Uyuni ou Tupiza",
   "reviewsEmbed": "4c894d63-47e4-47c9-9a67-a2255dc3101a",
@@ -50,12 +50,12 @@
       "type": "toggle",
       "items": [
         {
-          "title": "DAY 1: SAN PEDRO - LAGUNA VERDE - LAGUNA COLORADA - HUAYLLAJARA",
-          "html": "<p>Você sairá de <strong>San Pedro de Atacama</strong> por volta das 6h às 7h e vai até a fronteira. Leva apenas 1 hora, mas você precisa aguardar no escritório de migração chilena cerca de 1-1,5 horas a mais. Por volta das 09:30, você chegará à Bolívia e começaremos nosso passeio. Começaremos a visitar <strong>Laguna Blanca</strong> e <strong>Laguna Verde.</strong> Em seguida, dirigiremos por cerca de 40 minutos e visitaremos o Desierto de Dalí. Perto do meio-dia, chegaremos em <strong>Polques, aguas quentes,</strong> where you can swim while we prepare the lunch. Around 13:30 – 14:00 we will drive for 30 minutes to arrive to <strong>Gêiseres \"Sol de Mañana\"</strong>, esse é o ponto mais alto de todo o circuito, com aproximadamente 5.000 m.a.s.l. Depois de visitar esse lugar incrível, iremos para <strong>Laguna colorada</strong> and stay there for around. 1hour. Finally, we will stay close to the lagoon, in Huayllajara.</p>"
+          "title": "DIA 1: SAN PEDRO - LAGUNA VERDE - LAGUNA COLORADA - HUAYLLAJARA",
+          "html": "<p>Você sairá de <strong>San Pedro de Atacama</strong> por volta das 6h às 7h e vai até a fronteira. Leva apenas 1 hora, mas você precisa aguardar no escritório de migração chilena cerca de 1-1,5 horas a mais. Por volta das 09:30, você chegará à Bolívia e começaremos nosso passeio. Começaremos a visitar <strong>Laguna Blanca</strong> e <strong>Laguna Verde.</strong> Em seguida, dirigiremos por cerca de 40 minutos e visitaremos o Desierto de Dalí. Perto do meio-dia, chegaremos em <strong>Polques, fontes termais,</strong> onde você poderá nadar enquanto preparamos o almoço. Por volta das 13h30 – 14h00, dirigiremos por 30 minutos para chegar em <strong>Gêiseres \"Sol de Mañana\"</strong>, esse é o ponto mais alto de todo o circuito, com aproximadamente 5.000 m.s.n.m. Depois de visitar esse lugar incrível, iremos para <strong>Laguna colorada</strong> e ficaremos lá por cerca de 1 hora. Por fim, ficaremos hospedados perto da lagoa, em Huayllajara.</p>"
         },
         {
-          "title": "DAY 2: SILOLI - KACHI/KARA LAGUNA - LAGUNA NEGRA - CANDELARIA",
-          "html": "<p>After the breakfast, you will leave Huayllajara at 07:30 to go to <strong>Desierto de Siloli</strong>, we will go to visit the famous <strong>Arbol de Piedra</strong>, one of the most visited tourist attractions in the area. After visiting Árbol de Piedra, we will drive for a while in order to arrive to <strong>Laguna Kara and Laguna Kachi</strong>, which are two beautiful andean lagoons. After that, we will go to the north and arrive to <strong>Laguna Turquiri or Laguna Negra</strong>, where tou will be able to see black andean ducks. Finally, we will cross two small towns, <strong>Julaca and Alota</strong> in order to arrive to Candelaria, where we will sleep. At the end of the afternoon, we will enter to the <strong>Uyuni salt flat to see the sunset</strong> there, then we will return to the accommodation.</p><p><strong>Note 1:</strong> During rainy season (normally from January to April), if the salt flat has a lot of water, we can not stay in Villa Candelaria. From Alota, we will go to Uyuni or Colchani to stay there.</p>"
+          "title": "DIA 2: SILOLI - LAGUNA KACHI/KARA - LAGUNA NEGRA - CANDELARIA",
+          "html": "<p>Após o café da manhã, você sairá de Huayllajara às 07:30 para ir ao <strong>Desierto de Siloli</strong>, onde visitaremos o famoso <strong>Árbol de Piedra</strong>, uma das atrações turísticas mais visitadas da região. Depois de visitar o Árbol de Piedra, dirigiremos por um tempo para chegar à <strong>Laguna Kara e à Laguna Kachi</strong>, que são duas belas lagoas andinas. Em seguida, iremos para o norte e chegaremos à <strong>Laguna Turquiri ou Laguna Negra</strong>, onde você poderá ver patos negros andinos. Por fim, atravessaremos dois pequenos vilarejos, <strong>Julaca e Alota</strong>, para chegar a Candelaria, onde dormiremos. No final da tarde, entraremos no <strong>Salar de Uyuni para ver o pôr do sol</strong> e depois retornaremos à hospedagem.</p><p><strong>Nota 1:</strong> Durante a estação chuvosa (normalmente de janeiro a abril), se o salar estiver com muita água, não podemos nos hospedar em Villa Candelaria. De Alota, iremos para Uyuni ou Colchani para nos hospedarmos lá.</p>"
         },
         {
           "title": "DIA 3: CANDELARIA - ISLA INCAHUASI - CEMENTERIO DE TRENES - UYUNI",
@@ -72,7 +72,7 @@
         },
         {
           "src": "/assets/img/wp/aguas_termales-639.webp",
-          "alt": "Hot Springs"
+          "alt": "Fontes Termais"
         },
         {
           "src": "/assets/img/wp/desierto_dali-639.webp",
@@ -139,7 +139,7 @@
           "Todos os alimentos durante o passeio",
           "2 Noites em Hospedagens Básicas",
           "Sacos de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Serviço de pick up em qualquer acomodação em San Pedro",
           "Dormitorio-5 camas com banheiro compartilhado",
           "Chuveiro como serviço extra (se disponível)"
         ],
@@ -161,7 +161,7 @@
           "Todos os alimentos durante o passeio",
           "2 Noites em Hospedagens Básicas",
           "Sacos de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Serviço de pick up em qualquer acomodação em San Pedro",
           "Quarto privativo (duplo ou twin para 2 pessoas)*USD 33 extra for single room supplement",
           "Chuveiro quente dentro do quarto"
         ],
@@ -212,7 +212,7 @@
           "Motorista-Guía e Cozinheira em Espanhol",
           "Todos os alimentos durante o passeio",
           "Sacos de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Serviço de pick up em qualquer acomodação em San Pedro",
           "2 Noites em Hospedagens Básicas",
           "Quarto Duplo com banheiro compartilhado",
           "Chuveiro como serviço extra (se disponível)"
@@ -235,7 +235,7 @@
           "Motorista-Guía e Cozinheira em Espanhol",
           "Todos os alimentos durante o passeio",
           "Sacos de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Serviço de pick up em qualquer acomodação em San Pedro",
           "2 Noites em Hospedagens Básicas",
           "Quarto Duplo ou Twin com banheiro privativo",
           "Chuveiro quente dentro do quarto"
@@ -258,7 +258,7 @@
           "Motorista-Guía e Cozinheira em Espanhol",
           "Todos os alimentos durante o passeio",
           "Sacos de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Serviço de pick up em qualquer acomodação em San Pedro",
           "1 Noite em Hotel Mallku Cueva ou similar",
           "1 Noite em Hotel Palacio de Sal ou similar",
           "Quarto Duplo ou Twin com banheiro privativo",
@@ -282,7 +282,7 @@
           "Motorista-Guía e Cozinheira em Espanhol",
           "Todos os alimentos durante o passeio",
           "Sacos de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Serviço de pick up em qualquer acomodação em San Pedro",
           "2 Noites em Hospedagens Básicas",
           "Quarto Triplo com banheiro compartilhado",
           "Chuveiro como serviço extra (se disponível)"
@@ -305,7 +305,7 @@
           "Motorista-Guía e Cozinheira em Espanhol",
           "Todos os alimentos durante o passeio",
           "Sacos de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Serviço de pick up em qualquer acomodação em San Pedro",
           "2 Noites em Hospedagens Básicas",
           "Quarto Triplo com banheiro privativo",
           "Chuveiro quente dentro do quarto"
@@ -328,7 +328,7 @@
           "Motorista-Guía e Cozinheira em Espanhol",
           "Todos os alimentos durante o passeio",
           "Sacos de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Serviço de pick up em qualquer acomodação em San Pedro",
           "1 Noite em Hotel Tayka Desierto ou similar",
           "1 Noite em Hotel Luna Salada ou similar",
           "Quarto Triplo com banheiro privativo",
@@ -352,7 +352,7 @@
           "Motorista-Guía e Cozinheira em Espanhol",
           "Todos os alimentos durante o passeio",
           "Sacos de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Serviço de pick up em qualquer acomodação em San Pedro",
           "2 Noites em Hospedagens Básicas",
           "Quarto Quádruplo com banheiro compartilhado",
           "Chuveiro como serviço extra (se disponível)"
@@ -375,7 +375,7 @@
           "Motorista-Guía e Cozinheira em Espanhol",
           "Todos os alimentos durante o passeio",
           "Sacos de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Serviço de pick up em qualquer acomodação em San Pedro",
           "2 Noites em Hospedagens Básicas",
           "2 Quartos Duplo ou Twin com banheiro privativo",
           "Chuveiro quente dentro do quarto"
@@ -398,7 +398,7 @@
           "Motorista-Guía e Cozinheira em Espanhol",
           "Todos os alimentos durante o passeio",
           "Sacos de dormir",
-          "Pick up from any accommodation in San Pedro",
+          "Serviço de pick up em qualquer acomodação em San Pedro",
           "1 Noite em Hotel Mallku Cueva ou similar",
           "1 Noite em Hotel Palacio de Sal ou similar",
           "2 Quartos Duplo ou Twin com banheiro privativo",
@@ -431,12 +431,12 @@
     "routeIntro": "",
     "itinerary": [
       {
-        "title": "DAY 1: SAN PEDRO - LAGUNA VERDE - LAGUNA COLORADA - HUAYLLAJARA",
-        "html": "<p>Você sairá de <strong>San Pedro de Atacama</strong> por volta das 6h às 7h e vai até a fronteira. Leva apenas 1 hora, mas você precisa aguardar no escritório de migração chilena cerca de 1-1,5 horas a mais. Por volta das 09:30, você chegará à Bolívia e começaremos nosso passeio. Começaremos a visitar <strong>Laguna Blanca</strong> e <strong>Laguna Verde.</strong> Em seguida, dirigiremos por cerca de 40 minutos e visitaremos o Desierto de Dalí. Perto do meio-dia, chegaremos em <strong>Polques, aguas quentes,</strong> where you can swim while we prepare the lunch. Around 13:30 – 14:00 we will drive for 30 minutes to arrive to <strong>Gêiseres \"Sol de Mañana\"</strong>, esse é o ponto mais alto de todo o circuito, com aproximadamente 5.000 m.a.s.l. Depois de visitar esse lugar incrível, iremos para <strong>Laguna colorada</strong> and stay there for around. 1hour. Finally, we will stay close to the lagoon, in Huayllajara.</p>"
+        "title": "DIA 1: SAN PEDRO - LAGUNA VERDE - LAGUNA COLORADA - HUAYLLAJARA",
+        "html": "<p>Você sairá de <strong>San Pedro de Atacama</strong> por volta das 6h às 7h e vai até a fronteira. Leva apenas 1 hora, mas você precisa aguardar no escritório de migração chilena cerca de 1-1,5 horas a mais. Por volta das 09:30, você chegará à Bolívia e começaremos nosso passeio. Começaremos a visitar <strong>Laguna Blanca</strong> e <strong>Laguna Verde.</strong> Em seguida, dirigiremos por cerca de 40 minutos e visitaremos o Desierto de Dalí. Perto do meio-dia, chegaremos em <strong>Polques, fontes termais,</strong> onde você poderá nadar enquanto preparamos o almoço. Por volta das 13h30 – 14h00, dirigiremos por 30 minutos para chegar em <strong>Gêiseres \"Sol de Mañana\"</strong>, esse é o ponto mais alto de todo o circuito, com aproximadamente 5.000 m.s.n.m. Depois de visitar esse lugar incrível, iremos para <strong>Laguna colorada</strong> e ficaremos lá por cerca de 1 hora. Por fim, ficaremos hospedados perto da lagoa, em Huayllajara.</p>"
       },
       {
-        "title": "DAY 2: SILOLI - KACHI/KARA LAGUNA - LAGUNA NEGRA - CANDELARIA",
-        "html": "<p>After the breakfast, you will leave Huayllajara at 07:30 to go to <strong>Desierto de Siloli</strong>, we will go to visit the famous <strong>Arbol de Piedra</strong>, one of the most visited tourist attractions in the area. After visiting Árbol de Piedra, we will drive for a while in order to arrive to <strong>Laguna Kara and Laguna Kachi</strong>, which are two beautiful andean lagoons. After that, we will go to the north and arrive to <strong>Laguna Turquiri or Laguna Negra</strong>, where tou will be able to see black andean ducks. Finally, we will cross two small towns, <strong>Julaca and Alota</strong> in order to arrive to Candelaria, where we will sleep. At the end of the afternoon, we will enter to the <strong>Uyuni salt flat to see the sunset</strong> there, then we will return to the accommodation.</p><p><strong>Note 1:</strong> During rainy season (normally from January to April), if the salt flat has a lot of water, we can not stay in Villa Candelaria. From Alota, we will go to Uyuni or Colchani to stay there.</p>"
+        "title": "DIA 2: SILOLI - LAGUNA KACHI/KARA - LAGUNA NEGRA - CANDELARIA",
+        "html": "<p>Após o café da manhã, você sairá de Huayllajara às 07:30 para ir ao <strong>Desierto de Siloli</strong>, onde visitaremos o famoso <strong>Árbol de Piedra</strong>, uma das atrações turísticas mais visitadas da região. Depois de visitar o Árbol de Piedra, dirigiremos por um tempo para chegar à <strong>Laguna Kara e à Laguna Kachi</strong>, que são duas belas lagoas andinas. Em seguida, iremos para o norte e chegaremos à <strong>Laguna Turquiri ou Laguna Negra</strong>, onde você poderá ver patos negros andinos. Por fim, atravessaremos dois pequenos vilarejos, <strong>Julaca e Alota</strong>, para chegar a Candelaria, onde dormiremos. No final da tarde, entraremos no <strong>Salar de Uyuni para ver o pôr do sol</strong> e depois retornaremos à hospedagem.</p><p><strong>Nota 1:</strong> Durante a estação chuvosa (normalmente de janeiro a abril), se o salar estiver com muita água, não podemos nos hospedar em Villa Candelaria. De Alota, iremos para Uyuni ou Colchani para nos hospedarmos lá.</p>"
       },
       {
         "title": "DIA 3: CANDELARIA - ISLA INCAHUASI - CEMENTERIO DE TRENES - UYUNI",
@@ -451,7 +451,7 @@
       },
       {
         "src": "/assets/img/wp/aguas_termales-639.webp",
-        "alt": "Hot Springs"
+        "alt": "Fontes Termais"
       },
       {
         "src": "/assets/img/wp/desierto_dali-639.webp",
@@ -495,7 +495,7 @@
               "Todos os alimentos durante o passeio",
               "2 Noites em Hospedagens Básicas",
               "Sacos de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Serviço de pick up em qualquer acomodação em San Pedro",
               "Dormitorio-5 camas com banheiro compartilhado",
               "Chuveiro como serviço extra (se disponível)"
             ],
@@ -514,7 +514,7 @@
               "Todos os alimentos durante o passeio",
               "2 Noites em Hospedagens Básicas",
               "Sacos de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Serviço de pick up em qualquer acomodação em San Pedro",
               "Quarto privativo (duplo ou twin para 2 pessoas)*USD 33 extra for single room supplement",
               "Chuveiro quente dentro do quarto"
             ],
@@ -538,7 +538,7 @@
               "Motorista-Guía e Cozinheira em Espanhol",
               "Todos os alimentos durante o passeio",
               "Sacos de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Serviço de pick up em qualquer acomodação em San Pedro",
               "2 Noites em Hospedagens Básicas",
               "Quarto Duplo com banheiro compartilhado",
               "Chuveiro como serviço extra (se disponível)"
@@ -558,7 +558,7 @@
               "Motorista-Guía e Cozinheira em Espanhol",
               "Todos os alimentos durante o passeio",
               "Sacos de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Serviço de pick up em qualquer acomodação em San Pedro",
               "2 Noites em Hospedagens Básicas",
               "Quarto Duplo ou Twin com banheiro privativo",
               "Chuveiro quente dentro do quarto"
@@ -578,7 +578,7 @@
               "Motorista-Guía e Cozinheira em Espanhol",
               "Todos os alimentos durante o passeio",
               "Sacos de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Serviço de pick up em qualquer acomodação em San Pedro",
               "1 Noite em Hotel Mallku Cueva ou similar",
               "1 Noite em Hotel Palacio de Sal ou similar",
               "Quarto Duplo ou Twin com banheiro privativo",
@@ -604,7 +604,7 @@
               "Motorista-Guía e Cozinheira em Espanhol",
               "Todos os alimentos durante o passeio",
               "Sacos de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Serviço de pick up em qualquer acomodação em San Pedro",
               "2 Noites em Hospedagens Básicas",
               "Quarto Triplo com banheiro compartilhado",
               "Chuveiro como serviço extra (se disponível)"
@@ -624,7 +624,7 @@
               "Motorista-Guía e Cozinheira em Espanhol",
               "Todos os alimentos durante o passeio",
               "Sacos de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Serviço de pick up em qualquer acomodação em San Pedro",
               "2 Noites em Hospedagens Básicas",
               "Quarto Triplo com banheiro privativo",
               "Chuveiro quente dentro do quarto"
@@ -644,7 +644,7 @@
               "Motorista-Guía e Cozinheira em Espanhol",
               "Todos os alimentos durante o passeio",
               "Sacos de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Serviço de pick up em qualquer acomodação em San Pedro",
               "1 Noite em Hotel Tayka Desierto ou similar",
               "1 Noite em Hotel Luna Salada ou similar",
               "Quarto Triplo com banheiro privativo",
@@ -670,7 +670,7 @@
               "Motorista-Guía e Cozinheira em Espanhol",
               "Todos os alimentos durante o passeio",
               "Sacos de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Serviço de pick up em qualquer acomodação em San Pedro",
               "2 Noites em Hospedagens Básicas",
               "Quarto Quádruplo com banheiro compartilhado",
               "Chuveiro como serviço extra (se disponível)"
@@ -690,7 +690,7 @@
               "Motorista-Guía e Cozinheira em Espanhol",
               "Todos os alimentos durante o passeio",
               "Sacos de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Serviço de pick up em qualquer acomodação em San Pedro",
               "2 Noites em Hospedagens Básicas",
               "2 Quartos Duplo ou Twin com banheiro privativo",
               "Chuveiro quente dentro do quarto"
@@ -710,7 +710,7 @@
               "Motorista-Guía e Cozinheira em Espanhol",
               "Todos os alimentos durante o passeio",
               "Sacos de dormir",
-              "Pick up from any accommodation in San Pedro",
+              "Serviço de pick up em qualquer acomodação em San Pedro",
               "1 Noite em Hotel Mallku Cueva ou similar",
               "1 Noite em Hotel Palacio de Sal ou similar",
               "2 Quartos Duplo ou Twin com banheiro privativo",
