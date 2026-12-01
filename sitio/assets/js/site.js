@@ -1,0 +1,84 @@
+// La Torre Tours — comportamiento del sitio. Sin dependencias.
+(() => {
+  const wide = window.matchMedia('(min-width: 1000px)');
+
+  // ── Menú ───────────────────────────────────────────────
+  const burger = document.querySelector('.burger');
+  const nav = document.getElementById('nav');
+  if (burger && nav) {
+    const setOpen = (open) => {
+      nav.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', String(open));
+      document.body.classList.toggle('menu-open', open);
+    };
+    burger.addEventListener('click', () => setOpen(!nav.classList.contains('open')));
+    nav.addEventListener('click', (e) => { if (e.target.closest('a')) setOpen(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
+    wide.addEventListener('change', () => setOpen(false));
+    // En pantallas anchas el desplegable se abre al pasar o enfocar; el clic no debe cerrarlo.
+    nav.querySelectorAll('details.dd > summary').forEach((s) => s.addEventListener('click', (e) => { if (wide.matches) e.preventDefault(); }));
+  }
+
+  // ── Precios y reserva ──────────────────────────────────
+  const usd = (n) => 'US$' + Number(n).toLocaleString('en-US');
+  const box = document.querySelector('[data-booking]');
+  if (box) {
+    const totalEl = box.querySelector('[data-total]');
+    const bookBtn = box.querySelector('[data-book-btn]');
+    const waBtn = box.querySelector('[data-wa-btn]');
+    const barTotal = document.querySelector('[data-bar-total]');
+    let touched = false;
+
+    const refresh = () => {
+      const mode = box.querySelector('.mode.on');
+      const group = mode.querySelector('.group.on');
+      const plan = group.querySelector('input:checked') || group.querySelector('input');
+      totalEl.textContent = usd(plan.value);
+      if (barTotal && touched) barTotal.textContent = usd(plan.value);
+      const href = mode.dataset.book;
+      bookBtn.hidden = !href;
+      if (href) bookBtn.href = href;
+      const detail = [box.dataset.tour, mode.dataset.label, group.dataset.label, plan.dataset.name].filter(Boolean).join(' · ');
+      waBtn.href = 'https://wa.me/' + box.dataset.wa + '?text=' + encodeURIComponent(box.dataset.waText.replace('{t}', detail));
+    };
+
+    const pick = (buttons, panels, key) => {
+      buttons.forEach((b) => { const on = (b.dataset.mode || b.dataset.group) === key; b.classList.toggle('on', on); b.setAttribute('aria-pressed', String(on)); });
+      panels.forEach((p) => p.classList.toggle('on', p.dataset.key === key));
+    };
+
+    box.addEventListener('click', (e) => {
+      const m = e.target.closest('[data-mode]');
+      if (m) { touched = true; pick(box.querySelectorAll('[data-mode]'), box.querySelectorAll(':scope > .mode'), m.dataset.mode); refresh(); return; }
+      const g = e.target.closest('[data-group]');
+      if (g) { touched = true; const mode = g.closest('.mode'); pick(mode.querySelectorAll('[data-group]'), mode.querySelectorAll('.group'), g.dataset.group); refresh(); }
+    });
+    box.addEventListener('change', () => { touched = true; refresh(); });
+    refresh();
+
+    // Precios desde la hoja de cálculo (solo los tours que están en ella). Si falla, quedan los de la página.
+    if (box.dataset.sheet && box.dataset.sheetUrl) {
+      fetch(box.dataset.sheetUrl).then((r) => (r.ok ? r.text() : '')).then((csv) => {
+        const prices = {};
+        csv.split(/\r?\n/).forEach((line) => {
+          const [tour, key, price] = line.split(',').map((x) => x.trim());
+          if (tour === box.dataset.sheet && Number(price) > 0) prices[key] = Number(price);
+        });
+        box.querySelectorAll('input[data-sheet-key]').forEach((input) => {
+          const p = prices[input.dataset.sheetKey];
+          if (!p) return;
+          input.value = p;
+          const label = input.closest('.plan').querySelector('[data-price]');
+          if (label) label.textContent = usd(p);
+        });
+        refresh();
+      }).catch(() => {});
+    }
+
+    // La barra inferior se esconde mientras la caja de precios está a la vista.
+    const bar = document.querySelector('[data-bar]');
+    if (bar && 'IntersectionObserver' in window) {
+      new IntersectionObserver(([entry]) => bar.classList.toggle('is-hidden', entry.isIntersecting), { rootMargin: '0px 0px -80px 0px' }).observe(box);
+    }
+  }
+})();
