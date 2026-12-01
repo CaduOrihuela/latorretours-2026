@@ -42,6 +42,9 @@
       const plan = group.querySelector('input:checked') || group.querySelector('input');
       // Al elegir un nivel se muestra lo que lo distingue de los demás.
       group.querySelectorAll('.level-panel').forEach((p) => p.classList.toggle('on', p.dataset.level === plan.dataset.i));
+      // En la variante de tabla comparativa se resalta la columna del nivel elegido.
+      const cmp = group.querySelector('.cmp');
+      if (cmp) cmp.dataset.sel = plan.dataset.i;
       totalEl.textContent = usd(plan.value);
       if (barTotal && touched) barTotal.textContent = usd(plan.value);
       const href = mode.dataset.book;
@@ -77,7 +80,7 @@
           const p = prices[input.dataset.sheetKey];
           if (!p) return;
           input.value = p;
-          const label = input.closest('.level').querySelector('[data-price]');
+          const label = input.closest('label').querySelector('[data-price]');
           if (label) label.textContent = usd(p);
         });
         refresh();
