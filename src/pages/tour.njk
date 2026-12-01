@@ -116,6 +116,29 @@ layout: base.njk
         {%- for g in m.groups %}
         <div class="group{% if loop.first %} on{% endif %}" data-panel="group" data-key="{{ g.key }}" data-label="{{ g.label }}">
           {%- if g.plans.length > 1 %}<p class="lbl">{{ T.level }}</p>{% endif %}
+          {%- if site.priceBox == 'table' and g.plans.length > 1 %}
+          {#- Variante en tabla: los niveles son las columnas; cada prestación lleva un visto o una raya por nivel. -#}
+          <div class="cmp cmp-{{ g.plans.length }}" data-sel="0">
+            {%- for pl in g.plans %}
+            <label class="level">
+              <input type="radio" name="plan-{{ m.key }}-{{ g.key }}" value="{{ pl.price }}" data-name="{{ pl.name }}" data-i="{{ loop.index0 }}"{% if loop.first %} checked{% endif %}{% if pl.sheetKey %} data-sheet-key="{{ pl.sheetKey }}"{% endif %}>
+              {%- if pl.ribbon %}<span class="level-rib">{{ pl.ribbon }}</span>{% endif %}
+              <span class="level-name">{{ pl.name }}</span>
+              <span class="level-price" data-price>{{ pl.price | usd }}</span>
+            </label>
+            {%- endfor %}
+            {%- for row in g.rows %}
+            {%- if row.head %}
+            <p class="cmp-sub">{{ T.common }}</p>
+            {%- else %}
+            <p class="cmp-feat">{{ row.text }}</p>
+            {%- for has in row.has %}
+            <span class="cmp-mark c{{ loop.index0 }}{% if has %} yes{% endif %}" aria-label="{{ g.plans[loop.index0].name }}: {% if has %}{{ T.yes }}{% else %}{{ T.no }}{% endif %}">{% if has %}✓{% else %}–{% endif %}</span>
+            {%- endfor %}
+            {%- endif %}
+            {%- endfor %}
+          </div>
+          {%- else %}
           <div class="levels levels-{{ g.plans.length }}">
             {%- for pl in g.plans %}
             <label class="level">
@@ -139,6 +162,7 @@ layout: base.njk
             <summary>{{ T.common }} <small>{{ g.common.length }}</small></summary>
             <ul class="feat">{% for f in g.common %}<li>{{ f }}</li>{% endfor %}</ul>
           </details>
+          {%- endif %}
           {%- endif %}
         </div>
         {%- endfor %}

@@ -183,6 +183,17 @@ function withDiffs(group) {
   const lists = group.plans.map((pl) => pl.features);
   group.common = lists.length > 1 ? lists[0].filter((f) => lists.every((l) => l.includes(f))) : [];
   for (const pl of group.plans) pl.diff = [...(pl.note ? [pl.note] : []), ...pl.features.filter((f) => !group.common.includes(f))];
+  // Filas de la tabla comparativa: primero lo que cambia entre niveles, después lo común a todos.
+  const seen = new Set();
+  const rows = [];
+  for (const pl of group.plans) for (const text of pl.diff) {
+    if (seen.has(text)) continue;
+    seen.add(text);
+    rows.push({ text, has: group.plans.map((x) => x.diff.includes(text)) });
+  }
+  if (group.common.length && rows.length) rows.push({ head: true });
+  for (const text of group.common) rows.push({ text, has: group.plans.map(() => true) });
+  group.rows = rows;
   return group;
 }
 

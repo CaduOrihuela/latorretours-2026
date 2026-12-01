@@ -28,7 +28,7 @@ export default {
     tour: {
       itinerary: 'Itinerary', route: 'Route', gallery: 'Photos', prices: 'Prices', shared: 'Shared tour', private: 'Private tour', travellers: 'Group size', total: 'Per person', book: 'Book this tour', ask: 'Ask on WhatsApp', seePrices: 'See prices',
       notIncluded: 'Not included', bring: 'What to bring', reviews: 'Reviews', more: 'More tours', map: 'Route map', photo: 'Photo',
-      level: 'Choose your level', adds: 'What makes this level different', common: 'Included in every level', included: 'What is included',
+      level: 'Choose your level', adds: 'What makes this level different', common: 'Included in every level', included: 'What is included', yes: 'included', no: 'not included',
       meet: 'Meeting point', timeIn: '{t} in {p}', arriveIn: 'Arrival in {p}', endsIn: 'Ends in', distance: 'Total distance',
       dayStart: 'Departure {t}', maxAlt: 'Max altitude {a}', night: 'Overnight in {p}', nightNear: 'Overnight near {p}', arriveAt: 'Arrival in {p} {t}',
       close: 'Close', prev: 'Previous photo', next: 'Next photo',
@@ -75,7 +75,7 @@ export default {
     tour: {
       itinerary: 'Itinerario', route: 'Ruta', gallery: 'Fotos', prices: 'Precios', shared: 'Tour compartido', private: 'Tour privado', travellers: 'Tamaño del grupo', total: 'Por persona', book: 'Reservar este tour', ask: 'Preguntar por WhatsApp', seePrices: 'Ver precios',
       notIncluded: 'No incluido', bring: 'Qué llevar', reviews: 'Opiniones', more: 'Más tours', map: 'Mapa de la ruta', photo: 'Foto',
-      level: 'Elige tu nivel', adds: 'Lo que distingue a este nivel', common: 'Incluido en todos los niveles', included: 'Qué incluye',
+      level: 'Elige tu nivel', adds: 'Lo que distingue a este nivel', common: 'Incluido en todos los niveles', included: 'Qué incluye', yes: 'incluido', no: 'no incluido',
       meet: 'Punto de encuentro', timeIn: '{t} en {p}', arriveIn: 'Llegada a {p}', endsIn: 'Termina en', distance: 'Distancia total',
       dayStart: 'Salida {t}', maxAlt: 'Altura máx. {a}', night: 'Noche en {p}', nightNear: 'Noche cerca de {p}', arriveAt: 'Llegada a {p} {t}',
       close: 'Cerrar', prev: 'Foto anterior', next: 'Foto siguiente',
@@ -122,7 +122,7 @@ export default {
     tour: {
       itinerary: 'Itinerário', route: 'Rota', gallery: 'Fotos', prices: 'Preços', shared: 'Tour compartilhado', private: 'Tour privativo', travellers: 'Tamanho do grupo', total: 'Por pessoa', book: 'Reservar este tour', ask: 'Perguntar pelo WhatsApp', seePrices: 'Ver preços',
       notIncluded: 'Não incluído', bring: 'O que levar', reviews: 'Avaliações', more: 'Mais tours', map: 'Mapa da rota', photo: 'Foto',
-      level: 'Escolha seu nível', adds: 'O que diferencia este nível', common: 'Incluído em todos os níveis', included: 'O que inclui',
+      level: 'Escolha seu nível', adds: 'O que diferencia este nível', common: 'Incluído em todos os níveis', included: 'O que inclui', yes: 'incluído', no: 'não incluído',
       meet: 'Ponto de encontro', timeIn: '{t} em {p}', arriveIn: 'Chegada a {p}', endsIn: 'Termina em', distance: 'Distância total',
       dayStart: 'Saída {t}', maxAlt: 'Altitude máx. {a}', night: 'Noite em {p}', nightNear: 'Noite perto de {p}', arriveAt: 'Chegada a {p} {t}',
       close: 'Fechar', prev: 'Foto anterior', next: 'Próxima foto',
@@ -169,7 +169,7 @@ export default {
     tour: {
       itinerary: 'Itinéraire', route: 'Parcours', gallery: 'Photos', prices: 'Tarifs', shared: 'Circuit partagé', private: 'Circuit privé', travellers: 'Taille du groupe', total: 'Par personne', book: 'Réserver ce circuit', ask: 'Demander sur WhatsApp', seePrices: 'Voir les tarifs',
       notIncluded: 'Non inclus', bring: 'À emporter', reviews: 'Avis', more: 'Autres circuits', map: 'Carte du parcours', photo: 'Photo',
-      level: 'Choisissez votre niveau', adds: 'Ce qui distingue ce niveau', common: 'Inclus dans tous les niveaux', included: 'Ce qui est inclus',
+      level: 'Choisissez votre niveau', adds: 'Ce qui distingue ce niveau', common: 'Inclus dans tous les niveaux', included: 'Ce qui est inclus', yes: 'inclus', no: 'non inclus',
       meet: 'Point de rendez-vous', timeIn: '{t} à {p}', arriveIn: 'Arrivée à {p}', endsIn: 'Fin du circuit', distance: 'Distance totale',
       dayStart: 'Départ {t}', maxAlt: 'Altitude max. {a}', night: 'Nuit à {p}', nightNear: 'Nuit près de {p}', arriveAt: 'Arrivée à {p} {t}',
       close: 'Fermer', prev: 'Photo précédente', next: 'Photo suivante',
@@ -216,7 +216,7 @@ export default {
     tour: {
       itinerary: 'Itinerario', route: 'Percorso', gallery: 'Foto', prices: 'Prezzi', shared: 'Tour condiviso', private: 'Tour privato', travellers: 'Dimensione del gruppo', total: 'A persona', book: 'Prenota questo tour', ask: 'Chiedi su WhatsApp', seePrices: 'Vedi i prezzi',
       notIncluded: 'Non incluso', bring: 'Cosa portare', reviews: 'Recensioni', more: 'Altri tour', map: 'Mappa del percorso', photo: 'Foto',
-      level: 'Scegli il livello', adds: 'Cosa distingue questo livello', common: 'Incluso in tutti i livelli', included: 'Cosa include',
+      level: 'Scegli il livello', adds: 'Cosa distingue questo livello', common: 'Incluso in tutti i livelli', included: 'Cosa include', yes: 'incluso', no: 'non incluso',
       meet: 'Punto d’incontro', timeIn: '{t} a {p}', arriveIn: 'Arrivo a {p}', endsIn: 'Termina a', distance: 'Distanza totale',
       dayStart: 'Partenza {t}', maxAlt: 'Altitudine max {a}', night: 'Notte a {p}', nightNear: 'Notte vicino a {p}', arriveAt: 'Arrivo a {p} {t}',
       close: 'Chiudi', prev: 'Foto precedente', next: 'Foto successiva',
