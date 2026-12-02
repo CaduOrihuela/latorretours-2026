@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { EleventyHtmlBasePlugin } from '@11ty/eleventy';
 import site from './src/_data/site.js';
-import { num } from './scripts/format.mjs';
+import { num, yearsRunning } from './scripts/format.mjs';
 
 const PREFIX = Object.fromEntries(site.langs.map((l) => [l.code, l.prefix]));
 
@@ -20,11 +20,27 @@ function iconSprite() {
   return '<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><!-- Icons: Font Awesome Free (fontawesome.com), CC BY 4.0 -->' + symbols + '</svg>';
 }
 
+// Íconos de contacto y redes del pie de página, incrustados uno a uno (el pie va en todas las páginas).
+const SOCIAL = { whatsapp: 'brands/whatsapp', email: 'solid/envelope', instagram: 'brands/instagram', facebook: 'brands/facebook-f', tiktok: 'brands/tiktok', youtube: 'brands/youtube', google: 'brands/google' };
+function socialIcons() {
+  const dir = new URL('./node_modules/@fortawesome/fontawesome-free/svgs/', import.meta.url);
+  return Object.fromEntries(Object.entries(SOCIAL).map(([name, file]) => {
+    const svg = readFileSync(new URL(file + '.svg', dir), 'utf8');
+    const viewBox = svg.match(/viewBox="([^"]+)"/)[1];
+    const path = svg.match(/<path[^>]*\/>/)[0];
+    return [name, '<svg viewBox="' + viewBox + '" aria-hidden="true">' + path + '</svg>'];
+  }));
+}
+
 export default function (cfg) {
   cfg.addPassthroughCopy({ 'src/assets': 'assets' });
   cfg.addPassthroughCopy({ 'src/_headers': '_headers' });
   cfg.addWatchTarget('content/');
-  cfg.addGlobalData('year', new Date().getFullYear());
+  // El sitio sale para la temporada 2027: el pie no muestra un año anterior.
+  cfg.addGlobalData('year', Math.max(2027, new Date().getFullYear()));
+  cfg.addGlobalData('socialIcons', socialIcons());
+  // Años completos que lleva operando la empresa (desde mayo de 2004), al momento de generar el sitio.
+  cfg.addGlobalData('yearsRunning', yearsRunning(site));
 
   // Vista de pruebas en una subruta (por ejemplo GitHub Pages):
   //   PATH_PREFIX=/latorretours-2026/ NOINDEX=1 OUT_DIR=dist-preview npx eleventy

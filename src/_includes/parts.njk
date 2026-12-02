@@ -29,18 +29,29 @@
 </div>
 {% endmacro %}
 
-{#- Nota de la empresa: total de reseñas en Google, TripAdvisor y Facebook. -#}
+{#- Nota de la empresa: total de reseñas (Google, TripAdvisor y Facebook sumados; el texto no nombra las fuentes). -#}
 {% macro rating(site, t, lang) %}
 {%- set v = site.rating.value | dec(lang) -%}
 {%- set n = site.rating.count | num(lang) -%}
 <p class="rating"><span class="stars" aria-hidden="true">★</span> {{ t.rating.line | fill({ 'v': v, 'n': n }) }}</p>
 {% endmacro %}
 
+{#- Frase de entrada del bloque de reseñas. Mientras un idioma no tenga la suya, muestra la nota. -#}
+{% macro reviewsIntro(site, t, lang, years) %}
+{%- if t.rating.intro %}<p class="reviews-intro">{{ t.rating.intro | fill({ 'y': years }) }}</p>
+{%- else %}{{ rating(site, t, lang) }}{% endif %}
+{% endmacro %}
+
 {#- Widget de reseñas que ya usa la web actual (TripAdvisor vía Elfsight). -#}
 {% macro reviewsWidget(site, t) %}
-<p class="muted">{{ t.rating.widget }}</p>
 <div class="elfsight-app-{{ site.elfsight }}" data-elfsight-app-lazy></div>
 <script src="https://static.elfsight.com/platform/platform.js" async></script>
+{% endmacro %}
+
+{#- Fotos de Instagram (LightWidget, el código que da su panel). El script ajusta la altura del recuadro a las fotos. -#}
+{% macro instagramWidget(site, title) %}
+<script src="https://cdn.lightwidget.com/widgets/lightwidget.js" defer></script>
+<iframe src="https://cdn.lightwidget.com/widgets/{{ site.lightwidget }}.html" title="{{ title }}" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>
 {% endmacro %}
 
 {#- Tabla comparativa de rutas. Solo se muestra en pantallas anchas. -#}

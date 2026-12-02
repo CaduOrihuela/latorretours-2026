@@ -6,7 +6,7 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
-{%- from "parts.njk" import cards, rating, reviewsWidget, icon, infoCards -%}
+{%- from "parts.njk" import reviewsIntro, cards, rating, reviewsWidget, icon, infoCards -%}
 {%- set t = ui[p.lang] -%}
 {%- set T = t.tour -%}
 {%- set tour = p.tour -%}
@@ -177,8 +177,8 @@ layout: base.njk
     {{ infoCards(c.excluded, c.bring, T) }}
 
     <section class="t-reviews" id="reviews">
-      <h2>{{ T.reviews }}</h2>
-      {{ rating(site, t, p.lang) }}
+      <h2>{{ t.rating.title or T.reviews }}</h2>
+      {{ reviewsIntro(site, t, p.lang, yearsRunning) }}
       {{ reviewsWidget(site, t) }}
     </section>
   </div>

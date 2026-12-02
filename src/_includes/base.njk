@@ -37,6 +37,7 @@
       <img src="{{ site.logo }}" alt="La Torre Tours" width="132" height="45">
     </a>
     <nav class="nav" id="nav" aria-label="{{ t.nav.menu }}">
+      <a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a>
       <details class="dd" open>
         <summary>{{ t.nav.salar }}</summary>
         <div class="dd-menu">
@@ -47,9 +48,10 @@
         </div>
       </details>
       <a href="{{ '/tours-in-tupiza/' | loc(p.lang) }}">{{ t.nav.tupiza }}</a>
+      <a href="{{ '/tours-in-la-paz/' | loc(p.lang) }}">La Paz</a>
       <a href="{{ '/around-bolivia/' | loc(p.lang) }}">{{ t.nav.bolivia }}</a>
-      <a href="{{ '/plan-your-trip/' | loc(p.lang) }}">{{ t.nav.plan }}</a>
-      <a href="{{ '/reviews/' | loc(p.lang) }}">{{ t.nav.reviews }}</a>
+      <a href="{{ '/our-hotels/' | loc(p.lang) }}">{{ t.nav.hotels }}</a>
+      <a href="{{ '/faqs/' | loc(p.lang) }}">{{ t.nav.plan }}</a>
     </nav>
     <details class="lang">
       <summary aria-label="{{ t.nav.lang }}">
@@ -61,7 +63,6 @@
         {%- endfor %}
       </div>
     </details>
-    <a class="btn btn-sm hdr-cta" href="{% if p.kind == 'tour' %}#book{% else %}{{ '/salar-de-uyuni/' | loc(p.lang) }}{% endif %}">{{ t.nav.book }}</a>
     <button class="burger" type="button" aria-controls="nav" aria-expanded="false" aria-label="{{ t.nav.menu }}"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -71,28 +72,30 @@
 </main>
 
 <footer class="ftr">
-  <div class="wrap ftr-in">
+  <div class="wrap">
+    {#- Tres filas centradas: marca, submenú (en otro color) e íconos. Debajo, la línea legal. #}
     <div class="ftr-brand">
       <strong>La Torre Tours</strong>
       <p>{{ t.foot.tagline }}</p>
     </div>
     <nav class="ftr-links" aria-label="La Torre Tours">
-      <a href="{{ '/about-us/' | loc(p.lang) }}">{{ t.nav.about }}</a>
-      <a href="{{ '/agencies/' | loc(p.lang) }}">{{ t.nav.agencies }}</a>
       <a href="{{ '/contact-us/' | loc(p.lang) }}">{{ t.nav.contact }}</a>
-      <a href="{{ '/how-to-arrive-tupiza/' | loc(p.lang) }}">{{ t.info['how-to-arrive-tupiza'].title }}</a>
+      <a href="{{ '/faqs/' | loc(p.lang) }}">{{ t.nav.plan }}</a>
       <a href="{{ '/terms-and-conditions/' | loc(p.lang) }}">{{ t.nav.terms }}</a>
       <a href="{{ '/privacy-policy/' | loc(p.lang) }}">{{ t.nav.privacy }}</a>
     </nav>
-    <div class="ftr-contact">
-      <a href="{{ t.wa.generic | wa }}">WhatsApp {{ site.whatsappLabel }}</a>
-      <a href="{{ site.phoneHref }}">{{ site.phone }}</a>
-      <a href="mailto:{{ site.email }}">{{ site.email }}</a>
-      <a href="{{ site.instagram }}" rel="noopener">Instagram {{ site.instagramLabel }}</a>
-      <a href="{{ site.facebook }}" rel="noopener">Facebook {{ site.facebookLabel }}</a>
+    {#- Contacto y redes: solo íconos, en su propia fila. Una red sin enlace en site.js no se muestra. Íconos: Font Awesome Free (fontawesome.com), CC BY 4.0. #}
+    {%- set waUrl = t.wa.generic | wa %}
+    {%- set mailUrl = 'mailto:' + site.email %}
+    <div class="ftr-social">
+      {%- for s in [['whatsapp', 'WhatsApp', waUrl], ['email', t.contact.email, mailUrl], ['instagram', 'Instagram', site.instagram], ['facebook', 'Facebook', site.facebook], ['tiktok', 'TikTok', site.tiktok], ['youtube', 'YouTube', site.youtube], ['google', 'Google', site.google]] %}
+      {%- if s[2] %}
+      <a class="ftr-ico" href="{{ s[2] }}" aria-label="{{ s[1] }}" title="{{ s[1] }}"{% if s[0] != 'email' %} target="_blank" rel="noopener"{% endif %}>{{ socialIcons[s[0]] | safe }}</a>
+      {%- endif %}
+      {%- endfor %}
     </div>
+    <p class="ftr-copy">© {{ year }} La Torre Tours - {{ t.foot.rights }}</p>
   </div>
-  <p class="ftr-copy">© {{ year }} La Torre Tours · {{ t.foot.rights }}</p>
 </footer>
 
 <a class="wa-float" href="{{ (p.wa or t.wa.generic) | wa }}" aria-label="{{ t.wa.label }}">

@@ -12,7 +12,7 @@ layout: base.njk
   <div class="wrap">
     <nav class="crumbs" aria-label="breadcrumb">
       <a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a>
-      {%- if p.key == 'how-to-arrive-tupiza' or p.key == 'bassic-accommodation' %}<a href="{{ '/plan-your-trip/' | loc(p.lang) }}">{{ t.nav.plan }}</a>{% endif %}
+      {%- if p.key == 'how-to-arrive-tupiza' or p.key == 'bassic-accommodation' %}<a href="{{ '/faqs/' | loc(p.lang) }}">{{ t.nav.plan }}</a>{% endif %}
     </nav>
     <h1>{{ p.title }}</h1>
   </div>

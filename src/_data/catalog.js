@@ -343,7 +343,22 @@ for (const t of tours) for (const lang of CODES) {
   }));
 }
 
-const homePages = CODES.map((lang) => page(lang, '/', ui[lang].home.title, ui[lang].home.desc, { kind: 'home', star, origins: ORIGINS }));
+// Viajes por Bolivia: privados, salen de La Paz, Sucre, Santa Cruz o Tupiza. En la portada van como cuarto punto de partida.
+const boliviaTours = bySection('bolivia');
+const boliviaDays = [...new Set(boliviaTours.map((t) => t.days))].sort((a, b) => a - b);
+const BOLIVIA = {
+  path: '/around-bolivia/', count: boliviaTours.length, minPrice: Math.min(...boliviaTours.map((t) => t.minPrice)),
+  daysMin: boliviaDays[0], daysMax: boliviaDays[boliviaDays.length - 1], image: '/assets/img/wp/laguna_colorada_2-444.jpg',
+};
+
+// Rutas clásicas de la portada, una por punto de partida. Cada una lleva una foto distinta de las que ya usan las tarjetas de origen.
+const CLASSICS = [
+  ['/salar-de-uyuni/4-days-tupiza-uyuni/', 'laguna_honda-639.webp'],
+  ['/salar-de-uyuni/3-days-uyuni-uyuni/', 'crazy_photo_salar_4-639.webp'],
+  ['/salar-de-uyuni/3-days-san-pedro-uyuni/', 'aguas_termales-639.webp'],
+].map(([path, img]) => ({ tour: tours.find((t) => t.path === path), image: '/assets/img/wp/' + img }));
+
+const homePages = CODES.map((lang) => page(lang, '/', ui[lang].home.title, ui[lang].home.desc, { kind: 'home', star, classics: CLASSICS, origins: ORIGINS, bolivia: BOLIVIA }));
 const salarPages = CODES.map((lang) => page(lang, '/salar-de-uyuni/', ui[lang].salar.title, ui[lang].salar.desc, { kind: 'salar', origins: ORIGINS, tours: bySection('salar') }));
 const originPages = [];
 for (const o of ORIGINS) for (const lang of CODES) {
@@ -354,6 +369,12 @@ const hubPages = [];
 for (const [hub, path] of [['tupiza', '/tours-in-tupiza/'], ['bolivia', '/around-bolivia/']]) for (const lang of CODES) {
   const u = ui[lang].hubs[hub];
   hubPages.push(page(lang, path, u.title, u.desc, { kind: 'hub', hub, tours: bySection(hub) }));
+}
+// La Paz y "Our hotels": todavía no tienen fichas; la página anuncia lo que viene y lleva a WhatsApp.
+// Mientras un idioma no tenga su texto, usa el inglés.
+for (const [hub, path] of [['lapaz', '/tours-in-la-paz/'], ['hotels', '/our-hotels/']]) for (const lang of CODES) {
+  const u = ui[lang].hubs[hub] || ui.en.hubs[hub];
+  hubPages.push(page(lang, path, u.title, u.desc, { kind: 'hub', hub, tours: [], wa: u.wa }));
 }
 
 // Páginas de información: se quita la cabecera genérica y el bloque de contacto repetido.
@@ -373,9 +394,6 @@ for (const p of PAGES.filter((x) => x.type === 'info')) for (const lang of CODES
 }
 
 const contactPages = CODES.map((lang) => page(lang, '/contact-us/', ui[lang].contact.title, ui[lang].contact.desc, { kind: 'contact' }));
-const planPages = CODES.map((lang) => page(lang, '/plan-your-trip/', ui[lang].plan.title, ui[lang].plan.desc, { kind: 'plan', excluded: star.i18n[lang].excluded, bring: star.i18n[lang].bring }));
-const reviewsPages = CODES.map((lang) => page(lang, '/reviews/', ui[lang].reviews.title, ui[lang].reviews.desc, { kind: 'reviews' }));
-const aboutPages = CODES.map((lang) => page(lang, '/about-us/', ui[lang].about.title, ui[lang].about.desc, { kind: 'about' }));
-const agenciesPages = CODES.map((lang) => page(lang, '/agencies/', ui[lang].agencies.title, ui[lang].agencies.desc, { kind: 'agencies' }));
+const planPages = CODES.map((lang) => page(lang, '/faqs/', ui[lang].plan.title, ui[lang].plan.desc, { kind: 'plan', excluded: star.i18n[lang].excluded, bring: star.i18n[lang].bring }));
 
-export default { tours, star, origins: ORIGINS, tourPages, homePages, salarPages, originPages, hubPages, infoPages, contactPages, planPages, reviewsPages, aboutPages, agenciesPages };
+export default { tours, star, origins: ORIGINS, tourPages, homePages, salarPages, originPages, hubPages, infoPages, contactPages, planPages };

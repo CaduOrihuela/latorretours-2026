@@ -8,7 +8,8 @@ layout: base.njk
 ---
 {%- from "parts.njk" import cards -%}
 {%- set t = ui[p.lang] -%}
-{%- set H = t.hubs[p.hub] -%}
+{#- Mientras un idioma no tenga el texto de una página nueva (La Paz, Our hotels), usa el inglés. -#}
+{%- set H = t.hubs[p.hub] or ui.en.hubs[p.hub] -%}
 <header class="page-head">
   <div class="wrap">
     <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
@@ -19,7 +20,21 @@ layout: base.njk
 
 <section class="band">
   <div class="wrap">
+    {%- if H.tours %}
+    {#- Lo anunciado que todavía no tiene ficha (tours de La Paz, hoteles): nombre, un dato si lo hay (duración) y "próximamente". #}
+    <div class="cards">
+      {%- for s in H.tours %}
+      <div class="card card-soon">
+        <div class="card-body">
+          <div class="chips">{% if s[1] %}<span class="chip">{{ s[1] }}</span>{% endif %}<span class="chip chip-alt">{{ H.soon }}</span></div>
+          <h2 class="card-title">{{ s[0] }}</h2>
+        </div>
+      </div>
+      {%- endfor %}
+    </div>
+    {%- else %}
     {{ cards(p.tours, p.lang, t) }}
+    {%- endif %}
     {%- if p.hub == 'tupiza' %}
     <p class="more-link"><a href="{{ '/how-to-arrive-tupiza/' | loc(p.lang) }}">{{ H.arrive }} →</a></p>
     {%- endif %}
@@ -29,6 +44,6 @@ layout: base.njk
 <section class="band band-alt">
   <div class="wrap cta">
     <p class="lead-sm">{{ t.contact.lead }}</p>
-    <a class="btn btn-wa" href="{{ t.wa.generic | wa }}">{{ t.wa.label }}</a>
+    <a class="btn btn-wa" href="{{ (p.wa or t.wa.generic) | wa }}">{{ t.wa.label }}</a>
   </div>
 </section>

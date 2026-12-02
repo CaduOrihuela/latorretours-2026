@@ -6,12 +6,17 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 import { LANGS, PAGES } from './pages.mjs';
+import { yearsRunning } from './format.mjs';
+import site from '../src/_data/site.js';
 
 const DIST = join(dirname(fileURLToPath(import.meta.url)), '..', process.env.OUT_DIR || 'dist');
 // Si el sitio se generó para una subruta, los enlaces internos empiezan por ella.
 const BASE = (process.env.PATH_PREFIX || '/').replace(/\/$/, '');
 const exists = (p) => access(p).then(() => true, () => false);
-const FORBIDDEN = [/best price/i, /mejor precio garantizado/i, /847/, /vaccinat|vacunad|vacinad/i, /48 hours|48 horas/i, /24\/7/, /\b(15|18|22)\+? (years|años|anos)\b/i];
+// Las cifras de años que mostraba la web actual (15, 18, 22) están vetadas si quedan escritas a mano.
+// La que se calcula sola desde mayo de 2004 sí puede aparecer: hoy coincide con una de ellas y dejará de hacerlo al cumplir años.
+const STALE_YEARS = [15, 18, 22].filter((n) => n !== yearsRunning(site)).join('|');
+const FORBIDDEN = [/best price/i, /mejor precio garantizado/i, /847/, /vaccinat|vacunad|vacinad/i, /48 hours|48 horas/i, /24\/7/, new RegExp(`\\b(${STALE_YEARS})\\+? (years|años|anos)\\b`, 'i')];
 const errors = [];
 
 async function walk(dir) {

@@ -6,42 +6,50 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
-{%- from "parts.njk" import rating, reviewsWidget -%}
+{%- from "parts.njk" import reviewsIntro, reviewsWidget, instagramWidget -%}
 {%- set t = ui[p.lang] -%}
 {%- set H = t.home -%}
-{%- set star = p.star -%}
-{%- set sc = star.i18n[p.lang] -%}
 <section class="hero">
-  <img class="hero-img" src="/assets/img/hero-salar.jpg" alt="" width="1280" height="720" fetchpriority="high">
+  {#- Banner provisional: Isla Incahuasi, el mismo de la web actual. Se cambiará por una foto del salar seco con hexágonos. #}
+  <img class="hero-img" src="/assets/img/hero-incahuasi.jpg" alt="" width="2048" height="744" fetchpriority="high">
   <div class="wrap hero-in">
-    <p class="eyebrow">{{ t.c.since }}</p>
-    <h1>{{ H.h1 }}</h1>
+    <h1>{% if H.h1Top %}<span class="eyebrow">{{ H.h1Top }}</span> {% endif %}{{ H.h1 }}</h1>
     <p class="lead">{{ H.lead }}</p>
-    {{ rating(site, t, p.lang) }}
-    <div class="where">
-      <p class="where-q">{{ H.where }}</p>
-      <div class="where-btns">
-        {%- for o in p.origins %}
-        <a class="btn{% if not loop.first %} btn-light{% endif %}" href="{{ o.path | loc(p.lang) }}">{{ t.origins[o.key].name }}</a>
-        {%- endfor %}
-      </div>
-    </div>
+    {#- Cajitas: año de inicio y nota. Mientras un idioma no tenga sus textos, usa el inglés. #}
+    {%- set S = H.stats or ui.en.home.stats %}
+    <ul class="hero-stats">
+      <li><strong>{{ site.since }}</strong><span>{{ S.since }}</span></li>
+      <li><strong><span class="stars" aria-hidden="true">★</span>{{ site.rating.value | dec(p.lang) }}/5</strong><span>{{ site.rating.count | num(p.lang) }} {{ S.reviews }}</span></li>
+    </ul>
+    {#- El botón baja a "elige tu punto de partida". Mientras un idioma no tenga su texto, usa "Ver tours". #}
+    <p class="hero-cta"><a class="btn" href="#start">{{ H.cta or t.c.seeTours }}</a></p>
   </div>
 </section>
 
-<section class="band">
+{#- Punto de partida y "por qué empezar ahí", juntos, en acordeón: una fila por lugar; al tocarla se despliegan sus razones
+    y el botón a sus rutas, y las otras se cierran (el atributo name las agrupa). La primera empieza abierta.
+    El título y el botón salen de whyFor y seeRoutes; un lugar puede traer los suyos (title, cta) si la frase hecha no encaja en su idioma. #}
+<section class="band" id="start">
   <div class="wrap">
     <h2>{{ H.originsTitle }}</h2>
-    <div class="origins">
+    <div class="start-acc">
       {%- for o in p.origins %}
-      <a class="origin" href="{{ o.path | loc(p.lang) }}">
-        <img src="{{ o.image }}" alt="" loading="lazy" width="444" height="296">
-        <div class="origin-body">
-          <h3>{{ t.origins[o.key].nav }}</h3>
-          <p class="muted">{{ o.count }} {% if o.count == 1 %}{{ t.c.route }}{% else %}{{ t.c.routes }}{% endif %} · {% if o.daysMin == o.daysMax %}{{ o.daysMin }}{% else %}{{ o.daysMin }}–{{ o.daysMax }}{% endif %} {{ t.c.days }}</p>
-          <p class="price"><small>{{ t.c.from }}</small> {{ o.minPrice | usd }}</p>
+      {%- set g = H.whys[o.key] %}
+      <details class="start-row" name="start"{% if loop.first %} open{% endif %}>
+        <summary>
+          <img src="{{ o.image }}" alt="" loading="lazy" width="444" height="296">
+          <span><strong>{{ t.origins[o.key].nav }}</strong><small>{{ o.count }} {% if o.count == 1 %}{{ t.c.route }}{% else %}{{ t.c.routes }}{% endif %} · {% if o.daysMin == o.daysMax %}{{ o.daysMin }}{% else %}{{ o.daysMin }}–{{ o.daysMax }}{% endif %} {{ t.c.days }} · <span class="nw">{{ t.c.from }} {{ o.minPrice | usd }}</span></small></span>
+        </summary>
+        <div class="start-in">
+          <h3>{{ g.title or (H.whyFor | fill({ 'p': g.name })) }}</h3>
+          <div class="start-grid">
+            {%- for w in g.items %}
+            <div><h4>{{ w[0] }}</h4><p>{{ w[1] }}</p></div>
+            {%- endfor %}
+          </div>
+          <a class="btn" href="{{ o.path | loc(p.lang) }}">{{ g.cta or (H.seeRoutes | fill({ 'p': g.tab })) }}</a>
         </div>
-      </a>
+      </details>
       {%- endfor %}
     </div>
   </div>
@@ -50,54 +58,85 @@ layout: base.njk
 <section class="band band-alt">
   <div class="wrap">
     <h2>{{ H.starTitle }}</h2>
-    <a class="feature" href="{{ star.path | loc(p.lang) }}">
-      <img src="{{ sc.gallery[4].src if sc.gallery[4] else star.image }}" alt="" loading="lazy" width="639" height="426">
-      <div class="feature-body">
-        <h3>{{ sc.name }}</h3>
-        <div class="chips"><span class="chip">{{ star.days }} {{ t.c.days }}</span><span class="chip">{{ t.origins.tupiza.nav }}</span></div>
-        <p>{{ sc.cardText }}</p>
-        <ul class="mini-prices">
-          {%- for pl in sc.modes[0].groups[0].plans %}
-          <li><span>{{ pl.name }}</span><strong>{{ pl.price | usd }}</strong></li>
-          {%- endfor %}
-        </ul>
-        <span class="btn">{{ t.c.seeTour }}</span>
-      </div>
-    </a>
+    {#- Tres rutas clásicas, una por punto de partida. #}
+    <div class="features features-3">
+      {%- for it in p.classics %}
+      {%- set c = it.tour.i18n[p.lang] %}
+      <a class="feature" href="{{ it.tour.path | loc(p.lang) }}">
+        <img src="{{ it.image }}" alt="" loading="lazy" width="639" height="426">
+        <div class="feature-body">
+          <div class="chips"><span class="chip">{{ it.tour.days }} {{ t.c.days }}</span><span class="chip chip-alt">{{ t.origins[it.tour.origin].nav }}</span></div>
+          <h3>{{ c.cardTitle }}</h3>
+          <p>{{ c.cardText }}</p>
+          <p class="price"><small>{{ t.c.from }}</small> {{ it.tour.minPrice | usd }} <small>{{ t.c.perPerson }}</small></p>
+          <span class="btn btn-block">{{ H.want or t.c.seeTour }}</span>
+        </div>
+      </a>
+      {%- endfor %}
+    </div>
   </div>
 </section>
 
+{#- Franja de respiro entre las dos filas de tarjetas: una frase sobre una foto a todo el ancho y el botón de WhatsApp.
+    Solo sale en los idiomas que ya tienen la frase. #}
+{%- if H.pause %}
+<section class="pause">
+  <img class="pause-img" src="/assets/img/hero-salar.jpg" alt="" loading="lazy" width="1280" height="720">
+  <div class="wrap pause-in">
+    <h2>{{ H.pause.title }}</h2>
+    <a class="btn btn-wa" href="{{ t.wa.generic | wa }}">{{ t.wa.label }}</a>
+  </div>
+</section>
+{%- endif %}
+
 <section class="band">
   <div class="wrap">
-    <h2>{{ H.whyTitle }}</h2>
-    <div class="why">
-      {%- for w in H.why %}
-      <div class="why-item"><h3>{{ w[0] }}</h3><p>{{ w[1] }}</p></div>
-      {%- endfor %}
+    <h2>{{ H.moreTitle }}</h2>
+    {#- Tres tarjetas: Tupiza, La Paz y Bolivia a medida. Mientras un idioma no tenga el texto del botón, usa "Ver tours". #}
+    {%- set more = H.check or t.c.seeTours %}
+    <div class="features features-3">
+      <a class="feature" href="{{ '/tours-in-tupiza/' | loc(p.lang) }}">
+        <img src="/assets/img/wp/el_sillar-639.webp" alt="" loading="lazy" width="639" height="426">
+        <div class="feature-body">
+          <h3>{{ H.tupizaTitle }}</h3>
+          <p>{{ H.tupizaText }}</p>
+          <span class="btn btn-block">{{ more }}</span>
+        </div>
+      </a>
+      {#- La Paz. Mientras un idioma no tenga su texto, usa el inglés. #}
+      <a class="feature" href="{{ '/tours-in-la-paz/' | loc(p.lang) }}">
+        <img src="/assets/img/wp/copacabana-444.jpg" alt="" loading="lazy" width="444" height="296">
+        <div class="feature-body">
+          <h3>{{ H.lapazTitle or ui.en.home.lapazTitle }}</h3>
+          <p>{{ H.lapazText or ui.en.home.lapazText }}</p>
+          <span class="btn btn-block">{{ more }}</span>
+        </div>
+      </a>
+      <a class="feature" href="{{ p.bolivia.path | loc(p.lang) }}">
+        <img src="/assets/img/wp/laguna_colorada_2-639.webp" alt="" loading="lazy" width="639" height="426">
+        <div class="feature-body">
+          <h3>{{ H.boliviaTitle }}</h3>
+          <p>{{ H.boliviaText }}</p>
+          <span class="btn btn-block">{{ more }}</span>
+        </div>
+      </a>
     </div>
   </div>
 </section>
 
 <section class="band band-alt">
   <div class="wrap">
-    <h2>{{ H.moreTitle }}</h2>
-    <div class="origins origins-2">
-      <a class="origin" href="{{ '/tours-in-tupiza/' | loc(p.lang) }}">
-        <img src="/assets/img/wp/el_sillar-639.webp" alt="" loading="lazy" width="639" height="426">
-        <div class="origin-body"><h3>{{ H.tupizaTitle }}</h3><p class="muted">{{ H.tupizaText }}</p></div>
-      </a>
-      <a class="origin" href="{{ '/around-bolivia/' | loc(p.lang) }}">
-        <img src="/assets/img/wp/copacabana-444.jpg" alt="" loading="lazy" width="444" height="296">
-        <div class="origin-body"><h3>{{ H.boliviaTitle }}</h3><p class="muted">{{ H.boliviaText }}</p></div>
-      </a>
-    </div>
+    <h2>{{ t.rating.title or t.tour.reviews }}</h2>
+    {{ reviewsIntro(site, t, p.lang, yearsRunning) }}
+    {{ reviewsWidget(site, t) }}
   </div>
 </section>
 
+{#- Fotos de Instagram. Mientras un idioma no tenga el título, usa el inglés. #}
+{%- set insta = H.instaTitle or ui.en.home.instaTitle %}
 <section class="band">
   <div class="wrap">
-    <h2>{{ t.tour.reviews }}</h2>
-    {{ rating(site, t, p.lang) }}
-    {{ reviewsWidget(site, t) }}
+    <h2>{{ insta }}</h2>
+    {{ instagramWidget(site, insta) }}
   </div>
 </section>
