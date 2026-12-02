@@ -142,12 +142,14 @@
         refresh();
       }).catch(() => {});
     }
+  }
 
-    // La barra inferior se esconde mientras la caja de precios está a la vista.
-    const bar = document.querySelector('[data-bar]');
-    if (bar && 'IntersectionObserver' in window) {
-      new IntersectionObserver(([entry]) => bar.classList.toggle('is-hidden', entry.isIntersecting), { rootMargin: '0px 0px -80px 0px' }).observe(box);
-    }
+  // La barra inferior se esconde mientras la caja de precios está a la vista
+  // (también la de un tour sin precios cargados, que no lleva data-booking).
+  const bar = document.querySelector('[data-bar]');
+  const priceBox = document.getElementById('book');
+  if (bar && priceBox && 'IntersectionObserver' in window) {
+    new IntersectionObserver(([entry]) => bar.classList.toggle('is-hidden', entry.isIntersecting), { rootMargin: '0px 0px -80px 0px' }).observe(priceBox);
   }
 
   // ── Itinerario: solo un día abierto a la vez ──
@@ -162,6 +164,36 @@
       if (top < 70) window.scrollBy({ top: top - 84, behavior: 'auto' });
     });
   }));
+
+  // ── Carrusel de fotos (Our hotels): flechas para pasar de una foto a otra; también se desliza con el dedo ──
+  // Sin JavaScript no hay flechas y la fila de fotos se sigue pudiendo deslizar.
+  document.querySelectorAll('[data-carousel]').forEach((box) => {
+    const strip = box.querySelector('.gal');
+    const slides = strip ? [...strip.children] : [];
+    if (slides.length < 2) return;
+    const L = document.body.dataset;
+    const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+    const step = () => slides[1].offsetLeft - slides[0].offsetLeft;
+    const button = (cls, label, sign, dir) => {
+      const b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'car-btn ' + cls;
+      b.setAttribute('aria-label', label);
+      b.textContent = sign;
+      b.addEventListener('click', () => strip.scrollBy({ left: dir * step(), behavior }));
+      box.appendChild(b);
+      return b;
+    };
+    const prev = button('car-prev', L.prev || 'Previous', '‹', -1);
+    const next = button('car-next', L.next || 'Next', '›', 1);
+    // En la primera foto no hay flecha de volver; en la última, no hay de seguir.
+    const sync = () => {
+      prev.hidden = strip.scrollLeft < 4;
+      next.hidden = strip.scrollLeft > strip.scrollWidth - strip.clientWidth - 4;
+    };
+    strip.addEventListener('scroll', sync, { passive: true });
+    sync();
+  });
 
   // ── Galería: visor para recorrer las fotos con flechas, teclado o deslizando ──
   const galleries = document.querySelectorAll('[data-gallery]');

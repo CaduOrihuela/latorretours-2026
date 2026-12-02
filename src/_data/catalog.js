@@ -1,10 +1,10 @@
 // Lee el contenido extraído (content/) y arma lo que usan las plantillas:
 // tours, orígenes y una lista de páginas por tipo, cada una en todos los idiomas.
 
-import { readFileSync } from 'node:fs';
+import { readFileSync, existsSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { PAGES, LANGS, fileKey } from '../../scripts/pages.mjs';
+import { PAGES, NEW_PAGES, LANGS, fileKey } from '../../scripts/pages.mjs';
 import ui from './ui.js';
 import facts from './facts.js';
 import cards from './cards.js';
@@ -15,8 +15,12 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 // El inglés que se muestra es el revisado (content/en-us). El de la web actual (content/en) no se muestra:
 // es la clave de las traducciones y de él se leen los importes, que siguen un formato fijo.
 const FOLDER = { en: 'en-us' };
-const load = (lang, key) => JSON.parse(readFileSync(join(ROOT, 'content', FOLDER[lang] || lang, key + '.json'), 'utf8'));
-const source = (key) => JSON.parse(readFileSync(join(ROOT, 'content', 'en', key + '.json'), 'utf8'));
+const file = (folder, key) => join(ROOT, 'content', folder, key + '.json');
+const read = (path) => JSON.parse(readFileSync(path, 'utf8'));
+// Un tour nuevo (NEW_PAGES) solo existe en content/en-us: mientras no se traduzca, los demás idiomas muestran ese inglés,
+// que también hace de clave donde los tours de la web actual usan content/en.
+const load = (lang, key) => { const own = file(FOLDER[lang] || lang, key); return read(existsSync(own) ? own : file('en-us', key)); };
+const source = (key) => { const own = file('en', key); return read(existsSync(own) ? own : file('en-us', key)); };
 const PREFIX = Object.fromEntries(LANGS.map((l) => [l.code, l.prefix]));
 const CODES = LANGS.map((l) => l.code);
 const loc = (lang, path) => PREFIX[lang] + path;
@@ -113,9 +117,9 @@ function bookLink(href) {
 
 // Itinerario: "Day 1: A - B - C" pasa a número 1 y título "A → B → C"; el resumen del día sale de facts.js.
 const DAY_RE = /^(day|d[ií]a|jour|giorno)\s*(\d+)\s*[:.\-–]?\s*/i;
-function step(s, i, lang, f) {
+function step(s, i, lang, f, tl = lang) {
   const T = ui[lang].tour;
-  let title = titleCase(s.title, lang);
+  let title = titleCase(s.title, tl);
   let n = null;
   const m = title.match(DAY_RE);
   if (m) { n = Number(m[2]); title = title.slice(m[0].length); }
@@ -258,18 +262,22 @@ function tourLang(p, lang) {
   const T = ui[lang].tour;
   const key = fileKey(p.path);
   const f = facts[key] || {};
-  const t = load(lang, key).tour;
+  const data = load(lang, key);
+  // Un tour que todavía no tiene archivo en este idioma muestra el inglés: sus títulos llevan las mayúsculas del inglés.
+  const tl = existsSync(file(FOLDER[lang] || lang, key)) ? lang : 'en';
+  const t = data.tour;
   const en = source(key).tour;
-  const card = cardIndex[lang][p.path] || {};
+  // La tarjeta sale de la página de sección de la web actual; un tour nuevo trae la suya en su archivo (card).
+  const card = cardIndex[lang][p.path] || data.card || {};
   const group = (g) => ({
     key: g.key,
-    label: titleCase(t.groupLabels[g.key] || '', lang),
+    label: titleCase(t.groupLabels[g.key] || '', tl),
     plans: g.plans.map((pl, i) => ({
-      name: titleCase(pl.name, lang),
+      name: titleCase(pl.name, tl),
       note: g.key === 'shared' ? pl.note : '',
       price: pl.price,
       features: pl.features,
-      ribbon: titleCase(pl.ribbon, lang),
+      ribbon: titleCase(pl.ribbon, tl),
       sheetKey: p.star ? (g.key === 'shared' ? SHEET_PLANS.shared[i] : `private_${g.key}_${SHEET_PLANS.private[i]}`) : '',
     })),
   });
@@ -285,19 +293,22 @@ function tourLang(p, lang) {
   priv.forEach(withDiffs);
 
   const modes = [];
-  if (shared.length) modes.push({ key: 'shared', label: titleCase(t.modeLabels.shared, lang) || T.shared, intro: t.sharedIntro, groups: shared, book: bookLink(t.book.shared) });
-  if (priv.length) modes.push({ key: 'private', label: shared.length ? titleCase(t.modeLabels.private, lang) || T.private : '', intro: shared.length ? t.privateIntro : '', groups: priv, book: bookLink(t.book.private || t.book.shared) });
+  if (shared.length) modes.push({ key: 'shared', label: titleCase(t.modeLabels.shared, tl) || T.shared, intro: t.sharedIntro, groups: shared, book: bookLink(t.book.shared) });
+  if (priv.length) modes.push({ key: 'private', label: shared.length ? titleCase(t.modeLabels.private, tl) || T.private : '', intro: shared.length ? t.privateIntro : '', groups: priv, book: bookLink(t.book.private || t.book.shared) });
 
-  const title = titleCase(t.title, lang);
-  const subtitle = titleCase(t.subtitle, lang);
+  const title = titleCase(t.title, tl);
+  const subtitle = titleCase(t.subtitle, tl);
   return {
     title, subtitle,
     name: subtitle ? `${title}: ${subtitle}` : title,
-    cardTitle: titleCase(card.title, lang) || title,
-    cardSubtitle: titleCase(card.subtitle, lang),
+    cardTitle: titleCase(card.title, tl) || title,
+    cardSubtitle: titleCase(card.subtitle, tl),
     cardText: card.text || '',
+    cardImage: card.image || '',
+    // Tour sin precios en su archivo: lo que se lee donde iría el precio. Mientras un idioma no tenga el texto, usa el inglés.
+    priceNote: T.onRequest || ui.en.tour.onRequest,
     facts: headFacts(p, lang, f),
-    itinerary: t.itinerary.map((s, i) => step(s, i, lang, f)),
+    itinerary: t.itinerary.map((s, i) => step(s, i, lang, f, tl)),
     gallery: t.gallery,
     routeImage: t.routeImage,
     routeIntro: t.routeIntro,
@@ -307,15 +318,16 @@ function tourLang(p, lang) {
   };
 }
 
-const tours = PAGES.filter((p) => p.type === 'tour').map((p) => {
+const tours = [...PAGES, ...NEW_PAGES].filter((p) => p.type === 'tour').map((p) => {
   const i18n = Object.fromEntries(CODES.map((c) => [c, tourLang(p, c)]));
   const prices = i18n.en.modes.flatMap((m) => m.groups.flatMap((g) => g.plans.map((pl) => pl.price)));
   return {
     key: fileKey(p.path), path: p.path, section: p.section, origin: p.origin || null, tag: p.tag || null,
     group: p.group || null, unlisted: !!p.unlisted,
     days: p.days || null, star: !!p.star,
-    minPrice: Math.min(...prices),
-    image: (cardIndex.en[p.path] || {}).image || (i18n.en.gallery[0] || {}).src || '',
+    // null = sin precios todavía: la ficha y las tarjetas muestran "precio a consultar".
+    minPrice: prices.length ? Math.min(...prices) : null,
+    image: (cardIndex.en[p.path] || {}).image || i18n.en.cardImage || (i18n.en.gallery[0] || {}).src || '',
     i18n,
   };
 });
@@ -337,14 +349,17 @@ const ORIGINS = [
   const groups = GROUPS.map((key) => ({ key, tours: all.filter((t) => t.group === key) })).filter((g) => g.tours.length).map((g) => ({ ...g, ...stats(g.tours) }));
   const list = groups.length
     ? groups.flatMap((g) => g.tours)
-    : all.sort((a, b) => Number(b.star) - Number(a.star) || a.days - b.days || a.minPrice - b.minPrice);
+    : all.sort((a, b) => Number(b.star) - Number(a.star) || a.days - b.days || byPrice(a) - byPrice(b));
   // No tienen página propia: su enlace abre su bloque dentro de la página del salar (el slug es el id del bloque).
   return { ...o, path: `/salar-de-uyuni/#${o.slug}`, tours: list, groups, ...stats(list) };
 });
-// Datos de una lista de tours: cuántos son, el precio más bajo, el rango de días y la foto del primero.
+// Para ordenar por precio: un tour sin precio va después de los que lo tienen.
+function byPrice(t) { return t.minPrice === null ? Number.MAX_SAFE_INTEGER : t.minPrice; }
+// Datos de una lista de tours: cuántos son, el precio más bajo (entre los que tienen precio), el rango de días y la foto del primero.
 function stats(list) {
   const ds = [...new Set(list.map((t) => t.days))].sort((a, b) => a - b);
-  return { count: list.length, minPrice: Math.min(...list.map((t) => t.minPrice)), daysMin: ds[0], daysMax: ds[ds.length - 1], image: list[0].image };
+  const prices = list.map((t) => t.minPrice).filter((n) => n !== null);
+  return { count: list.length, minPrice: prices.length ? Math.min(...prices) : null, daysMin: ds[0], daysMax: ds[ds.length - 1], image: list[0].image };
 }
 
 // ── Páginas ──
@@ -382,11 +397,12 @@ for (const [hub, path] of [['tupiza', '/tours-in-tupiza/'], ['bolivia', '/around
   const u = ui[lang].hubs[hub];
   hubPages.push(page(lang, path, u.title, u.desc, { kind: 'hub', hub, tours: bySection(hub) }));
 }
-// La Paz y "Our hotels": todavía no tienen fichas; la página anuncia lo que viene y lleva a WhatsApp.
+// La Paz: sus tours con ficha (section lapaz) y, debajo, lo anunciado que todavía no la tiene (tours en ui.js).
+// "Our hotels" no tiene fichas: la página resume cada hotel y enlaza a su web (hubs.hotels.list en ui.js). Las dos llevan a WhatsApp.
 // Mientras un idioma no tenga su texto, usa el inglés.
 for (const [hub, path] of [['lapaz', '/tours-in-la-paz/'], ['hotels', '/our-hotels/']]) for (const lang of CODES) {
   const u = ui[lang].hubs[hub] || ui.en.hubs[hub];
-  hubPages.push(page(lang, path, u.title, u.desc, { kind: 'hub', hub, tours: [], wa: u.wa }));
+  hubPages.push(page(lang, path, u.title, u.desc, { kind: 'hub', hub, tours: bySection(hub), wa: u.wa }));
 }
 
 // Páginas de información: se quita la cabecera genérica y el bloque de contacto repetido.
@@ -406,6 +422,6 @@ for (const p of PAGES.filter((x) => x.type === 'info')) for (const lang of CODES
 }
 
 const contactPages = CODES.map((lang) => page(lang, '/contact-us/', ui[lang].contact.title, ui[lang].contact.desc, { kind: 'contact' }));
-const planPages = CODES.map((lang) => page(lang, '/faqs/', ui[lang].plan.title, ui[lang].plan.desc, { kind: 'plan', excluded: star.i18n[lang].excluded, bring: star.i18n[lang].bring }));
+const planPages = CODES.map((lang) => page(lang, '/faqs/', ui[lang].plan.title, ui[lang].plan.desc, { kind: 'plan' }));
 
 export default { tours, star, origins: ORIGINS, tourPages, homePages, salarPages, hubPages, infoPages, contactPages, planPages };

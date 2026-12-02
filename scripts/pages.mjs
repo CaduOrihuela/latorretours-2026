@@ -56,6 +56,18 @@ export const PAGES = [
   { path: '/privacy-policy/', type: 'info' },
 ];
 
+// Tours nuevos: no existen en la web actual, así que no entran en PAGES (la lista cerrada de rutas que se conservan).
+// Su contenido no se extrae de la web: está escrito a mano en content/en-us/<clave>.json, a partir de los itinerarios
+// del dueño, y mientras no se traduzca todos los idiomas muestran el inglés.
+// section: lapaz = tours que salen de La Paz (página /tours-in-la-paz/).
+// Un tour sin precios en su archivo se muestra con "precio a consultar".
+export const NEW_PAGES = [
+  { path: '/tours-in-la-paz/la-paz-city-tour/', type: 'tour', section: 'lapaz', start: 'La Paz' },
+  { path: '/tours-in-la-paz/2-days-tiwanaku-and-lake-titicaca/', type: 'tour', section: 'lapaz', days: 2, start: 'La Paz', end: 'La Paz' },
+  { path: '/tours-in-la-paz/2-days-sajama-national-park/', type: 'tour', section: 'lapaz', days: 2, start: 'La Paz', end: 'La Paz' },
+  { path: '/salar-de-uyuni/3-days-uyuni-la-paz-sajama/', type: 'tour', section: 'salar', origin: 'uyuni', days: 3, end: 'La Paz' },
+];
+
 // Nombre de archivo estable para una ruta: "/a/b/" -> "a__b", "/" -> "index".
 export function fileKey(path) {
   const k = path.replace(/^\/|\/$/g, '').replace(/\//g, '__');

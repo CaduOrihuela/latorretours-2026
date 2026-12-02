@@ -6,15 +6,38 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
-{%- from "parts.njk" import infoCards, pageHero -%}
+{%- from "parts.njk" import pageHero -%}
 {%- set t = ui[p.lang] -%}
+{#- Preguntas: mientras un idioma no tenga las suyas, usa las del inglés. -#}
+{%- set FAQ = t.plan.faq or ui.en.plan.faq -%}
 {% call pageHero(p.banner) %}
     <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
     <h1>{{ t.plan.title }}</h1>
     <p class="lead">{{ t.plan.lead }}</p>
 {% endcall %}
 
+{#- Preguntas frecuentes (las de la landing del tour de 4 días): una fila por pregunta; al tocarla se abre su respuesta
+    y se cierran las demás (atributo name). La primera empieza abierta. #}
 <section class="band">
+  <div class="wrap narrow">
+    <div class="faq">
+      {%- for f in FAQ %}
+      <details class="faq-item" name="faq"{% if loop.first %} open{% endif %}>
+        <summary><h2 class="faq-q">{{ f[0] }}</h2></summary>
+        <div class="faq-a">
+          <p>{{ f[1] }}</p>
+          {%- if f[2] %}
+          <p><a href="{{ f[2] | loc(p.lang) }}">{{ t.nav.terms }} →</a></p>
+          {%- endif %}
+        </div>
+      </details>
+      {%- endfor %}
+    </div>
+  </div>
+</section>
+
+{#- Más información: cómo llegar, cómo es el hospedaje básico y los términos. #}
+<section class="band band-alt">
   <div class="wrap">
     <div class="links">
       <a class="link-card" href="{{ '/how-to-arrive-tupiza/' | loc(p.lang) }}"><h2>{{ t.info['how-to-arrive-tupiza'].title }}</h2><p>{{ t.info['how-to-arrive-tupiza'].desc }}</p></a>
@@ -23,14 +46,3 @@ layout: base.njk
     </div>
   </div>
 </section>
-
-{%- if p.excluded.length or p.bring.length %}
-<section class="band band-alt">
-  <div class="wrap">
-    <p class="muted">{{ t.plan.bringNote }}</p>
-    <div class="plan-extras">
-      {{ infoCards(p.excluded, p.bring, t.tour) }}
-    </div>
-  </div>
-</section>
-{%- endif %}

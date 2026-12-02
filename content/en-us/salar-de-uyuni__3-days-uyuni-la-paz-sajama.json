@@ -1,0 +1,55 @@
+{
+  "key": "salar-de-uyuni__3-days-uyuni-la-paz-sajama",
+  "path": "/salar-de-uyuni/3-days-uyuni-la-paz-sajama/",
+  "lang": "en",
+  "type": "tour",
+  "section": "salar",
+  "card": {
+    "title": "3 day trip Uyuni to La Paz",
+    "subtitle": "Sajama National Park",
+    "text": "From the north of the Salar de Uyuni to La Paz: views of the Coipasa salt flat, the Chipaya village, and two nights in Sajama National Park.",
+    "image": "/assets/img/tours/sajama-444.jpg"
+  },
+  "tour": {
+    "title": "3 day trip from Uyuni to La Paz",
+    "subtitle": "Sajama National Park",
+    "routeImage": null,
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "Day 1: Garci Mendoza - Coipasa - Chipaya - Sajama",
+        "html": "<p>At 7:30 a.m., after breakfast, we will drive to the <b>Coipasa</b> viewpoint (Coipasa is Bolivia’s second-largest salt flat, at approximately 2,500 km², and dates from the same period as the Salar de Uyuni). It takes about an hour and 40 minutes to get there, and we will stop for about 15 minutes to take photos.</p><p>Continuing the journey, we will go to the ancient town of <b>Chipaya</b>, about an hour and 20 minutes away, where we will see the houses of this culture, which look like ovens. Here we will make a 30-minute stop to take pictures.</p><p>After this we will drive about two hours and 30 minutes to Río Lauca, where we will see the <b>Sakewa lagoon</b>, which covers 11 km² and is 20 to 40 cm deep. Most of its water comes from underground channels, so it carries minerals such as sulfur and borax that make it alkaline. That makes it the perfect habitat for the microorganisms that local birds such as flamingos feed on. We will stay here for 30 minutes.</p><p>Our second stop at Río Lauca will be the <b>Chullpares</b> of ancient cultures; it will take us 20 minutes to get there, and we will have 15 minutes for photos. Continuing north, we will see the second lagoon, called <b>Macaya</b>, which is similar to the first but has an area of 6 km².</p><p>Finally, it will take us about 2 hours to reach <strong>Sajama Town</strong>, where we will spend the night.</p>"
+      },
+      {
+        "title": "Day 2: Sajama National Park",
+        "html": "<p>After breakfast, we will explore the wonders of <b>Sajama National Park</b> and its surroundings, home to the snow-covered Sajama Volcano (the highest mountain in Bolivia, at 6,542 m above sea level).</p><p>It will take us 30 minutes to reach the <b>Huayna Kota lagoon</b>, where we will stop for 15 minutes to watch the flamingos feeding in this Andean lagoon, as well as vicuñas. Here we can take some pictures of the beautiful landscape.</p><p>We will then continue to the <b>hot springs</b>, 40 minutes away, and stop there for about an hour, so you will have time for a swim and lunch.</p><p>After lunch, we will drive about one hour to the <b>geysers</b>. On the way we can see Andean camelids such as alpacas and llamas, as well as the snowcapped twin peaks “Parinacota” and “Pomerape.” At the geysers we will see the steam rising from the fumaroles, and then we will walk up to the <b>Huallaqueri viewpoint</b> (4,410 m), which has a wonderful panorama of the park and Sajama Volcano; we will have 30 minutes there for photos.</p><p>Continuing the journey, we will go to the <b>Bosque de las Queñuas</b> (the queñua forest), about 30 minutes away. The queñua is a subspecies endemic to the region and the tree that grows at the highest altitude in the world. We will also watch for camelids (vicuñas, llamas, alpacas). Here we will take a short walk and enjoy the beautiful landscape.</p><p>Finally, we will return to our accommodation in Sajama Town.</p>"
+      },
+      {
+        "title": "Day 3: Sajama - Curahuara de Carangas - La Paz",
+        "html": "<p>After breakfast, at 8:00 a.m., we will continue our journey toward the city of La Paz. On the way we will visit the colonial church of <b>Curahuara de Carangas</b> (it will take us two hours to get there), known as the “Sistine Chapel of the Altiplano” for the quality of the artwork inside: paintings cover the walls, and several of the frescoes depict biblical scenes. We will stop for 30 minutes and take some pictures.</p><p>Then we will drive about 40 minutes to the <b>Rocas Volcánicas</b>. These rocks are made of a type of silica lava with red oxidation, and their shape is the result of wind erosion. Here we will take a break for a picnic lunch.</p><p>Continuing along the Patacamaya–Tambo Quemado international highway, we will see rectangular adobe structures called the <b>Chullpares de Pataj Chullpa</b>, where you will find skeletal remains of mummies, along with remnants of the clothing in which the inhabitants buried their dead.</p><p>Finally, we will arrive in La Paz around 4:00 p.m., where the tour ends.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/tours/sajama_volcan-639.webp",
+        "alt": "Sajama Volcano"
+      },
+      {
+        "src": "/assets/img/tours/sajama_chipaya-639.webp",
+        "alt": "Chipaya"
+      },
+      {
+        "src": "/assets/img/tours/sajama_chullpares-639.webp",
+        "alt": "Chullpares"
+      }
+    ],
+    "groups": [],
+    "groupLabels": {},
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {},
+    "extras": []
+  }
+}

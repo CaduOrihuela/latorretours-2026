@@ -1,0 +1,50 @@
+{
+  "key": "tours-in-la-paz__la-paz-city-tour",
+  "path": "/tours-in-la-paz/la-paz-city-tour/",
+  "lang": "en",
+  "type": "tour",
+  "section": "lapaz",
+  "card": {
+    "title": "La Paz city tour",
+    "subtitle": "Full day",
+    "text": "One day in La Paz: the Killi Killi viewpoint, Plaza Murillo, San Francisco, the Witches’ Market, and a cable car ride up to El Alto.",
+    "image": "/assets/img/tours/la_paz-444.jpg"
+  },
+  "tour": {
+    "title": "La Paz city tour",
+    "subtitle": "Full day",
+    "routeImage": null,
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "Mirador Killi Killi",
+        "html": "<p>The city tour begins at the <b>Mirador Killi Killi</b>, a viewpoint with extraordinary views of La Paz.</p>"
+      },
+      {
+        "title": "Plaza Murillo",
+        "html": "<p>Then we will stop at <b>Plaza Murillo</b>, in the center of La Paz. It is home to the Presidential Palace, also known as the Palacio Quemado (“Burned Palace”) because of the number of times it has burned.</p>"
+      },
+      {
+        "title": "Plaza Mayor de San Francisco",
+        "html": "<p>Next we will visit the <b>Plaza Mayor de San Francisco</b>, also in the center of the city. It is an urban square that opens out in front of the Basilica of San Francisco and the San Francisco Museum and Cultural Center.</p>"
+      },
+      {
+        "title": "Mercado de las Brujas",
+        "html": "<p>After that, we will go to the <b>Mercado de las Brujas</b> (the Witches’ Market), a street market on Linares Street, near the Basilica of San Francisco. It is run by local sorcerers known as yatiris, and the main goods sold there include potions, dried frogs, medicinal plants such as broom, and armadillos used in Andean rituals.</p>"
+      },
+      {
+        "title": "Teleférico to El Alto",
+        "html": "<p>In the afternoon, we will take a round trip to El Alto on the <b>Teleférico</b> (cable car), which gives you views of the city from a different angle.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [],
+    "groups": [],
+    "groupLabels": {},
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {},
+    "extras": []
+  }
+}

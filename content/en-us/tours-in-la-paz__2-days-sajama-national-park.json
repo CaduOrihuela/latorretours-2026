@@ -1,0 +1,47 @@
+{
+  "key": "tours-in-la-paz__2-days-sajama-national-park",
+  "path": "/tours-in-la-paz/2-days-sajama-national-park/",
+  "lang": "en",
+  "type": "tour",
+  "section": "lapaz",
+  "card": {
+    "title": "Sajama National Park",
+    "subtitle": "2 day trip",
+    "text": "Two days from La Paz: the “Sistine Chapel of the Altiplano” in Curahuara de Carangas, ancient chullpares, and a full day in Sajama National Park.",
+    "image": "/assets/img/tours/sajama-444.jpg"
+  },
+  "tour": {
+    "title": "2 day trip from La Paz",
+    "subtitle": "Sajama National Park",
+    "routeImage": null,
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "Day 1: La Paz - Patacamaya - Curahuara de Carangas - Sajama",
+        "html": "<p>We will leave La Paz and drive across the Altiplano to <b>Patacamaya</b>, where we will take the Patacamaya–Tambo Quemado international highway toward Sajama.</p><p>On the way we will visit the colonial church of <b>Curahuara de Carangas</b>, known as the “Sistine Chapel of the Altiplano” for the quality of the artwork inside: paintings cover the walls, and several of the frescoes depict biblical scenes.</p><p>Then we will stop at the <b>Chullpares</b>, rectangular adobe structures where you will find skeletal remains of mummies, along with remnants of the clothing in which the inhabitants buried their dead.</p><p>Finally, we will arrive in <strong>Sajama</strong>. We will spend the night in Sajama Town or in Tomarapi.</p>"
+      },
+      {
+        "title": "Day 2: Sajama National Park - La Paz",
+        "html": "<p>After breakfast, we will explore the wonders of <b>Sajama National Park</b> and its surroundings, home to the snow-covered Sajama Volcano (the highest mountain in Bolivia, at 6,542 m above sea level).</p><p>At the <b>Huayna Kota lagoon</b> we will stop to watch the flamingos feeding in this Andean lagoon, as well as vicuñas. Here we can take some pictures of the beautiful landscape. We will then continue to the <b>hot springs</b>, where you will have time for a swim and lunch.</p><p>After lunch, we will drive to the <b>geysers</b>. On the way we can see Andean camelids such as alpacas and llamas, as well as the snowcapped twin peaks “Parinacota” and “Pomerape.” At the geysers we will see the steam rising from the fumaroles, and then we will walk up to the <b>Huallaqueri viewpoint</b> (4,410 m), which has a wonderful panorama of the park and Sajama Volcano.</p><p>We will also visit the <b>Bosque de las Queñuas</b> (the queñua forest). The queñua is a subspecies endemic to the region and the tree that grows at the highest altitude in the world. Here we will take a short walk, enjoy the landscape, and watch for camelids (vicuñas, llamas, alpacas).</p><p>After the visit, we will drive back to La Paz, where the tour ends.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/tours/sajama_volcan-639.webp",
+        "alt": "Sajama Volcano"
+      },
+      {
+        "src": "/assets/img/tours/sajama_chullpares-639.webp",
+        "alt": "Chullpares"
+      }
+    ],
+    "groups": [],
+    "groupLabels": {},
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {},
+    "extras": []
+  }
+}

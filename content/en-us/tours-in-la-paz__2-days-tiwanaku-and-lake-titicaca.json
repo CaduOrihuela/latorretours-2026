@@ -1,0 +1,51 @@
+{
+  "key": "tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca",
+  "path": "/tours-in-la-paz/2-days-tiwanaku-and-lake-titicaca/",
+  "lang": "en",
+  "type": "tour",
+  "section": "lapaz",
+  "card": {
+    "title": "Tiwanaku and Lake Titicaca",
+    "subtitle": "2 day trip",
+    "text": "Two days from La Paz: the ruins of Tiwanaku, a night in Copacabana, and a boat trip to Isla del Sol on Lake Titicaca.",
+    "image": "/assets/img/tours/titicaca-444.jpg"
+  },
+  "tour": {
+    "title": "2 day trip from La Paz",
+    "subtitle": "Tiwanaku and Lake Titicaca",
+    "routeImage": null,
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "Day 1: La Paz - Tiwanaku - Copacabana",
+        "html": "<p>We will travel from La Paz to the archaeological site of <strong>Tiahuanaco-Tiwanaku</strong>, a drive of about 2 hours.</p><p>The Tiwanaku entrance ticket lets you visit two museums on the grounds. Photos are not allowed inside the museums.</p><p>Inside the Museo Lítico, we can admire the monumental <b>Monolito Bennett</b>, mistakenly called “de la Pachamama.” The <b>Pyramid of Akapana</b> was a pyramid 800 m in perimeter and 18 m high, made up of 7 stepped terraces. The <b>Puerta del Sol</b> is the most important attraction at Tiahuanaco; it bears an image of the Sun God holding a scepter with bird figures in each hand. <b>Kalasasaya</b>, or the Temple of the Standing Stones, has a precise design linked to astrology; from this site the length of the solar year and the change of each season were verified. The <b>Monolito Ponce</b> is named after the Bolivian archaeologist (Carlos Ponce) who discovered it in 1957. It is one of the most finely carved and best-preserved figures in all of Tiahuanaco.</p><p>At the end of our visit to the archaeological site, we can have lunch. We will then continue toward Copacabana, a drive of about 3 hours. Once there, we will visit <b>Copacabana Cathedral</b> and <b>the Calvary</b>, which sits on top of a hill 900 meters from the center of Copacabana; climbing it is a tradition among pilgrims, especially at Easter and on the feast day of the Virgin.</p><p>We will spend the night in Copacabana.</p>"
+      },
+      {
+        "title": "Day 2: Copacabana - Isla del Sol - La Paz",
+        "html": "<p>Lake Titicaca is the highest navigable lake in the world. It lies on the Andean high plateau in the central Andes, at an average altitude of 3,812 m above sea level, between Peru and Bolivia. Its maximum depth is estimated at 281 m and its average depth at 107 m. Its level varies and rises during the austral summer.</p><p>After breakfast, we will set out for the <b>Isla del Sol</b>, crossing the lake for about an hour and a half until we reach the southern part of the island, where we will visit the <b>archaeological remains of Pilkokaina, the Temple of the Inca</b>, a religious center. Then we will take a short walk up the <b>Yumani steps</b>, built by our ancestors, to the <b>Fountain of Youth</b>, where you can purify yourself with a sip of sacred water; this fountain is believed to be the source of eternal youth. We will also enjoy the beautiful <b>Inca garden</b>.</p><p>After the visit we will return to Copacabana, and in the afternoon we will travel back to La Paz, where the tour ends.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/tours/titicaca_calvario-639.webp",
+        "alt": "Calvary of Copacabana"
+      },
+      {
+        "src": "/assets/img/tours/titicaca_copacabana-639.webp",
+        "alt": "Lake Titicaca"
+      },
+      {
+        "src": "/assets/img/tours/titicaca_isla_del_sol-639.webp",
+        "alt": "Yumani steps, Isla del Sol"
+      }
+    ],
+    "groups": [],
+    "groupLabels": {},
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {},
+    "extras": []
+  }
+}

@@ -12,6 +12,9 @@ layout: base.njk
 {%- set tour = p.tour -%}
 {%- set c = p.c -%}
 {%- set first = c.modes[0] -%}
+{#- Textos nuevos: mientras un idioma no tenga el suyo, usa el inglés. -#}
+{%- set LP = t.hubs.lapaz or ui.en.hubs.lapaz -%}
+{%- set onRequestText = T.onRequestText or ui.en.tour.onRequestText -%}
 <article class="tour">
   {#- Banner con la foto del tour (la misma de la web actual): ruta de migas, título y etiquetas. #}
   {% call pageHero(p.banner) %}
@@ -22,6 +25,8 @@ layout: base.njk
         {%- if p.origin %}<a href="{{ p.origin.path | loc(p.lang) }}">{{ t.origins[p.origin.key].nav }}</a>{% endif %}
         {%- elif tour.section == 'tupiza' %}
         <a href="{{ '/tours-in-tupiza/' | loc(p.lang) }}">{{ t.hubs.tupiza.title }}</a>
+        {%- elif tour.section == 'lapaz' %}
+        <a href="{{ '/tours-in-la-paz/' | loc(p.lang) }}">{{ LP.title }}</a>
         {%- else %}
         <a href="{{ '/around-bolivia/' | loc(p.lang) }}">{{ t.hubs.bolivia.title }}</a>
         {%- endif %}
@@ -37,7 +42,9 @@ layout: base.njk
   <div class="page-head tour-head">
     <div class="wrap">
       {{ rating(site, t, p.lang) }}
+      {%- if tour.minPrice %}
       <p class="head-price"><small>{{ t.c.from }}</small> <strong>{{ tour.minPrice | usd }}</strong> <small>{{ t.c.perPerson }}</small></p>
+      {%- endif %}
       {%- if c.facts.length %}
       <ul class="facts">
         {%- for f in c.facts %}
@@ -98,6 +105,14 @@ layout: base.njk
     </section>
     {%- endif %}
 
+    {%- if not c.modes.length %}
+    {#- Tour sin precios cargados todavía: la caja pide fechas y personas y lleva a WhatsApp. #}
+    <section class="t-book book" id="book">
+      <h2>{{ T.prices }}</h2>
+      <p class="book-ask"><strong>{{ c.priceNote }}</strong>{{ onRequestText }}</p>
+      <a class="btn btn-wa btn-block" href="{{ p.wa | wa }}">{{ T.ask }}</a>
+    </section>
+    {%- else %}
     <section class="t-book book" id="book" data-booking data-tour="{{ c.name }}" data-wa="{{ site.whatsapp }}" data-wa-text="{{ t.wa.tour }}"{% if tour.star %} data-sheet="4-day-tupiza-uyuni" data-sheet-url="{{ site.sheetCsv }}"{% endif %}>
       <h2>{{ T.prices }}</h2>
       {%- if c.modes.length > 1 %}
@@ -177,6 +192,7 @@ layout: base.njk
       <a class="btn btn-block" data-book-btn href="{% if first.book and first.book.href %}{{ first.book.href }}{% else %}{{ p.wa | wa }}{% endif %}"{% if not (first.book and first.book.href) %} hidden{% endif %}>{{ T.book }}</a>
       <a class="btn btn-wa btn-block" data-wa-btn href="{{ p.wa | wa }}">{{ T.ask }}</a>
     </section>
+    {%- endif %}
 
     {{ infoCards(c.excluded, c.bring, T) }}
 
@@ -198,9 +214,14 @@ layout: base.njk
 </article>
 
 <div class="bar" data-bar>
+  {%- if tour.minPrice %}
   <div class="bar-price"><small>{{ t.c.from }}</small><strong data-bar-total>{{ tour.minPrice | usd }}</strong></div>
   <a class="btn" href="#book">{{ T.seePrices }}</a>
   <a class="bar-wa" href="{{ p.wa | wa }}" aria-label="{{ t.wa.label }}">WhatsApp</a>
+  {%- else %}
+  <div class="bar-price bar-ask"><strong>{{ c.priceNote }}</strong></div>
+  <a class="btn btn-wa" href="{{ p.wa | wa }}">{{ T.ask }}</a>
+  {%- endif %}
 </div>
 {%- if tour.star %}
 <script src="/assets/js/map-4d.js" defer></script>

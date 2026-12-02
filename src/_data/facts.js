@@ -14,4 +14,25 @@ export default {
       { altitude: 3650, arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
     ],
   },
+  // Tours nuevos: horas y noches tal como figuran en el itinerario del dueño.
+  'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca': {
+    days: [
+      { night: 'Copacabana' },
+      { arrive: 'La Paz' },
+    ],
+  },
+  'tours-in-la-paz__2-days-sajama-national-park': {
+    days: [
+      { night: 'Sajama / Tomarapi' },
+      { arrive: 'La Paz' },
+    ],
+  },
+  'salar-de-uyuni__3-days-uyuni-la-paz-sajama': {
+    arriveTime: { en: '~4:00 pm', x: '~16:00' },
+    days: [
+      { start: { en: '7:30 am', x: '07:30' }, night: 'Sajama' },
+      { night: 'Sajama' },
+      { start: { en: '8:00 am', x: '08:00' }, arrive: 'La Paz', arriveTime: { en: '~4:00 pm', x: '~16:00' } },
+    ],
+  },
 };

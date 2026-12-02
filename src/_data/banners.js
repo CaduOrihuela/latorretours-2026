@@ -32,6 +32,11 @@ const FILES = {
 
   // Páginas nuevas
   '/tours-in-la-paz/': 'copacabana',
+  // Tours nuevos: la foto sale de los itinerarios del dueño (más pequeñas que las demás: 1600 y 1920 px de ancho).
+  '/tours-in-la-paz/la-paz-city-tour/': 'la-paz',
+  '/tours-in-la-paz/2-days-tiwanaku-and-lake-titicaca/': 'copacabana',
+  '/tours-in-la-paz/2-days-sajama-national-park/': 'sajama',
+  '/salar-de-uyuni/3-days-uyuni-la-paz-sajama/': 'sajama',
   '/our-hotels/': 'tupiza-atardecer',
   '/faqs/': 'salar-latorre',
 

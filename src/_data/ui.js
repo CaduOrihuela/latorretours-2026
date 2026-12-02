@@ -6,7 +6,7 @@ export default {
     nav: { tours: 'Our tours', salar: 'Salar de Uyuni', tupiza: 'Tupiza', bolivia: 'Bolivia tailor-made', hotels: 'Our hotels', plan: 'FAQs', book: 'Book', menu: 'Menu', close: 'Close', contact: 'Contact', terms: 'Terms and conditions', privacy: 'Privacy policy', allSalar: 'All Salar de Uyuni tours', lang: 'Language' },
     origins: {
       tupiza: { name: 'Tupiza', nav: 'From Tupiza', title: 'Salar de Uyuni from Tupiza', lead: 'Routes that leave from Tupiza, cross the Lípez highlands, and finish on the salt flat.' },
-      uyuni: { name: 'Uyuni', nav: 'From Uyuni', title: 'Salar de Uyuni from Uyuni', lead: 'Routes that leave from Uyuni and return there or continue to San Pedro de Atacama.' },
+      uyuni: { name: 'Uyuni', nav: 'From Uyuni', title: 'Salar de Uyuni from Uyuni', lead: 'Routes that leave from Uyuni and return there, continue to San Pedro de Atacama, or head north to La Paz.' },
       'san-pedro': { name: 'San Pedro de Atacama', nav: 'From San Pedro de Atacama', title: 'Salar de Uyuni from San Pedro de Atacama', lead: 'For travelers coming from Chile: the route that starts in San Pedro de Atacama.' },
     },
     tags: { standard: 'Standard', volcano: 'With volcano climb', long: 'Longer route' },
@@ -63,30 +63,82 @@ export default {
       meet: 'Meeting point', timeIn: '{t} in {p}', arriveIn: 'Arrival in {p}', endsIn: 'Ends in', distance: 'Total distance',
       dayStart: 'Departure {t}', maxAlt: 'Max altitude {a}', night: 'Overnight in {p}', nightNear: 'Overnight near {p}', arriveAt: 'Arrival in {p} {t}',
       close: 'Close', prev: 'Previous photo', next: 'Next photo',
+      // Tour sin precios cargados todavía: onRequest va donde iría el precio y onRequestText en la caja de precios.
+      onRequest: 'Price on request', onRequestText: 'Tell us your travel dates and how many people are in your group, and we will send you the price on WhatsApp.',
     },
     // intro: frase bajo el título del bloque de reseñas; {y} son los años que lleva operando la empresa.
     rating: { title: 'What travelers say about us', line: '{v}/5 from {n} reviews', intro: 'In {y} years, we have learned that happy travelers start with a happy team. Our reviews show we are on the right track.' },
     hubs: {
       tupiza: { title: 'Tours in Tupiza', desc: 'Jeep, horse, and triathlon day tours through the canyons around Tupiza.', lead: 'Day tours through the red canyons around town. A good plan for the day before the salt flat.', arrive: 'How to get to Tupiza' },
       bolivia: { title: 'Bolivia tailor-made', desc: 'Private trips across Bolivia of 10 and 18 days: Altiplano, colonial cities, and Lake Titicaca.', lead: 'Longer private trips across the country, starting in La Paz, Sucre, Santa Cruz, or Tupiza.' },
-      // Los tours de La Paz todavía no tienen ficha: la página los anuncia. Cada tour: [nombre, duración].
+      // Tours de La Paz. Los que ya tienen ficha salen solos (section lapaz en scripts/pages.mjs);
+      // tours son los anunciados que todavía no la tienen: [nombre, duración].
       lapaz: {
         title: 'Tours in La Paz', desc: 'Short trips from La Paz: a full-day city tour, two days at Tiwanaku and Lake Titicaca, and two days in Sajama National Park.',
-        lead: 'Short trips from La Paz. The full itineraries and prices are coming soon; in the meantime, write to us on WhatsApp.',
+        lead: 'Short trips from La Paz: the city in one day, two days at Tiwanaku and Lake Titicaca, or two days in Sajama National Park. Write to us on WhatsApp for prices and dates.',
         soon: 'Coming soon', wa: 'Hi! I would like information about your tours from La Paz.',
-        tours: [['La Paz city tour', 'Full day'], ['Tiwanaku and Lake Titicaca', '2 days'], ['Sajama National Park', '2 days']],
+        tours: [],
       },
-      // Nuestros hoteles: la página los anuncia; todavía no tienen fotos, textos ni enlaces. Cada uno: [nombre].
+      // Nuestros hoteles: un resumen de cada uno, tomado de su propia web (hotelboutiquelatorre.com y latorrehostal.com,
+      // leídas el 2-12-2026), y un botón que lleva a ella. Sin precios ni puntuaciones, que cambian: eso se ve en cada web.
+      // list: key es la clave de su web en site.js (hotels); kind, la etiqueta; stars, su categoría (dato del dueño);
+      // text, el resumen; facts, los datos en lista; photos, las fotos del carrusel: [archivo en assets/img/hotels, pie de foto].
+      // Las fotos son las de la web de cada hotel; el dueño pidió ponerlas aquí (2-12-2026).
       hotels: {
-        title: 'Our hotels', desc: 'Our hotels: Hotel Boutique La Torre and Hostal La Torre.',
-        lead: 'Hotel Boutique La Torre and Hostal La Torre. Photos, rooms, and rates are coming soon; in the meantime, write to us on WhatsApp.',
-        soon: 'Coming soon', wa: 'Hi! I would like information about your hotels.',
-        tours: [['Hotel Boutique La Torre'], ['Hostal La Torre']],
+        title: 'Our hotels', desc: 'Our two places to stay in Tupiza: the four-star Hotel Boutique La Torre, with 16 themed rooms, and the three-star Hostal La Torre, the family home with 15 rooms.',
+        lead: 'Two places to stay in Tupiza, both run by our family: a boutique hotel and the hostel where our story began.',
+        wa: 'Hi! I would like information about your hotels.',
+        visit: 'Visit the website', rates: 'Rates and booking on the hotel’s website.', starsLabel: '{n} stars',
+        list: [
+          {
+            key: 'boutique', name: 'Hotel Boutique La Torre', kind: 'Boutique hotel', stars: 4,
+            text: 'Sixteen themed rooms, each one a tribute to a landscape of the Bolivian Andes: Laguna Colorada, Laguna Verde, Laguna Amarilla, the Salar de Uyuni, and Tupiza itself, with a suite named after Butch Cassidy.',
+            facts: [
+              '5 Master Suites (42–54 m²) with a hydromassage bathtub',
+              '11 Suites (30–39 m²)',
+              'Central heating, smart TV, and minibar in every room',
+              'Restaurant, rooftop bar and grill',
+              'Pool and hot tub for guests only',
+              'Reception open 24 hours, every day of the year',
+            ],
+            address: 'Av. Regimiento Chichas 229, Tupiza',
+            photos: [['boutique_fachada', 'Facade'], ['boutique_master_suite', 'Master Suite · Laguna Amarilla'], ['boutique_suite', 'Suite · Laguna Colorada'], ['boutique_restaurante', 'Restaurant'], ['boutique_piscina', 'Pool and hot tub'], ['boutique_terraza', 'Rooftop bar and terrace']],
+          },
+          {
+            key: 'hostal', name: 'Hostal La Torre', kind: 'Family hostel', stars: 3,
+            text: 'The house where it all began. In 2004 our family opened its home in the center of Tupiza to travelers, and Torre Tours was born here soon after. It is still a family house, with breakfast every morning and a terrace facing the hills.',
+            facts: [
+              '15 rooms: single, twin, double, triple, and family',
+              '13 rooms with a private bathroom and 2 with a shared bathroom',
+              'Free Wi-Fi in every room',
+              'Breakfast every morning, included depending on the rate',
+              'Reception open 24 hours',
+              '300 m from the main square, 400 m from the bus terminal, and 450 m from the train station',
+            ],
+            address: 'Avenida Chichas 220, Tupiza',
+            photos: [['hostal_sala', 'Lounge'], ['hostal_habitacion', 'Twin room'], ['hostal_comedor', 'Breakfast room'], ['hostal_terraza', 'Terrace'], ['hostal_habitacion_2', 'Twin room']],
+          },
+        ],
       },
     },
     info: { 'how-to-arrive-tupiza': { title: 'How to get to Tupiza', desc: 'Buses and trains to Tupiza from La Paz, Villazón, Potosí, Sucre, and Tarija.' }, 'bassic-accommodation': { title: 'Basic accommodation on the route', desc: 'What the basic accommodation is like in Quetena, Polques, Huayllajara, Villamar, and Villa Candelaria.' }, 'terms-and-conditions': { title: 'Terms and conditions', desc: 'Booking, payment, and cancellation terms of La Torre Tours.' }, 'privacy-policy': { title: 'Privacy policy', desc: 'Privacy policy of La Torre Tours.' } },
-    contact: { title: 'Contact', desc: 'Write or call La Torre Tours in Tupiza, Bolivia.', lead: 'We answer by WhatsApp, phone, and email.', email: 'Email', phone: 'Phone', whatsapp: 'WhatsApp' },
-    plan: { title: 'FAQs', desc: 'Practical information about our tours: how to get to Tupiza, types of accommodation, what is not included, and what to bring.', lead: 'What you need to know before the tour.', bringNote: 'For the 4-day tour from Tupiza to Uyuni.' },
+    contact: { title: 'Contact', desc: 'Write or call La Torre Tours in Tupiza, Bolivia.', lead: 'We answer by WhatsApp, phone, and email.', email: 'Email', phone: 'Phone', whatsapp: 'WhatsApp', address: 'Address', mapTitle: 'La Torre Tours on Google Maps' },
+    // faq: las preguntas de la landing del tour de 4 días, cada una [pregunta, respuesta]. Un tercer dato es la página
+    // a la que enlaza la respuesta (los términos). La de cancelación no repite la de la landing ("hasta 48 horas antes",
+    // texto vetado): resume lo que dicen los términos y condiciones del sitio.
+    plan: {
+      title: 'FAQs', desc: 'Answers to the most common questions about our Salar de Uyuni tours: altitude, weather, electricity, meals, vehicles, children, and cancellations.', lead: 'What you need to know before the tour.',
+      faq: [
+        ['What about altitude sickness?', 'The tour reaches altitudes of up to 5,000 m. We carry oxygen for emergencies and recommend acclimatizing in Tupiza (2,950 m) for at least one day before the tour. Drinking coca tea helps, and our guides are trained to handle altitude-related problems.'],
+        ['What is the weather like?', 'Temperatures can drop to -15 °C at night (May–September) and reach 20 °C during the day. In the rainy season (January–April), temperatures are milder, but some areas may be flooded. Bring layers and warm clothing whatever the season.'],
+        ['Is there electricity to charge devices?', 'Most accommodations have limited electricity, usually available for a few hours in the evening. We recommend bringing a portable power bank. The hotels in the Deluxe option have full electricity.'],
+        ['What is the cancellation policy?', 'If you cancel more than 30 days before departure, we refund 100% of your deposit, less the bank fees for the transfer. From 8 to 30 days before departure, we keep 50% of the deposit. From 7 days to 1 day before, we keep the full deposit, and with less than 24 hours’ notice the full price of the tour is due.', '/terms-and-conditions/'],
+        ['Is the tour suitable for children?', 'Children over 6 years old can join the tour. However, because of the high altitude and the long drives, we recommend it for children over 10 who are comfortable with adventure travel.'],
+        ['What type of vehicle do you use?', 'We use Toyota Land Cruiser 4x4 vehicles, well maintained and equipped for the rugged terrain of the Bolivian Altiplano.'],
+        ['Why choose the 4-day route from Tupiza instead of the 3-day route from Uyuni?', 'The Tupiza route includes landscapes you do not see on the Uyuni route: the dramatic red canyons, Ciudad del Encanto, and the southern Lípez region. You also travel in the opposite direction from most groups, which means fewer crowds at the popular stops.'],
+        ['What meals are included?', 'All meals are included: breakfast, lunch, and dinner each day, plus snacks. Our cook prepares fresh meals along the route. Please tell us about any dietary requirements in advance.'],
+      ],
+    },
     wa: { generic: 'Hi! I would like information about your tours.', tour: 'Hi! I am interested in the tour "{t}". Could you help me with more information?', label: 'Chat on WhatsApp' },
     foot: { tagline: 'Local tour operator in Tupiza, Bolivia, since 2004.', rights: 'All rights reserved' },
   },

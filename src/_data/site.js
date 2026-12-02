@@ -13,12 +13,21 @@ export default {
   instagramLabel: '@torretours',
   facebook: 'https://www.facebook.com/latorretours',
   facebookLabel: '@latorretours',
-  // Redes del pie de página. Las que estén vacías no se muestran.
-  tiktok: '',
+  // Redes del pie de página y de la página de contacto. Las que estén vacías no se muestran.
+  // TikTok: la cuenta @torretours ("Tour operator in Bolivia"), encontrada el 2-12-2026 con el mismo nombre que la de Instagram.
+  tiktok: 'https://www.tiktok.com/@torretours',
+  tiktokLabel: '@torretours',
   youtube: '',
   // Ficha de La Torre Tours en Google Maps (la misma del mapa de la página de contacto de la web actual).
   google: 'https://www.google.com/maps?cid=8606442017252927679',
+  // Dirección que se lee en la página de contacto; el enlace lleva a la ficha de Google Maps de arriba.
+  // Es la que figura en esa ficha (2-12-2026): "Oficina A, Av. Regimiento Chichas 220, Tupiza".
+  address: 'Av. Regimiento Chichas 220, Oficina A, Tupiza, Bolivia',
+  // Mapa de la página de contacto: el mismo que incrusta la web actual (ficha de La Torre Tours). {l} es el idioma de la página.
+  mapEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3713.5822672322124!2d-65.72143698837662!3d-21.44565838022794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x940729ab1628d88f%3A0x7770396a725b68bf!2sLa%20Torre%20Tours!5e0!3m2!1s{l}!2sbo!4v1683378250840!5m2!1s{l}!2sbo',
   logo: '/assets/img/wp/Logo_LaTorre_transparente.svg',
+  // Webs de los dos hoteles de la familia (página "Our hotels"). La clave es la de cada hotel en ui.js (hubs.hotels.list).
+  hotels: { boutique: 'https://hotelboutiquelatorre.com/', hostal: 'https://latorrehostal.com/' },
   langs: [
     { code: 'en', prefix: '', label: 'English', short: 'EN', html: 'en', flag: '/assets/img/flags/en.svg' },
     { code: 'es', prefix: '/es', label: 'Español', short: 'ES', html: 'es', flag: '/assets/img/flags/es.svg' },

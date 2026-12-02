@@ -18,9 +18,39 @@ layout: base.njk
 
 <section class="band">
   <div class="wrap">
-    {%- if H.tours %}
-    {#- Lo anunciado que todavía no tiene ficha (tours de La Paz, hoteles): nombre, un dato si lo hay (duración) y "próximamente". #}
-    <div class="cards">
+    {%- if H.list %}
+    {#- Our hotels: un bloque por hotel con su categoría en estrellas, su resumen, sus datos, un carrusel de fotos
+        (las de su web; flechas en site.js, y al tocar una foto se abre el visor) y el botón a su web (site.hotels). #}
+    <div class="stays">
+      {%- for h in H.list %}
+      <article class="stay">
+        <div class="chips"><span class="chip">{{ h.kind }}</span>{% if h.stars %}<span class="stay-stars" role="img" aria-label="{{ H.starsLabel | fill({ 'n': h.stars }) }}">{% for i in range(h.stars) %}★{% endfor %}</span>{% endif %}</div>
+        <h2 class="stay-name">{{ h.name }}</h2>
+        <p class="stay-addr">{{ h.address }}</p>
+        <p class="stay-text">{{ h.text }}</p>
+        <ul class="feat stay-facts">{% for f in h.facts %}<li>{{ f }}</li>{% endfor %}</ul>
+        <p class="stay-note">{{ H.rates }}</p>
+        {%- if h.photos and h.photos.length %}
+        <div class="stay-gal" data-carousel>
+          <div class="gal" data-gallery>
+            {%- for ph in h.photos %}
+            <a class="gal-item" href="/assets/img/hotels/{{ ph[0] }}.webp" data-caption="{{ h.name }} · {{ ph[1] }}"><img src="/assets/img/hotels/{{ ph[0] }}.webp" alt="{{ h.name }}: {{ ph[1] }}" loading="lazy" width="960" height="640"><span>{{ ph[1] }}</span></a>
+            {%- endfor %}
+          </div>
+        </div>
+        {%- endif %}
+        <a class="btn btn-block" href="{{ site.hotels[h.key] }}" target="_blank" rel="noopener">{{ H.visit }}</a>
+      </article>
+      {%- endfor %}
+    </div>
+    {%- endif %}
+    {%- if p.tours.length %}
+    {{ cards(p.tours, p.lang, t) }}
+    {%- endif %}
+    {%- if H.tours and H.tours.length %}
+    {#- Lo anunciado que todavía no tiene ficha (un tour de La Paz, los hoteles): nombre, un dato si lo hay (duración) y "próximamente".
+        Si la página ya tiene tours con ficha, va debajo de ellos. #}
+    <div class="cards{% if p.tours.length %} cards-after{% endif %}">
       {%- for s in H.tours %}
       <div class="card card-soon">
         <div class="card-body">
@@ -30,18 +60,9 @@ layout: base.njk
       </div>
       {%- endfor %}
     </div>
-    {%- else %}
-    {{ cards(p.tours, p.lang, t) }}
     {%- endif %}
     {%- if p.hub == 'tupiza' %}
     <p class="more-link"><a href="{{ '/how-to-arrive-tupiza/' | loc(p.lang) }}">{{ H.arrive }} →</a></p>
     {%- endif %}
-  </div>
-</section>
-
-<section class="band band-alt">
-  <div class="wrap cta">
-    <p class="lead-sm">{{ t.contact.lead }}</p>
-    <a class="btn btn-wa" href="{{ (p.wa or t.wa.generic) | wa }}">{{ t.wa.label }}</a>
   </div>
 </section>

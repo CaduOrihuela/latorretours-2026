@@ -30,7 +30,12 @@
     </div>
     <h{{ h }} class="card-title">{{ c.cardTitle }}</h{{ h }}>
     {%- if c.cardText %}<p class="card-text">{{ c.cardText }}</p>{% endif %}
+    {%- if tour.minPrice %}
     <p class="price"><small>{{ t.c.from }}</small> {{ tour.minPrice | usd }} <small>{{ t.c.perPerson }}</small></p>
+    {%- else %}
+    {#- Tour sin precios cargados todavía. #}
+    <p class="price price-ask">{{ c.priceNote }}</p>
+    {%- endif %}
     <span class="btn btn-block card-btn">{{ t.home.want }}</span>
   </div>
 </a>

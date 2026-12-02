@@ -20,8 +20,9 @@ function iconSprite() {
   return '<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true"><!-- Icons: Font Awesome Free (fontawesome.com), CC BY 4.0 -->' + symbols + '</svg>';
 }
 
-// Íconos de contacto y redes del pie de página, incrustados uno a uno (el pie va en todas las páginas).
-const SOCIAL = { whatsapp: 'brands/whatsapp', email: 'solid/envelope', instagram: 'brands/instagram', facebook: 'brands/facebook-f', tiktok: 'brands/tiktok', youtube: 'brands/youtube', google: 'brands/google' };
+// Íconos de contacto y redes, incrustados uno a uno: los del pie de página (va en todas las páginas)
+// y los de la página de contacto, que además usa el de teléfono y el de dirección.
+const SOCIAL = { whatsapp: 'brands/whatsapp', email: 'solid/envelope', instagram: 'brands/instagram', facebook: 'brands/facebook-f', tiktok: 'brands/tiktok', youtube: 'brands/youtube', google: 'brands/google', phone: 'solid/phone', address: 'solid/location-dot' };
 function socialIcons() {
   const dir = new URL('./node_modules/@fortawesome/fontawesome-free/svgs/', import.meta.url);
   return Object.fromEntries(Object.entries(SOCIAL).map(([name, file]) => {
