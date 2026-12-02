@@ -198,7 +198,6 @@ body.menu-open { overflow: hidden; }
 .band h2 a { color: inherit; text-decoration: none; }
 .more-link { margin: 18px 0 0; font-weight: 600; }
 .more-link a { display: inline-flex; min-height: 44px; align-items: center; }
-.cta { display: flex; flex-direction: column; gap: 12px; align-items: flex-start; }
 @media (min-width: 760px) { .band { padding: 48px 0; } h1 { font-size: 2.4rem; } h2 { font-size: 1.7rem; } }
 
 /* Portada */
@@ -349,37 +348,68 @@ body.menu-open { overflow: hidden; }
 }
 @media (min-width: 1000px) { .why-cards { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
 
-/* Tarjetas de tour: fila compacta en móvil, tarjeta con foto arriba en pantallas anchas */
-.cards { display: grid; gap: 12px; }
-.card { display: grid; grid-template-columns: 104px 1fr; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: inherit; box-shadow: var(--shadow); }
-.card-img { width: 100%; height: 100%; min-height: 128px; object-fit: cover; }
-.card-body { padding: 10px 12px 12px; min-width: 0; }
+/* Tarjetas de tour: en todos los tamaños de pantalla, foto arriba y debajo etiquetas, título, descripción, precio y botón
+   (en teléfono se ven igual que las rutas clásicas de la portada, una por fila). */
+.cards { display: grid; gap: 16px; }
+/* El precio y el botón quedan siempre abajo, a la misma altura en toda la fila. Si a una tarjeta le sobra alto
+   (su título ocupa una línea menos que el de la vecina), el sobrante va entre la descripción y el precio. */
+.card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: inherit; box-shadow: var(--shadow); }
+.card-img { flex: none; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+.card-body { flex: 1; display: flex; flex-direction: column; min-width: 0; padding: 16px 16px 18px; }
 /* Los espacios entre etiquetas, título, texto, precio y botón se ven iguales: cada margen descuenta el aire que ya trae su letra.
    El título puede ser h3 o h4 según dónde vaya la tarjeta, así que su letra y su margen se fijan aquí enteros. */
-.card-body .chips { margin: 0 0 13px; }
-.card-title { font: 700 1rem/1.15 var(--head); color: var(--dark); margin: 0 0 7px; }
-.card-body .price { margin-top: 0; }
-.card-text { display: none; }
-.card-btn { display: none; }
+.card-body .chips { margin: 0 0 20px; }
+.card-title { font: 700 1.1rem/1.15 var(--head); color: var(--dark); margin: 0 0 14px; }
+.card-text { margin: 0; }
+.card-body .price { margin-top: auto; padding-top: 20px; }
+.card-body .card-title + .price { padding-top: 0; }
+.card-btn { display: flex; margin-top: 19px; }
 /* Tour anunciado que todavía no tiene ficha: sin foto ni enlace. */
 .card-soon { display: block; border-left: 5px solid var(--teal); box-shadow: none; }
 .card-soon .card-body { padding: 14px 16px 16px; }
+.card-soon .card-body .chips { margin-bottom: 13px; }
 .card-soon .card-title { font-size: 1.1rem; margin: 0; }
+/* Our hotels: un bloque por hotel, con su resumen, sus datos y el botón a su web. En pantallas anchas, lado a lado,
+   con el botón abajo a la misma altura en los dos. */
+.stays { display: grid; gap: 16px; }
+.stay { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--teal); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 16px 18px; }
+.stay .chips { margin: 0 0 12px; }
+.stay-name { font-size: 1.35rem; margin: 0 0 5px; }
+.stay-text { margin: 0 0 14px; }
+/* Los datos van con el mismo visto que las listas de la caja de precios (.feat). */
+.stay .stay-facts { margin: 0 0 16px; font-size: .95rem; }
+/* La dirección va justo debajo del nombre. */
+.stay-addr { margin: 0 0 22px; font-weight: 600; font-size: .95rem; color: var(--muted); }
+.stay-note { margin: 0 0 16px; color: var(--muted); font-size: .92rem; }
+.stay .btn { margin-top: auto; }
+/* Categoría del hotel, en estrellas, junto a su etiqueta. */
+.stay-stars { align-self: center; color: var(--star); font-size: 1rem; line-height: 1; letter-spacing: 2px; }
+/* Fotos del hotel, bajo su información: carrusel de una foto a la vista, con flechas (site.js) y deslizable con el dedo.
+   Al tocar una foto se abre el visor, como en las galerías de los tours. En pantallas anchas el carrusel y el botón
+   quedan abajo, a la misma altura en los dos hoteles. */
+.stay-gal { position: relative; margin: auto 0 16px; }
+.stay-gal + .btn { margin-top: 0; }
+.stay .stay-gal .gal { gap: 8px; margin: 0; padding: 0; }
+.stay .stay-gal .gal-item { width: 100%; max-width: none; scroll-snap-align: start; }
+.car-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; padding: 0 0 3px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .92); color: var(--dark); box-shadow: 0 2px 8px rgba(20, 40, 50, .28); font: 400 26px/1 var(--body); display: grid; place-items: center; cursor: pointer; }
+.car-btn[hidden] { display: none; }
+.car-prev { left: 8px; }
+.car-next { right: 8px; }
+@media (min-width: 760px) {
+  .stays { grid-template-columns: 1fr 1fr; gap: 18px; }
+  .stay { padding: 26px 26px 26px; }
+  .stay-name { font-size: 1.5rem; }
+}
+/* Lo anunciado, cuando va debajo de los tours que ya tienen ficha. */
+.cards-after { margin-top: 16px; }
+/* Tour sin precios cargados todavía: "precio a consultar" donde iría el precio. */
+.price-ask { font-size: 1rem; }
 @media (min-width: 640px) {
   .cards { grid-template-columns: repeat(2, 1fr); gap: 18px; }
-  /* El precio y el botón quedan siempre abajo, a la misma altura en toda la fila. Si a una tarjeta le sobra alto
-     (su título ocupa una línea menos que el de la vecina), el sobrante va entre la descripción y el precio. */
-  .card { display: flex; flex-direction: column; }
-  .card-img { flex: none; height: 190px; }
-  .card-body { flex: 1; display: flex; flex-direction: column; padding: 18px 16px 18px; }
-  .card-body .chips { margin-bottom: 20px; }
-  .card-title { font-size: 1.1rem; margin-bottom: 14px; }
-  .card-body .price { margin-top: auto; padding-top: 20px; }
-  .card-body .card-title + .price { padding-top: 0; }
-  /* Botón bajo el precio. En teléfono no va: la fila compacta entera es el enlace. */
-  .card-btn { display: flex; margin-top: 19px; }
-  /* Los textos de tarjeta están escritos para ocupar tres líneas; la cuarta es margen para las columnas más estrechas. */
-  .card-text { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; color: var(--muted); font-size: .92rem; margin: 0; }
+  .card-img { height: 190px; aspect-ratio: auto; }
+  .card-body { padding: 18px 16px 18px; }
+  /* En columnas, los textos de tarjeta están escritos para ocupar tres líneas; la cuarta es margen para las más estrechas. */
+  .card-text { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; color: var(--muted); font-size: .92rem; }
 }
 @media (min-width: 1000px) { .cards { grid-template-columns: repeat(3, 1fr); } }
 
@@ -482,12 +512,14 @@ body.lb-open { overflow: hidden; }
 .bcard-ico { flex: none; width: 48px; height: 48px; border-radius: 50%; background: rgba(42, 157, 143, .10); color: var(--teal); display: grid; place-items: center; font-size: 1.2rem; }
 .bcard h3 { font-size: .98rem; margin: 2px 0 4px; }
 .bcard p { margin: 0; font-size: .88rem; color: var(--muted); line-height: 1.45; }
-.plan-extras { display: grid; gap: 28px; }
 @media (min-width: 700px) { .bcards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
 /* Precios y reserva: se elige un nivel y se ve qué lo distingue */
 .book { background: #fff; border: 1.5px solid var(--dark); border-radius: 18px; padding: 16px; }
 .book h2 { margin-bottom: 12px; }
+/* Caja de precios de un tour sin precios cargados: el aviso y, debajo, a quién escribir. */
+.book-ask { margin: 0 0 14px; color: var(--muted); }
+.book-ask strong { display: block; margin-bottom: 4px; font: 800 1.3rem var(--head); color: var(--dark); }
 .seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; background: var(--bg); border-radius: 12px; padding: 4px; }
 .seg-btn { min-height: 46px; padding: 6px 8px; border: 0; border-radius: 9px; background: transparent; font: 600 .92rem var(--body); color: var(--dark); cursor: pointer; }
 .seg-btn.on { background: var(--dark); color: #fff; }
@@ -546,6 +578,7 @@ body.lb-open { overflow: hidden; }
 .bar-price { flex: none; margin-right: auto; line-height: 1.1; white-space: nowrap; }
 .bar-price small { display: block; color: var(--muted); }
 .bar-price strong { font: 800 1.3rem var(--head); color: var(--dark); }
+.bar-ask strong { font-size: 1rem; }
 /* Con los botones en mayúsculas el espacio es justo: el precio y WhatsApp no se parten; el botón del medio puede ir en dos líneas. */
 .bar .btn { padding: 8px 12px; font-size: .82rem; letter-spacing: .03em; line-height: 1.2; }
 .bar-wa { flex: none; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 12px; border-radius: 12px; background: var(--wa-dark); color: #fff; font: 700 .78rem var(--body); letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; text-decoration: none; }
@@ -553,15 +586,43 @@ body.lb-open { overflow: hidden; }
 @media (min-width: 1000px) { .bar { display: none; } .k-tour main { padding-bottom: 0; } }
 
 /* Contacto y enlaces */
-.contact-list { display: grid; gap: 10px; margin-bottom: 18px; }
-.contact-item { display: flex; flex-direction: column; justify-content: center; min-height: 64px; padding: 10px 16px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--dark); }
+/* Cada contacto: su ícono en un círculo y, al lado, qué es y el dato. */
+.contact-list { display: grid; gap: 10px; margin-bottom: 14px; }
+.contact-item { display: flex; align-items: center; gap: 14px; min-height: 72px; padding: 12px 16px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); text-decoration: none; color: var(--dark); }
+.contact-ico { flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--teal-soft); color: var(--teal-dark); display: grid; place-items: center; }
+.contact-ico svg { width: 20px; height: 20px; fill: currentColor; }
+.contact-txt { display: flex; flex-direction: column; min-width: 0; }
 .contact-item small { color: var(--muted); }
 .contact-item strong { font-size: 1.05rem; overflow-wrap: anywhere; }
+@media (hover: hover) { .contact-item:hover { border-color: var(--teal); } }
+/* Mapa de Google bajo la dirección. */
+.contact-map { margin-bottom: 18px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #dfe6ea; }
+.contact-map iframe { display: block; width: 100%; height: 300px; border: 0; }
+/* Preguntas frecuentes: una fila por pregunta; la flecha gira al abrirla. */
+.faq { display: grid; gap: 10px; }
+.faq-item { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); }
+.faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 60px; padding: 14px 16px; cursor: pointer; list-style: none; }
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after { content: ''; flex: none; width: 9px; height: 9px; margin: -4px 4px 0 0; border-right: 2.5px solid var(--sun); border-bottom: 2.5px solid var(--sun); transform: rotate(45deg); transition: transform .2s; }
+.faq-item[open] summary::after { margin-top: 4px; transform: rotate(-135deg); }
+.faq-q { margin: 0; font-size: 1.05rem; line-height: 1.3; }
+.faq-a { padding: 0 16px 16px; }
+.faq-a p { margin: 0 0 8px; }
+.faq-a p:last-child { margin-bottom: 0; }
 .links { display: grid; gap: 12px; }
 .link-card { display: block; background: #fff; border: 1px solid var(--line); border-left: 5px solid var(--teal); border-radius: var(--radius); padding: 16px; text-decoration: none; color: inherit; }
 .link-card h2 { font-size: 1.15rem; margin-bottom: 4px; }
 .link-card p { margin: 0; color: var(--muted); }
-@media (min-width: 760px) { .links { grid-template-columns: repeat(3, 1fr); } .contact-list { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 760px) {
+  .links { grid-template-columns: repeat(3, 1fr); }
+  .contact-list { grid-template-columns: repeat(2, 1fr); }
+  /* La dirección va siempre a todo el ancho, justo encima del mapa. */
+  .contact-wide { grid-column: 1 / -1; }
+  .contact-map iframe { height: 380px; }
+  .faq-item summary { padding: 16px 20px; }
+  .faq-q { font-size: 1.15rem; }
+  .faq-a { padding: 0 20px 18px; }
+}
 
 /* Pie */
 /* Primera fila: marca y enlaces. Segunda: íconos de contacto y redes, centrados. Tercera: derechos. */
