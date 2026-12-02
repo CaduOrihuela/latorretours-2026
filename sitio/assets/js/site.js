@@ -1,6 +1,6 @@
 // La Torre Tours — comportamiento del sitio. Sin dependencias.
 (() => {
-  const wide = window.matchMedia('(min-width: 1000px)');
+  const wide = window.matchMedia('(min-width: 1100px)');
 
   // ── Menú ───────────────────────────────────────────────
   const burger = document.querySelector('.burger');
@@ -17,6 +17,21 @@
     wide.addEventListener('change', () => setOpen(false));
     // En pantallas anchas el desplegable se abre al pasar o enfocar; el clic no debe cerrarlo.
     nav.querySelectorAll('details.dd > summary').forEach((s) => s.addEventListener('click', (e) => { if (wide.matches) e.preventDefault(); }));
+  }
+
+  // ── Portada: el menú empieza transparente sobre el banner y se oscurece al bajar ──
+  const hdr = document.querySelector('.k-home .hdr');
+  const hero = document.querySelector('.k-home .hero');
+  if (hdr && hero) {
+    let waiting = false;
+    const paint = () => {
+      waiting = false;
+      // Llega a oscuro del todo cuando se ha bajado algo menos de la mitad del banner.
+      const range = Math.max(120, hero.offsetHeight * 0.45);
+      hdr.style.setProperty('--hdr-a', Math.min(1, window.scrollY / range).toFixed(3));
+    };
+    window.addEventListener('scroll', () => { if (!waiting) { waiting = true; requestAnimationFrame(paint); } }, { passive: true });
+    paint();
   }
 
   // ── Idioma: el desplegable se cierra al tocar fuera o con Escape ──

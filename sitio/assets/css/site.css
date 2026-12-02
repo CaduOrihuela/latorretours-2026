@@ -47,10 +47,10 @@ small { font-size: .8em; }
 .skip { position: absolute; left: -999px; top: 0; background: var(--dark); color: #fff; padding: 10px 14px; z-index: 100; }
 .skip:focus { left: 8px; top: 8px; }
 
-/* Botones: altura mínima de 48 px para el dedo */
-.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px 20px; border: 0; border-radius: 12px; background: var(--sun); color: #fff; font: 600 1rem var(--body); text-decoration: none; cursor: pointer; text-align: center; }
+/* Botones: altura mínima de 48 px para el dedo. Todos van en mayúsculas. */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 10px 20px; border: 0; border-radius: 12px; background: var(--sun); color: #fff; font: 700 .92rem var(--body); letter-spacing: .04em; text-transform: uppercase; text-decoration: none; cursor: pointer; text-align: center; }
 .btn:hover { background: var(--sun-dark); }
-.btn-sm { min-height: 40px; padding: 6px 14px; font-size: .92rem; border-radius: 10px; }
+.btn-sm { min-height: 40px; padding: 6px 14px; font-size: .82rem; border-radius: 10px; }
 .btn-block { display: flex; width: 100%; }
 .btn-light { background: rgba(255, 255, 255, .94); color: var(--dark); }
 .btn-light:hover { background: #fff; }
@@ -60,9 +60,13 @@ small { font-size: .8em; }
 /* Cabecera: fondo oscuro de marca, para que el logo (naranja y blanco) se lea */
 .hdr { position: sticky; top: 0; z-index: 50; background: var(--dark); color: #fff; }
 .hdr-in { display: flex; align-items: center; gap: 8px; height: var(--hdr); }
+/* Portada: el menú empieza transparente sobre el banner y se oscurece al bajar.
+   site.js pone --hdr-a entre 0 (arriba del todo) y 1 (ya se bajó). Sin JavaScript el menú queda oscuro, como en el resto del sitio. */
+.js .k-home .hdr { background: rgba(38, 70, 83, var(--hdr-a, 0)); }
+.js .k-home .hdr::before { content: ''; position: absolute; inset: 0 0 -28px; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(12, 28, 36, .6), rgba(12, 28, 36, 0)); opacity: calc(1 - var(--hdr-a, 0)); }
+.js .k-home.menu-open .hdr { background: var(--dark); }
 .logo { display: flex; align-items: center; margin-right: auto; }
 .logo img { height: 40px; width: auto; }
-.hdr-cta { display: none; }
 .burger { width: 46px; height: 46px; border: 0; background: transparent; border-radius: 10px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; cursor: pointer; }
 .burger span { width: 24px; height: 2.5px; border-radius: 2px; background: #fff; transition: transform .2s, opacity .2s; }
 .burger[aria-expanded="true"] span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
@@ -81,27 +85,31 @@ small { font-size: .8em; }
 .lang-menu a:hover { background: var(--bg); }
 .lang-menu a[aria-current] { background: var(--teal-soft); color: var(--teal-dark); }
 
-/* Menú: en móvil es un panel a pantalla completa bajo la cabecera */
+/* Menú: en móvil es un panel a pantalla completa bajo la cabecera. Todas las entradas van en mayúsculas. */
 .nav { display: none; position: fixed; inset: var(--hdr) 0 0 0; background: var(--white); overflow-y: auto; padding: 8px 16px calc(24px + env(safe-area-inset-bottom)); flex-direction: column; }
 .nav.open { display: flex; }
-.nav > a, .nav summary { display: flex; align-items: center; justify-content: space-between; min-height: 54px; padding: 0 4px; font: 600 1.08rem var(--body); color: var(--dark); text-decoration: none; border-bottom: 1px solid var(--line); cursor: pointer; list-style: none; }
+.nav > a, .nav summary { display: flex; align-items: center; justify-content: space-between; min-height: 54px; padding: 0 4px; font: 700 .98rem var(--body); letter-spacing: .05em; text-transform: uppercase; color: var(--dark); text-decoration: none; border-bottom: 1px solid var(--line); cursor: pointer; list-style: none; }
 .nav summary::-webkit-details-marker { display: none; }
 .nav summary::after { content: ''; width: 9px; height: 9px; border-right: 2px solid var(--dark); border-bottom: 2px solid var(--dark); transform: rotate(45deg); margin-right: 6px; transition: transform .2s; }
 .nav details[open] summary::after { transform: rotate(-135deg); }
 .dd-menu { padding: 4px 0 8px; border-bottom: 1px solid var(--line); }
-.dd-menu a { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 12px; color: var(--text); text-decoration: none; border-radius: 10px; }
+.dd-menu a { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 12px; color: var(--text); font: 600 .88rem var(--body); letter-spacing: .04em; text-transform: uppercase; text-decoration: none; border-radius: 10px; }
 .dd-menu a:active, .dd-menu a:hover { background: var(--teal-soft); }
-.dd-menu small { background: var(--teal-soft); color: var(--teal-dark); border-radius: 999px; padding: 2px 9px; font-weight: 600; }
+.dd-menu small { background: var(--teal-soft); color: var(--teal-dark); border-radius: 999px; padding: 2px 9px; font-weight: 600; letter-spacing: 0; }
 body.menu-open { overflow: hidden; }
 
-@media (min-width: 480px) { .hdr-cta { display: inline-flex; } }
-@media (min-width: 1000px) {
+/* Menú en una fila desde 1100 px: con las entradas en mayúsculas no cabe antes. Si en un idioma una entrada es muy larga, parte en dos líneas en vez de desbordar.
+   El mismo ancho está en site.js (wide). */
+@media (min-width: 1100px) {
   :root { --hdr: 72px; }
   .burger { display: none; }
   .logo img { height: 48px; }
   .hdr-in { gap: 10px; }
-  .nav { display: flex; position: static; inset: auto; flex-direction: row; align-items: center; gap: 2px; padding: 0; overflow: visible; background: none; margin-right: 6px; }
-  .nav > a, .nav summary { min-height: 40px; padding: 0 12px; border: 0; border-radius: 10px; font-size: .95rem; color: #fff; }
+  .nav { display: flex; position: static; inset: auto; flex-direction: row; align-items: center; gap: 15px; padding: 0; overflow: visible; background: none; margin-right: 10px; }
+  /* Rayita vertical ( | ) en medio del hueco entre una entrada y la siguiente. */
+  .nav > a { position: relative; }
+  .nav > * + a::before, .nav > * + .dd > summary::before { content: ''; position: absolute; left: -8px; top: 50%; width: 1px; height: 15px; margin-top: -7px; background: rgba(255, 255, 255, .5); pointer-events: none; }
+  .nav > a, .nav summary { min-height: 40px; padding: 0 8px; border: 0; border-radius: 10px; font-size: .86rem; line-height: 1.2; letter-spacing: .03em; text-align: center; color: #fff; }
   .nav > a:hover, .nav summary:hover { background: rgba(255, 255, 255, .12); }
   .nav summary { gap: 8px; }
   .nav summary::after { width: 7px; height: 7px; margin: -3px 0 0; border-color: #fff; }
@@ -131,8 +139,9 @@ body.menu-open { overflow: hidden; }
 /* Selector de origen */
 .tabs { display: flex; gap: 8px; overflow-x: auto; padding: 2px 16px 6px; margin: 0 -16px; scrollbar-width: none; }
 .tabs::-webkit-scrollbar { display: none; }
-.tabs a { flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 16px; border: 1.5px solid var(--line); border-radius: 999px; background: #fff; color: var(--dark); font-weight: 600; text-decoration: none; white-space: nowrap; }
-.tabs a[aria-current] { background: var(--dark); border-color: var(--dark); color: #fff; }
+.tabs[hidden] { display: none; }
+.tabs a, .tabs button { flex: none; display: inline-flex; align-items: center; gap: 8px; min-height: 46px; padding: 0 16px; border: 1.5px solid var(--line); border-radius: 999px; background: #fff; color: var(--dark); font: 600 1rem var(--body); text-decoration: none; white-space: nowrap; cursor: pointer; }
+.tabs a[aria-current], .tabs button[aria-selected="true"] { background: var(--dark); border-color: var(--dark); color: #fff; }
 .tabs small { opacity: .7; }
 
 /* Bandas de contenido */
@@ -146,56 +155,124 @@ body.menu-open { overflow: hidden; }
 
 /* Portada */
 .hero { position: relative; min-height: 520px; display: flex; align-items: flex-end; color: #fff; background: var(--dark); }
-.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 40, 50, .25) 0%, rgba(20, 40, 50, .82) 72%); }
+/* La foto es panorámica: en teléfono solo cabe una franja, y se elige la del sol y el cactus grande. */
+.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 88% center; }
+@media (min-width: 760px) { .hero-img { object-position: center; } }
+/* Velo oscuro para que el texto se lea. En teléfono va de arriba abajo; en pantallas anchas, de izquierda (texto) a derecha (foto limpia). */
+.hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 40, 50, .3) 0%, rgba(20, 40, 50, .66) 34%, rgba(20, 40, 50, .86) 100%); }
 .hero-in { position: relative; z-index: 1; padding-top: 40px; padding-bottom: 26px; }
-.hero h1 { color: #fff; font-size: 2rem; max-width: 15em; }
-.hero .lead { color: rgba(255, 255, 255, .92); }
+/* En la portada el banner empieza desde arriba del todo, por debajo del menú transparente. */
+.js .k-home .hero { margin-top: calc(-1 * var(--hdr)); min-height: calc(520px + var(--hdr)); }
+.js .k-home .hero-in { padding-top: calc(var(--hdr) + 28px); }
+.hero h1 { color: #fff; font-size: 2rem; max-width: 15em; text-shadow: 0 1px 14px rgba(10, 25, 32, .45); }
+.hero .lead { color: rgba(255, 255, 255, .95); max-width: 36em; text-shadow: 0 1px 10px rgba(10, 25, 32, .5); }
 .hero .rating { color: #fff; font-weight: 500; font-size: .95rem; }
+/* Cajitas del banner: un dato grande y, debajo, lo que significa. */
+.hero-stats { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 18px 0 0; }
+.hero-stats li { min-width: 128px; background: rgba(255, 255, 255, .95); border-radius: 12px; padding: 9px 16px 10px; text-align: center; box-shadow: 0 6px 18px rgba(0, 0, 0, .18); }
+.hero-stats strong { display: block; font: 800 1.4rem/1.2 var(--head); color: var(--dark); }
+.hero-stats span { font-size: .8rem; color: var(--muted); }
+.hero-stats .stars { font-size: .8em; color: var(--star); margin-right: 2px; }
 .eyebrow { font: 600 .78rem var(--body); letter-spacing: .08em; text-transform: uppercase; color: #bfe8e2; margin-bottom: 10px; }
-.where { margin-top: 18px; background: rgba(255, 255, 255, .12); border: 1px solid rgba(255, 255, 255, .25); border-radius: var(--radius); padding: 14px; backdrop-filter: blur(4px); }
-.where-q { font: 700 1rem var(--head); margin-bottom: 10px; }
-.where-btns { display: grid; gap: 8px; }
+/* Línea pequeña dentro del título del banner: dice qué vendemos; debajo va el eslogan en grande. */
+.hero h1 .eyebrow { display: block; font-size: .85rem; line-height: 1.4; }
+.reviews-intro { max-width: 46em; font-size: 1.05rem; color: var(--text); margin: 8px 0 0; }
+/* Instagram: aire entre el título y el recuadro de fotos. */
+.lightwidget-widget { display: block; margin-top: 14px; }
+/* Aire entre el título (y su frase) y el recuadro de reseñas. */
+[class^="elfsight-app"] { margin-top: 30px; }
+/* Punto de partida y "por qué empezar ahí", en acordeón: una fila por lugar con su foto y su precio.
+   Al tocarla se despliegan sus razones y el botón a sus rutas; la abierta lleva el borde naranja. */
+.start-acc { display: grid; gap: 10px; }
+.start-row { background: #fff; border: 1px solid var(--line); border-left: 5px solid #cfd8de; border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; transition: transform .2s ease, box-shadow .2s ease, border-color .2s ease; }
+.start-row[open] { border-left-color: var(--sun); }
+.start-row summary { display: flex; align-items: center; gap: 12px; padding: 12px 14px; cursor: pointer; list-style: none; }
+.start-row summary::-webkit-details-marker { display: none; }
+.start-row summary img { flex: none; width: 54px; height: 54px; border-radius: 50%; object-fit: cover; }
+.start-row summary strong { display: block; font: 800 1.1rem/1.2 var(--head); color: var(--dark); }
+.start-row summary small { display: block; margin-top: 2px; font-size: .85rem; color: var(--muted); }
+/* El precio no se parte en dos líneas. */
+.start-row .nw { white-space: nowrap; }
+/* Flecha: hacia abajo si está cerrada, hacia arriba si está abierta. */
+.start-row summary::after { content: ''; flex: none; margin: 0 6px 0 auto; width: 10px; height: 10px; border-right: 2.5px solid var(--sun); border-bottom: 2.5px solid var(--sun); transform: rotate(45deg); transition: transform .2s; }
+.start-row[open] summary::after { transform: rotate(-135deg); }
+@media (hover: hover) {
+  .start-row:not([open]):hover { transform: translateY(-2px); border-left-color: var(--sun); box-shadow: 0 10px 24px rgba(20, 40, 50, .14); }
+}
+.start-in { padding: 4px 16px 18px; border-top: 1px solid var(--line); }
+.start-in h3 { font-size: 1.1rem; margin: 16px 0 12px; }
+.start-grid { display: grid; gap: 14px; margin-bottom: 18px; }
+.start-grid h4 { font: 700 1rem/1.25 var(--head); color: var(--dark); margin: 0; }
+.start-grid p { margin: 3px 0 0; color: var(--muted); font-size: .93rem; }
 @media (min-width: 760px) {
+  .start-row summary { gap: 16px; padding: 16px 20px; }
+  .start-row summary img { width: 64px; height: 64px; }
+  .start-row summary strong { font-size: 1.25rem; }
+  .start-in { padding: 6px 24px 24px; }
+  /* Las razones, en una fila: tantas columnas iguales como razones haya. */
+  .start-grid { grid-auto-flow: column; grid-auto-columns: 1fr; gap: 22px; }
+  .start-grid div { padding-top: 12px; border-top: 3px solid var(--teal); }
   .hero { min-height: 620px; }
+  .js .k-home .hero { min-height: calc(620px + var(--hdr)); }
+  .hero::after { background: linear-gradient(90deg, rgba(20, 40, 50, .8) 0%, rgba(20, 40, 50, .58) 42%, rgba(20, 40, 50, .1) 78%, rgba(20, 40, 50, 0) 100%), linear-gradient(180deg, rgba(20, 40, 50, 0) 60%, rgba(20, 40, 50, .4) 100%); }
   .hero h1 { font-size: 3.1rem; }
   .hero-in { padding-bottom: 56px; }
-  .where { display: inline-block; padding: 18px; }
-  .where-btns { display: flex; }
 }
 
-/* Tarjetas de origen y destacadas */
-.origins { display: grid; gap: 12px; }
-.origin { display: grid; grid-template-columns: 108px 1fr; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: inherit; box-shadow: var(--shadow); }
-.origin img { width: 100%; height: 100%; min-height: 108px; object-fit: cover; }
-.origin-body { padding: 12px 14px; align-self: center; }
-.origin-body h3 { margin-bottom: 2px; }
-.origin-body p { margin: 0; }
+/* Franja de respiro entre dos filas de tarjetas: una frase centrada sobre una foto a todo el ancho y el botón de WhatsApp. */
+.pause { position: relative; display: flex; align-items: center; min-height: 340px; padding: 48px 0; overflow: hidden; background: var(--dark); color: #fff; text-align: center; }
+.pause-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.pause::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 40, 50, .5), rgba(20, 40, 50, .72)); }
+.pause-in { position: relative; z-index: 1; }
+/* text-wrap: balance reparte la frase en líneas parejas (en pantallas anchas, una oración por línea). */
+.pause h2 { max-width: 20em; margin: 0 auto 22px; color: #fff; font-size: 1.7rem; text-wrap: balance; text-shadow: 0 1px 14px rgba(10, 25, 32, .5); }
 @media (min-width: 760px) {
-  .origins { grid-template-columns: repeat(3, 1fr); gap: 18px; }
-  .origins-2 { grid-template-columns: repeat(2, 1fr); }
-  .origin { display: block; }
-  .origin img { height: 190px; }
-  .origin-body { padding: 16px 18px 18px; }
+  .pause { min-height: 430px; padding: 72px 0; }
+  .pause h2 { font-size: 2.5rem; margin-bottom: 28px; }
+}
+
+/* Tarjetas destacadas (rutas clásicas y "More with us") */
+.hero-cta { margin: 18px 0 0; }
+/* Al pasar el mouse la tarjeta se acerca un poco: crece, sube y la foto hace un zoom suave. Solo donde hay mouse. */
+.features .feature { transition: transform .25s ease, box-shadow .25s ease; }
+.features .feature img { transition: transform .45s ease; }
+@media (hover: hover) {
+  .features .feature:hover, .features .feature:focus-visible { transform: translateY(-6px) scale(1.035); box-shadow: 0 18px 36px rgba(20, 40, 50, .22); z-index: 1; }
+  .features .feature:hover img, .features .feature:focus-visible img { transform: scale(1.07); }
+  .features .feature:hover .btn, .features .feature:focus-visible .btn { background: var(--sun-dark); }
 }
 
 .feature { display: block; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: inherit; box-shadow: var(--shadow); }
 .feature img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; }
 .feature-body { padding: 16px; }
-.mini-prices { list-style: none; padding: 0; margin: 12px 0 16px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-.mini-prices li { background: var(--bg); border-radius: 10px; padding: 8px 6px; text-align: center; }
-.mini-prices span { display: block; font-size: .78rem; color: var(--muted); }
-.mini-prices strong { font: 800 1rem var(--head); color: var(--dark); }
 @media (min-width: 860px) {
   .feature { display: grid; grid-template-columns: 1fr 1fr; }
   .feature img { height: 100%; aspect-ratio: auto; }
   .feature-body { padding: 30px; align-self: center; }
 }
+/* Dos destacadas lado a lado: cada una con la foto arriba. */
+.features { display: grid; gap: 16px; }
+@media (min-width: 760px) {
+  .features { grid-template-columns: 1fr 1fr; gap: 18px; }
+  /* El botón queda siempre abajo, a la misma altura en las dos, aunque un texto sea más largo. */
+  .features .feature { display: flex; flex-direction: column; }
+  .features .feature img { flex: none; height: auto; aspect-ratio: 3 / 2; }
+  .features .feature-body { flex: 1; display: flex; flex-direction: column; align-items: flex-start; align-self: stretch; padding: 20px 22px 24px; }
+  .features .feature-body .btn { margin-top: auto; }
+}
+/* Tres destacadas (rutas clásicas y "More with us"): precio, si lo hay, y botón abajo, a la misma altura en las tres. */
+.features-3 .feature img { aspect-ratio: 16 / 9; }
+.features-3 .price { margin: 8px 0 14px; }
+@media (min-width: 760px) {
+  .features-3 { grid-template-columns: repeat(3, 1fr); }
+  .features-3 .feature img { aspect-ratio: 3 / 2; }
+  .features-3 .feature-body { padding: 16px 16px 18px; }
+  .features-3 .feature-body .price { margin-top: auto; padding-top: 8px; }
+  .features-3 .feature-body .btn { align-self: stretch; }
+  .features-3 .feature-body .price + .btn { margin-top: 0; }
+}
+@media (min-width: 1000px) { .features-3 .feature-body { padding: 20px 22px 24px; } }
 
-.why { display: grid; gap: 12px; }
-.why-item { background: #fff; border: 1px solid var(--line); border-left: 5px solid var(--teal); border-radius: var(--radius); padding: 14px 16px; }
-.why-item p { margin: 0; color: var(--muted); }
-@media (min-width: 760px) { .why { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
 
 /* Tarjetas de tour: fila compacta en móvil, tarjeta con foto arriba en pantallas anchas */
 .cards { display: grid; gap: 12px; }
@@ -205,13 +282,20 @@ body.menu-open { overflow: hidden; }
 .card-body .chips { margin: 0 0 6px; }
 .card-title { font-size: 1rem; margin-bottom: 2px; }
 .card-text { display: none; }
+/* Tour anunciado que todavía no tiene ficha: sin foto ni enlace. */
+.card-soon { display: block; border-left: 5px solid var(--teal); box-shadow: none; }
+.card-soon .card-body { padding: 14px 16px 16px; }
+.card-soon .card-title { font-size: 1.1rem; margin: 0; }
 @media (min-width: 640px) {
   .cards { grid-template-columns: repeat(2, 1fr); gap: 18px; }
-  .card { display: block; }
-  .card-img { height: 190px; }
-  .card-body { padding: 14px 16px 16px; }
+  /* El precio queda siempre abajo, a la misma altura en toda la fila. */
+  .card { display: flex; flex-direction: column; }
+  .card-img { flex: none; height: 190px; }
+  .card-body { flex: 1; display: flex; flex-direction: column; padding: 14px 16px 16px; }
+  .card-body .price { margin-top: auto; padding-top: 10px; }
   .card-title { font-size: 1.1rem; }
-  .card-text { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; color: var(--muted); font-size: .92rem; margin: 6px 0 0; }
+  /* Los textos de tarjeta están escritos para ocupar tres líneas; la cuarta es margen para las columnas más estrechas. */
+  .card-text { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; color: var(--muted); font-size: .92rem; margin: 6px 0 0; }
 }
 @media (min-width: 1000px) { .cards { grid-template-columns: repeat(3, 1fr); } }
 
@@ -385,10 +469,12 @@ body.lb-open { overflow: hidden; }
 /* Barra inferior fija en móvil: precio y botón siempre a mano */
 .bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; align-items: center; gap: 10px; min-height: var(--bar); padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgba(20, 40, 50, .1); transition: transform .25s; }
 .bar.is-hidden { transform: translateY(110%); }
-.bar-price { margin-right: auto; line-height: 1.1; }
+.bar-price { flex: none; margin-right: auto; line-height: 1.1; white-space: nowrap; }
 .bar-price small { display: block; color: var(--muted); }
 .bar-price strong { font: 800 1.3rem var(--head); color: var(--dark); }
-.bar-wa { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 12px; border-radius: 12px; background: var(--wa-dark); color: #fff; font: 600 .9rem var(--body); text-decoration: none; }
+/* Con los botones en mayúsculas el espacio es justo: el precio y WhatsApp no se parten; el botón del medio puede ir en dos líneas. */
+.bar .btn { padding: 8px 12px; font-size: .82rem; letter-spacing: .03em; line-height: 1.2; }
+.bar-wa { flex: none; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 12px; border-radius: 12px; background: var(--wa-dark); color: #fff; font: 700 .78rem var(--body); letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; text-decoration: none; }
 .k-tour main { padding-bottom: var(--bar); }
 @media (min-width: 1000px) { .bar { display: none; } .k-tour main { padding-bottom: 0; } }
 
@@ -404,19 +490,32 @@ body.lb-open { overflow: hidden; }
 @media (min-width: 760px) { .links { grid-template-columns: repeat(3, 1fr); } .contact-list { grid-template-columns: repeat(2, 1fr); } }
 
 /* Pie */
-.ftr { background: var(--dark); color: #d5dfe4; padding: 30px 0 calc(20px + env(safe-area-inset-bottom)); }
-.ftr-in { display: grid; gap: 22px; }
-.ftr strong { font: 800 1.1rem var(--head); color: #fff; }
+/* Primera fila: marca y enlaces. Segunda: íconos de contacto y redes, centrados. Tercera: derechos. */
+/* En teléfono el pie deja sitio abajo para el botón flotante de WhatsApp, que si no tapa la última línea. */
+/* Pie: todo centrado, en tres filas (marca, submenú, íconos) y la línea legal al final. */
+.ftr { background: var(--dark); color: #d5dfe4; padding: 32px 0 calc(84px + env(safe-area-inset-bottom)); text-align: center; }
+.ftr strong { font: 800 1.15rem var(--head); color: #fff; }
 .ftr p { margin: 6px 0 0; }
-.ftr a { color: #d5dfe4; text-decoration: none; display: flex; align-items: center; min-height: 42px; }
+.ftr a { color: #d5dfe4; text-decoration: none; display: inline-flex; align-items: center; min-height: 42px; }
 .ftr a:hover { color: #fff; }
-.ftr-copy { text-align: center; font-size: .85rem; margin: 22px 16px 0; padding-top: 16px; border-top: 1px solid rgba(255, 255, 255, .12); }
+/* Submenú: en otro color (arena) para que se distinga del resto del pie. */
+.ftr-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 26px; margin-top: 14px; font-weight: 600; }
+.ftr .ftr-links a { color: #F4A261; }
+.ftr .ftr-links a:hover { color: #fff; }
+.ftr-social { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-top: 14px; padding-top: 22px; border-top: 1px solid rgba(255, 255, 255, .12); }
+.ftr .ftr-ico { width: 46px; height: 46px; min-height: 0; justify-content: center; border: 1px solid rgba(255, 255, 255, .3); border-radius: 50%; transition: background .15s, border-color .15s; }
+.ftr .ftr-ico:hover { background: rgba(255, 255, 255, .14); border-color: rgba(255, 255, 255, .6); }
+.ftr-ico svg { width: 20px; height: 20px; fill: currentColor; }
+.ftr .ftr-copy { text-align: center; font-size: .85rem; margin: 18px 0 0; color: #a9b8c0; }
 .k-tour .ftr { padding-bottom: calc(var(--bar) + 20px); }
-@media (min-width: 760px) { .ftr-in { grid-template-columns: 1.2fr 1fr 1fr; } }
+@media (min-width: 760px) {
+  .ftr { padding: 38px 0 26px; }
+  .ftr-links { gap: 0 34px; }
+}
 @media (min-width: 1000px) { .k-tour .ftr { padding-bottom: 20px; } }
 
 /* WhatsApp flotante (en la ficha de tour, en móvil, lo sustituye la barra inferior) */
-.wa-float { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 45; display: inline-flex; align-items: center; gap: 8px; min-height: 54px; min-width: 54px; padding: 0 14px; border-radius: 999px; background: var(--wa); color: #fff; font-weight: 600; text-decoration: none; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); justify-content: center; }
+.wa-float { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 45; display: inline-flex; align-items: center; gap: 8px; min-height: 54px; min-width: 54px; padding: 0 14px; border-radius: 999px; background: var(--wa); color: #fff; font: 700 .86rem var(--body); letter-spacing: .04em; text-transform: uppercase; text-decoration: none; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); justify-content: center; }
 .wa-float span { display: none; }
 .k-tour .wa-float { display: none; }
 @media (min-width: 1000px) { .wa-float span { display: inline; } .k-tour .wa-float { display: inline-flex; } }
