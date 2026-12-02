@@ -6,31 +6,46 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
-{%- from "parts.njk" import cards, compare, originTabs -%}
+{%- from "parts.njk" import cards, originTabs, whyCards, groupAcc, pageHero -%}
 {%- set t = ui[p.lang] -%}
-<header class="page-head">
-  <div class="wrap">
+{#- Títulos de los bloques de un origen. Mientras un idioma no tenga los suyos, usa el inglés. -#}
+{%- set G = t.salar.groups or ui.en.salar.groups -%}
+{#- Cabecera con foto (banner corto). #}
+{% call pageHero(p.banner) %}
     <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
     <h1>{{ t.salar.title }}</h1>
-    <p class="lead">{{ t.salar.lead }}</p>
-    <p class="lbl">{{ t.home.where }}</p>
-    {{ originTabs(p.origins, '', p.lang, t) }}
-  </div>
-</header>
+    <p class="lead">{{ t.salar.lead | fill({ 'n': p.total }) }}</p>
+{% endcall %}
 
-{%- for o in p.origins %}
-<section class="band{% if loop.index is even %} band-alt{% endif %}" id="{{ o.slug }}">
+{#- Selector de punto de partida: el título y, debajo, la barra de pestañas, que al bajar se queda fija bajo el menú.
+    Cada pestaña muestra los tours de su punto de partida y oculta los de los otros (site.js). Empieza a la vista el primero, Tupiza. #}
+<div class="pick-head">
+  <div class="wrap"><h2 class="pick-title">{{ t.home.originsTitle }}</h2></div>
+</div>
+<div class="pick">
   <div class="wrap">
-    <h2><a href="{{ o.path | loc(p.lang) }}">{{ t.origins[o.key].nav }}</a></h2>
+    {{ originTabs(p.origins, p.origins[0].key, t) }}
+  </div>
+</div>
+
+{#- Un bloque por punto de partida: título, por qué empezar ahí (las razones de la portada, en tarjetas) y sus tours.
+    Solo se ve uno a la vez: el que lleva "on". El id es el destino de su pastilla y de los enlaces que llegan desde otras páginas
+    (/salar-de-uyuni/#from-uyuni abre el de Uyuni). #}
+{%- for o in p.origins %}
+<section class="band origin-panel{% if loop.first %} on{% endif %}" id="{{ o.slug }}">
+  <div class="wrap">
+    <h2>{{ t.origins[o.key].nav }}</h2>
     <p class="lead-sm">{{ t.origins[o.key].lead }}</p>
+    {{ whyCards(t.home, o.key, 3) }}
+    {%- if o.groups.length %}
+    {#- Origen con muchos tours: repartidos en bloques, en acordeón. #}
+    {{ groupAcc(o, G, p.lang, t, 3) }}
+    {%- else %}
     {{ cards(o.tours, p.lang, t) }}
+    {%- endif %}
+    {%- if o.key == 'tupiza' %}
+    <p class="more-link"><a href="{{ '/how-to-arrive-tupiza/' | loc(p.lang) }}">{{ t.hubs.tupiza.arrive }} →</a></p>
+    {%- endif %}
   </div>
 </section>
 {%- endfor %}
-
-<section class="band">
-  <div class="wrap">
-    <h2>{{ t.salar.compare }}</h2>
-    {{ compare(p.tours, p.lang, t) }}
-  </div>
-</section>

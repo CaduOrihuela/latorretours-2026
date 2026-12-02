@@ -8,6 +8,7 @@ import { PAGES, LANGS, fileKey } from '../../scripts/pages.mjs';
 import ui from './ui.js';
 import facts from './facts.js';
 import cards from './cards.js';
+import { bannerOf } from './banners.js';
 import { num } from '../../scripts/format.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
@@ -89,7 +90,8 @@ function titleCase(s, lang = 'en') {
 }
 
 const HTML_LANG = Object.fromEntries(LANGS.map((l) => [l.code, l.code === 'pt' ? 'pt-BR' : l.code]));
-const page = (lang, path, title, desc, extra = {}) => ({ lang, htmlLang: HTML_LANG[lang], path, url: loc(lang, path), alt: alt(path), title, desc, ...extra });
+// banner: la foto de cabecera de la página (banners.js).
+const page = (lang, path, title, desc, extra = {}) => ({ lang, htmlLang: HTML_LANG[lang], path, url: loc(lang, path), alt: alt(path), title, desc, banner: bannerOf(path), ...extra });
 
 // ── Tarjetas que ya existen en las páginas de sección: texto corto e imagen de cada tour ──
 const HUB_KEYS = { salar: 'salar-de-uyuni', tupiza: 'tours-in-tupiza', bolivia: 'around-bolivia' };
@@ -310,6 +312,7 @@ const tours = PAGES.filter((p) => p.type === 'tour').map((p) => {
   const prices = i18n.en.modes.flatMap((m) => m.groups.flatMap((g) => g.plans.map((pl) => pl.price)));
   return {
     key: fileKey(p.path), path: p.path, section: p.section, origin: p.origin || null, tag: p.tag || null,
+    group: p.group || null, unlisted: !!p.unlisted,
     days: p.days || null, star: !!p.star,
     minPrice: Math.min(...prices),
     image: (cardIndex.en[p.path] || {}).image || (i18n.en.gallery[0] || {}).src || '',
@@ -317,25 +320,39 @@ const tours = PAGES.filter((p) => p.type === 'tour').map((p) => {
   };
 });
 const star = tours.find((t) => t.star);
-const bySection = (s) => tours.filter((t) => t.section === s);
+// Tours que salen en listados, menús y conteos. Uno marcado como unlisted conserva su ficha, pero no aparece en ellos.
+const listed = tours.filter((t) => !t.unlisted);
+const bySection = (s) => listed.filter((t) => t.section === s);
 
 // ── Orígenes del salar ──
+const GROUPS = ['classic', 'volcano', 'atacama'];
 const ORIGINS = [
   { key: 'tupiza', slug: 'from-tupiza' },
   { key: 'uyuni', slug: 'from-uyuni' },
   { key: 'san-pedro', slug: 'from-san-pedro-de-atacama' },
 ].map((o) => {
-  const list = tours.filter((t) => t.section === 'salar' && t.origin === o.key).sort((a, b) => Number(b.star) - Number(a.star) || a.days - b.days || a.minPrice - b.minPrice);
-  const ds = [...new Set(list.map((t) => t.days))].sort((a, b) => a - b);
-  return { ...o, path: `/salar-de-uyuni/${o.slug}/`, tours: list, count: list.length, minPrice: Math.min(...list.map((t) => t.minPrice)), daysMin: ds[0], daysMax: ds[ds.length - 1], image: list[0].image };
+  const all = listed.filter((t) => t.section === 'salar' && t.origin === o.key);
+  // Un origen con muchos tours los reparte en bloques (group en pages.mjs), en el orden de GROUPS; dentro de cada bloque, el orden de pages.mjs.
+  // Cada bloque lleva además sus datos (rutas, días, precio más bajo y foto), que se leen en su fila del acordeón.
+  const groups = GROUPS.map((key) => ({ key, tours: all.filter((t) => t.group === key) })).filter((g) => g.tours.length).map((g) => ({ ...g, ...stats(g.tours) }));
+  const list = groups.length
+    ? groups.flatMap((g) => g.tours)
+    : all.sort((a, b) => Number(b.star) - Number(a.star) || a.days - b.days || a.minPrice - b.minPrice);
+  // No tienen página propia: su enlace abre su bloque dentro de la página del salar (el slug es el id del bloque).
+  return { ...o, path: `/salar-de-uyuni/#${o.slug}`, tours: list, groups, ...stats(list) };
 });
+// Datos de una lista de tours: cuántos son, el precio más bajo, el rango de días y la foto del primero.
+function stats(list) {
+  const ds = [...new Set(list.map((t) => t.days))].sort((a, b) => a - b);
+  return { count: list.length, minPrice: Math.min(...list.map((t) => t.minPrice)), daysMin: ds[0], daysMax: ds[ds.length - 1], image: list[0].image };
+}
 
 // ── Páginas ──
 const tourPages = [];
 for (const t of tours) for (const lang of CODES) {
   const c = t.i18n[lang];
-  const related = tours.filter((x) => x !== t && x.section === t.section && (t.section !== 'salar' || x.origin === t.origin)).slice(0, 3);
-  const others = related.length >= 2 ? related : tours.filter((x) => x !== t && x.section === t.section).slice(0, 3);
+  const related = listed.filter((x) => x !== t && x.section === t.section && (t.section !== 'salar' || x.origin === t.origin)).slice(0, 3);
+  const others = related.length >= 2 ? related : listed.filter((x) => x !== t && x.section === t.section).slice(0, 3);
   tourPages.push(page(lang, t.path, c.name, cut(c.cardText || plain(c.itinerary[0] && c.itinerary[0].html)), {
     kind: 'tour', tour: t, c, related: others,
     wa: ui[lang].wa.tour.replace('{t}', c.name),
@@ -359,12 +376,7 @@ const CLASSICS = [
 ].map(([path, img]) => ({ tour: tours.find((t) => t.path === path), image: '/assets/img/wp/' + img }));
 
 const homePages = CODES.map((lang) => page(lang, '/', ui[lang].home.title, ui[lang].home.desc, { kind: 'home', star, classics: CLASSICS, origins: ORIGINS, bolivia: BOLIVIA }));
-const salarPages = CODES.map((lang) => page(lang, '/salar-de-uyuni/', ui[lang].salar.title, ui[lang].salar.desc, { kind: 'salar', origins: ORIGINS, tours: bySection('salar') }));
-const originPages = [];
-for (const o of ORIGINS) for (const lang of CODES) {
-  const u = ui[lang].origins[o.key];
-  originPages.push(page(lang, o.path, u.title, u.lead, { kind: 'origin', origin: o, origins: ORIGINS }));
-}
+const salarPages = CODES.map((lang) => page(lang, '/salar-de-uyuni/', ui[lang].salar.title, ui[lang].salar.desc, { kind: 'salar', origins: ORIGINS, total: bySection('salar').length }));
 const hubPages = [];
 for (const [hub, path] of [['tupiza', '/tours-in-tupiza/'], ['bolivia', '/around-bolivia/']]) for (const lang of CODES) {
   const u = ui[lang].hubs[hub];
@@ -396,4 +408,4 @@ for (const p of PAGES.filter((x) => x.type === 'info')) for (const lang of CODES
 const contactPages = CODES.map((lang) => page(lang, '/contact-us/', ui[lang].contact.title, ui[lang].contact.desc, { kind: 'contact' }));
 const planPages = CODES.map((lang) => page(lang, '/faqs/', ui[lang].plan.title, ui[lang].plan.desc, { kind: 'plan', excluded: star.i18n[lang].excluded, bring: star.i18n[lang].bring }));
 
-export default { tours, star, origins: ORIGINS, tourPages, homePages, salarPages, originPages, hubPages, infoPages, contactPages, planPages };
+export default { tours, star, origins: ORIGINS, tourPages, homePages, salarPages, hubPages, infoPages, contactPages, planPages };

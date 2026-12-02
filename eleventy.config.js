@@ -51,7 +51,8 @@ export default function (cfg) {
 
   // Ruta en el idioma de la página: {{ '/contact-us/' | loc(p.lang) }}
   cfg.addFilter('loc', (path, lang) => (PREFIX[lang] || '') + path);
-  cfg.addFilter('usd', (n) => 'US$' + Number(n).toLocaleString('en-US'));
+  // Precio: "USD 297". El espacio es de los que no parten línea, para que USD y el importe no se separen.
+  cfg.addFilter('usd', (n) => 'USD\u00a0' + Number(n).toLocaleString('en-US'));
   // Números con el formato de cada idioma: {{ 2307 | num(p.lang) }} y {{ 4.8 | dec(p.lang) }}
   cfg.addFilter('num', (n, lang) => num(n, lang));
   cfg.addFilter('dec', (n, lang) => (lang === 'en' ? String(n) : String(n).replace('.', ',')));

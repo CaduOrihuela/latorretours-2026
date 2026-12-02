@@ -5,8 +5,20 @@
 <svg class="ico" aria-hidden="true"><use href="#i-{{ name }}"></use></svg>
 {%- endmacro %}
 
-{#- Tarjeta de tour: en móvil es una fila compacta, en pantallas anchas una tarjeta con foto arriba. -#}
-{% macro card(tour, lang, t) %}
+{#- Cabecera con foto (banner corto) de todas las páginas menos la portada: la foto de la página (p.banner, ver banners.js)
+    y, encima, lo que la página ponga dentro (ruta de migas, título, frase). Se usa con call … endcall. -#}
+{% macro pageHero(src) %}
+<header class="page-hero">
+  <img class="page-hero-img" src="{{ src }}" alt="" fetchpriority="high">
+  <div class="wrap page-hero-in">
+    {{ caller() }}
+  </div>
+</header>
+{% endmacro %}
+
+{#- Tarjeta de tour: en móvil es una fila compacta, en pantallas anchas una tarjeta con foto arriba y botón.
+    h es el nivel del título (3 por defecto; 4 cuando las tarjetas van bajo un subtítulo de bloque). -#}
+{% macro card(tour, lang, t, h=3) %}
 {%- set c = tour.i18n[lang] -%}
 <a class="card" href="{{ tour.path | loc(lang) }}">
   <img class="card-img" src="{{ tour.image }}" alt="" loading="lazy" width="444" height="296">
@@ -16,16 +28,17 @@
       {%- if tour.tag %}<span class="chip chip-alt">{{ t.tags[tour.tag] }}</span>{% endif %}
       {%- if not tour.days and c.cardSubtitle %}<span class="chip">{{ c.cardSubtitle }}</span>{% endif %}
     </div>
-    <h3 class="card-title">{{ c.cardTitle }}</h3>
+    <h{{ h }} class="card-title">{{ c.cardTitle }}</h{{ h }}>
     {%- if c.cardText %}<p class="card-text">{{ c.cardText }}</p>{% endif %}
     <p class="price"><small>{{ t.c.from }}</small> {{ tour.minPrice | usd }} <small>{{ t.c.perPerson }}</small></p>
+    <span class="btn btn-block card-btn">{{ t.home.want }}</span>
   </div>
 </a>
 {% endmacro %}
 
-{% macro cards(list, lang, t) %}
+{% macro cards(list, lang, t, h=3) %}
 <div class="cards">
-  {%- for tour in list %}{{ card(tour, lang, t) }}{% endfor %}
+  {%- for tour in list %}{{ card(tour, lang, t, h) }}{% endfor %}
 </div>
 {% endmacro %}
 
@@ -54,27 +67,44 @@
 <iframe src="https://cdn.lightwidget.com/widgets/{{ site.lightwidget }}.html" title="{{ title }}" scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>
 {% endmacro %}
 
-{#- Tabla comparativa de rutas. Solo se muestra en pantallas anchas. -#}
-{% macro compare(list, lang, t) %}
-<div class="compare">
-  <table>
-    <thead><tr><th>{{ t.salar.colRoute }}</th><th>{{ t.salar.colDays }}</th><th>{{ t.salar.colType }}</th><th>{{ t.salar.colFrom }}</th></tr></thead>
-    <tbody>
-      {%- for tour in list %}
-      <tr><td><a href="{{ tour.path | loc(lang) }}">{{ tour.i18n[lang].name }}</a></td><td>{{ tour.days }}</td><td>{{ t.tags[tour.tag] }}</td><td>{{ tour.minPrice | usd }}</td></tr>
-      {%- endfor %}
-    </tbody>
-  </table>
+{#- Selector de punto de partida de la página del salar: cada pestaña muestra los tours de ese lugar y oculta los demás (site.js).
+    current es el que empieza a la vista. Sin JavaScript se ven todos los bloques y la pestaña baja al suyo.
+    Lleva el nombre corto del lugar (San Pedro), para que quepan en una línea. -#}
+{% macro originTabs(origins, current, t) %}
+<nav class="tabs" aria-label="{{ t.home.where }}">
+  {%- for o in origins %}
+  <a href="#{{ o.slug }}"{% if o.key == current %} aria-current="true"{% endif %}>{{ t.home.whys[o.key].tab }} <small>{{ o.count }}</small></a>
+  {%- endfor %}
+</nav>
+{% endmacro %}
+
+{#- Razones para empezar en un lugar: las mismas de la portada (home.whys), aquí como tarjetas pequeñas, sin título encima.
+    H es ui[lang].home y key el origen. h es el nivel del título de cada tarjeta. -#}
+{% macro whyCards(H, key, h=3) %}
+<div class="why-cards">
+  {%- for w in H.whys[key].items %}
+  <div class="why-card"><h{{ h }}>{{ w[0] }}</h{{ h }}><p>{{ w[1] }}</p></div>
+  {%- endfor %}
 </div>
 {% endmacro %}
 
-{#- Selector de punto de partida. -#}
-{% macro originTabs(origins, current, lang, t) %}
-<nav class="tabs" aria-label="{{ t.home.where }}">
-  {%- for o in origins %}
-  <a href="{{ o.path | loc(lang) }}"{% if o.key == current %} aria-current="page"{% endif %}>{{ t.origins[o.key].name }} <small>{{ o.count }}</small></a>
+{#- Bloques de un origen con muchos tours (Tupiza), en acordeón: una fila por bloque con su foto, cuántas rutas trae,
+    los días y el precio más bajo. Al tocarla se despliegan sus tours y las otras se cierran (el atributo name las agrupa).
+    La primera empieza abierta. G son los títulos de los bloques y h el nivel del título de la fila. -#}
+{% macro groupAcc(o, G, lang, t, h=3) %}
+<div class="start-acc">
+  {%- for g in o.groups %}
+  <details class="start-row" name="groups-{{ o.key }}"{% if loop.first %} open{% endif %}>
+    <summary>
+      <img src="{{ g.image }}" alt="" loading="lazy" width="444" height="296">
+      <span><h{{ h }} class="start-name">{{ G[g.key] }}</h{{ h }}><small>{{ g.count }} {% if g.count == 1 %}{{ t.c.route }}{% else %}{{ t.c.routes }}{% endif %} · {% if g.daysMin == g.daysMax %}{{ g.daysMin }}{% else %}{{ g.daysMin }}–{{ g.daysMax }}{% endif %} {{ t.c.days }} · <span class="nw">{{ t.c.from }} {{ g.minPrice | usd }}</span></small></span>
+    </summary>
+    <div class="start-in start-tours">
+      {{ cards(g.tours, lang, t, h + 1) }}
+    </div>
+  </details>
   {%- endfor %}
-</nav>
+</div>
 {% endmacro %}
 
 {#- "No incluido" (tarjetas con icono e importe) y "Qué llevar" (filas con icono), como en la landing. -#}

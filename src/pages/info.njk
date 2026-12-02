@@ -6,17 +6,15 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
-{%- from "parts.njk" import blocks -%}
+{%- from "parts.njk" import blocks, pageHero -%}
 {%- set t = ui[p.lang] -%}
-<header class="page-head">
-  <div class="wrap">
+{% call pageHero(p.banner) %}
     <nav class="crumbs" aria-label="breadcrumb">
       <a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a>
       {%- if p.key == 'how-to-arrive-tupiza' or p.key == 'bassic-accommodation' %}<a href="{{ '/faqs/' | loc(p.lang) }}">{{ t.nav.plan }}</a>{% endif %}
     </nav>
     <h1>{{ p.title }}</h1>
-  </div>
-</header>
+{% endcall %}
 
 <section class="band">
   <div class="wrap narrow article">

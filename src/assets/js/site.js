@@ -19,9 +19,9 @@
     nav.querySelectorAll('details.dd > summary').forEach((s) => s.addEventListener('click', (e) => { if (wide.matches) e.preventDefault(); }));
   }
 
-  // ── Portada: el menú empieza transparente sobre el banner y se oscurece al bajar ──
-  const hdr = document.querySelector('.k-home .hdr');
-  const hero = document.querySelector('.k-home .hero');
+  // ── Páginas con banner (el body lleva has-hero): el menú empieza transparente sobre la foto y se oscurece al bajar ──
+  const hdr = document.querySelector('.has-hero .hdr');
+  const hero = document.querySelector('.k-home .hero, .page-hero');
   if (hdr && hero) {
     let waiting = false;
     const paint = () => {
@@ -34,6 +34,46 @@
     paint();
   }
 
+  // ── Acordeones: al abrir una fila se cierra la que estaba abierta y todo sube; si el título de la nueva
+  //    quedó tapado por el menú o fuera de la vista, la página se acomoda para dejarlo arriba ──
+  document.querySelectorAll('details.start-row').forEach((row) => {
+    // Solo cuando la abre la persona (clic o teclado), no al cargar la página.
+    let byUser = false;
+    row.querySelector('summary').addEventListener('click', () => { byUser = true; });
+    row.addEventListener('toggle', () => {
+      if (!byUser) return;
+      byUser = false;
+      // Lo que tapa arriba: el menú y, donde lo hay, el sub-menú de pastillas.
+      const covered = [document.querySelector('.hdr'), document.querySelector('.pick')].reduce((h, el) => h + (el ? el.offsetHeight : 0), 0);
+      if (row.open && row.getBoundingClientRect().top < covered) row.scrollIntoView({ block: 'start' });
+    });
+  });
+
+  // ── Página del salar: cada pastilla del sub-menú muestra los tours de un punto de partida y oculta los de los otros.
+  //    La dirección guarda el elegido (/salar-de-uyuni/#from-uyuni), así un enlace desde otra página abre ese bloque ──
+  const pick = document.querySelector('.pick');
+  const links = pick ? [...pick.querySelectorAll('a[href^="#"]')] : [];
+  const panels = links.map((a) => document.getElementById(a.hash.slice(1)));
+  if (links.length && panels.every(Boolean)) {
+    const show = (i, scroll) => {
+      links.forEach((a, n) => { if (n === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      panels.forEach((p, n) => p.classList.toggle('on', n === i));
+      if (scroll) panels[i].scrollIntoView({ block: 'start' });
+    };
+    const fromHash = () => links.findIndex((a) => a.hash === window.location.hash);
+    links.forEach((a, i) => a.addEventListener('click', (e) => {
+      e.preventDefault();
+      // Si ya se había bajado por la lista (el bloque a la vista pasa por debajo de la barra), el nuevo se muestra desde su inicio.
+      const seen = panels.find((p) => p.classList.contains('on'));
+      const scrolled = seen && seen.getBoundingClientRect().top < pick.getBoundingClientRect().bottom - 1;
+      show(i, scrolled);
+      window.history.replaceState(null, '', a.hash);
+    }));
+    window.addEventListener('hashchange', () => { const i = fromHash(); if (i >= 0) show(i, true); });
+    const first = fromHash();
+    if (first >= 0) show(first, true);
+  }
+
   // ── Idioma: el desplegable se cierra al tocar fuera o con Escape ──
   const lang = document.querySelector('details.lang');
   if (lang) {
@@ -42,7 +82,8 @@
   }
 
   // ── Precios y reserva ──────────────────────────────────
-  const usd = (n) => 'US$' + Number(n).toLocaleString('en-US');
+  // El mismo formato que el filtro usd de eleventy.config.js: "USD 297", con un espacio que no parte línea.
+  const usd = (n) => 'USD\u00a0' + Number(n).toLocaleString('en-US');
   const box = document.querySelector('[data-booking]');
   if (box) {
     const totalEl = box.querySelector('[data-total]');

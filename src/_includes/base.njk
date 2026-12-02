@@ -27,7 +27,7 @@
 <link rel="stylesheet" href="/assets/css/site.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="k-{{ p.kind }}" data-close="{{ t.tour.close }}" data-prev="{{ t.tour.prev }}" data-next="{{ t.tour.next }}">
+<body class="k-{{ p.kind }}{% if p.banner %} has-hero{% endif %}" data-close="{{ t.tour.close }}" data-prev="{{ t.tour.prev }}" data-next="{{ t.tour.next }}">
 {% if p.kind == 'tour' or p.kind == 'plan' %}{{ iconSprite | safe }}
 {% endif %}<a class="skip" href="#main">{{ t.c.home }} ↓</a>
 
@@ -38,20 +38,21 @@
     </a>
     <nav class="nav" id="nav" aria-label="{{ t.nav.menu }}">
       <a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a>
+      {#- "Our tours": un desplegable con las cuatro secciones de tours. Cada una lleva a su página.
+          Mientras un idioma no tenga un texto nuevo, usa el inglés. #}
+      {%- set LP = t.hubs.lapaz or ui.en.hubs.lapaz %}
       <details class="dd" open>
-        <summary>{{ t.nav.salar }}</summary>
+        <summary>{{ t.nav.tours or ui.en.nav.tours }}</summary>
         <div class="dd-menu">
-          {%- for o in catalog.origins %}
-          <a href="{{ o.path | loc(p.lang) }}">{{ t.origins[o.key].nav }} <small>{{ o.count }}</small></a>
-          {%- endfor %}
-          <a href="{{ '/salar-de-uyuni/' | loc(p.lang) }}">{{ t.nav.allSalar }}</a>
+          <a href="{{ '/salar-de-uyuni/' | loc(p.lang) }}">{{ t.salar.title }}</a>
+          <a href="{{ '/tours-in-tupiza/' | loc(p.lang) }}">{{ t.hubs.tupiza.title }}</a>
+          <a href="{{ '/tours-in-la-paz/' | loc(p.lang) }}">{{ LP.title }}</a>
+          <a href="{{ '/around-bolivia/' | loc(p.lang) }}">{{ t.hubs.bolivia.title }}</a>
         </div>
       </details>
-      <a href="{{ '/tours-in-tupiza/' | loc(p.lang) }}">{{ t.nav.tupiza }}</a>
-      <a href="{{ '/tours-in-la-paz/' | loc(p.lang) }}">La Paz</a>
-      <a href="{{ '/around-bolivia/' | loc(p.lang) }}">{{ t.nav.bolivia }}</a>
       <a href="{{ '/our-hotels/' | loc(p.lang) }}">{{ t.nav.hotels }}</a>
       <a href="{{ '/faqs/' | loc(p.lang) }}">{{ t.nav.plan }}</a>
+      <a href="{{ '/contact-us/' | loc(p.lang) }}">{{ t.nav.contact }}</a>
     </nav>
     <details class="lang">
       <summary aria-label="{{ t.nav.lang }}">

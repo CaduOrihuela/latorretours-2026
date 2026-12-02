@@ -6,15 +6,15 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
-{%- from "parts.njk" import reviewsIntro, cards, rating, reviewsWidget, icon, infoCards -%}
+{%- from "parts.njk" import reviewsIntro, cards, rating, reviewsWidget, icon, infoCards, pageHero -%}
 {%- set t = ui[p.lang] -%}
 {%- set T = t.tour -%}
 {%- set tour = p.tour -%}
 {%- set c = p.c -%}
 {%- set first = c.modes[0] -%}
 <article class="tour">
-  <header class="page-head">
-    <div class="wrap">
+  {#- Banner con la foto del tour (la misma de la web actual): ruta de migas, título y etiquetas. #}
+  {% call pageHero(p.banner) %}
       <nav class="crumbs" aria-label="breadcrumb">
         <a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a>
         {%- if tour.section == 'salar' %}
@@ -32,6 +32,10 @@ layout: base.njk
         {%- if p.origin %}<span class="chip">{{ t.origins[p.origin.key].nav }}</span>{% endif %}
         {%- if tour.tag %}<span class="chip chip-alt">{{ t.tags[tour.tag] }}</span>{% endif %}
       </div>
+  {% endcall %}
+  {#- Bajo el banner, en una franja blanca: la nota, el precio desde y los datos del tour. #}
+  <div class="page-head tour-head">
+    <div class="wrap">
       {{ rating(site, t, p.lang) }}
       <p class="head-price"><small>{{ t.c.from }}</small> <strong>{{ tour.minPrice | usd }}</strong> <small>{{ t.c.perPerson }}</small></p>
       {%- if c.facts.length %}
@@ -42,7 +46,7 @@ layout: base.njk
       </ul>
       {%- endif %}
     </div>
-  </header>
+  </div>
 
   <div class="wrap tour-grid">
     {%- if c.gallery.length %}

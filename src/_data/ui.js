@@ -2,7 +2,8 @@
 // En las frases, {v} {n} {p} {t} {a} son huecos que rellenan las plantillas.
 export default {
   en: {
-    nav: { salar: 'Salar de Uyuni', tupiza: 'Tupiza', bolivia: 'Bolivia tailor-made', hotels: 'Our hotels', plan: 'FAQs', book: 'Book', menu: 'Menu', close: 'Close', contact: 'Contact', terms: 'Terms and conditions', privacy: 'Privacy policy', allSalar: 'All Salar de Uyuni tours', lang: 'Language' },
+    // tours es la entrada del menú que despliega todos los tours; all, el enlace "ver todos" de cada grupo en el teléfono.
+    nav: { tours: 'Our tours', salar: 'Salar de Uyuni', tupiza: 'Tupiza', bolivia: 'Bolivia tailor-made', hotels: 'Our hotels', plan: 'FAQs', book: 'Book', menu: 'Menu', close: 'Close', contact: 'Contact', terms: 'Terms and conditions', privacy: 'Privacy policy', allSalar: 'All Salar de Uyuni tours', lang: 'Language' },
     origins: {
       tupiza: { name: 'Tupiza', nav: 'From Tupiza', title: 'Salar de Uyuni from Tupiza', lead: 'Routes that leave from Tupiza, cross the Lípez highlands, and finish on the salt flat.' },
       uyuni: { name: 'Uyuni', nav: 'From Uyuni', title: 'Salar de Uyuni from Uyuni', lead: 'Routes that leave from Uyuni and return there or continue to San Pedro de Atacama.' },
@@ -52,7 +53,9 @@ export default {
       lapazTitle: 'Short trips from La Paz', lapazText: 'A full-day city tour, two days at Tiwanaku and Lake Titicaca, or two days in Sajama National Park.',
       boliviaTitle: 'Bolivia tailor-made', boliviaText: 'Private trips of 10 and 18 days across the Altiplano, colonial cities, and Lake Titicaca.',
     },
-    salar: { title: 'Salar de Uyuni tours', desc: 'All our 4x4 routes to the Salar de Uyuni, grouped by where they start: Tupiza, Uyuni, or San Pedro de Atacama.', lead: 'Eleven routes, grouped by where you start.', compare: 'Compare routes', colRoute: 'Route', colDays: 'Days', colType: 'Type', colFrom: 'From' },
+    salar: { title: 'Salar de Uyuni tours', desc: 'All our 4x4 routes to the Salar de Uyuni, grouped by where they start: Tupiza, Uyuni, or San Pedro de Atacama.', lead: '{n} routes, grouped by where you start.',
+      // Bloques en que se reparten los tours de un origen con muchas rutas (Tupiza). La clave es el group de scripts/pages.mjs.
+      groups: { classic: 'Classic and extended routes', volcano: 'With a volcano climb', atacama: 'Combined with San Pedro de Atacama' } },
     tour: {
       itinerary: 'Itinerary', route: 'Route', gallery: 'Photos', prices: 'Prices', shared: 'Shared tour', private: 'Private tour', travellers: 'Group size', total: 'Per person', book: 'Book this tour', ask: 'Ask on WhatsApp', seePrices: 'See prices',
       notIncluded: 'Not included', bring: 'What to bring', reviews: 'Reviews', more: 'More tours', map: 'Route map', photo: 'Photo',
@@ -132,7 +135,7 @@ export default {
       lapazTitle: 'Viajes cortos desde La Paz', lapazText: 'Un city tour de día completo, dos días en Tiwanaku y el lago Titicaca, o dos días en el Parque Nacional Sajama.',
       boliviaTitle: 'Bolivia a medida', boliviaText: 'Viajes privados de 10 y 18 días por el Altiplano, las ciudades coloniales y el lago Titicaca.',
     },
-    salar: { title: 'Tours al Salar de Uyuni', desc: 'Todas nuestras rutas en 4x4 al Salar de Uyuni, agrupadas según dónde empiezan: Tupiza, Uyuni o San Pedro de Atacama.', lead: 'Once rutas, agrupadas según dónde empiezas.', compare: 'Comparar rutas', colRoute: 'Ruta', colDays: 'Días', colType: 'Tipo', colFrom: 'Desde' },
+    salar: { title: 'Tours al Salar de Uyuni', desc: 'Todas nuestras rutas en 4x4 al Salar de Uyuni, agrupadas según dónde empiezan: Tupiza, Uyuni o San Pedro de Atacama.', lead: '{n} rutas, agrupadas según dónde empiezas.' },
     tour: {
       itinerary: 'Itinerario', route: 'Ruta', gallery: 'Fotos', prices: 'Precios', shared: 'Tour compartido', private: 'Tour privado', travellers: 'Número de personas', total: 'Por persona', book: 'Reservar este tour', ask: 'Preguntar por WhatsApp', seePrices: 'Ver precios',
       notIncluded: 'No incluido', bring: 'Qué llevar', reviews: 'Reseñas', more: 'Más tours', map: 'Mapa de la ruta', photo: 'Foto',
@@ -197,7 +200,7 @@ export default {
       lapazTitle: 'Viagens curtas saindo de La Paz', lapazText: 'Um city tour de dia inteiro, dois dias em Tiwanaku e no lago Titicaca, ou dois dias no Parque Nacional Sajama.',
       boliviaTitle: 'Bolívia sob medida', boliviaText: 'Viagens privativas de 10 e 18 dias pelo Altiplano, cidades coloniais e lago Titicaca.',
     },
-    salar: { title: 'Tours ao Salar de Uyuni', desc: 'Todos os nossos roteiros em 4x4 ao Salar de Uyuni, agrupados por onde começam: Tupiza, Uyuni ou San Pedro de Atacama.', lead: 'Onze roteiros, agrupados por onde você começa.', compare: 'Comparar roteiros', colRoute: 'Roteiro', colDays: 'Dias', colType: 'Tipo', colFrom: 'A partir de' },
+    salar: { title: 'Tours ao Salar de Uyuni', desc: 'Todos os nossos roteiros em 4x4 ao Salar de Uyuni, agrupados por onde começam: Tupiza, Uyuni ou San Pedro de Atacama.', lead: '{n} roteiros, agrupados por onde você começa.' },
     tour: {
       itinerary: 'Itinerário', route: 'Rota', gallery: 'Fotos', prices: 'Preços', shared: 'Tour compartilhado', private: 'Tour privativo', travellers: 'Número de pessoas', total: 'Por pessoa', book: 'Reservar este tour', ask: 'Perguntar pelo WhatsApp', seePrices: 'Ver preços',
       notIncluded: 'Não incluído', bring: 'O que levar', reviews: 'Avaliações', more: 'Mais tours', map: 'Mapa da rota', photo: 'Foto',
@@ -262,7 +265,7 @@ export default {
       lapazTitle: 'Courts séjours au départ de La Paz', lapazText: 'Une visite de la ville sur une journée, deux jours à Tiwanaku et au lac Titicaca, ou deux jours dans le parc national Sajama.',
       boliviaTitle: 'Bolivie sur mesure', boliviaText: 'Voyages privés de 10 et 18 jours à travers l’Altiplano, les villes coloniales et le lac Titicaca.',
     },
-    salar: { title: 'Circuits au Salar d’Uyuni', desc: 'Tous nos itinéraires en 4x4 au Salar d’Uyuni, regroupés selon leur point de départ : Tupiza, Uyuni ou San Pedro de Atacama.', lead: 'Onze itinéraires, regroupés selon votre point de départ.', compare: 'Comparer les itinéraires', colRoute: 'Itinéraire', colDays: 'Jours', colType: 'Type', colFrom: 'À partir de' },
+    salar: { title: 'Circuits au Salar d’Uyuni', desc: 'Tous nos itinéraires en 4x4 au Salar d’Uyuni, regroupés selon leur point de départ : Tupiza, Uyuni ou San Pedro de Atacama.', lead: '{n} itinéraires, regroupés selon votre point de départ.' },
     tour: {
       itinerary: 'Itinéraire', route: 'Parcours', gallery: 'Photos', prices: 'Tarifs', shared: 'Circuit partagé', private: 'Circuit privé', travellers: 'Nombre de personnes', total: 'Par personne', book: 'Réserver ce circuit', ask: 'Demander sur WhatsApp', seePrices: 'Voir les tarifs',
       notIncluded: 'Non inclus', bring: 'À emporter', reviews: 'Avis', more: 'Autres circuits', map: 'Carte du parcours', photo: 'Photo',
@@ -327,7 +330,7 @@ export default {
       lapazTitle: 'Brevi viaggi da La Paz', lapazText: 'Un city tour di un’intera giornata, due giorni a Tiwanaku e al lago Titicaca, oppure due giorni nel Parco Nazionale Sajama.',
       boliviaTitle: 'Bolivia su misura', boliviaText: 'Viaggi privati di 10 e 18 giorni tra l’Altiplano, le città coloniali e il lago Titicaca.',
     },
-    salar: { title: 'Tour al Salar de Uyuni', desc: 'Tutti i nostri itinerari in 4x4 al Salar de Uyuni, raggruppati per punto di partenza: Tupiza, Uyuni o San Pedro de Atacama.', lead: 'Undici itinerari, raggruppati per punto di partenza.', compare: 'Confronta gli itinerari', colRoute: 'Itinerario', colDays: 'Giorni', colType: 'Tipo', colFrom: 'Da' },
+    salar: { title: 'Tour al Salar de Uyuni', desc: 'Tutti i nostri itinerari in 4x4 al Salar de Uyuni, raggruppati per punto di partenza: Tupiza, Uyuni o San Pedro de Atacama.', lead: '{n} itinerari, raggruppati per punto di partenza.' },
     tour: {
       itinerary: 'Itinerario', route: 'Percorso', gallery: 'Foto', prices: 'Prezzi', shared: 'Tour condiviso', private: 'Tour privato', travellers: 'Numero di persone', total: 'A persona', book: 'Prenota questo tour', ask: 'Chiedi su WhatsApp', seePrices: 'Vedi i prezzi',
       notIncluded: 'Non incluso', bring: 'Cosa portare', reviews: 'Recensioni', more: 'Altri tour', map: 'Mappa del percorso', photo: 'Foto',

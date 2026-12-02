@@ -6,15 +6,13 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
-{%- from "parts.njk" import infoCards -%}
+{%- from "parts.njk" import infoCards, pageHero -%}
 {%- set t = ui[p.lang] -%}
-<header class="page-head">
-  <div class="wrap">
+{% call pageHero(p.banner) %}
     <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
     <h1>{{ t.plan.title }}</h1>
     <p class="lead">{{ t.plan.lead }}</p>
-  </div>
-</header>
+{% endcall %}
 
 <section class="band">
   <div class="wrap">

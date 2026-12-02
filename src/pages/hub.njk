@@ -6,17 +6,15 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
-{%- from "parts.njk" import cards -%}
+{%- from "parts.njk" import cards, pageHero -%}
 {%- set t = ui[p.lang] -%}
 {#- Mientras un idioma no tenga el texto de una página nueva (La Paz, Our hotels), usa el inglés. -#}
 {%- set H = t.hubs[p.hub] or ui.en.hubs[p.hub] -%}
-<header class="page-head">
-  <div class="wrap">
+{% call pageHero(p.banner) %}
     <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
     <h1>{{ H.title }}</h1>
     <p class="lead">{{ H.lead }}</p>
-  </div>
-</header>
+{% endcall %}
 
 <section class="band">
   <div class="wrap">

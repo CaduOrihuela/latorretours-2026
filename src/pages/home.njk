@@ -10,8 +10,8 @@ layout: base.njk
 {%- set t = ui[p.lang] -%}
 {%- set H = t.home -%}
 <section class="hero">
-  {#- Banner provisional: Isla Incahuasi, el mismo de la web actual. Se cambiará por una foto del salar seco con hexágonos. #}
-  <img class="hero-img" src="/assets/img/hero-incahuasi.jpg" alt="" width="2048" height="744" fetchpriority="high">
+  {#- Banner provisional: Isla Incahuasi, el mismo de la web actual (banners.js). Se cambiará por una foto del salar seco con hexágonos. #}
+  <img class="hero-img" src="{{ p.banner }}" alt="" width="2048" height="744" fetchpriority="high">
   <div class="wrap hero-in">
     <h1>{% if H.h1Top %}<span class="eyebrow">{{ H.h1Top }}</span> {% endif %}{{ H.h1 }}</h1>
     <p class="lead">{{ H.lead }}</p>
@@ -58,8 +58,8 @@ layout: base.njk
 <section class="band band-alt">
   <div class="wrap">
     <h2>{{ H.starTitle }}</h2>
-    {#- Tres rutas clásicas, una por punto de partida. #}
-    <div class="features features-3">
+    {#- Tres rutas clásicas, una por punto de partida. features-tours les da el mismo ritmo de espacios que a las tarjetas de tour. #}
+    <div class="features features-3 features-tours">
       {%- for it in p.classics %}
       {%- set c = it.tour.i18n[p.lang] %}
       <a class="feature" href="{{ it.tour.path | loc(p.lang) }}">

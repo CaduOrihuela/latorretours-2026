@@ -21,18 +21,20 @@ export const LANGS = [
 // origin: tupiza | uyuni | san-pedro (solo tours del salar)
 // tag: standard | volcano | long (solo tours del salar)
 // start / end: ciudad donde empieza y termina, cuando el título de la web actual lo dice
+// group: classic | volcano | atacama (solo tours del salar que salen de Tupiza): bloque en el que aparece en los listados
+// unlisted: true = la ficha sigue existiendo en su dirección de siempre, pero el tour no sale en listados, menús ni conteos
 export const PAGES = [
   { path: '/', type: 'home' },
 
   { path: '/salar-de-uyuni/', type: 'hub', section: 'salar' },
-  { path: '/salar-de-uyuni/4-days-tupiza-uyuni/', type: 'tour', section: 'salar', origin: 'tupiza', tag: 'standard', days: 4, star: true, start: 'Tupiza', end: 'Uyuni' },
-  { path: '/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/', type: 'tour', section: 'salar', origin: 'tupiza', tag: 'long', days: 5, start: 'Tupiza', end: 'Uyuni' },
-  { path: '/salar-de-uyuni/6-day-trip-tupiza-uyuni-full-lipez-tour/', type: 'tour', section: 'salar', origin: 'tupiza', tag: 'long', days: 6, start: 'Tupiza', end: 'Uyuni' },
-  { path: '/salar-de-uyuni/6-days-tupiza-san-pedro-atacama-uyuni/', type: 'tour', section: 'salar', origin: 'tupiza', tag: 'long', days: 6, start: 'Tupiza', end: 'Uyuni' },
-  { path: '/salar-de-uyuni/5-days-tupiza-uyuni-uturuncu/', type: 'tour', section: 'salar', origin: 'tupiza', tag: 'volcano', days: 5, start: 'Tupiza', end: 'Uyuni' },
-  { path: '/salar-de-uyuni/5-days-tupiza-uyuni-licancabur/', type: 'tour', section: 'salar', origin: 'tupiza', tag: 'volcano', days: 5, start: 'Tupiza', end: 'Uyuni' },
-  { path: '/salar-de-uyuni/5-days-tupiza-uyuni-tunupa/', type: 'tour', section: 'salar', origin: 'tupiza', tag: 'volcano', days: 5, start: 'Tupiza', end: 'Uyuni' },
-  { path: '/salar-de-uyuni/7-days-tupiza-uyuni-climbing-lovers/', type: 'tour', section: 'salar', origin: 'tupiza', tag: 'volcano', days: 7, start: 'Tupiza', end: 'Uyuni' },
+  { path: '/salar-de-uyuni/4-days-tupiza-uyuni/', type: 'tour', section: 'salar', origin: 'tupiza', group: 'classic', tag: 'standard', days: 4, star: true, start: 'Tupiza', end: 'Uyuni' },
+  { path: '/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/', type: 'tour', section: 'salar', origin: 'tupiza', group: 'classic', tag: 'long', days: 5, start: 'Tupiza', end: 'Uyuni' },
+  { path: '/salar-de-uyuni/6-day-trip-tupiza-uyuni-full-lipez-tour/', type: 'tour', section: 'salar', origin: 'tupiza', group: 'classic', tag: 'long', days: 6, start: 'Tupiza', end: 'Uyuni' },
+  { path: '/salar-de-uyuni/6-days-tupiza-san-pedro-atacama-uyuni/', type: 'tour', section: 'salar', origin: 'tupiza', group: 'atacama', tag: 'long', days: 6, start: 'Tupiza', end: 'Uyuni' },
+  { path: '/salar-de-uyuni/5-days-tupiza-uyuni-uturuncu/', type: 'tour', section: 'salar', origin: 'tupiza', group: 'volcano', tag: 'volcano', days: 5, start: 'Tupiza', end: 'Uyuni' },
+  { path: '/salar-de-uyuni/5-days-tupiza-uyuni-licancabur/', type: 'tour', section: 'salar', origin: 'tupiza', group: 'volcano', tag: 'volcano', days: 5, start: 'Tupiza', end: 'Uyuni' },
+  { path: '/salar-de-uyuni/5-days-tupiza-uyuni-tunupa/', type: 'tour', section: 'salar', origin: 'tupiza', group: 'volcano', tag: 'volcano', days: 5, start: 'Tupiza', end: 'Uyuni' },
+  { path: '/salar-de-uyuni/7-days-tupiza-uyuni-climbing-lovers/', type: 'tour', section: 'salar', origin: 'tupiza', tag: 'volcano', unlisted: true, days: 7, start: 'Tupiza', end: 'Uyuni' },
   { path: '/salar-de-uyuni/3-days-uyuni-uyuni/', type: 'tour', section: 'salar', origin: 'uyuni', tag: 'standard', days: 3, start: 'Uyuni', end: 'Uyuni' },
   { path: '/salar-de-uyuni/3-days-uyuni-san-pedro/', type: 'tour', section: 'salar', origin: 'uyuni', tag: 'standard', days: 3, start: 'Uyuni', end: 'San Pedro de Atacama' },
   { path: '/salar-de-uyuni/3-days-san-pedro-uyuni/', type: 'tour', section: 'salar', origin: 'san-pedro', tag: 'standard', days: 3, start: 'San Pedro de Atacama', end: 'Uyuni' },
