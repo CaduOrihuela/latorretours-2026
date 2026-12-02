@@ -227,7 +227,9 @@ body.menu-open { overflow: hidden; }
 /* Instagram: aire entre el título y el recuadro de fotos. */
 .lightwidget-widget { display: block; margin-top: 14px; }
 /* Aire entre el título (y su frase) y el recuadro de reseñas. */
-[class^="elfsight-app"] { margin-top: 30px; }
+/* El widget de reseñas hereda los estilos de la página. El "overflow-wrap: anywhere" del body deja que sus números
+   (4.8 junto a All Reviews, Google…) se partan letra por letra cuando falta ancho, como en el teléfono: aquí se anula. */
+[class^="elfsight-app"] { margin-top: 30px; overflow-wrap: normal; }
 /* Punto de partida y "por qué empezar ahí", en acordeón: una fila por lugar con su foto y su precio.
    Al tocarla se despliegan sus razones y el botón a sus rutas; la abierta lleva el borde naranja. */
 .start-acc { display: grid; gap: 10px; }
