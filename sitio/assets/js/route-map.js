@@ -1,4 +1,4 @@
-// Mapa de ruta de una ficha de tour, enlazado con el itinerario.
+// Mapa de ruta de una ficha de tour. Lo manejan los bloques de día; leer el itinerario no lo mueve.
 // Los datos (tramos y paradas) están en /assets/maps/<clave del tour>.json y salen del mapa que el dueño dibujó en
 // Google My Maps (cada archivo dice en "source" si algún tramo se corrigió después).
 // Los bloques de día (el resumen de cada día, debajo del mapa) y la clave de íconos ya vienen escritos en la página
@@ -208,24 +208,18 @@
       fit(active ? boundsOf(active) : all);
     };
 
-    // Enlace con el itinerario.
-    // Del itinerario al mapa: abrir un día lo resalta; cerrarlo vuelve a la ruta entera.
-    let quiet = false; // verdadero mientras es el mapa quien abre un día del itinerario
-    blocks.forEach((d, i) => d.addEventListener('toggle', () => {
-      if (quiet) return;
-      if (d.open) show(i + 1); else if (active === i + 1) show(0);
-    }));
-    // Del mapa al itinerario: tocar un bloque de día, o su tramo en el mapa, lo resalta y abre ese día. Tocarlo otra vez
-    // vuelve a la ruta entera. La página no baja al itinerario, que está debajo del mapa: se queda donde está.
+    // Enlace con el itinerario: va en un solo sentido, del mapa al itinerario. Abrir o cerrar un día al leer el itinerario
+    // NO mueve el mapa (así lo pidió el dueño): el mapa solo cambia con los bloques de día o con sus tramos.
+    // Tocar un bloque de día, o su tramo en el mapa, lo resalta y abre ese día. Tocarlo otra vez vuelve a la ruta entera.
+    // La página no baja al itinerario, que está debajo del mapa: se queda donde está.
     const root = document.documentElement;
     const pick = (block, reveal) => {
       const next = active === block ? 0 : block;
       const day = blocks[next - 1];
       if (day && !day.open) {
-        quiet = true;
         root.dataset.quietItinerary = '1'; // site.js no mueve la página mientras dure
         day.open = true;
-        setTimeout(() => { quiet = false; delete root.dataset.quietItinerary; }, 250);
+        setTimeout(() => { delete root.dataset.quietItinerary; }, 250);
       }
       show(next);
       // Los bloques de día van debajo del mapa: si al tocar uno el mapa quedó tapado por arriba, la página sube hasta él
