@@ -266,10 +266,20 @@ function withDiffs(group) {
   return group;
 }
 
+// Datos de cada bloque del itinerario: los de tourDays.json (el bloque de día de cada ficha: título, resumen y altura
+// de la noche; lo escribe scripts/maps/merge.py) más los de facts.js (lo que ha dado el dueño), que mandan.
+const tourDays = read(join(ROOT, 'src', '_data', 'tourDays.json'));
+function tourFacts(key) {
+  const f = facts[key] || {};
+  const extra = (tourDays[key] || {}).days;
+  if (!extra) return f;
+  return { ...f, days: extra.map((d, i) => ({ ...d, ...((f.days || [])[i] || {}) })) };
+}
+
 function tourLang(p, lang) {
   const T = ui[lang].tour;
   const key = fileKey(p.path);
-  const f = facts[key] || {};
+  const f = tourFacts(key);
   const data = load(lang, key);
   // Un tour que todavía no tiene archivo en este idioma muestra el inglés: sus títulos llevan las mayúsculas del inglés.
   const tl = existsSync(file(FOLDER[lang] || lang, key)) ? lang : 'en';

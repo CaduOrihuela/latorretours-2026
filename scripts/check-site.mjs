@@ -2,14 +2,15 @@
 // Uso: npm run build && node scripts/check-site.mjs
 
 import { readFile, readdir, access } from 'node:fs/promises';
-import { dirname, join } from 'node:path';
+import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
 import { LANGS, PAGES } from './pages.mjs';
 import { yearsRunning } from './format.mjs';
 import site from '../src/_data/site.js';
 
-const DIST = join(dirname(fileURLToPath(import.meta.url)), '..', process.env.OUT_DIR || 'dist');
+// OUT_DIR puede ser una ruta completa (por ejemplo, una carpeta temporal fuera del proyecto).
+const DIST = resolve(dirname(fileURLToPath(import.meta.url)), '..', process.env.OUT_DIR || 'dist');
 // Si el sitio se generó para una subruta, los enlaces internos empiezan por ella.
 const BASE = (process.env.PATH_PREFIX || '/').replace(/\/$/, '');
 const exists = (p) => access(p).then(() => true, () => false);
@@ -57,14 +58,15 @@ for (const file of files) {
   if (html.includes('wp-content')) errors.push(`${rel}: referencia a wp-content`);
   const text = $('body').text();
   for (const re of FORBIDDEN) { const m = text.match(re); if (m) errors.push(`${rel}: texto vetado "${m[0]}"`); }
-  // Ficha con mapa de ruta: sus datos existen, su leyenda solo nombra días del itinerario y conserva la imagen de respaldo.
+  // Ficha con mapa de ruta: sus datos existen, hay un bloque de día por cada bloque del itinerario y, si la ficha tenía
+  // imagen de ruta, sigue ahí como respaldo.
   const mapBox = $('[data-route-map]');
   if (mapBox.length) {
     if (!(await exists(join(DIST, 'assets', 'maps', mapBox.attr('data-key') + '.json')))) errors.push(`${rel}: faltan los datos del mapa de ruta`);
-    if (!$('.map-fallback').length) errors.push(`${rel}: el mapa de ruta no tiene imagen de respaldo`);
+    if ($('.route-img').length && !$('.map-fallback').length) errors.push(`${rel}: la imagen de ruta no quedó como respaldo del mapa`);
     const blocks = $('.t-itin details.day').length;
     const dayCards = $('[data-day-cards] [data-block]');
-    if (!dayCards.length) errors.push(`${rel}: el mapa de ruta no tiene bloques de día`);
+    if (dayCards.length !== blocks) errors.push(`${rel}: hay ${dayCards.length} bloques de día y ${blocks} bloques en el itinerario`);
     dayCards.each((_, b) => { if (!(Number($(b).attr('data-block')) <= blocks)) errors.push(`${rel}: un bloque de día del mapa nombra un día que no está en el itinerario`); });
   }
   const refs = new Set([...$('a[href^="/"]').map((_, a) => $(a).attr('href')).get(), ...$('img[src^="/"], script[src^="/"], link[rel="stylesheet"][href^="/"]').map((_, e) => $(e).attr('src') || $(e).attr('href')).get()]);

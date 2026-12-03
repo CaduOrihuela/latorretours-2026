@@ -78,15 +78,20 @@ layout: base.njk
       <a class="route-img{% if tour.map %} map-fallback{% endif %}" href="{{ c.routeImage.src }}"><img src="{{ c.routeImage.src }}" alt="{{ T.map }}" loading="lazy"></a>
       {%- endif %}
       {%- if tour.map %}
-      {#- Un bloque por día, con el resumen del día (facts.js) y el color que ese día tiene en el itinerario (dc0…).
+      {#- Un bloque por cada bloque del itinerario (un día o, en los tours de Tupiza, una opción), con su resumen (facts.js)
+          y el color que tiene en el itinerario (dc0…).
           Van debajo del mapa. Al tocar uno, el mapa resalta ese día y se abre en el itinerario (route-map.js). #}
-      <ol class="day-cards" data-day-cards>
-        {%- for n in tour.map.blocks %}
-        {%- set s = c.itinerary[n - 1] %}
+      {#- Con más de ocho bloques (tours largos), en pantallas anchas los bloques van en una fila con flechas en vez de
+          llenar varias filas. #}
+      {%- set longTour = c.itinerary.length > 8 %}
+      <div class="day-cards-box"{% if longTour %} data-carousel data-prev="{{ dayHint.prev or ui.en.tour.dayHint.prev }}" data-next="{{ dayHint.next or ui.en.tour.dayHint.next }}"{% endif %}>
+      <ol class="day-cards{% if longTour %} day-cards--row{% endif %}" data-day-cards data-strip>
+        {%- for s in c.itinerary %}
+        {%- set n = loop.index %}
         <li>
           <button type="button" class="day-card dc{{ (n - 1) % 7 }}" data-block="{{ n }}" aria-pressed="false">
             <span class="day-card-n" aria-hidden="true">{% if n < 10 %}0{% endif %}{{ n }}</span>
-            <span class="day-card-t"><span class="sr">{{ t.c.day | capitalize }} {{ n }}: </span>{{ s.card.title }}</span>
+            <span class="day-card-t">{% if s.n %}<span class="sr">{{ t.c.day | capitalize }} {{ n }}: </span>{% endif %}{{ s.card.title }}</span>
             {%- if s.card.text %}<span class="day-card-x">{{ s.card.text }}</span>{% endif %}
             {%- if s.card.foot.length %}
             <span class="day-card-f">{% for ft in s.card.foot %}<span>{{ icon(ft.icon) }}{{ ft.text }}</span>{% endfor %}</span>
@@ -95,6 +100,7 @@ layout: base.njk
         </li>
         {%- endfor %}
       </ol>
+      </div>
       {#- Qué hacer con los bloques: tocar uno (y, en el teléfono, deslizar la fila). Solo se ve con el mapa cargado. #}
       <p class="day-hint"><span class="day-hint-swipe">{{ dayHint.swipe }}</span><span class="day-hint-click">{{ dayHint.click }}</span></p>
       {%- endif %}

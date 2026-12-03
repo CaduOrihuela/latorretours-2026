@@ -222,13 +222,15 @@
     });
   }));
 
-  // ── Carrusel de fotos (Our hotels): flechas para pasar de una foto a otra; también se desliza con el dedo ──
+  // ── Carrusel (fotos de Our hotels y bloques de día de los tours largos): flechas para pasar de uno a otro;
+  //    también se desliza con el dedo ──
   // Sin JavaScript no hay flechas y la fila de fotos se sigue pudiendo deslizar.
   document.querySelectorAll('[data-carousel]').forEach((box) => {
-    const strip = box.querySelector('.gal');
+    const strip = box.querySelector('[data-strip], .gal');
     const slides = strip ? [...strip.children] : [];
     if (slides.length < 2) return;
-    const L = document.body.dataset;
+    // Los textos de las flechas son los de las fotos, salvo que la caja traiga los suyos (bloques de día de un tour largo).
+    const L = { ...document.body.dataset, ...box.dataset };
     const behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
     const step = () => slides[1].offsetLeft - slides[0].offsetLeft;
     const button = (cls, label, sign, dir) => {
@@ -249,6 +251,7 @@
       next.hidden = strip.scrollLeft > strip.scrollWidth - strip.clientWidth - 4;
     };
     strip.addEventListener('scroll', sync, { passive: true });
+    window.addEventListener('resize', sync);
     sync();
   });
 

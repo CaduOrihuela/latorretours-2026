@@ -80,10 +80,13 @@
       const b = legend.find((x) => Number(x.dataset.block) === block);
       return (b && getComputedStyle(b).getPropertyValue('--dc').trim()) || '#3B82F6';
     };
+    // Se dibujan en el orden del archivo (el último queda encima). Un bloque puede tener varios segmentos; uno con
+    // "flight": true es un vuelo y va en línea fina de puntos, sin borde.
     const segs = data.segments.map((s) => {
-      const casing = L.polyline(s.lines, { color: '#fff', weight: 9, opacity: 0.95, lineJoin: 'round', lineCap: 'round', interactive: false }).addTo(map);
-      const line = L.polyline(s.lines, { color: colorOf(s.block), weight: 5, opacity: 1, lineJoin: 'round', lineCap: 'round' }).addTo(map);
-      return { block: s.block, casing, line };
+      const w = s.flight ? 3 : 5;
+      const casing = L.polyline(s.lines, { color: '#fff', weight: s.flight ? 0 : 9, opacity: 0.95, lineJoin: 'round', lineCap: 'round', interactive: false }).addTo(map);
+      const line = L.polyline(s.lines, { color: colorOf(s.block), weight: w, opacity: 1, lineJoin: 'round', lineCap: 'round', dashArray: s.flight ? '2 9' : null }).addTo(map);
+      return { block: s.block, casing, line, w };
     });
 
     // Paradas y sus nombres. Los nombres van en una capa propia, por encima de las paradas.
@@ -192,7 +195,7 @@
       active = block;
       segs.forEach((s) => {
         const on = !active || s.block === active;
-        s.line.setStyle({ opacity: on ? 1 : 0.28, weight: s.block === active ? 7 : 5 });
+        s.line.setStyle({ opacity: on ? 1 : 0.28, weight: s.block === active ? s.w + 2 : s.w });
         s.casing.setStyle({ opacity: on ? 0.95 : 0.3 });
         if (s.block === active) { s.casing.bringToFront(); s.line.bringToFront(); }
       });

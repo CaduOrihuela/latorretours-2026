@@ -9,11 +9,12 @@ export default {
     distanceKm: 1300,
     // card: el bloque de cada día sobre el mapa de ruta (título y resumen; en: inglés, que vale para los demás idiomas
     // mientras no tengan el suyo). nightAlt: altura del lugar donde se duerme.
-    // Quetena Chico 4,190 m (dato del dueño); Huayllajara y Candelaria, del modelo de elevación SRTM.
+    // Quetena Chico 4,190 m (dato del dueño); Huayllajara (el refugio junto a Laguna Colorada) y Candelaria, del modelo
+    // de elevación SRTM. La tabla común de alturas de las noches está en scripts/maps/alturas.json.
     days: [
       { start: { en: '7:30 am', x: '07:30' }, altitude: 4250, night: 'Quetena', nightAlt: 4190,
         card: { en: ['Tupiza → Quetena', 'Red canyons, El Sillar rock formations, Ciudad del Encanto, gold mining communities'] } },
-      { altitude: 5000, nightNear: 'Laguna Colorada', nightAlt: 4350,
+      { altitude: 5000, nightNear: 'Laguna Colorada', nightAlt: 4300,
         card: { en: ['Quetena → Huayllajara', 'Hot springs, Laguna Verde, Desierto Dalí, Sol de Mañana Geysers, Laguna Colorada'] } },
       { altitude: 4500, night: 'Candelaria', nightAlt: 3700,
         card: { en: ['Siloli Desert → Candelaria', 'Árbol de Piedra, Andean lagoons, Laguna Negra, Salar de Uyuni sunset'] } },

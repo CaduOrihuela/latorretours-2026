@@ -1,0 +1,1126 @@
+{
+ "around-bolivia__10-days-tupiza-la-paz-altiplano-tour": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Tupiza → Quetena",
+      "Red canyons, El Sillar rock formations, Ciudad del Encanto, gold mining communities"
+     ]
+    },
+    "night": "Quetena",
+    "nightAlt": 4190,
+    "altitude": 4250
+   },
+   {
+    "card": {
+     "en": [
+      "Quetena → Villamar",
+      "Hot springs, Desierto Dalí, Laguna Verde, Sol de Mañana Geysers, Laguna Colorada"
+     ]
+    },
+    "night": "Villamar",
+    "nightAlt": 4010,
+    "altitude": 5000
+   },
+   {
+    "card": {
+     "en": [
+      "Villamar → Candelaria",
+      "Valle de Rocas, Italia Perdida, Laguna Catal, Cañón de la Anaconda"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700
+   },
+   {
+    "card": {
+     "en": [
+      "Salt Flat → Garci Mendoza",
+      "Sunrise on the Salar, Incahuasi Island, Ojos de Agua, northern part of the salt flat"
+     ]
+    },
+    "night": "Garci Mendoza",
+    "nightAlt": 3740
+   },
+   {
+    "card": {
+     "en": [
+      "Garci Mendoza → Sajama",
+      "Coipasa viewpoint, Chipaya village, Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon"
+     ]
+    },
+    "night": "Sajama",
+    "nightAlt": 4240
+   },
+   {
+    "card": {
+     "en": [
+      "Sajama National Park",
+      "Huayna Kota lagoon, hot springs, geysers, Huallaqueri viewpoint, queñua forest"
+     ]
+    },
+    "night": "Sajama",
+    "nightAlt": 4240,
+    "altitude": 4410
+   },
+   {
+    "card": {
+     "en": [
+      "Sajama → La Paz",
+      "Curahuara de Carangas colonial church, Rocas Volcánicas, Chullpares de Pataj Chullpa"
+     ]
+    },
+    "night": "La Paz",
+    "nightAlt": 3620
+   },
+   {
+    "card": {
+     "en": [
+      "La Paz city tour",
+      "Mirador Killi Killi, Plaza Murillo, San Francisco, Mercado de las Brujas, Teleférico"
+     ]
+    },
+    "night": "La Paz",
+    "nightAlt": 3620
+   },
+   {
+    "card": {
+     "en": [
+      "La Paz → Copacabana",
+      "Tiwanaku archaeological site, Puerta del Sol, Copacabana Cathedral, the Calvary"
+     ]
+    },
+    "night": "Copacabana",
+    "nightAlt": 3830
+   },
+   {
+    "card": {
+     "en": [
+      "Lake Titicaca → La Paz",
+      "Boat to Isla del Sol, Pilkokaina, Yumani steps, Fountain of Youth, return to La Paz"
+     ]
+    }
+   }
+  ]
+ },
+ "around-bolivia__10-days-tupiza-la-paz-cities-and-nature": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Tupiza → Quetena",
+      "Red canyons, El Sillar rock formations, Ciudad del Encanto, gold mining communities"
+     ]
+    },
+    "night": "Quetena",
+    "nightAlt": 4190,
+    "altitude": 4250
+   },
+   {
+    "card": {
+     "en": [
+      "Quetena → Villamar",
+      "Hot springs, Desierto Dalí, Laguna Verde, Sol de Mañana Geysers, Laguna Colorada"
+     ]
+    },
+    "night": "Villamar",
+    "nightAlt": 4010,
+    "altitude": 5000
+   },
+   {
+    "card": {
+     "en": [
+      "Villamar → Candelaria",
+      "Valle de Rocas, Italia Perdida, Laguna Catal, Cañón de la Anaconda"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700
+   },
+   {
+    "card": {
+     "en": [
+      "Salt Flat → Uyuni",
+      "Sunrise on the Salar, Incahuasi Island, Ojos de Agua, Train Cemetery"
+     ]
+    },
+    "night": "Uyuni",
+    "nightAlt": 3660,
+    "altitude": 3650
+   },
+   {
+    "card": {
+     "en": [
+      "Uyuni → Potosí",
+      "Road to Potosí, Casa de la Moneda, free time in the colonial city"
+     ]
+    },
+    "night": "Potosí",
+    "nightAlt": 4120
+   },
+   {
+    "card": {
+     "en": [
+      "Potosí → Sucre",
+      "Cerro Rico mine tour, ore processing, afternoon drive to Sucre"
+     ]
+    },
+    "night": "Sucre",
+    "nightAlt": 2830
+   },
+   {
+    "card": {
+     "en": [
+      "Sucre → La Paz",
+      "Palacio de la Glorieta, local market, La Recoleta sunset, evening flight to La Paz"
+     ]
+    },
+    "night": "La Paz",
+    "nightAlt": 3620
+   },
+   {
+    "card": {
+     "en": [
+      "La Paz city tour",
+      "Mirador Killi Killi, Plaza Murillo, San Francisco, Mercado de las Brujas, Teleférico"
+     ]
+    },
+    "night": "La Paz",
+    "nightAlt": 3620
+   },
+   {
+    "card": {
+     "en": [
+      "La Paz → Copacabana",
+      "Tiwanaku archaeological site, Puerta del Sol, Copacabana Cathedral, the Calvary"
+     ]
+    },
+    "night": "Copacabana",
+    "nightAlt": 3830
+   },
+   {
+    "card": {
+     "en": [
+      "Lake Titicaca → La Paz",
+      "Boat to Isla del Sol, Pilkokaina, Yumani steps, Fountain of Youth, return to La Paz"
+     ]
+    }
+   }
+  ]
+ },
+ "around-bolivia__18-days-explore-bolivia": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Santa Cruz → Sucre",
+      "Flight from Santa Cruz, arrival in Sucre, transfer to your accommodation"
+     ]
+    },
+    "night": "Sucre",
+    "nightAlt": 2830
+   },
+   {
+    "card": {
+     "en": [
+      "Full day in Sucre",
+      "Palacio de la Glorieta, local cemetery, local market, sunset view from La Recoleta"
+     ]
+    },
+    "night": "Sucre",
+    "nightAlt": 2830
+   },
+   {
+    "card": {
+     "en": [
+      "Sucre → Potosí",
+      "Road to Potosí, Casa de la Moneda, free time in the colonial city"
+     ]
+    },
+    "night": "Potosí",
+    "nightAlt": 4120
+   },
+   {
+    "card": {
+     "en": [
+      "Potosí → Tupiza",
+      "Cerro Rico mine tour, ore processing, afternoon drive to Tupiza"
+     ]
+    },
+    "night": "Tupiza",
+    "nightAlt": 2960
+   },
+   {
+    "card": {
+     "en": [
+      "Tupiza canyons",
+      "Puerta del Diablo, Cañón del Inca, Cañón del Duende hike, Toroyoj, Entre Ríos"
+     ]
+    },
+    "night": "Tupiza",
+    "nightAlt": 2960
+   },
+   {
+    "card": {
+     "en": [
+      "Tupiza → San Pablo de Lípez",
+      "Red canyons, El Sillar, Ciudad del Encanto, Palacio Quemado, Ciudad de Roma viewpoint"
+     ]
+    },
+    "night": "San Pablo de Lípez",
+    "nightAlt": 4250,
+    "altitude": 4250
+   },
+   {
+    "card": {
+     "en": [
+      "San Pablo de Lípez → Quetena",
+      "Relave, Laguna Amarilla, Laguna Celeste at the foot of Uturuncu Volcano"
+     ]
+    },
+    "night": "Quetena",
+    "nightAlt": 4190
+   },
+   {
+    "card": {
+     "en": [
+      "Quetena → Huayllajara",
+      "Hot springs, Laguna Verde, Desierto Dalí, Sol de Mañana Geysers, Laguna Colorada"
+     ]
+    },
+    "nightNear": "Laguna Colorada",
+    "nightAlt": 4300,
+    "altitude": 5000
+   },
+   {
+    "card": {
+     "en": [
+      "Huayllajara → Villamar",
+      "Árbol de Piedra, Laguna Honda, Laguna Hedionda, Laguna Cañapa, Volcán Ollagüe viewpoint"
+     ]
+    },
+    "night": "Villamar",
+    "nightAlt": 4010
+   },
+   {
+    "card": {
+     "en": [
+      "Villamar → Candelaria",
+      "Valle de Rocas, Italia Perdida, Laguna Catal, Cañón de la Anaconda"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700
+   },
+   {
+    "card": {
+     "en": [
+      "Salt Flat → Garci Mendoza",
+      "Sunrise on the Salar, Incahuasi Island, Ojos de Agua, northern part of the salt flat"
+     ]
+    },
+    "night": "Garci Mendoza",
+    "nightAlt": 3740
+   },
+   {
+    "card": {
+     "en": [
+      "Garci Mendoza → Sajama",
+      "Coipasa viewpoint, Chipaya village, Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon"
+     ]
+    },
+    "night": "Sajama",
+    "nightAlt": 4240
+   },
+   {
+    "card": {
+     "en": [
+      "Sajama National Park",
+      "Huayna Kota lagoon, hot springs, geysers, Huallaqueri viewpoint, queñua forest"
+     ]
+    },
+    "night": "Sajama",
+    "nightAlt": 4240,
+    "altitude": 4410
+   },
+   {
+    "card": {
+     "en": [
+      "Sajama → La Paz",
+      "Curahuara de Carangas colonial church, Rocas Volcánicas, Chullpares de Pataj Chullpa"
+     ]
+    },
+    "night": "La Paz",
+    "nightAlt": 3620
+   },
+   {
+    "card": {
+     "en": [
+      "La Paz city tour",
+      "Mirador Killi Killi, Plaza Murillo, San Francisco, Mercado de las Brujas, Teleférico"
+     ]
+    },
+    "night": "La Paz",
+    "nightAlt": 3620
+   },
+   {
+    "card": {
+     "en": [
+      "La Paz → Copacabana",
+      "Tiwanaku archaeological site, Puerta del Sol, Copacabana Cathedral, the Calvary"
+     ]
+    },
+    "night": "Copacabana",
+    "nightAlt": 3830
+   },
+   {
+    "card": {
+     "en": [
+      "Copacabana → Isla del Sol",
+      "Lake Titicaca crossing, Pilkokaina, Yumani steps, Fountain of Youth, Inca garden"
+     ]
+    },
+    "night": "Isla del Sol",
+    "nightAlt": 3820
+   },
+   {
+    "card": {
+     "en": [
+      "Isla del Sol → La Paz",
+      "Return to Copacabana, back to La Paz, optional transport on to Puno"
+     ]
+    }
+   }
+  ]
+ },
+ "salar-de-uyuni__3-days-san-pedro-uyuni": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "San Pedro → Huayllajara",
+      "Laguna Verde, Desierto Dalí, hot springs, Sol de Mañana Geysers, Laguna Colorada"
+     ]
+    },
+    "nightNear": "Laguna Colorada",
+    "nightAlt": 4300,
+    "altitude": 5000
+   },
+   {
+    "card": {
+     "en": [
+      "Siloli Desert → Candelaria",
+      "Árbol de Piedra, Andean lagoons, Laguna Negra, Salar de Uyuni sunset"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700,
+    "altitude": 4500
+   },
+   {
+    "card": {
+     "en": [
+      "Salt Flat → Uyuni",
+      "Sunrise on the Salar, Incahuasi Island, Ojos de Agua, Train Cemetery"
+     ]
+    },
+    "altitude": 3650
+   }
+  ]
+ },
+ "salar-de-uyuni__3-days-uyuni-la-paz-sajama": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Garci Mendoza → Sajama",
+      "Coipasa viewpoint, Chipaya village, Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon"
+     ]
+    },
+    "night": "Sajama",
+    "nightAlt": 4240
+   },
+   {
+    "card": {
+     "en": [
+      "Sajama National Park",
+      "Huayna Kota lagoon, hot springs, geysers, Huallaqueri viewpoint, queñua forest"
+     ]
+    },
+    "night": "Sajama",
+    "nightAlt": 4240,
+    "altitude": 4410
+   },
+   {
+    "card": {
+     "en": [
+      "Sajama → La Paz",
+      "Curahuara de Carangas colonial church, Rocas Volcánicas, Chullpares de Pataj Chullpa"
+     ]
+    }
+   }
+  ]
+ },
+ "salar-de-uyuni__3-days-uyuni-san-pedro": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Uyuni → Candelaria",
+      "Train Cemetery, Colchani, Incahuasi Island, Salar de Uyuni sunset"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700
+   },
+   {
+    "card": {
+     "en": [
+      "Candelaria → Huayllajara",
+      "Laguna Negra, Andean lagoons, Siloli Desert, Árbol de Piedra, Laguna Colorada"
+     ]
+    },
+    "nightNear": "Laguna Colorada",
+    "nightAlt": 4300
+   },
+   {
+    "card": {
+     "en": [
+      "Huayllajara → San Pedro",
+      "Sunrise at the geysers, hot springs, Desierto Dalí, Laguna Verde, Hito Cajón border"
+     ]
+    }
+   }
+  ]
+ },
+ "salar-de-uyuni__3-days-uyuni-uyuni": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Uyuni → Candelaria",
+      "Train Cemetery, Colchani, Incahuasi Island, Salar de Uyuni sunset"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700
+   },
+   {
+    "card": {
+     "en": [
+      "Candelaria → Huayllajara",
+      "Laguna Negra, Andean lagoons, Siloli Desert, Árbol de Piedra, Laguna Colorada"
+     ]
+    },
+    "nightNear": "Laguna Colorada",
+    "nightAlt": 4300
+   },
+   {
+    "card": {
+     "en": [
+      "Huayllajara → Uyuni",
+      "Sunrise at the geysers, Polques hot springs, Desierto Dalí, Laguna Verde"
+     ]
+    }
+   }
+  ]
+ },
+ "salar-de-uyuni__5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Tupiza → Guadalupe",
+      "Red canyons, El Sillar, Ciudad del Encanto, Palacio Quemado, Ciudad de Roma viewpoint"
+     ]
+    },
+    "night": "Guadalupe",
+    "nightAlt": 4240,
+    "altitude": 4250
+   },
+   {
+    "card": {
+     "en": [
+      "Guadalupe → Polques",
+      "Laguna Amarilla, Laguna Celeste, Uturuncu Volcano, Quetena, hot springs under the stars"
+     ]
+    },
+    "night": "Polques",
+    "nightAlt": 4390
+   },
+   {
+    "card": {
+     "en": [
+      "Polques → Huayllajara",
+      "Hot springs sunrise, Desierto Dalí, Laguna Verde, Sol de Mañana Geysers, Laguna Colorada"
+     ]
+    },
+    "nightNear": "Laguna Colorada",
+    "nightAlt": 4300,
+    "altitude": 5000
+   },
+   {
+    "card": {
+     "en": [
+      "Siloli Desert → Candelaria",
+      "Árbol de Piedra, Andean lagoons, Laguna Negra, Salar de Uyuni sunset"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700,
+    "altitude": 4500
+   },
+   {
+    "card": {
+     "en": [
+      "Salt Flat → Uyuni",
+      "Sunrise on the Salar, Incahuasi Island, Ojos de Agua, Train Cemetery"
+     ]
+    },
+    "altitude": 3650
+   }
+  ]
+ },
+ "salar-de-uyuni__5-days-tupiza-uyuni-licancabur": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Tupiza → Quetena",
+      "Red canyons, El Sillar rock formations, Ciudad del Encanto, gold mining communities"
+     ]
+    },
+    "night": "Quetena",
+    "nightAlt": 4190,
+    "altitude": 4250
+   },
+   {
+    "card": {
+     "en": [
+      "Quetena → Polques",
+      "Laguna Kollpa, Polques hot springs, Desierto Dalí, Laguna Verde"
+     ]
+    },
+    "night": "Polques",
+    "nightAlt": 4390
+   },
+   {
+    "card": {
+     "en": [
+      "Licancabur Volcano trek",
+      "Early start, trek to the summit crater, Laguna Verde, Desierto Dalí"
+     ]
+    },
+    "night": "Polques",
+    "nightAlt": 4390
+   },
+   {
+    "card": {
+     "en": [
+      "Polques → Candelaria",
+      "Laguna Colorada, Árbol de Piedra, Andean lagoons, Laguna Negra, Salar de Uyuni sunset"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700
+   },
+   {
+    "card": {
+     "en": [
+      "Salt Flat → Uyuni",
+      "Sunrise on the Salar, Incahuasi Island, Ojos de Agua, Train Cemetery"
+     ]
+    },
+    "altitude": 3650
+   }
+  ]
+ },
+ "salar-de-uyuni__5-days-tupiza-uyuni-tunupa": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Tupiza → Quetena",
+      "Red canyons, El Sillar rock formations, Ciudad del Encanto, gold mining communities"
+     ]
+    },
+    "night": "Quetena",
+    "nightAlt": 4190,
+    "altitude": 4250
+   },
+   {
+    "card": {
+     "en": [
+      "Quetena → Huayllajara",
+      "Hot springs, Laguna Verde, Desierto Dalí, Sol de Mañana Geysers, Laguna Colorada"
+     ]
+    },
+    "nightNear": "Laguna Colorada",
+    "nightAlt": 4300,
+    "altitude": 5000
+   },
+   {
+    "card": {
+     "en": [
+      "Siloli Desert → Candelaria",
+      "Árbol de Piedra, Andean lagoons, Laguna Negra, Salar de Uyuni sunset"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700,
+    "altitude": 4500
+   },
+   {
+    "card": {
+     "en": [
+      "Candelaria → Coquesa",
+      "Early drive to Coquesa, Tunupa Volcano viewpoint, trek up the volcano, salt flat sunset"
+     ]
+    },
+    "night": "Coquesa",
+    "nightAlt": 3670,
+    "altitude": 5200
+   },
+   {
+    "card": {
+     "en": [
+      "Coquesa → Uyuni",
+      "Sunrise on the Salar, Incahuasi Island, Ojos de Agua, Train Cemetery"
+     ]
+    },
+    "altitude": 3650
+   }
+  ]
+ },
+ "salar-de-uyuni__5-days-tupiza-uyuni-uturuncu": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Tupiza → Quetena",
+      "Red canyons, El Sillar rock formations, Ciudad del Encanto, gold mining communities"
+     ]
+    },
+    "night": "Quetena",
+    "nightAlt": 4190,
+    "altitude": 4250
+   },
+   {
+    "card": {
+     "en": [
+      "Quetena → Polques",
+      "Uturuncu Volcano summit trek, Laguna Kollpa, Polques hot springs under the stars"
+     ]
+    },
+    "night": "Polques",
+    "nightAlt": 4390,
+    "altitude": 6008
+   },
+   {
+    "card": {
+     "en": [
+      "Polques → Huayllajara",
+      "Hot springs sunrise, Desierto Dalí, Laguna Verde, Sol de Mañana Geysers, Laguna Colorada"
+     ]
+    },
+    "nightNear": "Laguna Colorada",
+    "nightAlt": 4300,
+    "altitude": 5000
+   },
+   {
+    "card": {
+     "en": [
+      "Siloli Desert → Candelaria",
+      "Árbol de Piedra, Andean lagoons, Laguna Negra, Salar de Uyuni sunset"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700,
+    "altitude": 4500
+   },
+   {
+    "card": {
+     "en": [
+      "Salt Flat → Uyuni",
+      "Sunrise on the Salar, Incahuasi Island, Ojos de Agua, Train Cemetery"
+     ]
+    },
+    "altitude": 3650
+   }
+  ]
+ },
+ "salar-de-uyuni__6-day-trip-tupiza-uyuni-full-lipez-tour": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Tupiza → Guadalupe",
+      "Red canyons, El Sillar, Ciudad del Encanto, Palacio Quemado, Ciudad de Roma viewpoint"
+     ]
+    },
+    "night": "Guadalupe",
+    "nightAlt": 4240,
+    "altitude": 4250
+   },
+   {
+    "card": {
+     "en": [
+      "Guadalupe → Quetena",
+      "San Pablo de Lípez, Relave, Laguna Amarilla, Laguna Celeste at the foot of Uturuncu"
+     ]
+    },
+    "night": "Quetena",
+    "nightAlt": 4190
+   },
+   {
+    "card": {
+     "en": [
+      "Quetena → Huayllajara",
+      "Hot springs, Laguna Verde, Desierto Dalí, Sol de Mañana Geysers, Laguna Colorada"
+     ]
+    },
+    "nightNear": "Laguna Colorada",
+    "nightAlt": 4300,
+    "altitude": 5000
+   },
+   {
+    "card": {
+     "en": [
+      "Huayllajara → Villamar",
+      "Árbol de Piedra, Laguna Honda, Laguna Hedionda, Laguna Cañapa, Volcán Ollagüe viewpoint"
+     ]
+    },
+    "night": "Villamar",
+    "nightAlt": 4010
+   },
+   {
+    "card": {
+     "en": [
+      "Villamar → Candelaria",
+      "Valle de Rocas, Italia Perdida, Laguna Catal, Cañón de la Anaconda"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700
+   },
+   {
+    "card": {
+     "en": [
+      "Salt Flat → Uyuni",
+      "Sunrise on the Salar, Incahuasi Island, Ojos de Agua, Train Cemetery"
+     ]
+    },
+    "altitude": 3650
+   }
+  ]
+ },
+ "salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Tupiza → Quetena",
+      "Red canyons, El Sillar rock formations, Ciudad del Encanto, gold mining communities"
+     ]
+    },
+    "night": "Quetena",
+    "nightAlt": 4190,
+    "altitude": 4250
+   },
+   {
+    "card": {
+     "en": [
+      "Quetena → San Pedro",
+      "Laguna Kollpa, border crossing, Laguna Cejar, Laguna Tebinquinche"
+     ]
+    },
+    "night": "San Pedro de Atacama",
+    "nightAlt": 2450
+   },
+   {
+    "card": {
+     "en": [
+      "San Pedro de Atacama",
+      "Sunrise and breakfast at Geysers del Tatio, Valle de la Luna, sunset viewpoint"
+     ]
+    },
+    "night": "San Pedro de Atacama",
+    "nightAlt": 2450
+   },
+   {
+    "card": {
+     "en": [
+      "San Pedro → Huayllajara",
+      "Laguna Verde, Desierto Dalí, hot springs, Sol de Mañana Geysers, Laguna Colorada"
+     ]
+    },
+    "nightNear": "Laguna Colorada",
+    "nightAlt": 4300,
+    "altitude": 5000
+   },
+   {
+    "card": {
+     "en": [
+      "Siloli Desert → Candelaria",
+      "Árbol de Piedra, Andean lagoons, Laguna Negra, Salar de Uyuni sunset"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700,
+    "altitude": 4500
+   },
+   {
+    "card": {
+     "en": [
+      "Salt Flat → Uyuni",
+      "Sunrise on the Salar, Incahuasi Island, Ojos de Agua, Train Cemetery"
+     ]
+    },
+    "altitude": 3650
+   }
+  ]
+ },
+ "salar-de-uyuni__7-days-tupiza-uyuni-climbing-lovers": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Tupiza → Quetena",
+      "Red canyons, El Sillar rock formations, Ciudad del Encanto, gold mining communities"
+     ]
+    },
+    "night": "Quetena",
+    "nightAlt": 4190,
+    "altitude": 4250
+   },
+   {
+    "card": {
+     "en": [
+      "Uturuncu Volcano trek",
+      "Early drive up Uturuncu, trek to the summit, lunch in Quetena, optional Laguna Celeste"
+     ]
+    },
+    "night": "Quetena",
+    "nightAlt": 4190,
+    "altitude": 6008
+   },
+   {
+    "card": {
+     "en": [
+      "Quetena → Polques",
+      "Laguna Hedionda, Laguna Kollpa, Polques hot springs, Laguna Colorada"
+     ]
+    },
+    "night": "Polques",
+    "nightAlt": 4390
+   },
+   {
+    "card": {
+     "en": [
+      "Licancabur Volcano trek",
+      "Early start, trek to the summit crater, Laguna Verde, Desierto Dalí"
+     ]
+    },
+    "night": "Polques",
+    "nightAlt": 4390,
+    "altitude": 5868
+   },
+   {
+    "card": {
+     "en": [
+      "Polques → Candelaria",
+      "Sol de Mañana Geysers, Valle de Rocas, Italia Perdida, Laguna Catal, Cañón de la Anaconda"
+     ]
+    },
+    "night": "Candelaria",
+    "nightAlt": 3700
+   },
+   {
+    "card": {
+     "en": [
+      "Candelaria → Coquesa",
+      "Early drive to Coquesa, Tunupa Volcano viewpoint, trek up the volcano, salt flat sunset"
+     ]
+    },
+    "night": "Coquesa",
+    "nightAlt": 3670,
+    "altitude": 5200
+   },
+   {
+    "card": {
+     "en": [
+      "Coquesa → Uyuni",
+      "Sunrise on the Salar, Incahuasi Island, Ojos de Agua, Train Cemetery"
+     ]
+    },
+    "altitude": 3650
+   }
+  ]
+ },
+ "tours-in-la-paz__2-days-sajama-national-park": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "La Paz → Sajama",
+      "Altiplano, Patacamaya, Curahuara de Carangas colonial church, Chullpares"
+     ]
+    },
+    "night": "Sajama",
+    "nightAlt": 4240
+   },
+   {
+    "card": {
+     "en": [
+      "Sajama National Park → La Paz",
+      "Huayna Kota lagoon, hot springs, geysers, Huallaqueri viewpoint, queñua forest"
+     ]
+    },
+    "altitude": 4410
+   }
+  ]
+ },
+ "tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "La Paz → Copacabana",
+      "Tiwanaku archaeological site, Puerta del Sol, Copacabana Cathedral, the Calvary"
+     ]
+    },
+    "night": "Copacabana",
+    "nightAlt": 3830
+   },
+   {
+    "card": {
+     "en": [
+      "Copacabana → La Paz",
+      "Lake Titicaca crossing, Isla del Sol, Pilkokaina, Yumani steps, Fountain of Youth"
+     ]
+    }
+   }
+  ]
+ },
+ "tours-in-la-paz__la-paz-city-tour": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Mirador Killi Killi",
+      "Start of the city tour, viewpoint with extraordinary views of La Paz"
+     ]
+    }
+   },
+   {
+    "card": {
+     "en": [
+      "Plaza Murillo",
+      "Center of La Paz, Presidential Palace (Palacio Quemado, the “Burned Palace”)"
+     ]
+    }
+   },
+   {
+    "card": {
+     "en": [
+      "Plaza Mayor de San Francisco",
+      "Urban square, Basilica of San Francisco, San Francisco Museum and Cultural Center"
+     ]
+    }
+   },
+   {
+    "card": {
+     "en": [
+      "Mercado de las Brujas",
+      "Witches’ Market on Linares Street, yatiris, potions, dried frogs, medicinal plants"
+     ]
+    }
+   },
+   {
+    "card": {
+     "en": [
+      "Teleférico to El Alto",
+      "Afternoon cable car round trip to El Alto, views of the city from a different angle"
+     ]
+    }
+   }
+  ]
+ },
+ "tours-in-tupiza__horse-tours-around-tupiza": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "3 Hours",
+      "Quebrada de Palmira, Puerta del Diablo, Valle de los Machos, Cañón del Inca"
+     ]
+    }
+   },
+   {
+    "card": {
+     "en": [
+      "5 Hours",
+      "Quebrada de Palmira, Puerta del Diablo, Valle de los Machos, Cañón del Duende"
+     ]
+    }
+   },
+   {
+    "card": {
+     "en": [
+      "7 Hours",
+      "Puerta del Diablo, Cañón del Duende, Toroyoj, La Torre, Entre Ríos"
+     ]
+    }
+   }
+  ]
+ },
+ "tours-in-tupiza__jeep-tours-around-tupiza": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "Half Day Trip A",
+      "Quebrada de Palala, La Poronga, Puerta del Diablo, Valle de los Machos, Cañón del Inca"
+     ]
+    }
+   },
+   {
+    "card": {
+     "en": [
+      "Half Day Trip B",
+      "Toroyoj, Cañón del Duende, El Angosto, Entre Ríos viewpoint, La Torre rock"
+     ]
+    }
+   }
+  ]
+ },
+ "tours-in-tupiza__triathlon-in-tupiza": {
+  "days": [
+   {
+    "card": {
+     "en": [
+      "By Car",
+      "Quebrada de Palala, Tambillo, Monterrico, Charahota, La Poronga"
+     ]
+    }
+   },
+   {
+    "card": {
+     "en": [
+      "By Bike and Car",
+      "El Angosto, Entre Ríos viewpoint, La Torre rock, Toroyoj"
+     ]
+    }
+   },
+   {
+    "card": {
+     "en": [
+      "By Horse",
+      "Quebrada de Palmira, Puerta del Diablo, Valle de los Machos, Cañón del Inca"
+     ]
+    }
+   }
+  ]
+ }
+}

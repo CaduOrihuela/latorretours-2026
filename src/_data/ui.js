@@ -66,7 +66,7 @@ export default {
       // (corto, para que quepa en una línea del bloque).
       nightAt: 'Night at {a}', altAt: 'Altitude {a}',
       // Bajo los bloques de día: qué se puede hacer con ellos (swipe: en el teléfono, donde la fila se desliza; click: en computadora).
-      dayHint: { swipe: 'Swipe to see every day, and tap one to see its route in more detail on the map above.', click: 'Click a day to see its route in more detail on the map above.' },
+      dayHint: { swipe: 'Swipe to see every day, and tap one to see its route in more detail on the map above.', click: 'Click a day to see its route in more detail on the map above.', prev: 'Previous days', next: 'Next days' },
       // Botón de reserva según el tipo de tour elegido, y el submenú de la ficha.
       bookMode: { shared: 'Book this shared tour', private: 'Book this private tour' }, onThisPage: 'On this page',
       close: 'Close', prev: 'Previous photo', next: 'Next photo',
