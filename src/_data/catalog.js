@@ -106,7 +106,15 @@ for (const code of CODES) {
 }
 
 // ── Tours ──
-const SHEET_PLANS = { shared: ['shared_basic', 'shared_comfort', 'shared_comfort_plus'], private: ['basic', 'comfort', 'deluxe'] };
+// Hoja de precios del dueño (site.sheetCsv): una fila por precio, con el tour, la clave del precio y el monto.
+// El tour es el final de la dirección de la ficha (el de 4 días conserva el nombre que ya tenía en la hoja).
+// La clave sale del nombre en inglés de la versión: shared_basic, private_2_comfort (grupo de 2), o private_3_hours
+// cuando el tour tiene un solo grupo privado. Si la hoja no tiene un precio, la ficha deja el suyo.
+const SHEET_IDS = { 'salar-de-uyuni__4-days-tupiza-uyuni': '4-day-tupiza-uyuni' };
+const sheetSlug = (name) => String(name).toLowerCase().replace(/\+/g, ' plus').replace(/[^a-z0-9]+/g, '_').replace(/^_+|_+$/g, '');
+const sheetKeyOf = (groupKey, privateGroups, planName) => groupKey === 'shared'
+  ? `shared_${sheetSlug(planName)}`
+  : `private_${privateGroups > 1 ? groupKey + '_' : ''}${sheetSlug(planName)}`;
 // Lo que Comfort+ añade a Comfort (los demás idiomas usan el inglés hasta que se traduzca).
 const STARLINK = { en: 'Starlink internet in the car' };
 // Etiqueta de la versión más reservada (los demás idiomas usan el inglés hasta que se traduzca).
@@ -348,6 +356,8 @@ function tourLang(p, lang) {
   const en = source(key).tour;
   // La tarjeta sale de la página de sección de la web actual; un tour nuevo trae la suya en su archivo (card).
   const card = cardIndex[lang][p.path] || data.card || {};
+  // La clave de cada precio en la hoja usa el nombre en inglés, para que sea la misma en los cinco idiomas.
+  const privateGroups = en.groups.filter((g) => g.key !== 'shared').length;
   const group = (g) => ({
     key: g.key,
     label: titleCase(t.groupLabels[g.key] || '', tl),
@@ -357,7 +367,7 @@ function tourLang(p, lang) {
       price: pl.price,
       features: pl.features,
       ribbon: titleCase(pl.ribbon, tl),
-      sheetKey: p.star ? (g.key === 'shared' ? SHEET_PLANS.shared[i] : `private_${g.key}_${SHEET_PLANS.private[i]}`) : '',
+      sheetKey: sheetKeyOf(g.key, privateGroups, ((en.groups.find((x) => x.key === g.key) || g).plans[i] || pl).name),
     })),
   });
   const shared = t.groups.filter((g) => g.key === 'shared').map(group);
@@ -398,6 +408,8 @@ function tourLang(p, lang) {
     routeImage: t.routeImage,
     routeIntro: t.routeIntro,
     modes,
+    // Nombre del tour en la hoja de precios (solo si la ficha tiene precios).
+    sheetId: modes.length ? SHEET_IDS[key] || p.path.split('/').filter(Boolean).pop() : '',
     included: includedCards(includedAll, lang),
     versions: allPlans.length,
     excluded: t.extras[0] ? excludedCards(p, lang, extraItems(en.extras[0].html).items, extraItems(t.extras[0].html).items) : [],

@@ -147,14 +147,15 @@ layout: base.njk
 
     {#- Precios: en el teléfono van después de las fotos y antes de "Not included"; en computadora, a la derecha. #}
     {%- if not c.modes.length %}
-    {#- Tour sin precios cargados todavía: la caja pide fechas y personas y lleva a WhatsApp. #}
+    {#- Tour sin precios cargados todavía: la caja pide fechas y personas y lleva a WhatsApp con el botón de reserva
+        (naranja, como en las demás fichas; la caja de precios no lleva botón verde de WhatsApp). #}
     <section class="t-book book" id="book">
       <h2>{{ T.prices }}</h2>
       <p class="book-ask"><strong>{{ c.priceNote }}</strong>{{ onRequestText }}</p>
-      <a class="btn btn-wa btn-block" href="{{ p.wa | wa }}">{{ T.ask }}</a>
+      <a class="btn btn-block" href="{{ p.wa | wa }}">{{ T.book }}</a>
     </section>
     {%- else %}
-    <section class="t-book book" id="book" data-booking data-tour="{{ c.name }}" data-wa="{{ site.whatsapp }}" data-wa-text="{{ t.wa.tour }}"{% if tour.star %} data-sheet="4-day-tupiza-uyuni" data-sheet-url="{{ site.sheetCsv }}"{% endif %}>
+    <section class="t-book book" id="book" data-booking data-tour="{{ c.name }}" data-wa="{{ site.whatsapp }}" data-wa-text="{{ t.wa.tour }}"{% if c.sheetId %} data-sheet="{{ c.sheetId }}" data-sheet-url="{{ site.sheetCsv }}"{% endif %}>
       <h2>{{ T.prices }}</h2>
       {%- if c.modes.length > 1 %}
       <div class="seg" role="group" aria-label="{{ T.prices }}">
@@ -290,7 +291,7 @@ layout: base.njk
   <a class="btn" data-bar-book href="{% if first.book and first.book.href %}{{ first.book.href }}{% else %}{{ p.wa | wa }}{% endif %}">{{ firstBook }}</a>
   {%- else %}
   <div class="bar-price bar-ask"><strong>{{ c.priceNote }}</strong></div>
-  <a class="btn btn-wa" href="{{ p.wa | wa }}">{{ T.ask }}</a>
+  <a class="btn" href="{{ p.wa | wa }}">{{ T.book }}</a>
   {%- endif %}
 </div>
 {%- if tour.map %}
