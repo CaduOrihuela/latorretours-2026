@@ -33,8 +33,8 @@ layout: base.njk
       </div>
   {% endcall %}
   {#- Submenú de la ficha: saltos a cada parte de la página, en el orden en que van en el teléfono (en computadora, Prices
-      pasa al final, ver .tnav-book). A la derecha, WhatsApp, solo en computadora: en el teléfono va en el menú principal.
-      Empieza bajo el banner y, al bajar, se queda fijo debajo del menú (site.js marca la parte que se está viendo). #}
+      pasa al final, ver .tnav-book). Empieza bajo el banner y, al bajar, se queda fijo debajo del menú (site.js marca
+      la parte que se está viendo). WhatsApp no va aquí: es el botón flotante de todo el sitio (base.njk). #}
   <nav class="tnav" aria-label="{{ T.onThisPage or ui.en.tour.onThisPage }}" data-tnav>
     <div class="wrap">
       <ul class="tnav-links">
@@ -43,7 +43,6 @@ layout: base.njk
         <li class="tnav-book"><a href="#book">{{ T.prices }}</a></li>
         {%- if c.excluded.length %}<li><a href="#not-included">{{ T.notIncluded }}</a></li>{% endif %}
       </ul>
-      <a class="tnav-wa" href="{{ p.wa | wa }}" aria-label="{{ t.wa.label }}">{{ socialIcons.whatsapp | safe }}<span>WhatsApp</span></a>
     </div>
   </nav>
   {#- Bajo el submenú, en una franja blanca: los datos del tour. #}

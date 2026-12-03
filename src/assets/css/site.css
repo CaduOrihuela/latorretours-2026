@@ -73,11 +73,6 @@ small { font-size: .8em; }
 .burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
 
-/* WhatsApp en el menú principal: solo en la ficha de tour y solo en el teléfono, junto al selector de idioma. */
-.hdr-wa { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 10px; background: var(--wa-dark); color: #fff; }
-.hdr-wa svg { width: 22px; height: 22px; fill: currentColor; }
-@media (min-width: 1000px) { .hdr-wa { display: none; } }
-
 /* Idioma: bandera y código siempre a la vista */
 .lang { position: relative; }
 .lang summary { display: flex; align-items: center; gap: 7px; min-height: 42px; padding: 0 10px; border: 1.5px solid rgba(255, 255, 255, .45); border-radius: 10px; color: #fff; font: 700 .9rem var(--body); cursor: pointer; list-style: none; }
@@ -136,7 +131,7 @@ body.menu-open { overflow: hidden; }
 /* Texto solo para lectores de pantalla. */
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
-/* Submenú de la ficha de tour: saltos a las partes de la página y, a la derecha, WhatsApp. Empieza bajo el banner y se queda
+/* Submenú de la ficha de tour: saltos a las partes de la página. Empieza bajo el banner y se queda
    fijo debajo del menú al bajar. La parte que se está viendo va como la pestaña elegida del selector del Salar (.pick).
    --tnav es su alto: lo usan los saltos dentro de la página y la caja de precios, para no quedar tapados. */
 :root { --tnav: 48px; }
@@ -152,19 +147,14 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
 .tnav-links a { position: relative; z-index: 1; display: flex; align-items: center; height: calc(var(--tnav) - 7px); padding: 0 9px; border: 1px solid transparent; border-bottom: 0; border-radius: 10px 10px 0 0; color: var(--muted); font: 700 .86rem var(--head); text-decoration: none; white-space: nowrap; transition: color .15s; }
 .tnav-links a[aria-current] { background: var(--bg); border-color: #cfd8de; color: var(--dark); box-shadow: inset 0 4px 0 var(--sun); }
 @media (hover: hover) { .tnav-links a:hover { color: var(--dark); } }
-.tnav-wa { flex: none; align-self: center; display: none; align-items: center; gap: 6px; min-height: 36px; padding: 0 11px; border-radius: 10px; background: var(--wa-dark); color: #fff; font: 700 .76rem var(--body); letter-spacing: .03em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
-.tnav-wa:hover { background: #0e7a41; }
-.tnav-wa svg { width: 17px; height: 17px; fill: currentColor; }
 @media (min-width: 760px) {
   :root { --tnav: 52px; }
   .tnav-links { gap: 4px; }
   .tnav-links a { padding: 0 16px; font-size: .95rem; }
-  .tnav-wa { min-height: 38px; padding: 0 14px; font-size: .82rem; }
 }
-/* En computadora la caja de precios va a la derecha: su enlace pasa al final del submenú y WhatsApp aparece a la derecha. */
+/* En computadora la caja de precios va a la derecha: su enlace pasa al final del submenú. */
 @media (min-width: 1000px) {
   .tnav-book { order: 1; }
-  .tnav-wa { display: inline-flex; }
 }
 
 /* Cabecera de página */
@@ -670,15 +660,17 @@ body.lb-open { overflow: hidden; }
 @media (min-width: 1000px) {
   .tour-grid { grid-template-columns: minmax(0, 1fr) 400px; column-gap: 40px; row-gap: 36px; padding-top: 28px; }
   .tour-grid > * { grid-column: 1; }
-  .t-book { grid-column: 2; grid-row: 1 / span 9; align-self: start; position: sticky; top: calc(var(--hdr) + var(--tnav) + 16px); max-height: calc(100vh - var(--hdr) - var(--tnav) - 32px); overflow-y: auto; }
-  /* En pantallas bajas la caja se desliza por dentro: el total y el botón de reserva se quedan a la vista, abajo. */
+  .t-book { grid-column: 2; grid-row: 1 / span 9; align-self: start; position: sticky; top: calc(var(--hdr) + var(--tnav) + 16px); max-height: calc(100vh - var(--hdr) - var(--tnav) - 92px); overflow-y: auto; }
+  /* La caja termina por encima del botón flotante de WhatsApp, para que este no tape el botón de reserva.
+     En pantallas bajas se desliza por dentro: el total y el botón de reserva se quedan a la vista, abajo. */
   .book-foot { position: sticky; bottom: -16px; margin: 0 -16px -16px; padding: 0 16px 16px; background: #fff; border-radius: 0 0 16px 16px; }
   .gal { padding: 0; margin: 0; }
   .gal-item { width: 44%; }
 }
 
-/* Franja inferior fija: el nivel elegido con su precio y el botón de reserva, siempre a mano. Fondo oscuro de marca,
-   para que se distinga de la página. */
+/* Franja inferior fija: el nivel elegido con su precio y el botón de reserva, siempre a mano. Fondo azul petróleo
+   (el de las superficies oscuras de la marca, como el menú) con texto blanco; el botón sigue en coral. El dueño probó
+   también el tinte verde azulado y el verde azulado oscuro, y volvió a este. */
 .bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; align-items: center; gap: 10px; min-height: var(--bar); padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: var(--dark); color: #fff; border-top: 1px solid rgba(255, 255, 255, .16); box-shadow: 0 -6px 20px rgba(20, 40, 50, .28); transition: transform .25s; }
 .bar.is-hidden { transform: translateY(110%); }
 .bar-name { display: none; }
@@ -757,8 +749,10 @@ body.lb-open { overflow: hidden; }
 .ftr .ftr-ico:hover { background: rgba(255, 255, 255, .14); border-color: rgba(255, 255, 255, .6); }
 .ftr-ico svg { width: 20px; height: 20px; fill: currentColor; }
 .ftr .ftr-copy { text-align: center; font-size: .85rem; margin: 18px 0 0; color: #a9b8c0; }
-/* En la ficha de tour el pie deja libre el alto de la franja fija, para que no tape nada. */
-.k-tour .ftr { padding-bottom: calc(var(--bar) + 32px + env(safe-area-inset-bottom)); }
+/* En la ficha de tour el pie deja libre el alto de la franja fija y, en el teléfono, también el del botón flotante
+   (en computadora el botón queda a un lado del texto del pie), para que no tapen nada. */
+.k-tour .ftr { padding-bottom: calc(var(--bar) + 84px + env(safe-area-inset-bottom)); }
+@media (min-width: 1000px) { .k-tour .ftr { padding-bottom: calc(var(--bar) + 32px); } }
 @media (min-width: 760px) {
   .ftr { padding: 38px 0 26px; }
   .ftr-links { gap: 0 34px; }
@@ -767,8 +761,14 @@ body.lb-open { overflow: hidden; }
 /* WhatsApp flotante (en la ficha de tour, en móvil, lo sustituye la barra inferior) */
 .wa-float { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 45; display: inline-flex; align-items: center; gap: 8px; min-height: 54px; min-width: 54px; padding: 0 14px; border-radius: 999px; background: var(--wa); color: #fff; font: 700 .86rem var(--body); letter-spacing: .04em; text-transform: uppercase; text-decoration: none; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); justify-content: center; }
 .wa-float span { display: none; }
-/* En la ficha de tour no va: WhatsApp ya está siempre a la vista en el submenú (y en la barra fija del teléfono). */
-.k-tour .wa-float { display: none; }
-@media (min-width: 1000px) { .wa-float span { display: inline; } }
+/* En la ficha de tour flota igual, pero sube lo que mide la franja fija mientras esta se ve: en el teléfono casi siempre
+   (la franja lleva is-hidden cuando la caja de precios está a la vista) y en computadora solo al pasar de la caja (is-on). */
+.k-tour .wa-float { bottom: calc(var(--bar) + 14px + env(safe-area-inset-bottom)); transition: bottom .25s; }
+.k-tour:has(.bar.is-hidden) .wa-float { bottom: calc(14px + env(safe-area-inset-bottom)); }
+@media (min-width: 1000px) {
+  .wa-float span { display: inline; }
+  .k-tour .wa-float { bottom: 14px; }
+  .k-tour:has(.bar.is-on) .wa-float { bottom: calc(var(--bar) + 14px); }
+}
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
