@@ -208,19 +208,28 @@
   // ── Itinerario: solo un día abierto a la vez ──
   // Los navegadores recientes ya lo hacen con el atributo name; esto cubre a los demás
   // y evita que el día recién abierto quede fuera de la pantalla al cerrarse el anterior.
+  // En el teléfono (una sola columna), el día que la persona abre sube siempre al tope, justo bajo el submenú.
   const days = [...document.querySelectorAll('.days details.day')];
-  days.forEach((d) => d.addEventListener('toggle', () => {
-    if (!d.open) return;
-    days.forEach((o) => { if (o !== d) o.open = false; });
-    requestAnimationFrame(() => {
-      // Si es el mapa de ruta quien abrió el día, la página se queda donde está, en el mapa (route-map.js).
-      if (document.documentElement.dataset.quietItinerary) return;
-      // Lo que tapa por arriba: el menú y, debajo, el submenú de la ficha.
-      const cover = tnav ? tnav.getBoundingClientRect().bottom : 70;
-      const top = d.closest('.dayx').getBoundingClientRect().top;
-      if (top < cover) window.scrollBy({ top: top - cover - 14, behavior: 'auto' });
+  const oneColumn = window.matchMedia('(max-width: 999px)');
+  days.forEach((d) => {
+    // Solo cuando lo abre la persona (toque o teclado), no el primer día abierto al cargar la página.
+    let byUser = false;
+    d.querySelector('summary').addEventListener('click', () => { byUser = true; });
+    d.addEventListener('toggle', () => {
+      const tapped = byUser;
+      byUser = false;
+      if (!d.open) return;
+      days.forEach((o) => { if (o !== d) o.open = false; });
+      requestAnimationFrame(() => {
+        // Si es el mapa de ruta quien abrió el día, la página se queda donde está, en el mapa (route-map.js).
+        if (document.documentElement.dataset.quietItinerary) return;
+        // Lo que tapa por arriba: el menú y, debajo, el submenú de la ficha.
+        const cover = tnav ? tnav.getBoundingClientRect().bottom : 70;
+        const top = d.closest('.dayx').getBoundingClientRect().top;
+        if (top < cover || (tapped && oneColumn.matches)) window.scrollBy({ top: top - cover - 14, behavior: 'auto' });
+      });
     });
-  }));
+  });
 
   // ── Carrusel (fotos de Our hotels y bloques de día de los tours largos): flechas para pasar de uno a otro;
   //    también se desliza con el dedo ──
