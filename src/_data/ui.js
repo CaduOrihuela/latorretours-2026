@@ -65,6 +65,8 @@ export default {
       // Bloques de día junto al mapa de ruta: altura del lugar donde se duerme o, el día que no se duerme en ruta, la del día
       // (corto, para que quepa en una línea del bloque).
       nightAt: 'Night at {a}', altAt: 'Altitude {a}',
+      // Bajo los bloques de día: qué se puede hacer con ellos (swipe: en el teléfono, donde la fila se desliza; click: en computadora).
+      dayHint: { swipe: 'Swipe to see every day, and tap one to see its route in more detail on the map above.', click: 'Click a day to see its route in more detail on the map above.' },
       // Botón de reserva según el tipo de tour elegido, y el submenú de la ficha.
       bookMode: { shared: 'Book this shared tour', private: 'Book this private tour' }, onThisPage: 'On this page',
       close: 'Close', prev: 'Previous photo', next: 'Next photo',

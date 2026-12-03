@@ -54,6 +54,10 @@
       <a href="{{ '/faqs/' | loc(p.lang) }}">{{ t.nav.plan }}</a>
       <a href="{{ '/contact-us/' | loc(p.lang) }}">{{ t.nav.contact }}</a>
     </nav>
+    {#- Ficha de tour, en el teléfono: WhatsApp va aquí, junto al selector de idioma (en computadora está en el submenú de la ficha). #}
+    {%- if p.kind == 'tour' %}
+    <a class="hdr-wa" href="{{ p.wa | wa }}" aria-label="{{ t.wa.label }}">{{ socialIcons.whatsapp | safe }}</a>
+    {%- endif %}
     <details class="lang">
       <summary aria-label="{{ t.nav.lang }}">
         {%- for l in site.langs %}{% if l.code == p.lang %}<img src="{{ l.flag }}" alt="" width="24" height="16"><span>{{ l.short }}</span>{% endif %}{% endfor -%}

@@ -15,6 +15,7 @@ layout: base.njk
 {#- Textos nuevos: mientras un idioma no tenga el suyo, usa el inglés. -#}
 {%- set onRequestText = T.onRequestText or ui.en.tour.onRequestText -%}
 {%- set mapKey = T.mapKey or ui.en.tour.mapKey -%}
+{%- set dayHint = T.dayHint or ui.en.tour.dayHint -%}
 {#- Botón de reserva: nombra el tipo de tour elegido; un idioma que aún no tenga ese texto usa su "Reservar este tour". -#}
 {%- set bookMode = T.bookMode or {} -%}
 {%- set firstBook = bookMode[first.key] or T.book -%}
@@ -31,15 +32,16 @@ layout: base.njk
         {%- if tour.tag %}<span class="chip chip-alt">{{ t.tags[tour.tag] }}</span>{% endif %}
       </div>
   {% endcall %}
-  {#- Submenú de la ficha: saltos a cada parte de la página y, a la derecha, WhatsApp. Empieza bajo el banner y, al bajar,
-      se queda fijo debajo del menú principal (site.js marca la parte que se está viendo). #}
+  {#- Submenú de la ficha: saltos a cada parte de la página, en el orden en que van en el teléfono (en computadora, Prices
+      pasa al final, ver .tnav-book). A la derecha, WhatsApp, solo en computadora: en el teléfono va en el menú principal.
+      Empieza bajo el banner y, al bajar, se queda fijo debajo del menú (site.js marca la parte que se está viendo). #}
   <nav class="tnav" aria-label="{{ T.onThisPage or ui.en.tour.onThisPage }}" data-tnav>
     <div class="wrap">
       <ul class="tnav-links">
         {%- if c.routeImage or tour.map %}<li><a href="#route">{{ T.route }}</a></li>{% endif %}
         <li><a href="#itinerary">{{ T.itinerary }}</a></li>
+        <li class="tnav-book"><a href="#book">{{ T.prices }}</a></li>
         {%- if c.excluded.length %}<li><a href="#not-included">{{ T.notIncluded }}</a></li>{% endif %}
-        <li><a href="#book">{{ T.prices }}</a></li>
       </ul>
       <a class="tnav-wa" href="{{ p.wa | wa }}" aria-label="{{ t.wa.label }}">{{ socialIcons.whatsapp | safe }}<span>WhatsApp</span></a>
     </div>
@@ -94,6 +96,8 @@ layout: base.njk
         </li>
         {%- endfor %}
       </ol>
+      {#- Qué hacer con los bloques: tocar uno (y, en el teléfono, deslizar la fila). Solo se ve con el mapa cargado. #}
+      <p class="day-hint"><span class="day-hint-swipe">{{ dayHint.swipe }}</span><span class="day-hint-click">{{ dayHint.click }}</span></p>
       {%- endif %}
     </section>
     {%- endif %}
@@ -135,9 +139,7 @@ layout: base.njk
     </section>
     {%- endif %}
 
-    {{ infoCards(c.excluded, c.bring, T) }}
-
-    {#- Precios: en el teléfono van al final, después de "What to bring" (el orden del submenú); en escritorio, a la derecha. #}
+    {#- Precios: en el teléfono van después de las fotos y antes de "Not included"; en computadora, a la derecha. #}
     {%- if not c.modes.length %}
     {#- Tour sin precios cargados todavía: la caja pide fechas y personas y lleva a WhatsApp. #}
     <section class="t-book book" id="book">
@@ -228,6 +230,9 @@ layout: base.njk
       </div>
     </section>
     {%- endif %}
+
+    {{ infoCards(c.excluded, c.bring, T) }}
+
   </div>
 
   {#- Reseñas: franja propia a todo el ancho, como en la portada. #}
@@ -249,14 +254,13 @@ layout: base.njk
   {%- endif %}
 </article>
 
-{#- Franja fija con el nivel elegido y su precio, el botón de reserva y WhatsApp. En el teléfono va siempre que la caja de
-    precios no está a la vista; en computadora, cuando ya se pasó de ella (ahí lleva además el nombre del tour). #}
+{#- Franja fija con el nivel elegido, su precio y el botón de reserva. En el teléfono va siempre que la caja de precios
+    no está a la vista; en computadora, cuando ya se pasó de ella (ahí lleva además el nombre del tour). #}
 <div class="bar" data-bar>
   <strong class="bar-name">{{ c.name }}</strong>
   {%- if tour.minPrice %}
   <div class="bar-price"><small data-bar-plan>{{ firstPlan.name or t.c.from }}</small><strong data-bar-total>{{ firstPlan.price | usd }}</strong></div>
   <a class="btn" data-bar-book href="{% if first.book and first.book.href %}{{ first.book.href }}{% else %}{{ p.wa | wa }}{% endif %}">{{ firstBook }}</a>
-  <a class="bar-wa" href="{{ p.wa | wa }}" aria-label="{{ t.wa.label }}">WhatsApp</a>
   {%- else %}
   <div class="bar-price bar-ask"><strong>{{ c.priceNote }}</strong></div>
   <a class="btn btn-wa" href="{{ p.wa | wa }}">{{ T.ask }}</a>

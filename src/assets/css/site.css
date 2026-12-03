@@ -73,6 +73,11 @@ small { font-size: .8em; }
 .burger[aria-expanded="true"] span:nth-child(2) { opacity: 0; }
 .burger[aria-expanded="true"] span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
 
+/* WhatsApp en el menú principal: solo en la ficha de tour y solo en el teléfono, junto al selector de idioma. */
+.hdr-wa { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 42px; height: 42px; border-radius: 10px; background: var(--wa-dark); color: #fff; }
+.hdr-wa svg { width: 22px; height: 22px; fill: currentColor; }
+@media (min-width: 1000px) { .hdr-wa { display: none; } }
+
 /* Idioma: bandera y código siempre a la vista */
 .lang { position: relative; }
 .lang summary { display: flex; align-items: center; gap: 7px; min-height: 42px; padding: 0 10px; border: 1.5px solid rgba(255, 255, 255, .45); border-radius: 10px; color: #fff; font: 700 .9rem var(--body); cursor: pointer; list-style: none; }
@@ -142,12 +147,12 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
 /* En el teléfono los enlaces no caben: se deslizan de lado y el borde derecho se desvanece para avisarlo. */
 .tnav-links { flex: 1; min-width: 0; display: flex; align-items: flex-end; gap: 2px; margin: 0; padding: 0; list-style: none; overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 22px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 22px), transparent); }
 .tnav-links::-webkit-scrollbar { display: none; }
-.tnav-links::after { content: ''; flex: none; width: 20px; }
+.tnav-links::after { content: ''; flex: none; width: 20px; order: 2; }
 .tnav-links li { flex: none; }
-.tnav-links a { position: relative; z-index: 1; display: flex; align-items: center; height: calc(var(--tnav) - 7px); padding: 0 11px; border: 1px solid transparent; border-bottom: 0; border-radius: 10px 10px 0 0; color: var(--muted); font: 700 .86rem var(--head); text-decoration: none; white-space: nowrap; transition: color .15s; }
+.tnav-links a { position: relative; z-index: 1; display: flex; align-items: center; height: calc(var(--tnav) - 7px); padding: 0 9px; border: 1px solid transparent; border-bottom: 0; border-radius: 10px 10px 0 0; color: var(--muted); font: 700 .86rem var(--head); text-decoration: none; white-space: nowrap; transition: color .15s; }
 .tnav-links a[aria-current] { background: var(--bg); border-color: #cfd8de; color: var(--dark); box-shadow: inset 0 4px 0 var(--sun); }
 @media (hover: hover) { .tnav-links a:hover { color: var(--dark); } }
-.tnav-wa { flex: none; align-self: center; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 11px; border-radius: 10px; background: var(--wa-dark); color: #fff; font: 700 .76rem var(--body); letter-spacing: .03em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+.tnav-wa { flex: none; align-self: center; display: none; align-items: center; gap: 6px; min-height: 36px; padding: 0 11px; border-radius: 10px; background: var(--wa-dark); color: #fff; font: 700 .76rem var(--body); letter-spacing: .03em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
 .tnav-wa:hover { background: #0e7a41; }
 .tnav-wa svg { width: 17px; height: 17px; fill: currentColor; }
 @media (min-width: 760px) {
@@ -155,6 +160,11 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
   .tnav-links { gap: 4px; }
   .tnav-links a { padding: 0 16px; font-size: .95rem; }
   .tnav-wa { min-height: 38px; padding: 0 14px; font-size: .82rem; }
+}
+/* En computadora la caja de precios va a la derecha: su enlace pasa al final del submenú y WhatsApp aparece a la derecha. */
+@media (min-width: 1000px) {
+  .tnav-book { order: 1; }
+  .tnav-wa { display: inline-flex; }
 }
 
 /* Cabecera de página */
@@ -544,6 +554,11 @@ body.lb-open { overflow: hidden; }
 .day-card[aria-pressed="true"] .day-card-n { opacity: 1; }
 .day-card:focus-visible { outline: 2px solid var(--dark); outline-offset: 2px; }
 @media (hover: hover) { .day-card:hover { border-color: var(--dc); } }
+/* Bajo los bloques: qué se puede hacer con ellos. En el teléfono, deslizar y tocar; en pantallas anchas, hacer clic.
+   Sin mapa (no cargó) no se muestra: ahí los bloques solo abren el día en el itinerario. */
+.day-hint { margin: 6px 0 0; font-size: .82rem; color: var(--muted); text-align: center; }
+.day-hint-click { display: none; }
+.map-box:not(.is-ready) ~ .day-hint { display: none; }
 /* El mapa es más alto que ancho en el teléfono, porque casi todas las rutas lo son. Su alto deja sitio en la pantalla
    para el inicio de los bloques de día, que van debajo: así se ve el mapa y se puede tocar otro día sin mover la página.
    Dentro no vale el "overflow-wrap: anywhere" de la página: partiría el crédito y los textos de Leaflet. */
@@ -576,6 +591,9 @@ body.lb-open { overflow: hidden; }
   .map { height: clamp(420px, calc(100vh - var(--hdr) - var(--tnav) - 190px), 640px); }
   .day-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 14px 0 0; padding: 0; overflow: visible; }
   .day-cards li { flex: none; }
+  .day-hint { margin-top: 10px; }
+  .day-hint-swipe { display: none; }
+  .day-hint-click { display: inline; }
 }
 
 /* No incluido (tarjetas centradas con icono e importe) y Qué llevar (filas con icono), como en la landing */
@@ -659,17 +677,17 @@ body.lb-open { overflow: hidden; }
   .gal-item { width: 44%; }
 }
 
-/* Barra inferior fija en móvil: el nivel elegido con su precio, el botón de reserva y WhatsApp, siempre a mano */
-.bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; align-items: center; gap: 10px; min-height: var(--bar); padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgba(20, 40, 50, .1); transition: transform .25s; }
+/* Franja inferior fija: el nivel elegido con su precio y el botón de reserva, siempre a mano. Fondo oscuro de marca,
+   para que se distinga de la página. */
+.bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; align-items: center; gap: 10px; min-height: var(--bar); padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: var(--dark); color: #fff; border-top: 1px solid rgba(255, 255, 255, .16); box-shadow: 0 -6px 20px rgba(20, 40, 50, .28); transition: transform .25s; }
 .bar.is-hidden { transform: translateY(110%); }
 .bar-name { display: none; }
 .bar-price { flex: none; margin-right: auto; line-height: 1.1; white-space: nowrap; }
-.bar-price small { display: block; color: var(--muted); }
-.bar-price strong { font: 800 1.3rem var(--head); color: var(--dark); }
+.bar-price small { display: block; color: rgba(255, 255, 255, .8); }
+.bar-price strong { font: 800 1.3rem var(--head); color: #fff; }
 .bar-ask strong { font-size: 1rem; }
-/* Con los botones en mayúsculas el espacio es justo: el precio y WhatsApp no se parten; el botón del medio puede ir en dos líneas. */
-.bar .btn { padding: 8px 12px; font-size: .82rem; letter-spacing: .03em; line-height: 1.2; }
-.bar-wa { flex: none; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 12px; border-radius: 12px; background: var(--wa-dark); color: #fff; font: 700 .78rem var(--body); letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; text-decoration: none; }
+/* El precio no se parte; el botón, si el texto es largo en algún idioma, puede ir en dos líneas. */
+.bar .btn { padding: 8px 16px; font-size: .84rem; letter-spacing: .03em; line-height: 1.2; }
 .k-tour main { padding-bottom: var(--bar); }
 /* En computadora la franja solo sale cuando la caja de precios ya no está a la vista (site.js le pone is-on):
    a la izquierda el nombre del tour y a la derecha el nivel con su precio, la reserva y WhatsApp, al ancho del contenido. */
@@ -677,10 +695,9 @@ body.lb-open { overflow: hidden; }
   .k-tour main { padding-bottom: 0; }
   .bar { gap: 16px; padding-inline: max(16px, calc((100% - 1128px) / 2)); transform: translateY(110%); }
   .bar.is-on { transform: none; }
-  .bar-name { display: block; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 800 1.1rem var(--head); color: var(--dark); }
+  .bar-name { display: block; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 800 1.1rem var(--head); color: #fff; }
   .bar-price { margin-right: 0; text-align: right; }
   .bar .btn { padding: 10px 22px; font-size: .9rem; }
-  .bar-wa { padding: 0 18px; font-size: .84rem; }
 }
 
 /* Contacto y enlaces */
@@ -740,12 +757,12 @@ body.lb-open { overflow: hidden; }
 .ftr .ftr-ico:hover { background: rgba(255, 255, 255, .14); border-color: rgba(255, 255, 255, .6); }
 .ftr-ico svg { width: 20px; height: 20px; fill: currentColor; }
 .ftr .ftr-copy { text-align: center; font-size: .85rem; margin: 18px 0 0; color: #a9b8c0; }
-.k-tour .ftr { padding-bottom: calc(var(--bar) + 20px); }
+/* En la ficha de tour el pie deja libre el alto de la franja fija, para que no tape nada. */
+.k-tour .ftr { padding-bottom: calc(var(--bar) + 32px + env(safe-area-inset-bottom)); }
 @media (min-width: 760px) {
   .ftr { padding: 38px 0 26px; }
   .ftr-links { gap: 0 34px; }
 }
-@media (min-width: 1000px) { .k-tour .ftr { padding-bottom: 20px; } }
 
 /* WhatsApp flotante (en la ficha de tour, en móvil, lo sustituye la barra inferior) */
 .wa-float { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 45; display: inline-flex; align-items: center; gap: 8px; min-height: 54px; min-width: 54px; padding: 0 14px; border-radius: 999px; background: var(--wa); color: #fff; font: 700 .86rem var(--body); letter-spacing: .04em; text-transform: uppercase; text-decoration: none; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); justify-content: center; }
