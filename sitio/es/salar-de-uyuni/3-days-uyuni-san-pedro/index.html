@@ -99,7 +99,41 @@
   <div class="wrap tour-grid">
     <section class="t-route" id="route">
       <h2>Ruta</h2>
-      <a class="route-img" href="/latorretours-2026/sitio/assets/img/wp/3-days-uyuni-uyuni-original-2.jpeg"><img src="/latorretours-2026/sitio/assets/img/wp/3-days-uyuni-uyuni-original-2.jpeg" alt="Mapa de la ruta" loading="lazy"></a>
+      <div class="map-box" data-route-map="" data-key="salar-de-uyuni__3-days-uyuni-san-pedro" data-tiles="https://tile.openstreetmap.org/{z}/{x}/{y}.png" data-credit="© OpenStreetMap" data-credit-url="https://www.openstreetmap.org/copyright">
+        <div class="map" id="route-map" aria-label="Mapa de la ruta"></div>
+        <ul class="map-key">
+          <li data-type="start"><span class="stop stop--start"><svg class="ico" aria-hidden="true"><use href="#i-star"></use></svg></span>Start and end</li>
+          <li data-type="sleep"><span class="stop stop--sleep"><svg class="ico" aria-hidden="true"><use href="#i-bed"></use></svg></span>Overnight stop</li>
+          <li data-type="town"><span class="stop stop--town"></span>Town on the way</li>
+          <li data-type="stop"><span class="stop stop--stop"><svg class="ico" aria-hidden="true"><use href="#i-camera"></use></svg></span>Stop</li>
+        </ul>
+      </div>
+      <a class="route-img map-fallback" href="/latorretours-2026/sitio/assets/img/wp/3-days-uyuni-uyuni-original-2.jpeg"><img src="/latorretours-2026/sitio/assets/img/wp/3-days-uyuni-uyuni-original-2.jpeg" alt="Mapa de la ruta" loading="lazy"></a>
+      <div class="day-cards-box">
+      <ol class="day-cards" data-day-cards="" data-strip="">
+        <li>
+          <button type="button" class="day-card dc0" data-block="1" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">01</span>
+            <span class="day-card-t"><span class="sr">Día 1: </span>Uyuni → Candelaria</span><span class="day-card-x">Train Cemetery, Colchani, Incahuasi Island, Salar de Uyuni sunset</span>
+            <span class="day-card-f"><span><svg class="ico" aria-hidden="true"><use href="#i-moon"></use></svg>Night at 3.700 m</span></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="day-card dc1" data-block="2" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">02</span>
+            <span class="day-card-t"><span class="sr">Día 2: </span>Candelaria → Huayllajara</span><span class="day-card-x">Laguna Negra, Andean lagoons, Siloli Desert, Árbol de Piedra, Laguna Colorada</span>
+            <span class="day-card-f"><span><svg class="ico" aria-hidden="true"><use href="#i-moon"></use></svg>Night at 4.300 m</span></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="day-card dc2" data-block="3" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">03</span>
+            <span class="day-card-t"><span class="sr">Día 3: </span>Huayllajara → San Pedro</span><span class="day-card-x">Sunrise at the geysers, hot springs, Desierto Dalí, Laguna Verde, Hito Cajón border</span>
+          </button>
+        </li>
+      </ol>
+      </div>
+      <p class="day-hint"><span class="day-hint-swipe">Swipe to see every day, and tap one to see its route in more detail on the map above.</span><span class="day-hint-click">Click a day to see its route in more detail on the map above.</span></p>
     </section>
 
     <section class="t-itin" id="itinerary">
@@ -111,6 +145,8 @@
             <summary>
               <span class="day-h">
                 <span class="day-t">Cementerio de Trenes → Isla Incahuasi → Salar de Uyuni → Candelaria</span>
+                <span class="day-meta"><span><svg class="ico" aria-hidden="true"><use href="#i-moon"></use></svg>Noche en Candelaria</span>
+                </span>
               </span>
             </summary>
             <div class="day-body">
@@ -124,6 +160,8 @@
             <summary>
               <span class="day-h">
                 <span class="day-t">Candelaria → Lagunas andinas → Laguna Colorada</span>
+                <span class="day-meta"><span><svg class="ico" aria-hidden="true"><use href="#i-moon"></use></svg>Noche cerca de Laguna Colorada</span>
+                </span>
               </span>
             </summary>
             <div class="day-body">
@@ -423,6 +461,7 @@
   <div class="bar-price"><small data-bar-plan="">Basic</small><strong data-bar-total="">USD 307</strong></div>
   <a class="btn" data-bar-book="" href="https://book.latorretours-tupiza.com/3d-uyuni-sp-s">Reservar este tour</a>
 </div>
+<script src="/latorretours-2026/sitio/assets/js/route-map.js" defer=""></script>
 
 </main>
 

@@ -81,7 +81,7 @@
 
   <nav class="tnav" aria-label="On this page" data-tnav="">
     <div class="wrap">
-      <ul class="tnav-links">
+      <ul class="tnav-links"><li><a href="#route">Percorso</a></li>
         <li><a href="#itinerary">Itinerario</a></li>
         <li class="tnav-book"><a href="#book">Prezzi</a></li>
       </ul>
@@ -97,6 +97,37 @@
   </div>
 
   <div class="wrap tour-grid">
+    <section class="t-route" id="route">
+      <h2>Percorso</h2>
+      <div class="map-box" data-route-map="" data-key="tours-in-la-paz__2-days-sajama-national-park" data-tiles="https://tile.openstreetmap.org/{z}/{x}/{y}.png" data-credit="© OpenStreetMap" data-credit-url="https://www.openstreetmap.org/copyright">
+        <div class="map" id="route-map" aria-label="Mappa del percorso"></div>
+        <ul class="map-key">
+          <li data-type="start"><span class="stop stop--start"><svg class="ico" aria-hidden="true"><use href="#i-star"></use></svg></span>Start and end</li>
+          <li data-type="sleep"><span class="stop stop--sleep"><svg class="ico" aria-hidden="true"><use href="#i-bed"></use></svg></span>Overnight stop</li>
+          <li data-type="town"><span class="stop stop--town"></span>Town on the way</li>
+          <li data-type="stop"><span class="stop stop--stop"><svg class="ico" aria-hidden="true"><use href="#i-camera"></use></svg></span>Stop</li>
+        </ul>
+      </div>
+      <div class="day-cards-box">
+      <ol class="day-cards" data-day-cards="" data-strip="">
+        <li>
+          <button type="button" class="day-card dc0" data-block="1" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">01</span>
+            <span class="day-card-t"><span class="sr">Giorno 1: </span>La Paz → Sajama</span><span class="day-card-x">Altiplano, Patacamaya, Curahuara de Carangas colonial church, Chullpares</span>
+            <span class="day-card-f"><span><svg class="ico" aria-hidden="true"><use href="#i-moon"></use></svg>Night at 4.240 m</span></span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="day-card dc1" data-block="2" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">02</span>
+            <span class="day-card-t"><span class="sr">Giorno 2: </span>Sajama National Park → La Paz</span><span class="day-card-x">Huayna Kota lagoon, hot springs, geysers, Huallaqueri viewpoint, queñua forest</span>
+            <span class="day-card-f"><span><svg class="ico" aria-hidden="true"><use href="#i-mountain"></use></svg>Altitude 4.410 m</span></span>
+          </button>
+        </li>
+      </ol>
+      </div>
+      <p class="day-hint"><span class="day-hint-swipe">Swipe to see every day, and tap one to see its route in more detail on the map above.</span><span class="day-hint-click">Click a day to see its route in more detail on the map above.</span></p>
+    </section>
 
     <section class="t-itin" id="itinerary">
       <h2>Itinerario</h2>
@@ -122,7 +153,7 @@
             <summary>
               <span class="day-h">
                 <span class="day-t">Sajama National Park → La Paz</span>
-                <span class="day-meta"><span><svg class="ico" aria-hidden="true"><use href="#i-flag-checkered"></use></svg>Arrivo a La Paz</span>
+                <span class="day-meta"><span><svg class="ico" aria-hidden="true"><use href="#i-mountain"></use></svg>Altitudine max 4.410 m</span><span><svg class="ico" aria-hidden="true"><use href="#i-flag-checkered"></use></svg>Arrivo a La Paz</span>
                 </span>
               </span>
             </summary>
@@ -195,6 +226,7 @@
   <div class="bar-price bar-ask"><strong>Price on request</strong></div>
   <a class="btn btn-wa" href="https://wa.me/59176751355?text=Ciao!%20Sono%20interessato%2Fa%20al%20tour%20%222%20Day%20Trip%20from%20La%20Paz%3A%20Sajama%20National%20Park%22.%20Potete%20darmi%20pi%C3%B9%20informazioni%3F">Chiedi su WhatsApp</a>
 </div>
+<script src="/latorretours-2026/sitio/assets/js/route-map.js" defer=""></script>
 
 </main>
 

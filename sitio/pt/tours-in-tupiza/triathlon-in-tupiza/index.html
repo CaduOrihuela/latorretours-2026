@@ -98,7 +98,38 @@
   <div class="wrap tour-grid">
     <section class="t-route" id="route">
       <h2>Rota</h2>
-      <a class="route-img" href="/latorretours-2026/sitio/assets/img/wp/triatlon-in-tupiza-original-e1682998569918.jpeg"><img src="/latorretours-2026/sitio/assets/img/wp/triatlon-in-tupiza-original-e1682998569918.jpeg" alt="Mapa da rota" loading="lazy"></a>
+      <div class="map-box" data-route-map="" data-key="tours-in-tupiza__triathlon-in-tupiza" data-tiles="https://tile.openstreetmap.org/{z}/{x}/{y}.png" data-credit="© OpenStreetMap" data-credit-url="https://www.openstreetmap.org/copyright">
+        <div class="map" id="route-map" aria-label="Mapa da rota"></div>
+        <ul class="map-key">
+          <li data-type="start"><span class="stop stop--start"><svg class="ico" aria-hidden="true"><use href="#i-star"></use></svg></span>Start and end</li>
+          <li data-type="town"><span class="stop stop--town"></span>Town on the way</li>
+          <li data-type="stop"><span class="stop stop--stop"><svg class="ico" aria-hidden="true"><use href="#i-camera"></use></svg></span>Stop</li>
+        </ul>
+      </div>
+      <a class="route-img map-fallback" href="/latorretours-2026/sitio/assets/img/wp/triatlon-in-tupiza-original-e1682998569918.jpeg"><img src="/latorretours-2026/sitio/assets/img/wp/triatlon-in-tupiza-original-e1682998569918.jpeg" alt="Mapa da rota" loading="lazy"></a>
+      <div class="day-cards-box">
+      <ol class="day-cards" data-day-cards="" data-strip="">
+        <li>
+          <button type="button" class="day-card dc0" data-block="1" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">01</span>
+            <span class="day-card-t">By Car</span><span class="day-card-x">Quebrada de Palala, Tambillo, Monterrico, Charahota, La Poronga</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="day-card dc1" data-block="2" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">02</span>
+            <span class="day-card-t">By Bike and Car</span><span class="day-card-x">El Angosto, Entre Ríos viewpoint, La Torre rock, Toroyoj</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="day-card dc2" data-block="3" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">03</span>
+            <span class="day-card-t">By Horse</span><span class="day-card-x">Quebrada de Palmira, Puerta del Diablo, Valle de los Machos, Cañón del Inca</span>
+          </button>
+        </li>
+      </ol>
+      </div>
+      <p class="day-hint"><span class="day-hint-swipe">Swipe to see every day, and tap one to see its route in more detail on the map above.</span><span class="day-hint-click">Click a day to see its route in more detail on the map above.</span></p>
     </section>
 
     <section class="t-itin" id="itinerary">
@@ -253,6 +284,7 @@
   <div class="bar-price"><small data-bar-plan="">2 pessoas</small><strong data-bar-total="">USD 120</strong></div>
   <a class="btn" data-bar-book="" href="https://book.latorretours-tupiza.com/triathlon">Reservar este tour</a>
 </div>
+<script src="/latorretours-2026/sitio/assets/js/route-map.js" defer=""></script>
 
 </main>
 

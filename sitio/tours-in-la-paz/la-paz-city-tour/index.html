@@ -81,7 +81,7 @@
 
   <nav class="tnav" aria-label="On this page" data-tnav="">
     <div class="wrap">
-      <ul class="tnav-links">
+      <ul class="tnav-links"><li><a href="#route">Route</a></li>
         <li><a href="#itinerary">Itinerary</a></li>
         <li class="tnav-book"><a href="#book">Prices</a></li>
       </ul>
@@ -96,6 +96,50 @@
   </div>
 
   <div class="wrap tour-grid">
+    <section class="t-route" id="route">
+      <h2>Route</h2>
+      <div class="map-box" data-route-map="" data-key="tours-in-la-paz__la-paz-city-tour" data-tiles="https://tile.openstreetmap.org/{z}/{x}/{y}.png" data-credit="© OpenStreetMap" data-credit-url="https://www.openstreetmap.org/copyright">
+        <div class="map" id="route-map" aria-label="Route map"></div>
+        <ul class="map-key">
+          <li data-type="stop"><span class="stop stop--stop"><svg class="ico" aria-hidden="true"><use href="#i-camera"></use></svg></span>Stop</li>
+        </ul>
+      </div>
+      <div class="day-cards-box">
+      <ol class="day-cards" data-day-cards="" data-strip="">
+        <li>
+          <button type="button" class="day-card dc0" data-block="1" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">01</span>
+            <span class="day-card-t">Mirador Killi Killi</span><span class="day-card-x">Start of the city tour, viewpoint with extraordinary views of La Paz</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="day-card dc1" data-block="2" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">02</span>
+            <span class="day-card-t">Plaza Murillo</span><span class="day-card-x">Center of La Paz, Presidential Palace (Palacio Quemado, the “Burned Palace”)</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="day-card dc2" data-block="3" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">03</span>
+            <span class="day-card-t">Plaza Mayor de San Francisco</span><span class="day-card-x">Urban square, Basilica of San Francisco, San Francisco Museum and Cultural Center</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="day-card dc3" data-block="4" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">04</span>
+            <span class="day-card-t">Mercado de las Brujas</span><span class="day-card-x">Witches’ Market on Linares Street, yatiris, potions, dried frogs, medicinal plants</span>
+          </button>
+        </li>
+        <li>
+          <button type="button" class="day-card dc4" data-block="5" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">05</span>
+            <span class="day-card-t">Teleférico to El Alto</span><span class="day-card-x">Afternoon cable car round trip to El Alto, views of the city from a different angle</span>
+          </button>
+        </li>
+      </ol>
+      </div>
+      <p class="day-hint"><span class="day-hint-swipe">Swipe to see every day, and tap one to see its route in more detail on the map above.</span><span class="day-hint-click">Click a day to see its route in more detail on the map above.</span></p>
+    </section>
 
     <section class="t-itin" id="itinerary">
       <h2>Itinerary</h2>
@@ -223,6 +267,7 @@
   <div class="bar-price bar-ask"><strong>Price on request</strong></div>
   <a class="btn btn-wa" href="https://wa.me/59176751355?text=Hi!%20I%20am%20interested%20in%20the%20tour%20%22La%20Paz%20City%20Tour%3A%20Full%20Day%22.%20Could%20you%20help%20me%20with%20more%20information%3F">Ask on WhatsApp</a>
 </div>
+<script src="/latorretours-2026/sitio/assets/js/route-map.js" defer=""></script>
 
 </main>
 
