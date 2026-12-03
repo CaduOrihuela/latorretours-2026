@@ -107,12 +107,29 @@ for (const code of CODES) {
 
 // ── Tours ──
 const SHEET_PLANS = { shared: ['shared_basic', 'shared_comfort', 'shared_comfort_plus'], private: ['basic', 'comfort', 'deluxe'] };
-const NEW_2027 = { en: 'New for 2027', es: 'Nuevo 2027', pt: 'Novo 2027', fr: 'Nouveau 2027', it: 'Novità 2027' };
+// Lo que Comfort+ añade a Comfort (los demás idiomas usan el inglés hasta que se traduzca).
+const STARLINK = { en: 'Starlink internet in the car' };
+// Etiqueta de la versión más reservada (los demás idiomas usan el inglés hasta que se traduzca).
+const MOST_BOOKED = { en: 'Most booked' };
 
 function bookLink(href) {
   if (!href) return null;
   if (/\/wp\/?$/.test(href) || /whatsapp|wa\.me/.test(href)) return { wa: true };
   return { href: href.replace(/^http:/, 'https:') };
+}
+
+// Notas del itinerario. En la web actual van como un párrafo más ("<strong>Note 1:</strong> …", "Nota:", "Remarque 2 :",
+// "Deluxe option:") y se leen como parte del relato del día. Aquí cada una pasa a un recuadro aparte, con su etiqueta arriba.
+// Un texto ya escrito con <aside class="note"> (ficha de 4 días en inglés) queda como está.
+const NOTE_LABEL = /^(notes?|notas?|remarques?)\b|\b(options?|opci[oó]n(es)?|op[cç][aã]o|op[cç][oõ]es|opzion[ei]|versions?|versi[oó]n(es)?|vers[aã]o|vers[oõ]es|version[ei])\b/i;
+function withNotes(html) {
+  return html.replace(/<p>([\s\S]*?)<\/p>/g, (all, inner) => {
+    // Varias notas pueden venir en un mismo párrafo, separadas por saltos de línea, y alguna sin la etiqueta en negrita ("Note: …").
+    const parts = inner.split(/(?:<br\s*\/?>\s*)+/).map((c) => c.trim()).filter(Boolean)
+      .map((c) => c.match(/^<(strong|b)>\s*([^<]{2,60}?)\s*:?\s*<\/\1>\s*:?\s*([\s\S]+)$/) || c.match(/^()((?:notes?|notas?|remarques?)(?:\s*\d+)?)\s*:\s*([\s\S]+)$/i));
+    if (!parts.length || !parts.every((m) => m && NOTE_LABEL.test(m[2]))) return all;
+    return parts.map((m) => `<aside class="note"><strong class="note-tag">${m[2]}</strong><p>${m[3].trim()}</p></aside>`).join('');
+  });
 }
 
 // Itinerario: "Day 1: A - B - C" pasa a número 1 y título "A → B → C"; el resumen del día sale de facts.js.
@@ -140,7 +157,7 @@ function step(s, i, lang, f, tl = lang) {
   const foot = [];
   if (d && d.nightAlt) foot.push({ icon: 'moon', text: (T.nightAt || E.nightAt).replace('{a}', num(d.nightAlt, lang) + ' m') });
   else if (d && d.altitude) foot.push({ icon: 'mountain', text: (T.altAt || E.altAt).replace('{a}', num(d.altitude, lang) + ' m') });
-  return { n, title, html: s.html, meta, card: { title: cardTitle || title, text: cardText || '', foot } };
+  return { n, title, html: withNotes(s.html), meta, card: { title: cardTitle || title, text: cardText || '', foot } };
 }
 
 // Datos clave del encabezado: punto de encuentro, llegada y distancia.
@@ -223,10 +240,13 @@ function excludedCards(p, lang, enItems, items) {
       const usd = m && m[2].toLowerCase() === 'person' ? m[1] : byCountry && byCountry[2].toLowerCase() === 'bolivia' ? byCountry[1] : '';
       const bs = usd ? cards.feesBs[usd] : '';
       if (m) card.badge = '~' + card.badge;
-      if (salar) card.text = card.text.replace('{bs}', bs ? known.bsNote[lang].replace('{n}', bs) : '');
+      // Con el total en bolivianos, la tarjeta es "Entrance fees and extras": ese total cubre también WiFi, duchas y baños.
+      const extras = salar && bs && known.textExtras[lang];
+      if (extras) { card.title = known.titleExtras[lang]; card.text = extras.replace('{n}', bs); }
+      else if (salar) card.text = card.text.replace('{bs}', bs ? known.bsNote[lang].replace('{n}', bs) : '');
       if (byCountry) {
         const country = byCountry[2].toLowerCase();
-        card.title = known.title[lang] + ' · ' + cards.countries[country][lang];
+        card.title = card.title + ' · ' + cards.countries[country][lang];
         card.badge = '~USD\u00a0' + byCountry[1] + '/' + units.person;
         if (country === 'chile') card.text = '';
       }
@@ -248,10 +268,51 @@ function excludedCards(p, lang, enItems, items) {
 const bringCards = (lang) => cards.bring.map((b) => ({ icon: b.icon, title: b.title[lang], text: b.text[lang] }));
 
 // Para comparar niveles: lo común a todos y lo que distingue a cada uno.
-function withDiffs(group) {
+// Sección "Included" de la ficha: una tarjeta por cada punto que incluyen TODAS las versiones del tour, compartidas y privadas.
+// El ícono sale del texto del punto (en cualquiera de los cinco idiomas); si ninguno calza, lleva un visto.
+// El tercer dato, cuando lo hay, es la frase corta que va debajo del título (cards.included).
+const INCLUDED_ICONS = [
+  [/oxygen|ox[ií]geno|oxig[eê]nio|oxyg[eè]ne|ossigeno/i, 'kit-medical', 'oxygen'],
+  [/sleeping bag|bolsas? de dormir|sacos? de dormir|sacs? de couchage|sacc[oh]i? a pelo/i, 'campground', 'sleeping'],
+  [/\bmeals?\b|comidas|refei[cç][oõ]es|repas|\bpasti\b/i, 'utensils', 'meals'],
+  [/lunch|almuerzo|almo[cç]o|d[ée]jeuner|pranzo/i, 'utensils'],
+  [/snack|fruit|fruta|frutta/i, 'apple-whole'],
+  [/water|agua|[aá]gua|\beau\b|acqua/i, 'bottle-water'],
+  [/driver|ch[oó]fer|conductor|motorista|chauffeur|autista/i, 'id-badge', 'driver'],
+  [/guide|gu[ií]a|guida/i, 'id-badge'],
+  [/flight|vuelo|\bvoo\b|\bvol\b|\bvolo\b/i, 'plane'],
+  [/bike|bici|v[ée]lo/i, 'bicycle'],
+  [/horse|caballo|cavalo|cheval|cavall/i, 'horse'],
+  [/pick-?up|recojo|recogida|\bbusca\b|prise en charge|ritiro|prelievo/i, 'van-shuttle'],
+  [/land cruiser/i, 'car-side'],
+  [/4x4|jeep|transport/i, 'car-side', 'transport'],
+  [/departure|salida|sa[ií]da|d[ée]part|partenza/i, 'calendar-check'],
+  [/entrance|entradas?|ingress[oi]|entr[ée]es?/i, 'ticket-simple'],
+  [/shower|ducha|chuveiro|douche|doccia/i, 'shower'],
+  [/starlink|wi-?fi|internet/i, 'wifi'],
+  [/night|noche|noite|nuit|nott[ei]|hotel|room|habitaci[oó]n|quarto|chambre|camera/i, 'bed'],
+];
+function includedCards(features, lang) {
+  return features.map((f) => {
+    // "All meals during the tour, prepared by…" o "Private room (twin or double)": título corto y el detalle debajo.
+    const m = f.match(/^(.{6,}?)(?:,\s+|\s+\()(.+?)\)?$/);
+    const [title, own] = m ? [m[1], m[2].charAt(0).toUpperCase() + m[2].slice(1).replace(/([^.!?])$/, '$1.')] : [f, ''];
+    const hit = INCLUDED_ICONS.find(([re]) => re.test(f));
+    // Los puntos con frase propia (cards.included) la llevan debajo, después de su propio detalle si lo tienen;
+    // mientras un idioma no la tenga, sale en inglés.
+    const note = hit && hit[2] ? cards.included[hit[2]] : null;
+    return { icon: hit ? hit[1] : 'check', title, text: [own, note ? note[lang] || note.en : ''].filter(Boolean).join(' ') };
+  });
+}
+
+// base: lo que incluyen todas las versiones del tour. Va en la sección "Included" de la ficha, así que la caja de precios
+// no lo repite: cada versión muestra solo lo suyo. Un tour sin nada en común entre todas sus versiones (base vacía)
+// conserva la lista plegable "Included in every version" de cada grupo.
+function withDiffs(group, base = []) {
   const lists = group.plans.map((pl) => pl.features);
-  group.common = lists.length > 1 ? lists[0].filter((f) => lists.every((l) => l.includes(f))) : [];
-  for (const pl of group.plans) pl.diff = [...(pl.note ? [pl.note] : []), ...pl.features.filter((f) => !group.common.includes(f))];
+  group.common = base.length || lists.length < 2 ? [] : lists[0].filter((f) => lists.every((l) => l.includes(f)));
+  const out = base.length ? base : group.common;
+  for (const pl of group.plans) pl.diff = [...(pl.note ? [pl.note] : []), ...pl.features.filter((f) => !out.includes(f))];
   // Filas de la tabla comparativa: primero lo que cambia entre niveles, después lo común a todos.
   const seen = new Set();
   const rows = [];
@@ -302,13 +363,19 @@ function tourLang(p, lang) {
   const shared = t.groups.filter((g) => g.key === 'shared').map(group);
   const priv = t.groups.filter((g) => g.key !== 'shared').map(group);
 
-  // Tour de 4 días: Comfort+ es la propuesta nueva para 2027 (450). Igual que Comfort, con 4 por vehículo.
+  // Tour de 4 días: Comfort+ (490) es igual que Comfort, con 4 por vehículo y Starlink.
+  // Ojo: la hoja de precios (site.sheetCsv) manda sobre este número cuando la ficha se abre; tienen que decir lo mismo.
   if (p.star && shared[0] && shared[0].plans[1] && shared[0].plans.length === 2) {
     const comfort = shared[0].plans[1];
-    shared[0].plans.push({ ...comfort, name: comfort.name + '+', note: comfort.note.replace('5', '4'), price: 450, ribbon: NEW_2027[lang], sheetKey: 'shared_comfort_plus' });
+    shared[0].plans.push({ ...comfort, name: comfort.name + '+', note: comfort.note.replace('5', '4'), price: 490, features: [...comfort.features, STARLINK[lang] || STARLINK.en], ribbon: '', sheetKey: 'shared_comfort_plus' });
   }
-  shared.forEach(withDiffs);
-  priv.forEach(withDiffs);
+  // Tour de 4 días: Comfort lleva la etiqueta "Most booked", en compartido y en privado (así lo marca también la hoja de precios del dueño).
+  if (p.star) [...shared, ...priv].forEach((g) => { if (g.plans[1]) g.plans[1].ribbon = MOST_BOOKED[lang] || MOST_BOOKED.en; });
+  // Lo que incluyen todas las versiones, en compartido y en privado: va en la sección "Included" y sale de la caja de precios.
+  const allPlans = [...shared, ...priv].flatMap((g) => g.plans);
+  const includedAll = allPlans.length ? allPlans[0].features.filter((x) => allPlans.every((pl) => pl.features.includes(x))) : [];
+  shared.forEach((g) => withDiffs(g, includedAll));
+  priv.forEach((g) => withDiffs(g, includedAll));
 
   const modes = [];
   if (shared.length) modes.push({ key: 'shared', label: titleCase(t.modeLabels.shared, tl) || T.shared, intro: t.sharedIntro, groups: shared, book: bookLink(t.book.shared) });
@@ -331,6 +398,8 @@ function tourLang(p, lang) {
     routeImage: t.routeImage,
     routeIntro: t.routeIntro,
     modes,
+    included: includedCards(includedAll, lang),
+    versions: allPlans.length,
     excluded: t.extras[0] ? excludedCards(p, lang, extraItems(en.extras[0].html).items, extraItems(t.extras[0].html).items) : [],
     bring: t.extras[1] ? bringCards(lang) : [],
   };
@@ -392,12 +461,19 @@ function stats(list) {
   return { count: list.length, minPrice: prices.length ? Math.min(...prices) : null, daysMin: ds[0], daysMax: ds[ds.length - 1], image: list[0].image };
 }
 
+// "More tours" elegidos por el dueño para una ficha, en el orden en que se muestran.
+const MORE_TOURS = {
+  'salar-de-uyuni__4-days-tupiza-uyuni': ['tours-in-tupiza__triathlon-in-tupiza', 'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca', 'salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni'],
+};
+
 // ── Páginas ──
 const tourPages = [];
 for (const t of tours) for (const lang of CODES) {
   const c = t.i18n[lang];
   const related = listed.filter((x) => x !== t && x.section === t.section && (t.section !== 'salar' || x.origin === t.origin)).slice(0, 3);
-  const others = related.length >= 2 ? related : listed.filter((x) => x !== t && x.section === t.section).slice(0, 3);
+  // "More tours": los que el dueño eligió para esa ficha (MORE_TOURS) o, si no eligió, otros tours de su misma sección.
+  const chosen = (MORE_TOURS[t.key] || []).map((k) => tours.find((x) => x.key === k)).filter(Boolean);
+  const others = chosen.length ? chosen : related.length >= 2 ? related : listed.filter((x) => x !== t && x.section === t.section).slice(0, 3);
   tourPages.push(page(lang, t.path, c.name, cut(c.cardText || plain(c.itinerary[0] && c.itinerary[0].html)), {
     kind: 'tour', tour: t, c, related: others,
     wa: ui[lang].wa.tour.replace('{t}', c.name),

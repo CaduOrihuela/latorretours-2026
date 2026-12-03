@@ -59,7 +59,9 @@ export default {
     tour: {
       itinerary: 'Itinerary', route: 'Route', gallery: 'Photos', prices: 'Prices', shared: 'Shared tour', private: 'Private tour', travellers: 'Group size', total: 'Per person', book: 'Book this tour', ask: 'Ask on WhatsApp', seePrices: 'See prices',
       notIncluded: 'Not included', bring: 'What to bring', reviews: 'Reviews', more: 'More tours', map: 'Route map', photo: 'Photo',
-      level: 'Choose your level', adds: 'What makes this level different', common: 'Included in every level', included: 'What is included', yes: 'included', no: 'not included',
+      level: 'Choose your version', adds: 'What makes this version different', common: 'Included in every version', included: 'What is included', yes: 'included', no: 'not included',
+      // Sección "Included": lo que traen todas las versiones. En la caja de precios cada versión muestra solo lo suyo.
+      includedTitle: 'Included', includedLead: 'Every version of this tour comes with:', alsoIn: 'Also included in {v}', plusIncluded: 'Plus everything listed under Included',
       meet: 'Meeting point', timeIn: '{t} in {p}', arriveIn: 'Arrival in {p}', endsIn: 'Ends in', distance: 'Total distance',
       dayStart: 'Departure {t}', maxAlt: 'Max altitude {a}', night: 'Overnight in {p}', nightNear: 'Overnight near {p}', arriveAt: 'Arrival in {p} {t}',
       // Bloques de día junto al mapa de ruta: altura del lugar donde se duerme o, el día que no se duerme en ruta, la del día

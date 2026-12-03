@@ -17,7 +17,8 @@ export default {
     chile: { en: 'Chile', es: 'Chile', pt: 'Chile', fr: 'Chili', it: 'Cile' },
   },
 
-  // Equivalente en bolivianos de las entradas, por importe en dólares (dato del dueño, 30-11-2026).
+  // Total en bolivianos que conviene llevar, por importe de entradas en dólares (dato del dueño, 30-11-2026).
+  // Ese total cubre las entradas y los extras del camino: WiFi, duchas y baños públicos (dueño, 3-12-2026).
   feesBs: { 32: '300–350' },
 
   // Temas reconocidos en la lista "no incluido" de cada tour.
@@ -34,12 +35,17 @@ export default {
         it: 'Si pagano in contanti lungo il percorso, in bolivianos{bs}. Non ci sono bancomat: prelevate prima di partire.',
       },
       bsNote: { en: ' (Bs {n} in total)', es: ' ({n} Bs en total)', pt: ' ({n} Bs no total)', fr: ' ({n} Bs au total)', it: ' ({n} Bs in totale)' },
+      // Cuando se conoce el total en bolivianos, ese total cubre las entradas y también los extras del camino (WiFi, duchas y
+      // baños públicos): dato del dueño, 3-12-2026. La tarjeta pasa a llamarse "Entrance fees and extras" y lo dice.
+      // Solo en inglés por ahora: los demás idiomas siguen con el título y el texto de arriba hasta que se traduzca.
+      titleExtras: { en: 'Entrance fees and extras' },
+      textExtras: { en: 'Paid in cash, in bolivianos. Bs {n} in total covers entrance fees, WiFi, showers, and public restrooms. There are no ATMs on the route: withdraw cash before you leave.' },
     },
     english: {
       icon: 'language',
       title: { en: 'English-speaking guide', es: 'Guía en inglés', pt: 'Guia em inglês', fr: 'Guide anglophone', it: 'Guida in lingua inglese' },
       text: {
-        en: 'Your driver-guide speaks Spanish. English narration is optional, at a flat fee for the whole group.',
+        en: 'Optional: your driver-guide speaks Spanish. One fee for the whole trip, split among those in your group who want the guide. If only you want one, you pay it in full.',
         es: 'Tu conductor-guía habla español. La explicación en inglés es opcional, con una tarifa única para todo el grupo.',
         pt: 'Seu motorista-guia fala espanhol. A explicação em inglês é opcional, com uma tarifa única para todo o grupo.',
         fr: 'Votre chauffeur-guide parle espagnol. Les explications en anglais sont en option, à un tarif unique pour tout le groupe.',
@@ -94,6 +100,18 @@ export default {
         it: 'Non sono obbligatorie, ma sempre gradite. Di solito il 10–15% del prezzo del tour, da dividere tra guida e cuoco.',
       },
     },
+  },
+
+  // Sección "Included" de la ficha: frase corta bajo los puntos que la llevan. catalog.js reconoce cada punto por su texto
+  // (INCLUDED_ICONS). Datos del dueño (3-12-2026): los vehículos son Land Cruiser o Nissan Patrol; el chofer es también el
+  // guía, gente local que trabaja solo con la empresa, algunos desde 2004. Solo en inglés por ahora.
+  included: {
+    transport: { en: 'We use Toyota Land Cruisers or Nissan Patrols.' },
+    driver: { en: 'Your driver is also your guide. Our drivers are locals who work exclusively with us, some since 2004.' },
+    oxygen: { en: 'We carry it on every tour, in case the altitude affects you.' },
+    sleeping: { en: 'For the cold highland nights, at no extra cost.' },
+    // Comida vegetariana, vegana u otra dieta: se ofrece si el viajero avisa antes (dueño, 3-12-2026). Va después del detalle propio del punto.
+    meals: { en: 'Vegetarian, vegan, and other diets available if you tell us in advance.' },
   },
 
   // Iconos de los temas que conservan el texto propio de cada tour.

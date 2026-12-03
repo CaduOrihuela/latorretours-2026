@@ -13,7 +13,7 @@ export default {
     // de elevación SRTM. La tabla común de alturas de las noches está en scripts/maps/alturas.json.
     days: [
       { start: { en: '7:30 am', x: '07:30' }, altitude: 4250, night: 'Quetena', nightAlt: 4190,
-        card: { en: ['Tupiza → Quetena', 'Red canyons, El Sillar rock formations, Ciudad del Encanto, gold mining communities'] } },
+        card: { en: ['Tupiza → Quetena', 'Palala, El Sillar, Awanapampa, Ciudad del Encanto, San Antonio de Lípez'] } },
       { altitude: 5000, nightNear: 'Laguna Colorada', nightAlt: 4300,
         card: { en: ['Quetena → Huayllajara', 'Hot springs, Laguna Verde, Desierto Dalí, Sol de Mañana Geysers, Laguna Colorada'] } },
       { altitude: 4500, night: 'Candelaria', nightAlt: 3700,

@@ -164,6 +164,8 @@ layout: base.njk
       {%- endif %}
       {%- for m in c.modes %}
       <div class="mode{% if loop.first %} on{% endif %}" data-panel="mode" data-key="{{ m.key }}" data-label="{{ m.label }}" data-book-label="{{ bookMode[m.key] or T.book }}"{% if m.book and m.book.href %} data-book="{{ m.book.href }}"{% endif %}>
+        {#- Qué es este tipo de tour (compartido o privado): va arriba, antes de elegir la versión. #}
+        {%- if m.intro %}<div class="mode-intro prose">{{ m.intro | safe }}</div>{% endif %}
         {%- if m.groups.length > 1 %}
         <p class="lbl">{{ T.travellers }}</p>
         <div class="seg seg-sm" role="group" aria-label="{{ T.travellers }}">
@@ -211,11 +213,15 @@ layout: base.njk
           {%- for pl in g.plans %}
           {%- if pl.diff.length %}
           <div class="level-panel{% if loop.first %} on{% endif %}" data-level="{{ loop.index0 }}">
-            <p class="lbl lbl-accent">{% if g.common.length %}{{ T.adds }}{% else %}{{ T.included }}{% endif %}{% if p.lang == 'fr' %}&nbsp;{% endif %}: {{ pl.name }}</p>
+            {#- Con sección "Included" en la ficha, la versión muestra solo lo que suma a esa lista. #}
+            <p class="lbl lbl-accent">{% if c.included.length and T.alsoIn %}{{ T.alsoIn | fill({ v: pl.name }) }}{% else %}{% if g.common.length or c.included.length %}{{ T.adds }}{% else %}{{ T.included }}{% endif %}{% if p.lang == 'fr' %}&nbsp;{% endif %}: {{ pl.name }}{% endif %}</p>
             <ul class="feat feat-diff">{% for f in pl.diff %}<li>{{ f }}</li>{% endfor %}</ul>
           </div>
           {%- endif %}
           {%- endfor %}
+          {%- if c.included.length %}
+          <a class="book-inc" href="#included">{{ icon('check') }}<span>{{ T.plusIncluded or ui.en.tour.plusIncluded }}</span></a>
+          {%- endif %}
           {%- if g.common.length %}
           <details class="common">
             <summary>{{ T.common }} <small>{{ g.common.length }}</small></summary>
@@ -225,13 +231,28 @@ layout: base.njk
           {%- endif %}
         </div>
         {%- endfor %}
-        {%- if m.intro %}<div class="mode-intro prose">{{ m.intro | safe }}</div>{% endif %}
       </div>
       {%- endfor %}
       {#- Un solo botón: reserva en línea del tipo de tour elegido; si ese tour no la tiene, abre WhatsApp con el pedido escrito (site.js). #}
       <div class="book-foot">
         <div class="book-total"><span>{{ T.total }}</span><strong data-total>{{ first.groups[0].plans[0].price | usd }}</strong></div>
         <a class="btn btn-block" data-book-btn href="{% if first.book and first.book.href %}{{ first.book.href }}{% else %}{{ p.wa | wa }}{% endif %}">{{ firstBook }}</a>
+      </div>
+    </section>
+    {%- endif %}
+
+    {#- Lo que incluyen todas las versiones del tour, en tarjetas: así la caja de precios solo muestra lo propio de cada versión. #}
+    {%- if c.included.length %}
+    <section class="t-extra" id="included">
+      <h2>{{ T.includedTitle or ui.en.tour.includedTitle }}</h2>
+      {%- if c.versions > 1 %}<p class="t-extra-lead">{{ T.includedLead or ui.en.tour.includedLead }}</p>{% endif %}
+      <div class="icards">
+        {%- for i in c.included %}
+        <div class="icard">
+          <span class="icard-ico">{{ icon(i.icon) }}</span>
+          <div><h3>{{ i.title }}</h3>{% if i.text %}<p>{{ i.text }}</p>{% endif %}</div>
+        </div>
+        {%- endfor %}
       </div>
     </section>
     {%- endif %}

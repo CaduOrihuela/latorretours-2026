@@ -8,7 +8,7 @@ const PREFIX = Object.fromEntries(site.langs.map((l) => [l.code, l.prefix]));
 
 // Iconos de Font Awesome Free (los mismos de la landing), reunidos en una hoja de símbolos
 // que se incrusta en las páginas que los usan. Para añadir uno, ponlo en esta lista.
-const ICONS = ['clock', 'flag-checkered', 'route', 'mountain', 'moon', 'star', 'bed', 'check', 'circle-plus', 'ticket-simple', 'language', 'restroom', 'wifi', 'shower', 'hand-holding-heart', 'person-hiking', 'van-shuttle', 'utensils', 'shield-halved', 'mitten', 'shoe-prints', 'sun', 'camera', 'toilet-paper', 'pills'];
+const ICONS = ['clock', 'flag-checkered', 'route', 'mountain', 'moon', 'star', 'bed', 'check', 'circle-plus', 'ticket-simple', 'language', 'restroom', 'wifi', 'shower', 'hand-holding-heart', 'person-hiking', 'van-shuttle', 'utensils', 'shield-halved', 'mitten', 'shoe-prints', 'sun', 'camera', 'toilet-paper', 'pills', 'kit-medical', 'campground', 'apple-whole', 'bottle-water', 'id-badge', 'plane', 'bicycle', 'horse', 'car-side', 'calendar-check'];
 function iconSprite() {
   const dir = new URL('./node_modules/@fortawesome/fontawesome-free/svgs/solid/', import.meta.url);
   const symbols = ICONS.map((name) => {
