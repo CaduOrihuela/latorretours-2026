@@ -383,6 +383,8 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
    (su título ocupa una línea menos que el de la vecina), el sobrante va entre la descripción y el precio. */
 .card { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; text-decoration: none; color: inherit; box-shadow: var(--shadow); }
 .card-img { flex: none; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
+/* Fotos cuyo atractivo está arriba (las rocas del triatlón): se recortan por abajo y no por el centro. */
+img[src$="/toroyoj-444.jpg"] { object-position: 50% 0; }
 .card-body { flex: 1; display: flex; flex-direction: column; min-width: 0; padding: 16px 16px 18px; }
 /* Los espacios entre etiquetas, título, texto, precio y botón se ven iguales: cada margen descuenta el aire que ya trae su letra.
    El título puede ser h3 o h4 según dónde vaya la tarjeta, así que su letra y su margen se fijan aquí enteros. */
