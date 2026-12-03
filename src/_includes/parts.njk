@@ -113,17 +113,21 @@
 {% endmacro %}
 
 {#- "No incluido" (tarjetas con icono e importe) y "Qué llevar" (filas con icono), como en la landing. -#}
+{#- "Not included" y "What to bring" usan el mismo molde que "Included" (tour.njk): ícono a la izquierda, centrado en alto,
+    y a su derecha el título, el texto y, si lo hay, el importe. Cada sección lleva su color (ver .icards en site.css). -#}
 {% macro infoCards(excluded, bring, T) %}
 {%- if excluded.length %}
 <section class="t-extra" id="not-included">
   <h2>{{ T.notIncluded }}</h2>
-  <div class="xcards">
+  <div class="icards icards-no">
     {%- for c in excluded %}
-    <div class="xcard">
-      <span class="xcard-ico">{{ icon(c.icon) }}</span>
-      <h3>{{ c.title }}</h3>
-      {%- if c.text %}<p>{{ c.text | safe }}</p>{% endif %}
-      {%- if c.badge %}<span class="xcard-badge{% if c.soft %} soft{% endif %}">{{ c.badge }}</span>{% endif %}
+    <div class="icard">
+      <span class="icard-ico">{{ icon(c.icon) }}</span>
+      <div>
+        <h3>{{ c.title }}</h3>
+        {%- if c.text %}<p>{{ c.text | safe }}</p>{% endif %}
+        {%- if c.badge %}<span class="icard-badge{% if c.soft %} soft{% endif %}">{{ c.badge }}</span>{% endif %}
+      </div>
     </div>
     {%- endfor %}
   </div>
@@ -132,10 +136,10 @@
 {%- if bring.length %}
 <section class="t-extra" id="what-to-bring">
   <h2>{{ T.bring }}</h2>
-  <div class="bcards">
+  <div class="icards icards-bring">
     {%- for c in bring %}
-    <div class="bcard">
-      <span class="bcard-ico">{{ icon(c.icon) }}</span>
+    <div class="icard">
+      <span class="icard-ico">{{ icon(c.icon) }}</span>
       <div><h3>{{ c.title }}</h3><p>{{ c.text }}</p></div>
     </div>
     {%- endfor %}

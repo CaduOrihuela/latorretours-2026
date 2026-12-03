@@ -140,7 +140,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>A <strong>shared tour</strong> is the best option if you are traveling alone or want to meet other people during this amazing adventure. We will fill the group with other travelers, so you do not have to worry about that.</p>"
+      "html": "<p>A <strong>shared tour</strong> is best if you travel alone or want to meet other travelers. We fill the group for you.</p>"
     },
     {
       "type": "price-table",
@@ -193,7 +193,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>A <strong>private tour</strong> is the best option if you want to travel in more comfort and prefer to travel on your own, without following set times for stops and photos.</p>"
+      "html": "<p>A <strong>private tour</strong> is best if you want more comfort and your own pace, with no set times for stops and photos.</p>"
     },
     {
       "type": "heading",
@@ -786,8 +786,8 @@
       "shared": "SHARED TOUR",
       "private": "PRIVATE TOUR"
     },
-    "sharedIntro": "<p>A <strong>shared tour</strong> is the best option if you are traveling alone or want to meet other people during this amazing adventure. We will fill the group with other travelers, so you do not have to worry about that.</p>",
-    "privateIntro": "<p>A <strong>private tour</strong> is the best option if you want to travel in more comfort and prefer to travel on your own, without following set times for stops and photos.</p>",
+    "sharedIntro": "<p>A <strong>shared tour</strong> is best if you travel alone or want to meet other travelers. We fill the group for you.</p>",
+    "privateIntro": "<p>A <strong>private tour</strong> is best if you want more comfort and your own pace, with no set times for stops and photos.</p>",
     "book": {
       "shared": "https://book.latorretours-tupiza.com/5d-tunupa-s",
       "private": "https://book.latorretours-tupiza.com/5d-tunupa-p"

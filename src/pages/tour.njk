@@ -32,16 +32,17 @@ layout: base.njk
         {%- if tour.tag %}<span class="chip chip-alt">{{ t.tags[tour.tag] }}</span>{% endif %}
       </div>
   {% endcall %}
-  {#- Submenú de la ficha: saltos a cada parte de la página, en el orden en que van en el teléfono (en computadora, Prices
-      pasa al final, ver .tnav-book). Empieza bajo el banner y, al bajar, se queda fijo debajo del menú (site.js marca
-      la parte que se está viendo). WhatsApp no va aquí: es el botón flotante de todo el sitio (base.njk). #}
+  {#- Submenú de la ficha: Route, Itinerary, Prices e Included, en ese orden en el teléfono y en computadora (así lo pidió
+      el dueño). Un tour sin sección "Included" enlaza a "Not included". Empieza bajo el banner y, al bajar, se queda fijo
+      debajo del menú (site.js marca la parte que se está viendo). WhatsApp no va aquí: es el botón flotante (base.njk). #}
   <nav class="tnav" aria-label="{{ T.onThisPage or ui.en.tour.onThisPage }}" data-tnav>
     <div class="wrap">
       <ul class="tnav-links">
         {%- if c.routeImage or tour.map %}<li><a href="#route">{{ T.route }}</a></li>{% endif %}
         <li><a href="#itinerary">{{ T.itinerary }}</a></li>
         <li class="tnav-book"><a href="#book">{{ T.prices }}</a></li>
-        {%- if c.excluded.length %}<li><a href="#not-included">{{ T.notIncluded }}</a></li>{% endif %}
+        {%- if c.included.length %}<li><a href="#included">{{ T.includedTitle or ui.en.tour.includedTitle }}</a></li>
+        {%- elif c.excluded.length %}<li><a href="#not-included">{{ T.notIncluded }}</a></li>{% endif %}
       </ul>
     </div>
   </nav>
