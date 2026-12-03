@@ -83,7 +83,7 @@
     <div class="wrap">
       <ul class="tnav-links"><li><a href="#route">Route</a></li>
         <li><a href="#itinerary">Itinerary</a></li>
-        <li class="tnav-book"><a href="#book">Prices</a></li><li><a href="#not-included">Not included</a></li>
+        <li class="tnav-book"><a href="#book">Prices</a></li><li><a href="#included">Included</a></li>
       </ul>
     </div>
   </nav>
@@ -271,7 +271,7 @@
         <button type="button" class="seg-btn on" data-mode="shared" aria-pressed="true">Shared Tour</button>
         <button type="button" class="seg-btn" data-mode="private" aria-pressed="false">Private Tour</button>
       </div>
-      <div class="mode on" data-panel="mode" data-key="shared" data-label="Shared Tour" data-book-label="Book this shared tour"><div class="mode-intro prose"><p>A <strong>shared tour</strong> is the best option if you are traveling alone or want to meet other people during this amazing adventure. We will fill the group with other travelers, so you do not have to worry about that.</p></div>
+      <div class="mode on" data-panel="mode" data-key="shared" data-label="Shared Tour" data-book-label="Book this shared tour"><div class="mode-intro prose"><p>A <strong>shared tour</strong> is best if you travel alone or want to meet other travelers. We fill the group for you.</p></div>
         <div class="group on" data-panel="group" data-key="shared" data-label=""><p class="lbl">Choose your version</p>
           <div class="levels levels-2">
             <label class="level">
@@ -296,7 +296,7 @@
           <a class="book-inc" href="#included"><svg class="ico" aria-hidden="true"><use href="#i-check"></use></svg><span>Plus everything listed under Included</span></a>
         </div>
       </div>
-      <div class="mode" data-panel="mode" data-key="private" data-label="Private Tour" data-book-label="Book this private tour" data-book="https://book.latorretours-tupiza.com/6d-full-lipez-p"><div class="mode-intro prose"><p>A <strong>private tour</strong> is the best option if you want to travel in more comfort and prefer to travel on your own, without following set times for stops and photos.</p></div>
+      <div class="mode" data-panel="mode" data-key="private" data-label="Private Tour" data-book-label="Book this private tour" data-book="https://book.latorretours-tupiza.com/6d-full-lipez-p"><div class="mode-intro prose"><p>A <strong>private tour</strong> is best if you want more comfort and your own pace, with no set times for stops and photos.</p></div>
         <p class="lbl">Group size</p>
         <div class="seg seg-sm" role="group" aria-label="Group size">
           <button type="button" class="seg-btn on" data-group="2" aria-pressed="true">2 People</button>
@@ -434,62 +434,76 @@
     
 <section class="t-extra" id="not-included">
   <h2>Not included</h2>
-  <div class="xcards">
-    <div class="xcard">
-      <span class="xcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-ticket-simple"></use></svg></span>
-      <h3>Entrance fees and extras</h3><p>Paid in cash, in bolivianos. Bs 300–350 in total covers entrance fees, WiFi, showers, and public restrooms. There are no ATMs on the route: withdraw cash before you leave.</p><span class="xcard-badge">~USD 32/person</span>
+  <div class="icards icards-no">
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-ticket-simple"></use></svg></span>
+      <div>
+        <h3>Entrance fees and extras</h3><p>Paid in cash, in bolivianos. Bs 300–350 in total covers entrance fees, WiFi, showers, and public restrooms. There are no ATMs on the route: withdraw cash before you leave.</p><span class="icard-badge">~USD 32/person</span>
+      </div>
     </div>
-    <div class="xcard">
-      <span class="xcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-person-hiking"></use></svg></span>
-      <h3>Local guide to visit Ciudad de Roma</h3><p>To visit Ciudad de Roma, we must pay for a local guide, as this supports the local community.</p><span class="xcard-badge">USD 20/group</span>
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-person-hiking"></use></svg></span>
+      <div>
+        <h3>Local guide to visit Ciudad de Roma</h3><p>To visit Ciudad de Roma, we must pay for a local guide, as this supports the local community.</p><span class="icard-badge">USD 20/group</span>
+      </div>
     </div>
-    <div class="xcard">
-      <span class="xcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-language"></use></svg></span>
-      <h3>English-speaking guide</h3><p>Optional: your driver-guide speaks Spanish. One fee for the whole trip, split among those in your group who want the guide. If only you want one, you pay it in full.</p><span class="xcard-badge">USD 390/group</span>
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-language"></use></svg></span>
+      <div>
+        <h3>English-speaking guide</h3><p>Optional: your driver-guide speaks Spanish. One fee for the whole trip, split among those in your group who want the guide. If only you want one, you pay it in full.</p><span class="icard-badge">USD 390/group</span>
+      </div>
     </div>
-    <div class="xcard">
-      <span class="xcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-restroom"></use></svg></span>
-      <h3>Public restrooms</h3><p>Scarce along the route. Carry toilet paper and coins (Bs 5–10).</p><span class="xcard-badge">~USD 1/use</span>
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-restroom"></use></svg></span>
+      <div>
+        <h3>Public restrooms</h3><p>Scarce along the route. Carry toilet paper and coins (Bs 5–10).</p><span class="icard-badge">~USD 1/use</span>
+      </div>
     </div>
-    <div class="xcard">
-      <span class="xcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-wifi"></use></svg></span>
-      <h3>WiFi &amp; mobile signal</h3><p>No coverage for most of the route. A few lodges sell WiFi (≈ Bs 20). Download offline maps before you go.</p><span class="xcard-badge soft">Mostly offline</span>
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-wifi"></use></svg></span>
+      <div>
+        <h3>WiFi &amp; mobile signal</h3><p>No coverage for most of the route. A few lodges sell WiFi (≈ Bs 20). Download offline maps before you go.</p><span class="icard-badge soft">Mostly offline</span>
+      </div>
     </div>
-    <div class="xcard">
-      <span class="xcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-shower"></use></svg></span>
-      <h3>Hot shower</h3><p>Included in Comfort, Comfort+, and Deluxe. On Basic it costs about Bs 20 per shower, per person, and is not always available.</p><span class="xcard-badge soft">Basic only</span>
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-shower"></use></svg></span>
+      <div>
+        <h3>Hot shower</h3><p>Included in Comfort, Comfort+, and Deluxe. On Basic it costs about Bs 20 per shower, per person, and is not always available.</p><span class="icard-badge soft">Basic only</span>
+      </div>
     </div>
-    <div class="xcard">
-      <span class="xcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-hand-holding-heart"></use></svg></span>
-      <h3>Tips</h3><p>Not expected, always appreciated. A common reference is 10–15% of the tour price, shared between guide and cook.</p><span class="xcard-badge soft">Optional</span>
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-hand-holding-heart"></use></svg></span>
+      <div>
+        <h3>Tips</h3><p>Not expected, always appreciated. A common reference is 10–15% of the tour price, shared between guide and cook.</p><span class="icard-badge soft">Optional</span>
+      </div>
     </div>
   </div>
 </section>
 <section class="t-extra" id="what-to-bring">
   <h2>What to bring</h2>
-  <div class="bcards">
-    <div class="bcard">
-      <span class="bcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-mitten"></use></svg></span>
+  <div class="icards icards-bring">
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-mitten"></use></svg></span>
       <div><h3>Warm clothes</h3><p>Down jacket, thermals, gloves, and hat. From June to August, nights are usually between 0 and −15 °C and can drop to −25 °C.</p></div>
     </div>
-    <div class="bcard">
-      <span class="bcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-shoe-prints"></use></svg></span>
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-shoe-prints"></use></svg></span>
       <div><h3>Walking shoes</h3><p>Sturdy, closed-toe, with good grip. No sandals.</p></div>
     </div>
-    <div class="bcard">
-      <span class="bcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-sun"></use></svg></span>
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-sun"></use></svg></span>
       <div><h3>Sun protection</h3><p>SPF 50+ sunscreen and polarized sunglasses. UV is intense at altitude and the salt reflects like a mirror.</p></div>
     </div>
-    <div class="bcard">
-      <span class="bcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-camera"></use></svg></span>
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-camera"></use></svg></span>
       <div><h3>Electronics &amp; power</h3><p>A high-capacity power bank and spare camera batteries. Electricity is only available for a few hours at night.</p></div>
     </div>
-    <div class="bcard">
-      <span class="bcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-toilet-paper"></use></svg></span>
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-toilet-paper"></use></svg></span>
       <div><h3>Hygiene kit</h3><p>Toilet paper, hand sanitizer, a small towel, and your toiletries.</p></div>
     </div>
-    <div class="bcard">
-      <span class="bcard-ico"><svg class="ico" aria-hidden="true"><use href="#i-pills"></use></svg></span>
+    <div class="icard">
+      <span class="icard-ico"><svg class="ico" aria-hidden="true"><use href="#i-pills"></use></svg></span>
       <div><h3>Altitude medication</h3><p>The route reaches 5,000 m. Ask your doctor before the trip; coca tea also helps.</p></div>
     </div>
   </div>
