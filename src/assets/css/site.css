@@ -92,9 +92,13 @@ small { font-size: .8em; }
 .nav summary::-webkit-details-marker { display: none; }
 .nav summary::after { content: ''; width: 9px; height: 9px; border-right: 2px solid var(--dark); border-bottom: 2px solid var(--dark); transform: rotate(45deg); margin-right: 6px; transition: transform .2s; }
 .nav details[open] summary::after { transform: rotate(-135deg); }
-.dd-menu { padding: 4px 0 8px; border-bottom: 1px solid var(--line); }
-.dd-menu a { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 12px; color: var(--text); font: 600 .88rem var(--body); letter-spacing: .04em; text-transform: uppercase; text-decoration: none; border-radius: 10px; }
-.dd-menu a:active, .dd-menu a:hover { background: var(--teal-soft); }
+/* Submenú de "Our tours" en el teléfono: un bloque de otro color (fondo verde agua y letra verde), para que se
+   distinga de las entradas principales del menú. */
+/* La raya de abajo solo hace falta con el submenú abierto: cerrado, ya la pone la fila "Our tours". */
+.dd[open] { border-bottom: 1px solid var(--line); }
+.dd-menu { margin: 8px 0 10px; padding: 4px; background: var(--teal-soft); border-radius: 12px; }
+.dd-menu a { display: flex; align-items: center; justify-content: space-between; min-height: 48px; padding: 0 12px; color: var(--teal-dark); font: 600 .88rem var(--body); letter-spacing: .04em; text-transform: uppercase; text-decoration: none; border-radius: 10px; }
+.dd-menu a:active, .dd-menu a:hover { background: rgba(42, 157, 143, .18); }
 .dd-menu small { background: var(--teal-soft); color: var(--teal-dark); border-radius: 999px; padding: 2px 9px; font-weight: 600; letter-spacing: 0; }
 body.menu-open { overflow: hidden; }
 
@@ -115,9 +119,42 @@ body.menu-open { overflow: hidden; }
   .nav summary::after { width: 7px; height: 7px; margin: -3px 0 0; border-color: #fff; }
   .nav details[open] summary::after { transform: rotate(45deg); }
   .dd { position: relative; }
+  .dd[open] { border: 0; }
   .dd .dd-menu { display: none; }
   .dd:hover .dd-menu, .dd:focus-within .dd-menu { display: block; }
-  .dd-menu { position: absolute; top: 100%; left: 0; min-width: 290px; padding: 8px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 12px 30px rgba(20, 40, 50, .14); }
+  /* En pantallas anchas el desplegable sigue siendo un panel blanco con la letra oscura. */
+  .dd-menu { position: absolute; top: 100%; left: 0; min-width: 290px; margin: 0; padding: 8px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); box-shadow: 0 12px 30px rgba(20, 40, 50, .14); }
+  .dd-menu a { color: var(--text); }
+  .dd-menu a:active, .dd-menu a:hover { background: var(--teal-soft); }
+}
+
+/* Texto solo para lectores de pantalla. */
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Submenú de la ficha de tour: saltos a las partes de la página y, a la derecha, WhatsApp. Empieza bajo el banner y se queda
+   fijo debajo del menú al bajar. La parte que se está viendo va como la pestaña elegida del selector del Salar (.pick).
+   --tnav es su alto: lo usan los saltos dentro de la página y la caja de precios, para no quedar tapados. */
+:root { --tnav: 48px; }
+html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
+.tnav { position: sticky; top: var(--hdr); z-index: 40; background: #fff; }
+.tnav::after { content: ''; position: absolute; inset: auto 0 0; height: 1px; background: var(--line); }
+.tnav .wrap { display: flex; align-items: stretch; gap: 8px; height: var(--tnav); }
+/* En el teléfono los enlaces no caben: se deslizan de lado y el borde derecho se desvanece para avisarlo. */
+.tnav-links { flex: 1; min-width: 0; display: flex; align-items: flex-end; gap: 2px; margin: 0; padding: 0; list-style: none; overflow-x: auto; scrollbar-width: none; -webkit-mask-image: linear-gradient(90deg, #000 calc(100% - 22px), transparent); mask-image: linear-gradient(90deg, #000 calc(100% - 22px), transparent); }
+.tnav-links::-webkit-scrollbar { display: none; }
+.tnav-links::after { content: ''; flex: none; width: 20px; }
+.tnav-links li { flex: none; }
+.tnav-links a { position: relative; z-index: 1; display: flex; align-items: center; height: calc(var(--tnav) - 7px); padding: 0 11px; border: 1px solid transparent; border-bottom: 0; border-radius: 10px 10px 0 0; color: var(--muted); font: 700 .86rem var(--head); text-decoration: none; white-space: nowrap; transition: color .15s; }
+.tnav-links a[aria-current] { background: var(--bg); border-color: #cfd8de; color: var(--dark); box-shadow: inset 0 4px 0 var(--sun); }
+@media (hover: hover) { .tnav-links a:hover { color: var(--dark); } }
+.tnav-wa { flex: none; align-self: center; display: inline-flex; align-items: center; gap: 6px; min-height: 36px; padding: 0 11px; border-radius: 10px; background: var(--wa-dark); color: #fff; font: 700 .76rem var(--body); letter-spacing: .03em; text-transform: uppercase; text-decoration: none; white-space: nowrap; }
+.tnav-wa:hover { background: #0e7a41; }
+.tnav-wa svg { width: 17px; height: 17px; fill: currentColor; }
+@media (min-width: 760px) {
+  :root { --tnav: 52px; }
+  .tnav-links { gap: 4px; }
+  .tnav-links a { padding: 0 16px; font-size: .95rem; }
+  .tnav-wa { min-height: 38px; padding: 0 14px; font-size: .82rem; }
 }
 
 /* Cabecera de página */
@@ -130,12 +167,10 @@ body.menu-open { overflow: hidden; }
 .page-hero-in { position: relative; z-index: 1; padding-top: 26px; padding-bottom: 22px; }
 .page-hero h1 { color: #fff; text-shadow: 0 1px 14px rgba(10, 25, 32, .45); }
 .page-hero .lead { color: rgba(255, 255, 255, .95); text-shadow: 0 1px 10px rgba(10, 25, 32, .5); }
-.page-hero .crumbs a { color: rgba(255, 255, 255, .88); }
-.page-hero .crumbs a::after { color: rgba(255, 255, 255, .6); }
-/* Ficha de tour: sobre la foto van la ruta de migas, el título y las etiquetas; la nota, el precio y los datos, en la franja blanca de debajo. */
+/* Ficha de tour: sobre la foto van el título y las etiquetas; los datos del tour, en la franja blanca de debajo. */
 .page-hero .h1-sub { color: #bfe8e2; }
 .page-hero .chips { margin: 12px 0 0; }
-.tour-head .rating { margin-top: 0; }
+.tour-head .facts { margin-top: 0; }
 /* El banner empieza desde arriba del todo, por debajo del menú transparente (como en la portada): crece lo que mide el menú. */
 .js .has-hero .page-hero { margin-top: calc(-1 * var(--hdr)); min-height: calc(300px + var(--hdr)); }
 .js .has-hero .page-hero-in { padding-top: calc(var(--hdr) + 20px); }
@@ -145,12 +180,7 @@ body.menu-open { overflow: hidden; }
   .page-hero h1 { font-size: 2.8rem; }
   .page-hero-in { padding-bottom: 34px; }
 }
-.crumbs { display: flex; flex-wrap: wrap; gap: 4px 6px; font-size: .85rem; margin-bottom: 10px; }
-.crumbs a { color: var(--muted); text-decoration: none; min-height: 28px; display: inline-flex; align-items: center; }
-.crumbs a::after { content: '›'; margin-left: 6px; color: #aab3bb; }
 .h1-sub { display: block; font-size: .62em; font-weight: 700; color: var(--teal-dark); margin-top: 4px; }
-.head-price { margin: 10px 0 0; color: var(--muted); }
-.head-price strong { font: 800 1.6rem var(--head); color: var(--dark); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
 .chip { background: var(--teal-soft); color: var(--teal-dark); border-radius: 999px; padding: 3px 11px; font: 600 .8rem var(--body); }
 .chip-alt { background: #EEF1F4; color: var(--dark); }
@@ -491,14 +521,62 @@ body.lb-open { overflow: hidden; }
 .list li { margin-bottom: .5em; }
 .block-img { border-radius: var(--radius); margin: 0 0 1em; }
 
-.map { height: 340px; border-radius: var(--radius); overflow: hidden; background: #dfe9ec; z-index: 0; display: none; }
-.map.is-ready { display: block; }
-.map.is-ready + .map-fallback { display: none; }
+/* Mapa de ruta (route-map.js): mapa y clave de íconos. Oculto hasta que el mapa carga;
+   mientras tanto, y si falla, se ve la imagen de ruta (.map-fallback). */
+.map-box { display: none; }
+.map-box.is-ready { display: block; }
+.map-box.is-ready + .map-fallback { display: none; }
+/* Bloques de día, debajo del mapa: el resumen de cada día, con el color que ese día tiene en el itinerario (--dc, ver .dc1… más arriba).
+   Son botones: el elegido resalta su día en el mapa (route-map.js). En el teléfono van en una fila que se desliza de lado,
+   para que el mapa siga a la vista mientras se pasa de un día a otro; en pantallas anchas, los cuatro en fila. */
+.day-cards { --dc: #3B82F6; --dt: rgba(59, 130, 246, .12); --db: rgba(59, 130, 246, .3); display: flex; gap: 8px; margin: 12px -16px 0; padding: 2px 16px 8px; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 16px; scrollbar-width: none; }
+.day-cards::-webkit-scrollbar { display: none; }
+.day-cards li { flex: 0 0 58%; display: flex; min-width: 0; scroll-snap-align: start; }
+/* position: relative: el texto para lectores de pantalla (.sr, en posición absoluta) queda dentro del bloque;
+   si no, se sale de la fila deslizable y ensancha la página en el teléfono. */
+.day-card { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 5px; width: 100%; padding: 10px 11px 11px; border: 1px solid var(--line); border-top: 4px solid var(--dc); border-radius: 12px; background: #fff; box-shadow: var(--shadow); color: var(--text); font: 400 .8rem/1.4 var(--body); text-align: left; cursor: pointer; transition: border-color .15s, background .15s, box-shadow .15s; }
+.day-card-n { font: 800 1.7rem/1 var(--head); color: var(--dc); opacity: .5; }
+.day-card-t { font: 700 .9rem/1.25 var(--head); color: var(--dark); }
+.day-card-x { color: var(--muted); }
+.day-card-f { display: flex; flex-direction: column; gap: 2px; margin-top: auto; padding-top: 3px; font-weight: 700; color: var(--dc); }
+.day-card-f span { display: inline-flex; align-items: center; gap: 6px; }
+.day-card[aria-pressed="true"] { border-color: var(--dc); background: var(--dt); box-shadow: 0 0 0 1px var(--dc), var(--shadow); }
+.day-card[aria-pressed="true"] .day-card-n { opacity: 1; }
+.day-card:focus-visible { outline: 2px solid var(--dark); outline-offset: 2px; }
+@media (hover: hover) { .day-card:hover { border-color: var(--dc); } }
+/* El mapa es más alto que ancho en el teléfono, porque casi todas las rutas lo son. Su alto deja sitio en la pantalla
+   para el inicio de los bloques de día, que van debajo: así se ve el mapa y se puede tocar otro día sin mover la página.
+   Dentro no vale el "overflow-wrap: anywhere" de la página: partiría el crédito y los textos de Leaflet. */
+.map { height: clamp(340px, calc(100vh - var(--hdr) - var(--tnav) - var(--bar) - 200px), 480px); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #dfe9ec; z-index: 0; overflow-wrap: normal; }
+/* Paradas: un círculo por tipo (inicio y fin, parada, cumbre), un cuadrado donde se duerme y un aro en los pueblos de paso. */
+.stop { display: grid; place-items: center; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); background: var(--teal); color: #fff; }
+.stop .ico { width: 58%; height: 58%; vertical-align: 0; }
+.stop--start { background: var(--dark); }
+.stop--sleep { background: #F28C00; border-radius: 7px; }
+.stop--summit { background: #6D4C41; }
+.stop--town { background: #fff; border: 4px solid var(--dark); }
+/* Nombres sobre el mapa: inicio y fin en grande, donde se duerme en naranja. El que no cabe se oculta. */
+.map-name { position: absolute; left: 0; top: 0; white-space: nowrap; pointer-events: none; font: 600 12px/1.2 var(--body); color: #22323a; background: rgba(255, 255, 255, .93); padding: 2px 6px; border-radius: 4px; box-shadow: 0 0 0 1px rgba(38, 70, 83, .08); }
+.map-name--sleep { background: #F28C00; color: #fff; font: 700 11px/1.2 var(--head); letter-spacing: .05em; text-transform: uppercase; padding: 3px 7px; box-shadow: none; }
+.map-name--start { font: 800 14px/1.1 var(--head); letter-spacing: .03em; text-transform: uppercase; color: var(--dark); padding: 3px 8px; }
+.map-name[hidden] { display: none; }
+/* Al tocar una parada: su nombre y qué es. */
+.map .leaflet-popup-content-wrapper { border-radius: 12px; }
+.map .leaflet-popup-content { margin: 10px 14px; font: 14px/1.4 var(--body); }
+.map-pop b { display: block; font: 700 15px var(--head); color: var(--dark); }
+.map-pop small { color: var(--muted); }
+/* Clave de íconos, bajo el mapa. */
+.map-key { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; margin: 12px 0 0; padding: 0; list-style: none; font-size: .82rem; color: var(--muted); }
+.map-key li { display: flex; align-items: center; gap: 6px; }
+.map-key .stop { width: 20px; height: 20px; box-shadow: none; }
+.map-key .stop--town { width: 14px; height: 14px; border-width: 3px; }
 .route-img { display: block; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--line); background: #fff; }
 .route-img img { width: 100%; }
-.map-label { background: rgba(255, 255, 255, .9); border: 0; box-shadow: none; padding: 1px 5px; font: 600 11px var(--body); color: var(--dark); }
-.map-label::before { display: none; }
-@media (min-width: 760px) { .map { height: 460px; } }
+@media (min-width: 760px) {
+  .map { height: clamp(420px, calc(100vh - var(--hdr) - var(--tnav) - 190px), 640px); }
+  .day-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 14px 0 0; padding: 0; overflow: visible; }
+  .day-cards li { flex: none; }
+}
 
 /* No incluido (tarjetas centradas con icono e importe) y Qué llevar (filas con icono), como en la landing */
 .t-extra h2 { margin-bottom: 12px; }
@@ -522,17 +600,20 @@ body.lb-open { overflow: hidden; }
 /* Caja de precios de un tour sin precios cargados: el aviso y, debajo, a quién escribir. */
 .book-ask { margin: 0 0 14px; color: var(--muted); }
 .book-ask strong { display: block; margin-bottom: 4px; font: 800 1.3rem var(--head); color: var(--dark); }
-.seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; background: var(--bg); border-radius: 12px; padding: 4px; }
-.seg-btn { min-height: 46px; padding: 6px 8px; border: 0; border-radius: 9px; background: transparent; font: 600 .92rem var(--body); color: var(--dark); cursor: pointer; }
-.seg-btn.on { background: var(--dark); color: #fff; }
+/* La opción elegida (tipo de tour, tamaño del grupo y nivel) va como la pestaña elegida del selector del Salar (.pick):
+   fondo de la página, borde gris y canto superior naranja. Las demás, sin fondo y en gris. */
+.seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; gap: 4px; }
+.seg-btn { min-height: 46px; padding: 6px 8px; border: 1px solid transparent; border-radius: 12px; background: none; font: 700 .92rem var(--head); color: var(--muted); cursor: pointer; transition: color .15s; }
+.seg-btn.on { background: var(--bg); border-color: #cfd8de; color: var(--dark); box-shadow: inset 0 4px 0 var(--sun); }
+@media (hover: hover) { .seg-btn:hover { color: var(--dark); } }
 .seg-sm .seg-btn { min-height: 42px; }
 .js .mode:not(.on), .js .group:not(.on), .js .level-panel:not(.on) { display: none; }
 .levels { display: grid; gap: 8px; grid-template-columns: repeat(3, minmax(0, 1fr)); padding-top: 10px; }
 .levels-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .levels-1 { grid-template-columns: 1fr; }
-.level { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 78px; padding: 13px 6px 10px; border: 2px solid var(--line); border-radius: 12px; text-align: center; cursor: pointer; background: #fff; }
+.level { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; min-height: 78px; padding: 14px 6px 11px; border: 1px solid var(--line); border-radius: 12px; text-align: center; cursor: pointer; background: #fff; }
 .level input { position: absolute; opacity: 0; pointer-events: none; }
-.level:has(input:checked) { border-color: var(--teal); background: var(--teal-soft); box-shadow: 0 0 0 1px var(--teal); }
+.level:has(input:checked) { border-color: #cfd8de; background: var(--bg); box-shadow: inset 0 4px 0 var(--sun); }
 .level:has(input:focus-visible) { outline: 2px solid var(--dark); outline-offset: 2px; }
 .level-name { font: 700 .95rem var(--head); color: var(--dark); line-height: 1.15; }
 .level-price { font: 800 1.08rem var(--head); color: var(--dark); }
@@ -564,19 +645,24 @@ body.lb-open { overflow: hidden; }
 .mode-intro p:last-child { margin-bottom: 0; }
 .book-total { display: flex; align-items: baseline; justify-content: space-between; border-top: 1px solid var(--line); margin: 14px 0 12px; padding-top: 12px; color: var(--muted); }
 .book-total strong { font: 800 1.6rem var(--head); color: var(--dark); }
-.book .btn + .btn { margin-top: 8px; }
+/* Al tocar "Prices" en el submenú con la caja ya a la vista (escritorio), la caja parpadea una vez. */
+.book.is-flash { animation: book-flash 1.1s ease-out; }
+@keyframes book-flash { 0%, 60% { box-shadow: 0 0 0 4px rgba(231, 111, 81, .45); } 100% { box-shadow: 0 0 0 4px rgba(231, 111, 81, 0); } }
 
 @media (min-width: 1000px) {
   .tour-grid { grid-template-columns: minmax(0, 1fr) 400px; column-gap: 40px; row-gap: 36px; padding-top: 28px; }
   .tour-grid > * { grid-column: 1; }
-  .t-book { grid-column: 2; grid-row: 1 / span 9; align-self: start; position: sticky; top: calc(var(--hdr) + 16px); max-height: calc(100vh - var(--hdr) - 32px); overflow-y: auto; }
+  .t-book { grid-column: 2; grid-row: 1 / span 9; align-self: start; position: sticky; top: calc(var(--hdr) + var(--tnav) + 16px); max-height: calc(100vh - var(--hdr) - var(--tnav) - 32px); overflow-y: auto; }
+  /* En pantallas bajas la caja se desliza por dentro: el total y el botón de reserva se quedan a la vista, abajo. */
+  .book-foot { position: sticky; bottom: -16px; margin: 0 -16px -16px; padding: 0 16px 16px; background: #fff; border-radius: 0 0 16px 16px; }
   .gal { padding: 0; margin: 0; }
   .gal-item { width: 44%; }
 }
 
-/* Barra inferior fija en móvil: precio y botón siempre a mano */
+/* Barra inferior fija en móvil: el nivel elegido con su precio, el botón de reserva y WhatsApp, siempre a mano */
 .bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; display: flex; align-items: center; gap: 10px; min-height: var(--bar); padding: 10px 14px calc(10px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--line); box-shadow: 0 -4px 16px rgba(20, 40, 50, .1); transition: transform .25s; }
 .bar.is-hidden { transform: translateY(110%); }
+.bar-name { display: none; }
 .bar-price { flex: none; margin-right: auto; line-height: 1.1; white-space: nowrap; }
 .bar-price small { display: block; color: var(--muted); }
 .bar-price strong { font: 800 1.3rem var(--head); color: var(--dark); }
@@ -585,7 +671,17 @@ body.lb-open { overflow: hidden; }
 .bar .btn { padding: 8px 12px; font-size: .82rem; letter-spacing: .03em; line-height: 1.2; }
 .bar-wa { flex: none; display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 12px; border-radius: 12px; background: var(--wa-dark); color: #fff; font: 700 .78rem var(--body); letter-spacing: .03em; text-transform: uppercase; white-space: nowrap; text-decoration: none; }
 .k-tour main { padding-bottom: var(--bar); }
-@media (min-width: 1000px) { .bar { display: none; } .k-tour main { padding-bottom: 0; } }
+/* En computadora la franja solo sale cuando la caja de precios ya no está a la vista (site.js le pone is-on):
+   a la izquierda el nombre del tour y a la derecha el nivel con su precio, la reserva y WhatsApp, al ancho del contenido. */
+@media (min-width: 1000px) {
+  .k-tour main { padding-bottom: 0; }
+  .bar { gap: 16px; padding-inline: max(16px, calc((100% - 1128px) / 2)); transform: translateY(110%); }
+  .bar.is-on { transform: none; }
+  .bar-name { display: block; flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 800 1.1rem var(--head); color: var(--dark); }
+  .bar-price { margin-right: 0; text-align: right; }
+  .bar .btn { padding: 10px 22px; font-size: .9rem; }
+  .bar-wa { padding: 0 18px; font-size: .84rem; }
+}
 
 /* Contacto y enlaces */
 /* Cada contacto: su ícono en un círculo y, al lado, qué es y el dato. */
@@ -654,7 +750,8 @@ body.lb-open { overflow: hidden; }
 /* WhatsApp flotante (en la ficha de tour, en móvil, lo sustituye la barra inferior) */
 .wa-float { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 45; display: inline-flex; align-items: center; gap: 8px; min-height: 54px; min-width: 54px; padding: 0 14px; border-radius: 999px; background: var(--wa); color: #fff; font: 700 .86rem var(--body); letter-spacing: .04em; text-transform: uppercase; text-decoration: none; box-shadow: 0 6px 18px rgba(0, 0, 0, .25); justify-content: center; }
 .wa-float span { display: none; }
+/* En la ficha de tour no va: WhatsApp ya está siempre a la vista en el submenú (y en la barra fija del teléfono). */
 .k-tour .wa-float { display: none; }
-@media (min-width: 1000px) { .wa-float span { display: inline; } .k-tour .wa-float { display: inline-flex; } }
+@media (min-width: 1000px) { .wa-float span { display: inline; } }
 
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }

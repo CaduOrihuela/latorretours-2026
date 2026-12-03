@@ -9,10 +9,6 @@ layout: base.njk
 {%- from "parts.njk" import blocks, pageHero -%}
 {%- set t = ui[p.lang] -%}
 {% call pageHero(p.banner) %}
-    <nav class="crumbs" aria-label="breadcrumb">
-      <a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a>
-      {%- if p.key == 'how-to-arrive-tupiza' or p.key == 'bassic-accommodation' %}<a href="{{ '/faqs/' | loc(p.lang) }}">{{ t.nav.plan }}</a>{% endif %}
-    </nav>
     <h1>{{ p.title }}</h1>
 {% endcall %}
 

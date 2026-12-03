@@ -7,11 +7,18 @@ export default {
     meetTime: { en: '7:30 am', x: '07:30' },
     arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
     distanceKm: 1300,
+    // card: el bloque de cada día sobre el mapa de ruta (título y resumen; en: inglés, que vale para los demás idiomas
+    // mientras no tengan el suyo). nightAlt: altura del lugar donde se duerme.
+    // Quetena Chico 4,190 m (dato del dueño); Huayllajara y Candelaria, del modelo de elevación SRTM.
     days: [
-      { start: { en: '7:30 am', x: '07:30' }, altitude: 4250, night: 'Quetena' },
-      { altitude: 5000, nightNear: 'Laguna Colorada' },
-      { altitude: 4500, night: 'Candelaria' },
-      { altitude: 3650, arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
+      { start: { en: '7:30 am', x: '07:30' }, altitude: 4250, night: 'Quetena', nightAlt: 4190,
+        card: { en: ['Tupiza → Quetena', 'Red canyons, El Sillar rock formations, Ciudad del Encanto, gold mining communities'] } },
+      { altitude: 5000, nightNear: 'Laguna Colorada', nightAlt: 4350,
+        card: { en: ['Quetena → Huayllajara', 'Hot springs, Laguna Verde, Desierto Dalí, Sol de Mañana Geysers, Laguna Colorada'] } },
+      { altitude: 4500, night: 'Candelaria', nightAlt: 3700,
+        card: { en: ['Siloli Desert → Candelaria', 'Árbol de Piedra, Andean lagoons, Laguna Negra, Salar de Uyuni sunset'] } },
+      { altitude: 3650, arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
+        card: { en: ['Salt Flat → Uyuni', 'Sunrise on the Salar, Incahuasi Island, Ojos de Agua, Train Cemetery'] } },
     ],
   },
   // Tours nuevos: horas y noches tal como figuran en el itinerario del dueño.

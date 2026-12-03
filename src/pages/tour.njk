@@ -6,31 +6,24 @@ pagination:
 permalink: "{{ p.url }}"
 layout: base.njk
 ---
-{%- from "parts.njk" import reviewsIntro, cards, rating, reviewsWidget, icon, infoCards, pageHero -%}
+{%- from "parts.njk" import reviewsIntro, cards, reviewsWidget, icon, infoCards, pageHero -%}
 {%- set t = ui[p.lang] -%}
 {%- set T = t.tour -%}
 {%- set tour = p.tour -%}
 {%- set c = p.c -%}
 {%- set first = c.modes[0] -%}
 {#- Textos nuevos: mientras un idioma no tenga el suyo, usa el inglés. -#}
-{%- set LP = t.hubs.lapaz or ui.en.hubs.lapaz -%}
 {%- set onRequestText = T.onRequestText or ui.en.tour.onRequestText -%}
+{%- set mapKey = T.mapKey or ui.en.tour.mapKey -%}
+{#- Botón de reserva: nombra el tipo de tour elegido; un idioma que aún no tenga ese texto usa su "Reservar este tour". -#}
+{%- set bookMode = T.bookMode or {} -%}
+{%- set firstBook = bookMode[first.key] or T.book -%}
+{%- set firstPlan = first.groups[0].plans[0] if first else null -%}
+{#- Ícono de cada tipo de parada del mapa de ruta (un pueblo de paso es un aro, sin ícono). -#}
+{%- set stopIcon = { start: 'star', sleep: 'bed', summit: 'mountain', stop: 'camera' } -%}
 <article class="tour">
-  {#- Banner con la foto del tour (la misma de la web actual): ruta de migas, título y etiquetas. #}
+  {#- Banner con la foto del tour (la misma de la web actual): título y etiquetas. #}
   {% call pageHero(p.banner) %}
-      <nav class="crumbs" aria-label="breadcrumb">
-        <a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a>
-        {%- if tour.section == 'salar' %}
-        <a href="{{ '/salar-de-uyuni/' | loc(p.lang) }}">{{ t.nav.salar }}</a>
-        {%- if p.origin %}<a href="{{ p.origin.path | loc(p.lang) }}">{{ t.origins[p.origin.key].nav }}</a>{% endif %}
-        {%- elif tour.section == 'tupiza' %}
-        <a href="{{ '/tours-in-tupiza/' | loc(p.lang) }}">{{ t.hubs.tupiza.title }}</a>
-        {%- elif tour.section == 'lapaz' %}
-        <a href="{{ '/tours-in-la-paz/' | loc(p.lang) }}">{{ LP.title }}</a>
-        {%- else %}
-        <a href="{{ '/around-bolivia/' | loc(p.lang) }}">{{ t.hubs.bolivia.title }}</a>
-        {%- endif %}
-      </nav>
       <h1>{{ c.title }}{% if c.subtitle %} <span class="h1-sub">{{ c.subtitle }}</span>{% endif %}</h1>
       <div class="chips">
         {%- if tour.days %}<span class="chip">{{ tour.days }} {{ t.c.days }}</span>{% endif %}
@@ -38,31 +31,70 @@ layout: base.njk
         {%- if tour.tag %}<span class="chip chip-alt">{{ t.tags[tour.tag] }}</span>{% endif %}
       </div>
   {% endcall %}
-  {#- Bajo el banner, en una franja blanca: la nota, el precio desde y los datos del tour. #}
+  {#- Submenú de la ficha: saltos a cada parte de la página y, a la derecha, WhatsApp. Empieza bajo el banner y, al bajar,
+      se queda fijo debajo del menú principal (site.js marca la parte que se está viendo). #}
+  <nav class="tnav" aria-label="{{ T.onThisPage or ui.en.tour.onThisPage }}" data-tnav>
+    <div class="wrap">
+      <ul class="tnav-links">
+        {%- if c.routeImage or tour.map %}<li><a href="#route">{{ T.route }}</a></li>{% endif %}
+        <li><a href="#itinerary">{{ T.itinerary }}</a></li>
+        {%- if c.excluded.length %}<li><a href="#not-included">{{ T.notIncluded }}</a></li>{% endif %}
+        <li><a href="#book">{{ T.prices }}</a></li>
+      </ul>
+      <a class="tnav-wa" href="{{ p.wa | wa }}" aria-label="{{ t.wa.label }}">{{ socialIcons.whatsapp | safe }}<span>WhatsApp</span></a>
+    </div>
+  </nav>
+  {#- Bajo el submenú, en una franja blanca: los datos del tour. #}
+  {%- if c.facts.length %}
   <div class="page-head tour-head">
     <div class="wrap">
-      {{ rating(site, t, p.lang) }}
-      {%- if tour.minPrice %}
-      <p class="head-price"><small>{{ t.c.from }}</small> <strong>{{ tour.minPrice | usd }}</strong> <small>{{ t.c.perPerson }}</small></p>
-      {%- endif %}
-      {%- if c.facts.length %}
       <ul class="facts">
         {%- for f in c.facts %}
         <li>{{ icon(f.icon) }}<span>{{ f.label }}{% if p.lang == 'fr' %}&nbsp;{% endif %}: <strong>{{ f.value }}</strong></span></li>
         {%- endfor %}
       </ul>
-      {%- endif %}
     </div>
   </div>
+  {%- endif %}
 
   <div class="wrap tour-grid">
-    {%- if c.gallery.length %}
-    <section class="t-gallery" aria-label="{{ T.gallery }}">
-      <div class="gal" data-gallery>
-        {%- for g in c.gallery %}
-        <a class="gal-item" href="{{ g.src }}" data-caption="{{ g.alt }}"><img src="{{ g.src }}" alt="{{ g.alt or T.photo }}" loading="{% if loop.index <= 2 %}eager{% else %}lazy{% endif %}" width="639" height="426">{% if g.alt %}<span>{{ g.alt }}</span>{% endif %}</a>
-        {%- endfor %}
+    {%- if c.routeImage or tour.map %}
+    <section class="t-route" id="route">
+      <h2>{{ T.route }}</h2>
+      {%- if tour.map %}
+      {#- Mapa de ruta (route-map.js): el mapa y la clave de íconos. Queda oculto hasta que el mapa carga; si no carga,
+          se ve la imagen de ruta de abajo. #}
+      <div class="map-box" data-route-map data-key="{{ tour.key }}" data-tiles="{{ site.mapTiles.url }}" data-credit="{{ site.mapTiles.credit }}" data-credit-url="{{ site.mapTiles.creditUrl }}">
+        <div class="map" id="route-map" aria-label="{{ T.map }}"></div>
+        <ul class="map-key">
+          {%- for k in tour.map.types %}
+          <li data-type="{{ k }}"><span class="stop stop--{{ k }}">{% if stopIcon[k] %}{{ icon(stopIcon[k]) }}{% endif %}</span>{{ mapKey[k] }}</li>
+          {%- endfor %}
+        </ul>
       </div>
+      {%- endif %}
+      {%- if c.routeImage %}
+      <a class="route-img{% if tour.map %} map-fallback{% endif %}" href="{{ c.routeImage.src }}"><img src="{{ c.routeImage.src }}" alt="{{ T.map }}" loading="lazy"></a>
+      {%- endif %}
+      {%- if tour.map %}
+      {#- Un bloque por día, con el resumen del día (facts.js) y el color que ese día tiene en el itinerario (dc0…).
+          Van debajo del mapa. Al tocar uno, el mapa resalta ese día y se abre en el itinerario (route-map.js). #}
+      <ol class="day-cards" data-day-cards>
+        {%- for n in tour.map.blocks %}
+        {%- set s = c.itinerary[n - 1] %}
+        <li>
+          <button type="button" class="day-card dc{{ (n - 1) % 7 }}" data-block="{{ n }}" aria-pressed="false">
+            <span class="day-card-n" aria-hidden="true">{% if n < 10 %}0{% endif %}{{ n }}</span>
+            <span class="day-card-t"><span class="sr">{{ t.c.day | capitalize }} {{ n }}: </span>{{ s.card.title }}</span>
+            {%- if s.card.text %}<span class="day-card-x">{{ s.card.text }}</span>{% endif %}
+            {%- if s.card.foot.length %}
+            <span class="day-card-f">{% for ft in s.card.foot %}<span>{{ icon(ft.icon) }}{{ ft.text }}</span>{% endfor %}</span>
+            {%- endif %}
+          </button>
+        </li>
+        {%- endfor %}
+      </ol>
+      {%- endif %}
     </section>
     {%- endif %}
 
@@ -93,18 +125,19 @@ layout: base.njk
       </ol>
     </section>
 
-    {%- if c.routeImage or tour.star %}
-    <section class="t-route" id="route">
-      <h2>{{ T.route }}</h2>
-      {%- if tour.star %}
-      <div class="map" id="route-map" data-map="4d" aria-label="{{ T.map }}"></div>
-      {%- endif %}
-      {%- if c.routeImage %}
-      <a class="route-img{% if tour.star %} map-fallback{% endif %}" href="{{ c.routeImage.src }}"><img src="{{ c.routeImage.src }}" alt="{{ T.map }}" loading="lazy"></a>
-      {%- endif %}
+    {%- if c.gallery.length %}
+    <section class="t-gallery" aria-label="{{ T.gallery }}">
+      <div class="gal" data-gallery>
+        {%- for g in c.gallery %}
+        <a class="gal-item" href="{{ g.src }}" data-caption="{{ g.alt }}"><img src="{{ g.src }}" alt="{{ g.alt or T.photo }}" loading="lazy" width="639" height="426">{% if g.alt %}<span>{{ g.alt }}</span>{% endif %}</a>
+        {%- endfor %}
+      </div>
     </section>
     {%- endif %}
 
+    {{ infoCards(c.excluded, c.bring, T) }}
+
+    {#- Precios: en el teléfono van al final, después de "What to bring" (el orden del submenú); en escritorio, a la derecha. #}
     {%- if not c.modes.length %}
     {#- Tour sin precios cargados todavía: la caja pide fechas y personas y lleva a WhatsApp. #}
     <section class="t-book book" id="book">
@@ -123,7 +156,7 @@ layout: base.njk
       </div>
       {%- endif %}
       {%- for m in c.modes %}
-      <div class="mode{% if loop.first %} on{% endif %}" data-panel="mode" data-key="{{ m.key }}" data-label="{{ m.label }}"{% if m.book and m.book.href %} data-book="{{ m.book.href }}"{% endif %}>
+      <div class="mode{% if loop.first %} on{% endif %}" data-panel="mode" data-key="{{ m.key }}" data-label="{{ m.label }}" data-book-label="{{ bookMode[m.key] or T.book }}"{% if m.book and m.book.href %} data-book="{{ m.book.href }}"{% endif %}>
         {%- if m.groups.length > 1 %}
         <p class="lbl">{{ T.travellers }}</p>
         <div class="seg seg-sm" role="group" aria-label="{{ T.travellers }}">
@@ -188,20 +221,23 @@ layout: base.njk
         {%- if m.intro %}<div class="mode-intro prose">{{ m.intro | safe }}</div>{% endif %}
       </div>
       {%- endfor %}
-      <div class="book-total"><span>{{ T.total }}</span><strong data-total>{{ first.groups[0].plans[0].price | usd }}</strong></div>
-      <a class="btn btn-block" data-book-btn href="{% if first.book and first.book.href %}{{ first.book.href }}{% else %}{{ p.wa | wa }}{% endif %}"{% if not (first.book and first.book.href) %} hidden{% endif %}>{{ T.book }}</a>
-      <a class="btn btn-wa btn-block" data-wa-btn href="{{ p.wa | wa }}">{{ T.ask }}</a>
+      {#- Un solo botón: reserva en línea del tipo de tour elegido; si ese tour no la tiene, abre WhatsApp con el pedido escrito (site.js). #}
+      <div class="book-foot">
+        <div class="book-total"><span>{{ T.total }}</span><strong data-total>{{ first.groups[0].plans[0].price | usd }}</strong></div>
+        <a class="btn btn-block" data-book-btn href="{% if first.book and first.book.href %}{{ first.book.href }}{% else %}{{ p.wa | wa }}{% endif %}">{{ firstBook }}</a>
+      </div>
     </section>
     {%- endif %}
+  </div>
 
-    {{ infoCards(c.excluded, c.bring, T) }}
-
-    <section class="t-reviews" id="reviews">
+  {#- Reseñas: franja propia a todo el ancho, como en la portada. #}
+  <section class="band band-alt" id="reviews">
+    <div class="wrap">
       <h2>{{ t.rating.title or T.reviews }}</h2>
       {{ reviewsIntro(site, t, p.lang, yearsRunning) }}
       {{ reviewsWidget(site, t) }}
-    </section>
-  </div>
+    </div>
+  </section>
 
   {%- if p.related.length %}
   <section class="band">
@@ -213,16 +249,19 @@ layout: base.njk
   {%- endif %}
 </article>
 
+{#- Franja fija con el nivel elegido y su precio, el botón de reserva y WhatsApp. En el teléfono va siempre que la caja de
+    precios no está a la vista; en computadora, cuando ya se pasó de ella (ahí lleva además el nombre del tour). #}
 <div class="bar" data-bar>
+  <strong class="bar-name">{{ c.name }}</strong>
   {%- if tour.minPrice %}
-  <div class="bar-price"><small>{{ t.c.from }}</small><strong data-bar-total>{{ tour.minPrice | usd }}</strong></div>
-  <a class="btn" href="#book">{{ T.seePrices }}</a>
+  <div class="bar-price"><small data-bar-plan>{{ firstPlan.name or t.c.from }}</small><strong data-bar-total>{{ firstPlan.price | usd }}</strong></div>
+  <a class="btn" data-bar-book href="{% if first.book and first.book.href %}{{ first.book.href }}{% else %}{{ p.wa | wa }}{% endif %}">{{ firstBook }}</a>
   <a class="bar-wa" href="{{ p.wa | wa }}" aria-label="{{ t.wa.label }}">WhatsApp</a>
   {%- else %}
   <div class="bar-price bar-ask"><strong>{{ c.priceNote }}</strong></div>
   <a class="btn btn-wa" href="{{ p.wa | wa }}">{{ T.ask }}</a>
   {%- endif %}
 </div>
-{%- if tour.star %}
-<script src="/assets/js/map-4d.js" defer></script>
+{%- if tour.map %}
+<script src="/assets/js/route-map.js" defer></script>
 {%- endif %}

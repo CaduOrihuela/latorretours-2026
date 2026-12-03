@@ -62,7 +62,14 @@ export default {
       level: 'Choose your level', adds: 'What makes this level different', common: 'Included in every level', included: 'What is included', yes: 'included', no: 'not included',
       meet: 'Meeting point', timeIn: '{t} in {p}', arriveIn: 'Arrival in {p}', endsIn: 'Ends in', distance: 'Total distance',
       dayStart: 'Departure {t}', maxAlt: 'Max altitude {a}', night: 'Overnight in {p}', nightNear: 'Overnight near {p}', arriveAt: 'Arrival in {p} {t}',
+      // Bloques de día junto al mapa de ruta: altura del lugar donde se duerme o, el día que no se duerme en ruta, la del día
+      // (corto, para que quepa en una línea del bloque).
+      nightAt: 'Night at {a}', altAt: 'Altitude {a}',
+      // Botón de reserva según el tipo de tour elegido, y el submenú de la ficha.
+      bookMode: { shared: 'Book this shared tour', private: 'Book this private tour' }, onThisPage: 'On this page',
       close: 'Close', prev: 'Previous photo', next: 'Next photo',
+      // Mapa de ruta: qué significa cada ícono (va bajo el mapa y al tocar una parada).
+      mapKey: { start: 'Start and end', sleep: 'Overnight stop', summit: 'Summit', town: 'Town on the way', stop: 'Stop' },
       // Tour sin precios cargados todavía: onRequest va donde iría el precio y onRequestText en la caja de precios.
       onRequest: 'Price on request', onRequestText: 'Tell us your travel dates and how many people are in your group, and we will send you the price on WhatsApp.',
     },
@@ -123,20 +130,28 @@ export default {
     },
     info: { 'how-to-arrive-tupiza': { title: 'How to get to Tupiza', desc: 'Buses and trains to Tupiza from La Paz, Villazón, Potosí, Sucre, and Tarija.' }, 'bassic-accommodation': { title: 'Basic accommodation on the route', desc: 'What the basic accommodation is like in Quetena, Polques, Huayllajara, Villamar, and Villa Candelaria.' }, 'terms-and-conditions': { title: 'Terms and conditions', desc: 'Booking, payment, and cancellation terms of La Torre Tours.' }, 'privacy-policy': { title: 'Privacy policy', desc: 'Privacy policy of La Torre Tours.' } },
     contact: { title: 'Contact', desc: 'Write or call La Torre Tours in Tupiza, Bolivia.', lead: 'We answer by WhatsApp, phone, and email.', email: 'Email', phone: 'Phone', whatsapp: 'WhatsApp', address: 'Address', mapTitle: 'La Torre Tours on Google Maps' },
-    // faq: las preguntas de la landing del tour de 4 días, cada una [pregunta, respuesta]. Un tercer dato es la página
-    // a la que enlaza la respuesta (los términos). La de cancelación no repite la de la landing ("hasta 48 horas antes",
-    // texto vetado): resume lo que dicen los términos y condiciones del sitio.
+    // faq: las preguntas de la landing del tour de 4 días. Cada una: q (pregunta), a (respuesta), list (puntos bajo la
+    // respuesta), after (frase de cierre) y link (página a la que enlaza: los términos). Solo q y a son obligatorios.
+    // La de cancelación no repite la de la landing ("hasta 48 horas antes", texto vetado): resume los términos del sitio.
+    // Las temperaturas del clima son las que dio el dueño (2-12-2026).
     plan: {
       title: 'FAQs', desc: 'Answers to the most common questions about our Salar de Uyuni tours: altitude, weather, electricity, meals, vehicles, children, and cancellations.', lead: 'What you need to know before the tour.',
       faq: [
-        ['What about altitude sickness?', 'The tour reaches altitudes of up to 5,000 m. We carry oxygen for emergencies and recommend acclimatizing in Tupiza (2,950 m) for at least one day before the tour. Drinking coca tea helps, and our guides are trained to handle altitude-related problems.'],
-        ['What is the weather like?', 'Temperatures can drop to -15 °C at night (May–September) and reach 20 °C during the day. In the rainy season (January–April), temperatures are milder, but some areas may be flooded. Bring layers and warm clothing whatever the season.'],
-        ['Is there electricity to charge devices?', 'Most accommodations have limited electricity, usually available for a few hours in the evening. We recommend bringing a portable power bank. The hotels in the Deluxe option have full electricity.'],
-        ['What is the cancellation policy?', 'If you cancel more than 30 days before departure, we refund 100% of your deposit, less the bank fees for the transfer. From 8 to 30 days before departure, we keep 50% of the deposit. From 7 days to 1 day before, we keep the full deposit, and with less than 24 hours’ notice the full price of the tour is due.', '/terms-and-conditions/'],
-        ['Is the tour suitable for children?', 'Children over 6 years old can join the tour. However, because of the high altitude and the long drives, we recommend it for children over 10 who are comfortable with adventure travel.'],
-        ['What type of vehicle do you use?', 'We use Toyota Land Cruiser 4x4 vehicles, well maintained and equipped for the rugged terrain of the Bolivian Altiplano.'],
-        ['Why choose the 4-day route from Tupiza instead of the 3-day route from Uyuni?', 'The Tupiza route includes landscapes you do not see on the Uyuni route: the dramatic red canyons, Ciudad del Encanto, and the southern Lípez region. You also travel in the opposite direction from most groups, which means fewer crowds at the popular stops.'],
-        ['What meals are included?', 'All meals are included: breakfast, lunch, and dinner each day, plus snacks. Our cook prepares fresh meals along the route. Please tell us about any dietary requirements in advance.'],
+        { q: 'What about altitude sickness?', a: 'The tour reaches altitudes of up to 5,000 m. We carry oxygen for emergencies and recommend acclimatizing in Tupiza (2,950 m) for at least one day before the tour. Drinking coca tea helps, and our guides are trained to handle altitude-related problems.' },
+        { q: 'What is the weather like?', a: 'It depends on the time of year:',
+          list: [
+            'January to March or April (rainy season): 10 to 15 °C during the day, and nights can drop to 0 °C. Some areas may be flooded.',
+            'April and May: 10 to 15 °C during the day and about 5 °C at night.',
+            'June to August: usually 5 to 10 °C during the day. Nights are normally between 0 and −15 °C and can drop to −25 °C.',
+            'September to December: about 15 °C during the day and 5 °C at night.',
+          ],
+          after: 'Bring layers and warm clothing whatever the season.' },
+        { q: 'Is there electricity to charge devices?', a: 'Most accommodations have limited electricity, usually available for a few hours in the evening. We recommend bringing a portable power bank. The hotels in the Deluxe option have full electricity.' },
+        { q: 'What is the cancellation policy?', a: 'If you cancel more than 30 days before departure, we refund 100% of your deposit, less the bank fees for the transfer. From 8 to 30 days before departure, we keep 50% of the deposit. From 7 days to 1 day before, we keep the full deposit, and with less than 24 hours’ notice the full price of the tour is due.', link: '/terms-and-conditions/' },
+        { q: 'Is the tour suitable for children?', a: 'Children over 6 years old can join the tour. However, because of the high altitude and the long drives, we recommend it for children over 10 who are comfortable with adventure travel.' },
+        { q: 'What type of vehicle do you use?', a: 'We use Toyota Land Cruiser 4x4 vehicles, well maintained and equipped for the rugged terrain of the Bolivian Altiplano.' },
+        { q: 'Why choose the 4-day route from Tupiza instead of the 3-day route from Uyuni?', a: 'The Tupiza route includes landscapes you do not see on the Uyuni route: the dramatic red canyons, Ciudad del Encanto, and the southern Lípez region. You also travel in the opposite direction from most groups, which means fewer crowds at the popular stops.' },
+        { q: 'What meals are included?', a: 'All meals are included: breakfast, lunch, and dinner each day, plus snacks. Our cook prepares fresh meals along the route. Please tell us about any dietary requirements in advance.' },
       ],
     },
     wa: { generic: 'Hi! I would like information about your tours.', tour: 'Hi! I am interested in the tour "{t}". Could you help me with more information?', label: 'Chat on WhatsApp' },

@@ -19,7 +19,6 @@ layout: base.njk
       </a>
 {%- endmacro %}
 {% call pageHero(p.banner) %}
-    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
     <h1>{{ C.title }}</h1>
     <p class="lead">{{ C.lead }}</p>
 {% endcall %}

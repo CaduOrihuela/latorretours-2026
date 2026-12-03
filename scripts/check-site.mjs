@@ -57,6 +57,16 @@ for (const file of files) {
   if (html.includes('wp-content')) errors.push(`${rel}: referencia a wp-content`);
   const text = $('body').text();
   for (const re of FORBIDDEN) { const m = text.match(re); if (m) errors.push(`${rel}: texto vetado "${m[0]}"`); }
+  // Ficha con mapa de ruta: sus datos existen, su leyenda solo nombra días del itinerario y conserva la imagen de respaldo.
+  const mapBox = $('[data-route-map]');
+  if (mapBox.length) {
+    if (!(await exists(join(DIST, 'assets', 'maps', mapBox.attr('data-key') + '.json')))) errors.push(`${rel}: faltan los datos del mapa de ruta`);
+    if (!$('.map-fallback').length) errors.push(`${rel}: el mapa de ruta no tiene imagen de respaldo`);
+    const blocks = $('.t-itin details.day').length;
+    const dayCards = $('[data-day-cards] [data-block]');
+    if (!dayCards.length) errors.push(`${rel}: el mapa de ruta no tiene bloques de día`);
+    dayCards.each((_, b) => { if (!(Number($(b).attr('data-block')) <= blocks)) errors.push(`${rel}: un bloque de día del mapa nombra un día que no está en el itinerario`); });
+  }
   const refs = new Set([...$('a[href^="/"]').map((_, a) => $(a).attr('href')).get(), ...$('img[src^="/"], script[src^="/"], link[rel="stylesheet"][href^="/"]').map((_, e) => $(e).attr('src') || $(e).attr('href')).get()]);
   for (const ref of refs) {
     if (!linkCache.has(ref)) linkCache.set(ref, await resolves(ref));

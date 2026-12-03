@@ -1,6 +1,8 @@
 // Tarjetas de "No incluido" y "Qué llevar", con el contenido de la landing resumido y en los cinco idiomas.
 // Los importes no viven aquí: salen de lo que cada tour dice en la web actual.
 // Los iconos son nombres de Font Awesome (ver la lista ICONS en eleventy.config.js).
+// Precios: siempre la moneda primero y el número después ("USD 32", "Bs 20"), como pidió el dueño (2-12-2026).
+// En inglés ya está así; los textos de los demás idiomas se ajustan cuando se traduzca.
 export default {
   units: {
     en: { person: 'person', group: 'group', use: 'use' },
@@ -31,7 +33,7 @@ export default {
         fr: 'À payer en espèces en cours de route, en bolivianos{bs}. Pas de distributeur : retirez de l’argent avant le départ.',
         it: 'Si pagano in contanti lungo il percorso, in bolivianos{bs}. Non ci sono bancomat: prelevate prima di partire.',
       },
-      bsNote: { en: ' ({n} Bs in total)', es: ' ({n} Bs en total)', pt: ' ({n} Bs no total)', fr: ' ({n} Bs au total)', it: ' ({n} Bs in totale)' },
+      bsNote: { en: ' (Bs {n} in total)', es: ' ({n} Bs en total)', pt: ' ({n} Bs no total)', fr: ' ({n} Bs au total)', it: ' ({n} Bs in totale)' },
     },
     english: {
       icon: 'language',
@@ -46,7 +48,7 @@ export default {
     },
     bathrooms: {
       icon: 'restroom',
-      badge: '~1 USD/{use}',
+      badge: '~USD\u00a01/{use}',
       title: { en: 'Public restrooms', es: 'Baños públicos', pt: 'Banheiros públicos', fr: 'Toilettes publiques', it: 'Bagni pubblici' },
       text: {
         en: 'Scarce along the route. Carry toilet paper and coins (Bs 5–10).',
@@ -73,7 +75,7 @@ export default {
       soft: { en: 'Basic only', es: 'Solo en Basic', pt: 'Só no Basic', fr: 'Basic uniquement', it: 'Solo in Basic' },
       title: { en: 'Hot shower', es: 'Ducha caliente', pt: 'Chuveiro quente', fr: 'Douche chaude', it: 'Doccia calda' },
       text: {
-        en: 'Included in Comfort and Deluxe. On Basic it costs about 20 Bs per shower, per person, and is not always available.',
+        en: 'Included in Comfort, Comfort+, and Deluxe. On Basic it costs about Bs 20 per shower, per person, and is not always available.',
         es: 'Incluida en Comfort y Deluxe. En Basic cuesta unos 20 Bs por ducha, por persona, y no siempre hay.',
         pt: 'Incluído em Comfort e Deluxe. No Basic custa cerca de 20 Bs por banho, por pessoa, e nem sempre há.',
         fr: 'Incluse en Comfort et Deluxe. En Basic, elle coûte environ 20 Bs par douche et par personne, et n’est pas toujours disponible.',
@@ -101,7 +103,7 @@ export default {
     { icon: 'mitten',
       title: { en: 'Warm clothes', es: 'Ropa abrigada', pt: 'Roupas quentes', fr: 'Vêtements chauds', it: 'Abbigliamento caldo' },
       text: {
-        en: 'Down jacket, thermals, gloves, and hat. Winter nights drop to −25 °C.',
+        en: 'Down jacket, thermals, gloves, and hat. From June to August, nights are usually between 0 and −15 °C and can drop to −25 °C.',
         es: 'Chaqueta de plumas, ropa térmica, guantes y gorro. En invierno las noches bajan a −25 °C.',
         pt: 'Jaqueta de plumas, roupa térmica, luvas e gorro. No inverno as noites chegam a −25 °C.',
         fr: 'Doudoune, sous-vêtements thermiques, gants et bonnet. En hiver, les nuits descendent à −25 °C.',

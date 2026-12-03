@@ -133,7 +133,14 @@ function step(s, i, lang, f, tl = lang) {
     if (d.nightNear) meta.push({ icon: 'moon', text: T.nightNear.replace('{p}', d.nightNear) });
     if (d.arrive) meta.push({ icon: 'flag-checkered', text: T.arriveAt.replace('{p}', d.arrive).replace('{t}', hour(d.arriveTime, lang)).trim() });
   }
-  return { n, title, html: s.html, meta };
+  // Bloque del día junto al mapa de ruta: título corto, resumen y, al pie, la altura de la noche (o la máxima del día,
+  // si ese día no se duerme en ruta). Sin datos en facts.js, el bloque lleva el título del itinerario.
+  const E = ui.en.tour;
+  const [cardTitle, cardText] = (d && d.card && (d.card[lang] || d.card.en)) || [];
+  const foot = [];
+  if (d && d.nightAlt) foot.push({ icon: 'moon', text: (T.nightAt || E.nightAt).replace('{a}', num(d.nightAlt, lang) + ' m') });
+  else if (d && d.altitude) foot.push({ icon: 'mountain', text: (T.altAt || E.altAt).replace('{a}', num(d.altitude, lang) + ' m') });
+  return { n, title, html: s.html, meta, card: { title: cardTitle || title, text: cardText || '', foot } };
 }
 
 // Datos clave del encabezado: punto de encuentro, llegada y distancia.
@@ -183,11 +190,12 @@ function topic(title) {
   return 'other';
 }
 
-// "USD 260 per group" pasa a "260 USD/grupo". Si el importe no es así de simple, se deja el texto del tour.
+// "USD 260 per group" pasa a "USD 260/grupo": la moneda primero y el número después, como en los precios.
+// El espacio es de los que no parten línea. Si el importe no es así de simple, se deja el texto del tour.
 const SIMPLE_AMOUNT = /^USD\s*(\d+)\s*(?:extra\s*)?per\s*(person|group)[,.]?$/i;
 function badge(enAmount, ownAmount, lang) {
   const m = (enAmount || '').match(SIMPLE_AMOUNT);
-  return m ? m[1] + ' USD/' + cards.units[lang][m[2].toLowerCase()] : ownAmount || '';
+  return m ? 'USD\u00a0' + m[1] + '/' + cards.units[lang][m[2].toLowerCase()] : ownAmount || '';
 }
 
 // Tarjetas de "No incluido": el diseño y los iconos son los de la landing; el importe es el de cada tour.
@@ -208,7 +216,7 @@ function excludedCards(p, lang, enItems, items) {
       else if (known.badge) card.badge = known.badge.replace('{use}', units.use);
     }
     if (key === 'fees') {
-      // Las entradas son un importe aproximado: "~32 USD/persona". El total en bolivianos va en el texto.
+      // Las entradas son un importe aproximado: "~USD 32/persona". El total en bolivianos va en el texto.
       const m = (en.amount || '').match(SIMPLE_AMOUNT);
       // Rutas que cruzan a Chile: una tarjeta por país, y la de Chile sin el texto sobre bolivianos.
       const byCountry = (en.amount || '').match(/^USD\s*(\d+)\s*per\s*person\s+in\s+(Bolivia|Chile)[,.]?$/i);
@@ -219,7 +227,7 @@ function excludedCards(p, lang, enItems, items) {
       if (byCountry) {
         const country = byCountry[2].toLowerCase();
         card.title = known.title[lang] + ' · ' + cards.countries[country][lang];
-        card.badge = '~' + byCountry[1] + ' USD/' + units.person;
+        card.badge = '~USD\u00a0' + byCountry[1] + '/' + units.person;
         if (country === 'chile') card.text = '';
       }
     }
@@ -318,11 +326,23 @@ function tourLang(p, lang) {
   };
 }
 
+// Mapa de ruta de un tour: sus datos están en src/assets/maps/<clave>.json (tramos y paradas sacados del mapa que el dueño
+// dibujó en Google My Maps; el archivo original está en mapas-web/). Un tour sin ese archivo muestra solo su imagen de ruta.
+// blocks: el bloque del itinerario de cada tramo, en orden. types: los tipos de parada que tiene, para la clave de íconos.
+const STOP_TYPES = ['start', 'sleep', 'summit', 'town', 'stop'];
+function routeMap(key) {
+  const f = join(ROOT, 'src', 'assets', 'maps', key + '.json');
+  if (!existsSync(f)) return null;
+  const d = read(f);
+  return { blocks: d.segments.map((s) => s.block), types: STOP_TYPES.filter((t) => d.stops.some((s) => s.type === t)) };
+}
+
 const tours = [...PAGES, ...NEW_PAGES].filter((p) => p.type === 'tour').map((p) => {
   const i18n = Object.fromEntries(CODES.map((c) => [c, tourLang(p, c)]));
   const prices = i18n.en.modes.flatMap((m) => m.groups.flatMap((g) => g.plans.map((pl) => pl.price)));
   return {
     key: fileKey(p.path), path: p.path, section: p.section, origin: p.origin || null, tag: p.tag || null,
+    map: routeMap(fileKey(p.path)),
     group: p.group || null, unlisted: !!p.unlisted,
     days: p.days || null, star: !!p.star,
     // null = sin precios todavía: la ficha y las tarjetas muestran "precio a consultar".

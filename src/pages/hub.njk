@@ -11,7 +11,6 @@ layout: base.njk
 {#- Mientras un idioma no tenga el texto de una página nueva (La Paz, Our hotels), usa el inglés. -#}
 {%- set H = t.hubs[p.hub] or ui.en.hubs[p.hub] -%}
 {% call pageHero(p.banner) %}
-    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
     <h1>{{ H.title }}</h1>
     <p class="lead">{{ H.lead }}</p>
 {% endcall %}

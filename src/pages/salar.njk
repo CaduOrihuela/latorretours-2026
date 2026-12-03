@@ -12,7 +12,6 @@ layout: base.njk
 {%- set G = t.salar.groups or ui.en.salar.groups -%}
 {#- Cabecera con foto (banner corto). #}
 {% call pageHero(p.banner) %}
-    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
     <h1>{{ t.salar.title }}</h1>
     <p class="lead">{{ t.salar.lead | fill({ 'n': p.total }) }}</p>
 {% endcall %}

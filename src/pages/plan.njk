@@ -11,7 +11,6 @@ layout: base.njk
 {#- Preguntas: mientras un idioma no tenga las suyas, usa las del inglés. -#}
 {%- set FAQ = t.plan.faq or ui.en.plan.faq -%}
 {% call pageHero(p.banner) %}
-    <nav class="crumbs" aria-label="breadcrumb"><a href="{{ '/' | loc(p.lang) }}">{{ t.c.home }}</a></nav>
     <h1>{{ t.plan.title }}</h1>
     <p class="lead">{{ t.plan.lead }}</p>
 {% endcall %}
@@ -23,11 +22,17 @@ layout: base.njk
     <div class="faq">
       {%- for f in FAQ %}
       <details class="faq-item" name="faq"{% if loop.first %} open{% endif %}>
-        <summary><h2 class="faq-q">{{ f[0] }}</h2></summary>
+        <summary><h2 class="faq-q">{{ f.q }}</h2></summary>
         <div class="faq-a">
-          <p>{{ f[1] }}</p>
-          {%- if f[2] %}
-          <p><a href="{{ f[2] | loc(p.lang) }}">{{ t.nav.terms }} →</a></p>
+          <p>{{ f.a }}</p>
+          {%- if f.list %}
+          <ul class="list">{% for li in f.list %}<li>{{ li }}</li>{% endfor %}</ul>
+          {%- endif %}
+          {%- if f.after %}
+          <p>{{ f.after }}</p>
+          {%- endif %}
+          {%- if f.link %}
+          <p><a href="{{ f.link | loc(p.lang) }}">{{ t.nav.terms }} →</a></p>
           {%- endif %}
         </div>
       </details>

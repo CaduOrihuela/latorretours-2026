@@ -87,10 +87,10 @@
   const box = document.querySelector('[data-booking]');
   if (box) {
     const totalEl = box.querySelector('[data-total]');
-    const bookBtn = box.querySelector('[data-book-btn]');
-    const waBtn = box.querySelector('[data-wa-btn]');
+    // Botones de reserva: el de la caja y el de la barra fija del teléfono, que además muestra el nivel elegido y su precio.
+    const bookBtns = [box.querySelector('[data-book-btn]'), document.querySelector('[data-bar-book]')].filter(Boolean);
     const barTotal = document.querySelector('[data-bar-total]');
-    let touched = false;
+    const barPlan = document.querySelector('[data-bar-plan]');
 
     const refresh = () => {
       const mode = box.querySelector('.mode.on');
@@ -102,12 +102,12 @@
       const cmp = group.querySelector('.cmp');
       if (cmp) cmp.dataset.sel = plan.dataset.i;
       totalEl.textContent = usd(plan.value);
-      if (barTotal && touched) barTotal.textContent = usd(plan.value);
-      const href = mode.dataset.book;
-      bookBtn.hidden = !href;
-      if (href) bookBtn.href = href;
+      if (barTotal) barTotal.textContent = usd(plan.value);
+      if (barPlan && plan.dataset.name) barPlan.textContent = plan.dataset.name;
+      // El botón nombra el tipo de tour elegido y lleva a su reserva en línea; si ese tour no la tiene, abre WhatsApp con el pedido escrito.
       const detail = [box.dataset.tour, mode.dataset.label, group.dataset.label, plan.dataset.name].filter(Boolean).join(' · ');
-      waBtn.href = 'https://wa.me/' + box.dataset.wa + '?text=' + encodeURIComponent(box.dataset.waText.replace('{t}', detail));
+      const href = mode.dataset.book || 'https://wa.me/' + box.dataset.wa + '?text=' + encodeURIComponent(box.dataset.waText.replace('{t}', detail));
+      bookBtns.forEach((b) => { b.href = href; b.textContent = mode.dataset.bookLabel; });
     };
 
     const pick = (buttons, panels, key) => {
@@ -117,11 +117,11 @@
 
     box.addEventListener('click', (e) => {
       const m = e.target.closest('[data-mode]');
-      if (m) { touched = true; pick(box.querySelectorAll('[data-mode]'), box.querySelectorAll(':scope > .mode'), m.dataset.mode); refresh(); return; }
+      if (m) { pick(box.querySelectorAll('[data-mode]'), box.querySelectorAll(':scope > .mode'), m.dataset.mode); refresh(); return; }
       const g = e.target.closest('[data-group]');
-      if (g) { touched = true; const mode = g.closest('.mode'); pick(mode.querySelectorAll('[data-group]'), mode.querySelectorAll('.group'), g.dataset.group); refresh(); }
+      if (g) { const mode = g.closest('.mode'); pick(mode.querySelectorAll('[data-group]'), mode.querySelectorAll('.group'), g.dataset.group); refresh(); }
     });
-    box.addEventListener('change', () => { touched = true; refresh(); });
+    box.addEventListener('change', refresh);
     refresh();
 
     // Precios desde la hoja de cálculo (solo los tours que están en ella). Si falla, quedan los de la página.
@@ -149,7 +149,60 @@
   const bar = document.querySelector('[data-bar]');
   const priceBox = document.getElementById('book');
   if (bar && priceBox && 'IntersectionObserver' in window) {
-    new IntersectionObserver(([entry]) => bar.classList.toggle('is-hidden', entry.isIntersecting), { rootMargin: '0px 0px -80px 0px' }).observe(priceBox);
+    // Lo que queda tapado por el menú y el submenú fijos no cuenta como "a la vista".
+    const sub = document.querySelector('[data-tnav]');
+    const cover = document.querySelector('.hdr').offsetHeight + (sub ? sub.offsetHeight : 0);
+    // is-hidden la esconde en el teléfono; is-on la muestra en computadora, donde de entrada no se ve.
+    new IntersectionObserver(([entry]) => {
+      bar.classList.toggle('is-hidden', entry.isIntersecting);
+      bar.classList.toggle('is-on', !entry.isIntersecting);
+    }, { rootMargin: `-${cover}px 0px -80px 0px` }).observe(priceBox);
+  }
+
+  // ── Submenú de la ficha: marca la parte de la página que se está viendo ──
+  const tnav = document.querySelector('[data-tnav]');
+  if (tnav) {
+    const list = tnav.querySelector('.tnav-links');
+    const links = [...list.querySelectorAll('a')];
+    const targets = links.map((a) => document.getElementById(a.hash.slice(1)));
+    let current = -1;
+    const mark = (i) => {
+      if (i === current) return;
+      current = i;
+      links.forEach((a, n) => { if (n === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      // En el teléfono los enlaces se deslizan de lado: el marcado se trae al centro.
+      if (links[i] && list.scrollWidth > list.clientWidth) {
+        const r = links[i].getBoundingClientRect();
+        const lr = list.getBoundingClientRect();
+        list.scrollBy({ left: r.left - lr.left - (lr.width - r.width) / 2, behavior: 'smooth' });
+      }
+    };
+    // La parte que se está viendo es la que cruza la línea justo bajo el submenú (con un margen, para que no se apague
+    // en el espacio entre dos partes). En una parte sin enlace, como las fotos o las reseñas, no se marca ninguna.
+    // La caja de precios no cuenta mientras va fija a la derecha (computadora), porque siempre está a la vista.
+    const spy = () => {
+      const line = tnav.getBoundingClientRect().bottom + 24;
+      let best = -1;
+      targets.forEach((el, i) => {
+        if (!el || getComputedStyle(el).position === 'sticky') return;
+        const r = el.getBoundingClientRect();
+        if (r.top <= line && r.bottom + 40 > line) best = i;
+      });
+      mark(best);
+    };
+    let waiting = false;
+    const onScroll = () => { if (waiting) return; waiting = true; requestAnimationFrame(() => { waiting = false; spy(); }); };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    spy();
+    // "Prices" con la caja ya a la vista (escritorio): la página no se mueve, así que la caja parpadea para que se vea.
+    links.forEach((a, i) => a.addEventListener('click', () => {
+      const el = targets[i];
+      if (!el || getComputedStyle(el).position !== 'sticky') return;
+      el.classList.remove('is-flash');
+      void el.offsetWidth;
+      el.classList.add('is-flash');
+    }));
   }
 
   // ── Itinerario: solo un día abierto a la vez ──
@@ -160,8 +213,12 @@
     if (!d.open) return;
     days.forEach((o) => { if (o !== d) o.open = false; });
     requestAnimationFrame(() => {
+      // Si es el mapa de ruta quien abrió el día, la página se queda donde está, en el mapa (route-map.js).
+      if (document.documentElement.dataset.quietItinerary) return;
+      // Lo que tapa por arriba: el menú y, debajo, el submenú de la ficha.
+      const cover = tnav ? tnav.getBoundingClientRect().bottom : 70;
       const top = d.closest('.dayx').getBoundingClientRect().top;
-      if (top < 70) window.scrollBy({ top: top - 84, behavior: 'auto' });
+      if (top < cover) window.scrollBy({ top: top - cover - 14, behavior: 'auto' });
     });
   }));
 
