@@ -163,6 +163,7 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
    anchas, donde se recorta por arriba y por abajo. Una foto sin regla se centra. */
 .page-hero-img[src$="/laguna-colorada.jpg"] { object-position: 22% 50%; }   /* el volcán, a la izquierda */
 .page-hero-img[src$="/ciudad-de-roma.jpg"] { object-position: 73% 35%; }    /* las agujas de roca, a la derecha */
+.page-hero-img[src$="/roma-celeste.jpg"] { object-position: 62% 35%; }      /* en celular, la aguja de Ciudad de Roma y, al lado, la laguna con el volcán */
 .page-hero-img[src$="/uturuncu.jpg"] { object-position: 55% 18%; }          /* la cumbre nevada, arriba */
 .page-hero-img[src$="/laguna-verde.jpg"] { object-position: 56% 25%; }      /* la punta del Licancabur */
 .page-hero-img[src$="/tunupa.jpg"] { object-position: 44% 50%; }
@@ -595,6 +596,9 @@ body.lb-open { overflow: hidden; }
 .stop--sleep { background: #F28C00; border-radius: 7px; }
 .stop--summit { background: #6D4C41; }
 .stop--town { background: #fff; border: 4px solid var(--dark); }
+/* Avión en medio de un vuelo: disco blanco con el color del día (lo pone route-map.js). */
+.stop--flight { background: #fff; border-color: currentColor; }
+.stop--flight .ico { width: 62%; height: 62%; }
 /* Nombres sobre el mapa: inicio y fin en grande, donde se duerme en naranja. El que no cabe se oculta. */
 .map-name { position: absolute; left: 0; top: 0; white-space: nowrap; pointer-events: none; font: 600 12px/1.2 var(--body); color: #22323a; background: rgba(255, 255, 255, .93); padding: 2px 6px; border-radius: 4px; box-shadow: 0 0 0 1px rgba(38, 70, 83, .08); }
 .map-name--sleep { background: #F28C00; color: #fff; font: 700 11px/1.2 var(--head); letter-spacing: .05em; text-transform: uppercase; padding: 3px 7px; box-shadow: none; }
