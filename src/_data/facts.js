@@ -169,20 +169,29 @@ export default {
       { start: { en: '9:00 or 10:00 am', x: '09:00 / 10:00' } },
     ],
   },
-  // Tours nuevos: horas y noches tal como figuran en el itinerario del dueño.
+  // Tours de La Paz (dueño, 2026-12-04): el city tour empieza a las 9:00 y termina cerca de las 4 pm; los dos tours de
+  // 2 días salen de La Paz a las 9:00 el día 1 y terminan en La Paz entre las 4 y las 5 pm el día 2.
+  'tours-in-la-paz__la-paz-city-tour': {
+    meetTime: { en: '9:00 am', x: '09:00' },
+    arriveTime: { en: '~4:00 pm', x: '~16:00' },
+  },
   // Alturas máximas (pedido del dueño, 2026-12-04), del modelo de elevación SRTM: el paso de la carretera Tiquina–Copacabana
   // (4.270 m), que se cruza a la ida y a la vuelta; son los mismos días 9 y 10 del Altiplano Tour.
   'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca': {
+    meetTime: { en: '9:00 am', x: '09:00' },
+    arriveTime: { en: '4:00 pm – 5:00 pm', x: '16:00 – 17:00' },
     days: [
-      { altitude: 4250, night: 'Copacabana' },
-      { altitude: 4250, arrive: 'La Paz' },
+      { start: { en: '9:00 am', x: '09:00' }, altitude: 4250, night: 'Copacabana' },
+      { altitude: 4250, arrive: 'La Paz', arriveTime: { en: '4:00 pm – 5:00 pm', x: '16:00 – 17:00' } },
     ],
   },
   // Altura máxima del día 1: 4.398 m cerca de Tomarapi, en el camino de Curahuara de Carangas a Sajama (modelo SRTM).
   'tours-in-la-paz__2-days-sajama-national-park': {
+    meetTime: { en: '9:00 am', x: '09:00' },
+    arriveTime: { en: '4:00 pm – 5:00 pm', x: '16:00 – 17:00' },
     days: [
-      { altitude: 4400, night: 'Sajama / Tomarapi' },
-      { arrive: 'La Paz' },
+      { start: { en: '9:00 am', x: '09:00' }, altitude: 4400, night: 'Sajama / Tomarapi' },
+      { arrive: 'La Paz', arriveTime: { en: '4:00 pm – 5:00 pm', x: '16:00 – 17:00' } },
     ],
   },
   // Altiplano Tour (10 días): salida de Tupiza a las 7:30, como dice el itinerario PDF del dueño (10D9N Altiplano Tour) y como

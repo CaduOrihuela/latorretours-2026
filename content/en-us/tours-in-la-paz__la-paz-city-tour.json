@@ -7,7 +7,7 @@
   "card": {
     "title": "La Paz city tour",
     "subtitle": "Full day",
-    "text": "One day in La Paz: the Killi Killi viewpoint, Plaza Murillo, San Francisco, the Witches’ Market, and a cable car ride up to El Alto.",
+    "text": "One day in La Paz: the Killi Killi viewpoint, Plaza Murillo, San Francisco, the Witches’ Market, a cable car ride up to El Alto, and the Valle de la Luna.",
     "image": "/assets/img/tours/la_paz-444.jpg"
   },
   "tour": {
@@ -18,7 +18,7 @@
     "itinerary": [
       {
         "title": "Mirador Killi Killi",
-        "html": "<p>The city tour begins at the <b>Mirador Killi Killi</b>, a viewpoint with extraordinary views of La Paz.</p>"
+        "html": "<p>The city tour starts at 9:00 am. Our first stop is the <b>Mirador Killi Killi</b>, a viewpoint with extraordinary views of La Paz.</p>"
       },
       {
         "title": "Plaza Murillo",
@@ -35,11 +35,95 @@
       {
         "title": "Teleférico to El Alto",
         "html": "<p>In the afternoon, we will take a round trip to El Alto on the <b>Teleférico</b> (cable car), which gives you views of the city from a different angle.</p>"
+      },
+      {
+        "title": "Valle de la Luna",
+        "html": "<p>We will finish the day at the <b>Valle de la Luna</b> (Moon Valley), in Mallasa, in the south of the city. Erosion has carved its clay hills into a maze of spires and ravines, and we will walk one of the trails that run among them.</p><p>The tour ends around 4:00 pm.</p>"
       }
     ],
     "itineraryKind": "toggle",
-    "gallery": [],
-    "groups": [],
+    "gallery": [
+      {
+        "src": "/assets/img/tours/la_paz_mirador-639.webp",
+        "alt": "La Paz seen from above"
+      },
+      {
+        "src": "/assets/img/tours/la_paz_plaza_murillo-639.webp",
+        "alt": "Plaza Murillo"
+      },
+      {
+        "src": "/assets/img/tours/la_paz_san_francisco-639.webp",
+        "alt": "Basilica of San Francisco"
+      },
+      {
+        "src": "/assets/img/tours/la_paz_mercado-639.webp",
+        "alt": "Handicraft stalls in downtown La Paz"
+      },
+      {
+        "src": "/assets/img/tours/la_paz_teleferico-639.webp",
+        "alt": "Teleférico over La Paz"
+      },
+      {
+        "src": "/assets/img/tours/la_paz_valle_de_la_luna-639.webp",
+        "alt": "Valle de la Luna"
+      },
+      {
+        "src": "/assets/img/tours/la_paz-639.webp",
+        "alt": "La Paz at night"
+      }
+    ],
+    "groups": [
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "2 People",
+            "note": "",
+            "currency": "$",
+            "price": 125,
+            "period": "Per person",
+            "features": [
+              "Private transportation",
+              "Bilingual guide (Spanish and English)",
+              "Entrance fees",
+              "Cable car tickets",
+              "Lunch"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "3 People",
+            "note": "",
+            "currency": "$",
+            "price": 95,
+            "period": "Per person",
+            "features": [
+              "Private transportation",
+              "Bilingual guide (Spanish and English)",
+              "Entrance fees",
+              "Cable car tickets",
+              "Lunch"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "4 People",
+            "note": "",
+            "currency": "$",
+            "price": 85,
+            "period": "Per person",
+            "features": [
+              "Private transportation",
+              "Bilingual guide (Spanish and English)",
+              "Entrance fees",
+              "Cable car tickets",
+              "Lunch"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
     "groupLabels": {},
     "modeLabels": {},
     "sharedIntro": "",

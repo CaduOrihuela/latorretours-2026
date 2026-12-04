@@ -334,8 +334,12 @@ const INCLUDED_ICONS = [
   [/pick-?up|recojo|recogida|\bbusca\b|prise en charge|ritiro|prelievo/i, 'van-shuttle'],
   [/minivan|minib[uú]s/i, 'van-shuttle'],
   [/land cruiser/i, 'car-side'],
-  [/4x4|jeep|transport/i, 'car-side', 'transport'],
+  // La frase de los Land Cruiser (cards.included.transport) va solo donde el punto habla de un 4x4.
+  [/4x4|jeep/i, 'car-side', 'transport'],
+  [/transport|trasporto/i, 'car-side'],
   [/departure|salida|sa[ií]da|d[ée]part|partenza/i, 'calendar-check'],
+  [/cable car|telef[eé]rico|t[ée]l[ée]ph[ée]rique|funivia/i, 'cable-car'],
+  [/\bboat\b|\bbote\b|\blancha\b|\bbarco\b|\bbateau\b|\bbarca\b/i, 'ferry'],
   [/entrance|entradas?|ingress[oi]|entr[ée]es?/i, 'ticket-simple'],
   [/shower|ducha|chuveiro|douche|doccia/i, 'shower'],
   [/starlink|wi-?fi|internet/i, 'wifi'],
@@ -458,7 +462,9 @@ function tourLang(p, lang) {
     // Nombre del tour en la hoja de precios (solo si la ficha tiene precios).
     sheetId: modes.length ? SHEET_IDS[key] || p.path.split('/').filter(Boolean).pop() : '',
     included: includedCards(includedAll, lang),
-    versions: allPlans.length,
+    // Cantidad de versiones. Un tour cuyas opciones son solo tamaños de grupo (city tour de La Paz, triatlón) tiene una sola,
+    // así que su sección "Included" no dice "Every version of this tour comes with".
+    versions: [...shared, ...priv].every((g) => g.bySize) ? Math.min(allPlans.length, 1) : allPlans.length,
     excluded: t.extras[0] ? excludedCards(p, lang, enExcluded(key, en), extraItems(t.extras[0].html).items, [...new Set(allPlans.map((pl) => pl.name))].filter((n) => !/^basic$/i.test(n))) : [],
     // Aviso suelto después de la lista de "No incluido" (pantalones largos en los tours a caballo), en recuadro.
     excludedNote: t.extras[0] ? withNotes(extraItems(t.extras[0].html).rest) : '',

@@ -966,7 +966,7 @@
     "card": {
      "en": [
       "La Paz → Sajama",
-      "Altiplano, Patacamaya, Curahuara de Carangas colonial church, Chullpares"
+      "Patacamaya, Chullpares de Pataj Chullpa, Rocas Volcánicas, Curahuara de Carangas church"
      ]
     },
     "night": "Sajama",
@@ -1044,6 +1044,14 @@
      "en": [
       "Teleférico to El Alto",
       "Afternoon cable car round trip to El Alto, views of the city from a different angle"
+     ]
+    }
+   },
+   {
+    "card": {
+     "en": [
+      "Valle de la Luna",
+      "Afternoon visit to the Moon Valley, clay spires and ravines carved by erosion"
      ]
     }
    }

@@ -61,8 +61,16 @@ export const PAGES = [
 // del dueño, y mientras no se traduzca todos los idiomas muestran el inglés.
 // section: lapaz = tours que salen de La Paz (página /tours-in-la-paz/).
 // Un tour sin precios en su archivo se muestra con "precio a consultar".
+// Galería del city tour de La Paz: el dueño no tenía fotos propias y pidió usar fotos libres (2026-12-04). Ninguna exige
+// atribución; aquí queda de dónde salió cada una (src/assets/img/tours/la_paz_<nombre>-639.webp):
+//   mirador           Unsplash, Milly Fernández Varela, unsplash.com/photos/1Q8GECh3Ko8 (licencia de Unsplash)
+//   san_francisco     Unsplash, Falco Negenman, unsplash.com/photos/OSZER5bzppo (licencia de Unsplash)
+//   mercado           Unsplash, Gabriel Ramos, unsplash.com/photos/1-kyNZhQn8s (licencia de Unsplash)
+//   teleferico        Unsplash, Snowscat, unsplash.com/photos/ahAHZzVEEjo (licencia de Unsplash)
+//   plaza_murillo     Wikimedia Commons, "Edificios en la Plaza Murillo de La Paz, Bolivia.jpg", de EEJCC (CC0)
+//   valle_de_la_luna  Wikimedia Commons, "La Paz52.jpg", de Alexson Scheppa Peisino (dominio público)
 export const NEW_PAGES = [
-  { path: '/tours-in-la-paz/la-paz-city-tour/', type: 'tour', section: 'lapaz', start: 'La Paz' },
+  { path: '/tours-in-la-paz/la-paz-city-tour/', type: 'tour', section: 'lapaz', start: 'La Paz', end: 'La Paz' },
   { path: '/tours-in-la-paz/2-days-tiwanaku-and-lake-titicaca/', type: 'tour', section: 'lapaz', days: 2, start: 'La Paz', end: 'La Paz' },
   { path: '/tours-in-la-paz/2-days-sajama-national-park/', type: 'tour', section: 'lapaz', days: 2, start: 'La Paz', end: 'La Paz' },
   { path: '/salar-de-uyuni/3-days-uyuni-la-paz-sajama/', type: 'tour', section: 'salar', origin: 'uyuni', days: 3, start: 'Uyuni', end: 'La Paz' },
