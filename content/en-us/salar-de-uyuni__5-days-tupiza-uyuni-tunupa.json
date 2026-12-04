@@ -447,7 +447,7 @@
     },
     {
       "type": "text-editor",
-      "html": "<p><b>NOT INCLUDED</b></p><ul><li><strong>Entrance fees, USD 32 per person:</strong> There are many entrance fees during the tour; in total, they come to Bs 221 (about USD 32) for the whole trip. *You need to have this amount in bolivianos.</li><li><strong>Local guide to climb Tunupa, USD 80 per group:</strong> To climb Tunupa Volcano, we must pay for a local guide, as this supports the local community.</li><li><strong>English-speaking guide, USD 325 per group:</strong> This cost covers the whole trip and the whole group, and it is entirely optional. *If you are on a shared tour and the other members of your group don’t need an English-speaking guide, you would have to pay the full amount to have this service.</li><li><strong>Use of public restrooms</strong>, when available: around Bs 5-7 (USD 1) per use.</li><li><strong>Hot shower</strong>, for the Basic option on shared or private tours.</li><li><strong>Tips:</strong> These are entirely optional, and there is no minimum or maximum amount.</li></ul>"
+      "html": "<p><b>NOT INCLUDED</b></p><ul><li><strong>Entrance fees, USD 32 per person:</strong> There are many entrance fees during the tour; in total, they come to Bs 221 (about USD 32) for the whole trip. *You need to have this amount in bolivianos.</li><li><strong>Local guide to climb Tunupa, USD 100 per group:</strong> To climb Tunupa Volcano, we must pay for a local guide, as this supports the local community.</li><li><strong>English-speaking guide, USD 325 per group:</strong> This cost covers the whole trip and the whole group, and it is entirely optional. *If you are on a shared tour and the other members of your group don’t need an English-speaking guide, you would have to pay the full amount to have this service.</li><li><strong>Use of public restrooms</strong>, when available: around Bs 5-7 (USD 1) per use.</li><li><strong>Hot shower</strong>, for the Basic option on shared or private tours.</li><li><strong>Tips:</strong> These are entirely optional, and there is no minimum or maximum amount.</li></ul>"
     },
     {
       "type": "text-editor",
@@ -465,23 +465,23 @@
     "itinerary": [
       {
         "title": "DAY 1: TUPIZA - SILLAR - CIUDAD DEL ENCANTO - LÍPEZ - QUETENA",
-        "html": "<p>Today you will visit <b>Quebrada de Palala</b>, a spectacular jagged rock formation shaped over many years by intense erosion of the mountainside. After this you will head on to <b>El Sillar</b>, where you will have a few minutes to get out and enjoy this dramatic landscape before we continue through Nazarenito, a small gold-mining community. Then we will visit <b>Ciudad del Encanto</b>, where you will see impressive rock formations. After that, you will arrive in <b>San Pablo de Lípez (4,250 m)</b>. Then you will go on to <b>San Antonio de Lípez</b> and finally to <b>Quetena</b>, where you will spend your first night in basic accommodations.</p>"
+        "html": "<p>Today you will visit <b>Quebrada de Palala</b>, a spectacular jagged rock formation shaped over many years by intense erosion of the mountainside. After this you will head on to <b>El Sillar</b>, where you will have a few minutes to get out and enjoy this dramatic landscape before we continue through Nazarenito, a small gold-mining community. Then we will visit <b>Ciudad del Encanto</b>, where you will see impressive rock formations. After that, you will arrive in <b>San Pablo de Lípez (4,250 m)</b>. Then you will go on to <b>San Antonio de Lípez</b> and finally to <b>Quetena</b>, where you will spend your first night in basic accommodations.</p><aside class=\"note\"><strong class=\"note-tag\">Deluxe version</strong><p>After Quetena, we continue driving for almost 1.5 hours to Villamar, where you will stay at Hotel Mallku Cueva or a similar hotel.</p></aside>"
       },
       {
         "title": "DAY 2: QUETENA - LAGUNA VERDE - LAGUNA COLORADA - HUAYLLAJARA",
-        "html": "<p>After breakfast, you will visit your first lagoon, <b>Laguna Kollpa.</b> Large amounts of a raw material used to make soap are extracted here. If you like, you can get out and take a few photos before continuing through <b>Salar de Chaiviri</b> to arrive at the <b>hot springs</b> in time for a short swim and some lunch. Your next stop after lunch will be <b>Laguna Verde</b> (4,250 m above sea level), which gets its emerald-green color from the arsenic and magnesium in its waters. It lies at the foot of Licancabur Volcano (5,868 m), which marks the border between Chile and Bolivia. <b>Desierto de Dalí</b> (110 km²) is our next stop, a place with mountains of surreal colors reminiscent of the paintings of Salvador Dalí, and rock formations of petrified lava. Then we will pass the hot springs once more on the way to the <b>Sol de Mañana geysers</b> (5,000 m above sea level). After that, we will spend about 1 hour at <b>Laguna Colorada</b>, and finally we will stay in <b>Huayllajara</b> for the second night (basic accommodations).</p>"
+        "html": "<p>After breakfast, you will visit your first lagoon, <b>Laguna Kollpa.</b> Large amounts of a raw material used to make soap are extracted here. If you like, you can get out and take a few photos before continuing through <b>Salar de Chaiviri</b> to arrive at the <b>hot springs</b> in time for a short swim and some lunch. Your next stop after lunch will be <b>Laguna Verde</b> (4,250 m above sea level), which gets its emerald-green color from the arsenic and magnesium in its waters. It lies at the foot of Licancabur Volcano (5,868 m), which marks the border between Chile and Bolivia. <b>Desierto de Dalí</b> (110 km²) is our next stop, a place with mountains of surreal colors reminiscent of the paintings of Salvador Dalí. Then we will pass the hot springs once more on the way to the <b>Sol de Mañana geysers</b> (5,000 m above sea level). After that, we will spend about 1 hour at <b>Laguna Colorada</b>, and finally we will stay in <b>Huayllajara</b> for the second night (basic accommodations).</p><aside class=\"note\"><strong class=\"note-tag\">Deluxe version</strong><ul><li><strong>Morning:</strong> since you spent the night at Hotel Mallku Cueva, we go straight from the hotel to the Polques hot springs and skip Laguna Kollpa and Salar de Chaiviri.</li><li><strong>Night:</strong> after Laguna Colorada, we drive 2 more hours through Desierto de Siloli to Hotel Tayka Desierto or a similar hotel.</li></ul></aside>"
       },
       {
         "title": "DAY 3: SILOLI - KACHI/KARA LAGUNA - LAGUNA NEGRA - CANDELARIA",
-        "html": "<p>After breakfast, you will leave Huayllajara at 7:30 for <strong>Desierto de Siloli</strong>, where we will visit the famous <strong>Árbol de Piedra</strong>, one of the most visited tourist attractions in the area. After Árbol de Piedra, we will drive for a while to reach <strong>Laguna Kara and Laguna Kachi</strong>, two beautiful Andean lagoons. After that, we will head north to <strong>Laguna Turquiri, or Laguna Negra</strong>, where you will be able to see black Andean ducks. Finally, we will pass through two small towns, <strong>San Agustín and Julaca</strong>, on the way to Candelaria, where we will sleep. At the end of the afternoon, we will drive onto the <strong>Uyuni salt flat to see the sunset</strong>, and then we will return to the accommodation.</p><p><strong>Note 1:</strong> During the rainy season (normally January to April), if there is a lot of water on the salt flat, we cannot stay in Villa Candelaria. From Alota, we will go to Uyuni or Colchani and stay there instead.</p>"
+        "html": "<p>After breakfast, you will leave Huayllajara at 7:30 for <strong>Desierto de Siloli</strong>, where we will visit the famous <strong>Árbol de Piedra</strong>, one of the most visited tourist attractions in the area. After Árbol de Piedra, we will drive for a while to reach <strong>Laguna Kara and Laguna Kachi</strong>, two beautiful Andean lagoons. After that, we will head north to <strong>Laguna Turquiri, or Laguna Negra</strong>, where you will be able to see black Andean ducks. Finally, we will pass through two small towns, <strong>San Agustín and Julaca</strong>, on the way to Candelaria, where we will sleep. At the end of the afternoon, we will drive onto the <strong>Uyuni salt flat to see the sunset</strong>, and then we will return to the accommodation.</p><aside class=\"note\"><strong class=\"note-tag\">Basic, Comfort, and Comfort+</strong><p>During the rainy season (normally January to April), if there is a lot of water on the salt flat, we cannot stay in Villa Candelaria. From Laguna Negra, we will go to Uyuni or Colchani and stay there instead.</p></aside><aside class=\"note\"><strong class=\"note-tag\">Deluxe version</strong><p>From Hotel Tayka Desierto, we visit the Andean lagoons, then drive to Uyuni and on to Colchani, where you will stay at Hotel Palacio de Sal or a similar hotel; groups of 3 stay at Hotel Luna Salada.</p></aside>"
       },
       {
         "title": "DAY 4: CANDELARIA - VOLCÁN TUNUPA - COQUESA",
-        "html": "<p>Today we will climb <b>Tunupa Volcano</b>, so we will leave our accommodation early in the morning, around 4:30, and drive for about 1.5 hours to Coquesa, where we will have breakfast. After that, we will drive for 15 minutes to the first viewpoint of the volcano (4,200 m above sea level), where we will start the trek up Tunupa Volcano. It takes approximately 5 hours to reach the highest point we can get to (around 5,200 m above sea level); unfortunately, access to the summit is not easy and requires special equipment and experience. After that, we will go down to the first viewpoint and then to <b>Coquesa</b>. Around 15:00 we will have lunch and rest for a while. If you like, you can take a short walk and watch a nice <b>sunset at the edge of the salt flat.</b></p>"
+        "html": "<p>Today we will climb <b>Tunupa Volcano</b>, so we will leave our accommodation early in the morning, around 4:30, and drive for about 1.5 hours to Coquesa, where we will have breakfast. After that, we will drive for 15 minutes to the first viewpoint of the volcano (4,200 m above sea level), where we will start the trek up Tunupa Volcano. It takes approximately 5 hours to reach the highest point we can get to (around 5,200 m above sea level); unfortunately, access to the summit is not easy and requires special equipment and experience. After that, we will go down to the first viewpoint and then to <b>Coquesa</b>. Around 15:00 we will have lunch and rest for a while. If you like, you can take a short walk and watch a nice <b>sunset at the edge of the salt flat.</b></p><aside class=\"note\"><strong class=\"note-tag\">Deluxe version</strong><p>Since you spent the night in Colchani, we cross the salt flat to Coquesa early in the morning. In Coquesa, you will stay at Hotel Tambo Coquesa or a similar hotel.</p></aside>"
       },
       {
         "title": "DAY 5: COQUESA - ISLA INCAHUASI - CEMENTERIO DE TRENES - UYUNI",
-        "html": "<p>Today we will cross the immense <b>Salar de Uyuni</b> (3,650 m above sea level) early in the morning to see the <b>sunrise over the Uyuni salt flat.</b> At 12,000 km², the Salar de Uyuni is the world’s largest salt flat, stretching away in all directions as far as the eye can see. From here you can see Tunupa Volcano looming impressively over the salt flat. The salt flat is made up of 11 separate layers ranging from 2 to 10 m thick. The salt is 120 meters deep, which makes it the world’s largest reserve of minerals such as lithium, magnesium, potassium, nitrogen, phosphorus, and borax. It has 14 small islands, the most important of which is <b>Isla Incahuasi</b>. Around the island you can see the <b>Ojos de Agua</b>, springs that act as pores for the salt flat. After leaving the salt flat, we will visit <b>Colchani</b>, the village where the salt is processed. Here you will find a variety of salt souvenirs and clothing made of alpaca or llama wool. Finally, we will visit the <b>Cementerio de Trenes</b>, where you will see many old trains. Then we will drive to the center of town to finish the tour between 1:00 and 2:00 pm.</p><p><strong>Note:</strong> If you want to finish in Tupiza, that is possible: after we finish the tour in Uyuni, we will drive about 3 more hours to get to Tupiza.</p>"
+        "html": "<p>Today we will cross the immense <b>Salar de Uyuni</b> (3,650 m above sea level) early in the morning to see the <b>sunrise over the Uyuni salt flat.</b> At 12,000 km², the Salar de Uyuni is the world’s largest salt flat, stretching away in all directions as far as the eye can see. From here you can see Tunupa Volcano looming impressively over the salt flat. The salt flat is made up of 11 separate layers ranging from 2 to 10 m thick. The salt is 120 meters deep, which makes it the world’s largest reserve of minerals such as lithium, magnesium, potassium, nitrogen, phosphorus, and borax. It has 14 small islands, the most important of which is <b>Isla Incahuasi</b>. Around the island you can see the <b>Ojos de Agua</b>, springs that act as pores for the salt flat. After leaving the salt flat, we will visit <b>Colchani</b>, the village where the salt is processed. Here you will find a variety of salt souvenirs and clothing made of alpaca or llama wool. Finally, we will visit the <b>Cementerio de Trenes</b>, where you will see many old trains. Then we will drive to the center of town to finish the tour between 1:00 and 2:00 pm.</p><aside class=\"note\"><strong class=\"note-tag\">All versions</strong><ul><li>If you want to finish in Tupiza, that is possible at no extra cost: after we finish the tour in Uyuni, we will drive about 3 more hours to get to Tupiza. You need to let us know before the tour starts.</li><li>During the rainy season (normally January to April), if there is a lot of water on the salt flat, we cannot visit Isla Incahuasi.</li></ul></aside>"
       }
     ],
     "itineraryKind": "toggle",
@@ -532,9 +532,9 @@
             "features": [
               "Transportation in a 4x4",
               "Oxygen for emergencies",
-              "Spanish-speaking driver-guide and cook",
-              "All meals during the tour",
-              "4 nights in basic accommodations",
+              "Spanish-speaking driver-guide",
+              "All meals during the tour, prepared by our own cook or a local cook",
+              "4 nights in basic accommodations (refuges)",
               "Sleeping bags",
               "5-bed dorm with shared bathroom",
               "Shower as an extra service (when available)"
@@ -550,13 +550,13 @@
             "features": [
               "Transportation in a 4x4",
               "Oxygen for emergencies",
-              "Spanish-speaking driver-guide and cook",
-              "All meals during the tour",
-              "4 nights in basic accommodations",
+              "Spanish-speaking driver-guide",
+              "All meals during the tour, prepared by our own cook or a local cook",
+              "4 nights in basic accommodations (refuges)",
               "Sleeping bags",
-              "Private room (twin or double for 2 people)",
+              "Private twin or double room (price based on 2 people sharing)",
+              "Traveling solo? You get a single room for USD 75 extra in total (all 4 nights)",
               "Hot shower in the room",
-              "We help you buy your bus tickets to Tupiza",
               "Pickup from any accommodation in Tupiza"
             ],
             "ribbon": ""
@@ -576,12 +576,11 @@
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Oxygen for emergencies",
-              "Spanish-speaking driver-guide and cook",
-              "All meals during the tour",
+              "Spanish-speaking driver-guide",
+              "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
-              "We help you buy your bus tickets to Tupiza",
               "Pickup from any accommodation in Tupiza",
-              "4 nights in basic accommodations",
+              "4 nights in basic accommodations (refuges)",
               "Twin room with shared bathroom",
               "Shower as an extra service (when available)"
             ],
@@ -597,14 +596,14 @@
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Oxygen for emergencies",
-              "Spanish-speaking driver-guide and cook",
-              "All meals during the tour",
+              "Spanish-speaking driver-guide",
+              "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
-              "We help you buy your bus tickets to Tupiza",
               "Pickup from any accommodation in Tupiza",
-              "4 nights in basic accommodations",
+              "4 nights in basic accommodations (refuges)",
               "Twin or double room with private bathroom",
-              "Hot shower in the room"
+              "Hot shower in the room",
+              "Starlink internet in the car"
             ],
             "ribbon": ""
           },
@@ -618,17 +617,17 @@
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Oxygen for emergencies",
-              "Spanish-speaking driver-guide and cook",
-              "All meals during the tour",
+              "Spanish-speaking driver-guide",
+              "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
-              "We help you buy your bus tickets to Tupiza",
               "Pickup from any accommodation in Tupiza",
               "1 night at Hotel Mallku Cueva or similar",
               "1 night at Hotel Tayka Desierto or similar",
               "1 night at Hotel Palacio de Sal or similar",
               "1 night at Hotel Tambo Coquesa or similar",
               "Twin or double room with private bathroom",
-              "Hot shower in the room"
+              "Hot shower in the room",
+              "Starlink internet in the car"
             ],
             "ribbon": ""
           }
@@ -647,12 +646,11 @@
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Oxygen for emergencies",
-              "Spanish-speaking driver-guide and cook",
-              "All meals during the tour",
+              "Spanish-speaking driver-guide",
+              "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
-              "We help you buy your bus tickets to Tupiza",
               "Pickup from any accommodation in Tupiza",
-              "4 nights in basic accommodations",
+              "4 nights in basic accommodations (refuges)",
               "Triple room with shared bathroom",
               "Shower as an extra service (when available)"
             ],
@@ -668,14 +666,14 @@
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Oxygen for emergencies",
-              "Spanish-speaking driver-guide and cook",
-              "All meals during the tour",
+              "Spanish-speaking driver-guide",
+              "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
-              "We help you buy your bus tickets to Tupiza",
               "Pickup from any accommodation in Tupiza",
-              "4 nights in basic accommodations",
+              "4 nights in basic accommodations (refuges)",
               "Triple room with private bathroom",
-              "Hot shower in the room"
+              "Hot shower in the room",
+              "Starlink internet in the car"
             ],
             "ribbon": ""
           },
@@ -689,17 +687,17 @@
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Oxygen for emergencies",
-              "Spanish-speaking driver-guide and cook",
-              "All meals during the tour",
+              "Spanish-speaking driver-guide",
+              "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
-              "We help you buy your bus tickets to Tupiza",
               "Pickup from any accommodation in Tupiza",
               "1 night at Hotel Mallku Cueva or similar",
               "1 night at Hotel Tayka Desierto or similar",
               "1 night at Hotel Luna Salada or similar",
               "1 night at Hotel Tambo Coquesa or similar",
               "Triple room with private bathroom",
-              "Hot shower in the room"
+              "Hot shower in the room",
+              "Starlink internet in the car"
             ],
             "ribbon": ""
           }
@@ -718,12 +716,11 @@
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Oxygen for emergencies",
-              "Spanish-speaking driver-guide and cook",
-              "All meals during the tour",
+              "Spanish-speaking driver-guide",
+              "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
-              "We help you buy your bus tickets to Tupiza",
               "Pickup from any accommodation in Tupiza",
-              "4 nights in basic accommodations",
+              "4 nights in basic accommodations (refuges)",
               "Quadruple room with shared bathroom",
               "Shower as an extra service (when available)"
             ],
@@ -739,14 +736,14 @@
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Oxygen for emergencies",
-              "Spanish-speaking driver-guide and cook",
-              "All meals during the tour",
+              "Spanish-speaking driver-guide",
+              "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
-              "We help you buy your bus tickets to Tupiza",
               "Pickup from any accommodation in Tupiza",
-              "4 nights in basic accommodations",
+              "4 nights in basic accommodations (refuges)",
               "2 twin or double rooms with private bathroom",
-              "Hot shower in the room"
+              "Hot shower in the room",
+              "Starlink internet in the car"
             ],
             "ribbon": ""
           },
@@ -760,17 +757,17 @@
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Oxygen for emergencies",
-              "Spanish-speaking driver-guide and cook",
-              "All meals during the tour",
+              "Spanish-speaking driver-guide",
+              "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
-              "We help you buy your bus tickets to Tupiza",
               "Pickup from any accommodation in Tupiza",
               "1 night at Hotel Mallku Cueva or similar",
               "1 night at Hotel Tayka Desierto or similar",
               "1 night at Hotel Palacio de Sal or similar",
               "1 night at Hotel Tambo Coquesa or similar",
               "2 twin or double rooms with private bathroom",
-              "Hot shower in the room"
+              "Hot shower in the room",
+              "Starlink internet in the car"
             ],
             "ribbon": ""
           }
@@ -795,7 +792,7 @@
     "extras": [
       {
         "title": "NOT INCLUDED",
-        "html": "<ul><li><strong>Entrance fees, USD 32 per person:</strong> There are many entrance fees during the tour; in total, they come to Bs 221 (about USD 32) for the whole trip. *You need to have this amount in bolivianos.</li><li><strong>Local guide to climb Tunupa, USD 80 per group:</strong> To climb Tunupa Volcano, we must pay for a local guide, as this supports the local community.</li><li><strong>English-speaking guide, USD 325 per group:</strong> This cost covers the whole trip and the whole group, and it is entirely optional. *If you are on a shared tour and the other members of your group don’t need an English-speaking guide, you would have to pay the full amount to have this service.</li><li><strong>Use of public restrooms</strong>, when available: around Bs 5-7 (USD 1) per use.</li><li><strong>Hot shower</strong>, for the Basic option on shared or private tours.</li><li><strong>Tips:</strong> These are entirely optional, and there is no minimum or maximum amount.</li></ul>"
+        "html": "<ul><li><strong>Entrance fees, USD 32 per person:</strong> There are many entrance fees during the tour; in total, they come to Bs 221 (about USD 32) for the whole trip. *You need to have this amount in bolivianos.</li><li><strong>Local guide to climb Tunupa, USD 100 per group:</strong> To climb Tunupa Volcano, we must pay for a local guide, as this supports the local community.</li><li><strong>English-speaking guide, USD 325 per group:</strong> This cost covers the whole trip and the whole group, and it is entirely optional. *If you are on a shared tour and the other members of your group don’t need an English-speaking guide, you would have to pay the full amount to have this service.</li><li><strong>Use of public restrooms</strong>, when available: around Bs 5-7 (USD 1) per use.</li><li><strong>Hot shower</strong>, for the Basic option on shared or private tours.</li><li><strong>Tips:</strong> These are entirely optional, and there is no minimum or maximum amount.</li></ul>"
       },
       {
         "title": "WHAT TO BRING",

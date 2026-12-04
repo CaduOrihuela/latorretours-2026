@@ -123,6 +123,9 @@ const COMFORT_PLUS = {
   'salar-de-uyuni__4-days-tupiza-uyuni': 490,
   'salar-de-uyuni__5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste': 590,
   'salar-de-uyuni__6-day-trip-tupiza-uyuni-full-lipez-tour': 690,
+  'salar-de-uyuni__5-days-tupiza-uyuni-uturuncu': 590,
+  'salar-de-uyuni__5-days-tupiza-uyuni-licancabur': 590,
+  'salar-de-uyuni__5-days-tupiza-uyuni-tunupa': 590,
 };
 // Etiqueta de la versión más reservada (los demás idiomas usan el inglés hasta que se traduzca).
 const MOST_BOOKED = { en: 'Most booked' };
@@ -285,6 +288,16 @@ function excludedCards(p, lang, enItems, items, versions = []) {
   return out;
 }
 
+// Puntos de "No incluido" en inglés: el tema sale de los títulos de la web actual (content/en, que topic() reconoce), pero
+// el importe sale del inglés corregido (content/en-us), para que un precio que cambia el dueño (guía local del Uturuncu,
+// USD 100 desde el 2026-12-03) se vea en todos los idiomas. Los dos archivos tienen los mismos puntos, en el mismo orden.
+function enExcluded(key, en) {
+  const items = extraItems(en.extras[0].html).items;
+  const fixed = load('en', key).tour.extras[0];
+  const amounts = fixed ? extraItems(fixed.html).items : [];
+  return items.map((it, i) => (amounts[i] ? { ...it, amount: amounts[i].amount } : it));
+}
+
 const bringCards = (lang) => cards.bring.map((b) => ({ icon: b.icon, title: b.title[lang], text: b.text[lang] }));
 
 // Para comparar niveles: lo común a todos y lo que distingue a cada uno.
@@ -427,7 +440,7 @@ function tourLang(p, lang) {
     sheetId: modes.length ? SHEET_IDS[key] || p.path.split('/').filter(Boolean).pop() : '',
     included: includedCards(includedAll, lang),
     versions: allPlans.length,
-    excluded: t.extras[0] ? excludedCards(p, lang, extraItems(en.extras[0].html).items, extraItems(t.extras[0].html).items, [...new Set(allPlans.map((pl) => pl.name))].filter((n) => !/^basic$/i.test(n))) : [],
+    excluded: t.extras[0] ? excludedCards(p, lang, enExcluded(key, en), extraItems(t.extras[0].html).items, [...new Set(allPlans.map((pl) => pl.name))].filter((n) => !/^basic$/i.test(n))) : [],
     bring: t.extras[1] ? bringCards(lang) : [],
   };
 }
@@ -491,6 +504,10 @@ function stats(list) {
 // "More tours" elegidos por el dueño para una ficha, en el orden en que se muestran.
 const MORE_TOURS = {
   'salar-de-uyuni__4-days-tupiza-uyuni': ['tours-in-tupiza__triathlon-in-tupiza', 'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca', 'salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni'],
+  // Tours con volcán: el de 4 días y los otros dos volcanes.
+  'salar-de-uyuni__5-days-tupiza-uyuni-uturuncu': ['salar-de-uyuni__4-days-tupiza-uyuni', 'salar-de-uyuni__5-days-tupiza-uyuni-licancabur', 'salar-de-uyuni__5-days-tupiza-uyuni-tunupa'],
+  'salar-de-uyuni__5-days-tupiza-uyuni-licancabur': ['salar-de-uyuni__4-days-tupiza-uyuni', 'salar-de-uyuni__5-days-tupiza-uyuni-uturuncu', 'salar-de-uyuni__5-days-tupiza-uyuni-tunupa'],
+  'salar-de-uyuni__5-days-tupiza-uyuni-tunupa': ['salar-de-uyuni__4-days-tupiza-uyuni', 'salar-de-uyuni__5-days-tupiza-uyuni-uturuncu', 'salar-de-uyuni__5-days-tupiza-uyuni-licancabur'],
 };
 
 // ── Páginas ──

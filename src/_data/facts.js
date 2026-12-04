@@ -52,6 +52,45 @@ export default {
       { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
     ],
   },
+  // Mismo día 1 y mismo día final que el tour de 4 días (salida 7:30, llegada 1–2 pm); el día 2 sale hacia el Uturuncu
+  // a las 4:30, según el texto del itinerario.
+  'salar-de-uyuni__5-days-tupiza-uyuni-uturuncu': {
+    meetTime: { en: '7:30 am', x: '07:30' },
+    arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
+    days: [
+      { start: { en: '7:30 am', x: '07:30' } },
+      { start: { en: '4:30 am', x: '04:30' } },
+      {}, {},
+      { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
+    ],
+  },
+  // Licancabur: mismo día 1 y mismo día final que el tour de 4 días; el día 3 sale hacia el volcán a las 3:00 (texto).
+  // Noches (dueño, 2026-12-03): Quetena, Cabañas (muy cerca del volcán), Polques y Candelaria; el día 4 sale de Polques
+  // por los géiseres Sol de Mañana. Altura máxima del día 3: la cumbre, con el número que da el texto (5.868 m); día 4: los
+  // géiseres (5.000 m, como en los demás tours). Día 2: el texto no la da; según el modelo de elevación SRTM, el camino de
+  // Polques a Laguna Verde sube a unos 4.725 m pasando el Desierto Dalí (redondeado, 4.700).
+  'salar-de-uyuni__5-days-tupiza-uyuni-licancabur': {
+    meetTime: { en: '7:30 am', x: '07:30' },
+    arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
+    days: [
+      { start: { en: '7:30 am', x: '07:30' } },
+      { altitude: 4700 },
+      { start: { en: '3:00 am', x: '03:00' }, altitude: 5868 },
+      { altitude: 5000 },
+      { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
+    ],
+  },
+  // Tunupa: mismo día 1 que el tour de 4 días; el día 4 sale hacia el volcán a las 4:30 (texto).
+  'salar-de-uyuni__5-days-tupiza-uyuni-tunupa': {
+    meetTime: { en: '7:30 am', x: '07:30' },
+    arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
+    days: [
+      { start: { en: '7:30 am', x: '07:30' } },
+      {}, {},
+      { start: { en: '4:30 am', x: '04:30' } },
+      { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
+    ],
+  },
   // Tours nuevos: horas y noches tal como figuran en el itinerario del dueño.
   'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca': {
     days: [
