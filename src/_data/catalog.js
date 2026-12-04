@@ -127,6 +127,9 @@ const COMFORT_PLUS = {
   'salar-de-uyuni__5-days-tupiza-uyuni-uturuncu': 590,
   'salar-de-uyuni__5-days-tupiza-uyuni-licancabur': 590,
   'salar-de-uyuni__5-days-tupiza-uyuni-tunupa': 590,
+  'salar-de-uyuni__3-days-uyuni-uyuni': 420,
+  'salar-de-uyuni__3-days-uyuni-san-pedro': 450,
+  'salar-de-uyuni__3-days-san-pedro-uyuni': 470,   // ya estaba en la hoja de precios del dueño (2026-12-04)
   'salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni': 1090,
 };
 // Etiqueta de la versión más reservada.
@@ -188,7 +191,10 @@ function step(s, i, lang, f, tl = lang, options = false) {
 function headFacts(p, lang, f) {
   const T = ui[lang].tour;
   const out = [];
-  if (p.start) out.push({ icon: 'clock', label: T.meet, value: f.meetTime ? T.timeIn.replace('{t}', hour(f.meetTime, lang)).replace('{p}', p.start) : p.start });
+  // Un tour que se puede empezar en dos lugares (facts.meets: 3 días Uyuni–Uyuni, desde Tupiza o desde Uyuni) los muestra los dos.
+  const at = (time, place) => T.timeIn.replace('{t}', hour(time, lang)).replace('{p}', place);
+  if (f.meets) out.push({ icon: 'clock', label: T.meet, value: f.meets.map((m) => at(m.time, m.place)).join(' ' + (T.or || ui.en.tour.or) + ' ') });
+  else if (p.start) out.push({ icon: 'clock', label: T.meet, value: f.meetTime ? at(f.meetTime, p.start) : p.start });
   if (p.end) out.push(f.arriveTime ? { icon: 'flag-checkered', label: T.arriveIn.replace('{p}', p.end), value: hour(f.arriveTime, lang) } : { icon: 'flag-checkered', label: T.endsIn, value: p.end });
   if (f.distanceKm) out.push({ icon: 'route', label: T.distance, value: '~' + num(f.distanceKm, lang) + ' km' });
   return out;
@@ -220,9 +226,9 @@ function extraItems(html) {
 function topic(title) {
   const t = (title || '').toLowerCase();
   if (t.includes('entrance fee')) return 'fees';
-  if (t.includes('english guide')) return 'english';
+  if (t.includes('english guide') || t.includes('english-speaking guide')) return 'english';
   if (t.includes('local guide')) return 'localGuide';
-  if (t.includes('bathroom')) return 'bathrooms';
+  if (t.includes('bathroom') || t.includes('restroom')) return 'bathrooms';
   if (t.includes('shower')) return 'shower';
   if (t.startsWith('tips')) return 'tips';
   if (t.includes('transfer')) return 'transfer';
@@ -233,10 +239,11 @@ function topic(title) {
 
 // "USD 260 per group" pasa a "USD 260/grupo": la moneda primero y el número después, como en los precios.
 // El espacio es de los que no parten línea. Si el importe no es así de simple, se deja el texto del tour.
-const SIMPLE_AMOUNT = /^USD\s*(\d+)\s*(?:extra\s*)?per\s*(person|group)[,.]?$/i;
+// El número puede traer separador de miles ("USD 1,400 per group"); en la etiqueta sale con el formato de cada idioma.
+const SIMPLE_AMOUNT = /^USD\s*(\d{1,3}(?:[,.]\d{3})+|\d+)\s*(?:extra\s*)?per\s*(person|group)[,.]?$/i;
 function badge(enAmount, ownAmount, lang) {
   const m = (enAmount || '').match(SIMPLE_AMOUNT);
-  return m ? 'USD\u00a0' + m[1] + '/' + cards.units[lang][m[2].toLowerCase()] : ownAmount || '';
+  return m ? 'USD\u00a0' + num(Number(m[1].replace(/[,.]/g, '')), lang) + '/' + cards.units[lang][m[2].toLowerCase()] : ownAmount || '';
 }
 
 // Tarjetas de "No incluido": el diseño y los iconos son los de la landing; el importe es el de cada tour.
@@ -305,7 +312,8 @@ function enExcluded(key, en) {
   return items.map((it, i) => (amounts[i] ? { ...it, amount: amounts[i].amount } : it));
 }
 
-const bringCards = (lang) => cards.bring.map((b) => ({ icon: b.icon, title: b.title[lang], text: b.text[lang] }));
+// {top}: el punto más alto de la ruta. Son 5.000 m (Sol de Mañana) salvo que la ficha diga otra cosa en facts.js (top).
+const bringCards = (lang, top) => cards.bring.map((b) => ({ icon: b.icon, title: b.title[lang], text: b.text[lang].replace('{top}', num(top || 5000, lang) + ' m') }));
 
 // Para comparar niveles: lo común a todos y lo que distingue a cada uno.
 // Sección "Included" de la ficha: una tarjeta por cada punto que incluyen TODAS las versiones del tour, compartidas y privadas.
@@ -324,6 +332,7 @@ const INCLUDED_ICONS = [
   [/bike|bici|v[ée]lo/i, 'bicycle'],
   [/horse|caballo|cavalo|cheval|cavall/i, 'horse'],
   [/pick-?up|recojo|recogida|\bbusca\b|prise en charge|ritiro|prelievo/i, 'van-shuttle'],
+  [/minivan|minib[uú]s/i, 'van-shuttle'],
   [/land cruiser/i, 'car-side'],
   [/4x4|jeep|transport/i, 'car-side', 'transport'],
   [/departure|salida|sa[ií]da|d[ée]part|partenza/i, 'calendar-check'],
@@ -456,7 +465,7 @@ function tourLang(p, lang) {
     // "What to bring": la lista propia del tour (cards.bringTours, tours de Tupiza) o la general del Salar.
     bring: cards.bringTours[key]
       ? cards.bringTours[key].map((b) => ({ icon: b.icon, title: b.title[lang] || b.title.en, text: b.text[lang] || b.text.en }))
-      : t.extras[1] ? bringCards(lang) : [],
+      : t.extras[1] ? bringCards(lang, f.top) : [],
   };
 }
 

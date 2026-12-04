@@ -9,7 +9,8 @@ const FILES = {
   '/salar-de-uyuni/': 'salar-agua',
   // Puntos de partida (páginas nuevas)
   '/salar-de-uyuni/4-days-tupiza-uyuni/': 'laguna-colorada',
-  '/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/': 'ciudad-de-roma',
+  // Foto armada con las de Ciudad de Roma y Laguna Celeste (scripts/banner-roma-celeste.py), pedida por el dueño el 2026-12-04.
+  '/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/': 'roma-celeste',
   '/salar-de-uyuni/6-day-trip-tupiza-uyuni-full-lipez-tour/': 'ciudad-de-roma',
   '/salar-de-uyuni/6-days-tupiza-san-pedro-atacama-uyuni/': 'laguna-colorada',
   '/salar-de-uyuni/5-days-tupiza-uyuni-uturuncu/': 'uturuncu',

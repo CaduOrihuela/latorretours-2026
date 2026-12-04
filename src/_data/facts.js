@@ -28,7 +28,9 @@ export default {
     meetTime: { en: '7:30 am', x: '07:30' },
     arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
     days: [
-      { start: { en: '7:30 am', x: '07:30' }, night: 'Guadalupe / San Pablo de Lípez' },
+      // Día 1: va de San Pablo de Lípez a Guadalupe por el mismo tramo que el día 2 desanda (4.719 m), así que su altura
+      // máxima es la misma, 4.700 m, y no los 4.250 m de San Pablo que da el texto (corregido el 2026-12-04).
+      { start: { en: '7:30 am', x: '07:30' }, altitude: 4700, night: 'Guadalupe / San Pablo de Lípez' },
       // Día 2: el itinerario PDF del dueño solo da Laguna Hedionda Sur (4.532 m); según el modelo de elevación SRTM, el camino
       // sube a unos 4.700 m entre Guadalupe y San Pablo (4.719) y entre Quetena y Laguna Hedionda Sur (4.715).
       // (Entre Laguna Celeste y Quetena sale un pico de 5.054 m, pero ahí el trazo es una recta que cruza un cerro: no cuenta.)
@@ -43,7 +45,8 @@ export default {
     meetTime: { en: '7:30 am', x: '07:30' },
     arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
     days: [
-      { start: { en: '7:30 am', x: '07:30' }, night: 'Guadalupe / San Pablo de Lípez' },
+      // Día 1: 4.700 m, como el día 2, porque pasa por el mismo tramo San Pablo–Guadalupe (corregido el 2026-12-04).
+      { start: { en: '7:30 am', x: '07:30' }, altitude: 4700, night: 'Guadalupe / San Pablo de Lípez' },
       // Alturas máximas de los días 2, 4 y 5: el texto no las da; salen del modelo de elevación SRTM sobre la ruta del mapa,
       // redondeadas. Día 2: 4.719 m entre Guadalupe y San Pablo (lo mismo que el día 2 del tour de 5 días con Laguna Celeste;
       // los picos de más de 4.750 m caen en tramos rectos del trazo que cruzan cerros). Día 4: 4.655 m al norte de Árbol de
@@ -107,6 +110,46 @@ export default {
       { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
     ],
   },
+  // 3 días Uyuni–Uyuni (dueño, 2026-12-04): se puede empezar en Tupiza a las 7:00 (se viaja directo a Uyuni) o en Uyuni a
+  // las 10:30; se llega de vuelta a Uyuni cerca de las 5 pm. El día 2 sale a las 7:30 (texto). Alturas máximas: las de
+  // los mismos lugares en el tour de 4 días (salar, 3.650 m; ruta Candelaria–Laguna Colorada, 4.500 m; géiseres, 5.000 m).
+  'salar-de-uyuni__3-days-uyuni-uyuni': {
+    meets: [
+      { place: 'Tupiza', time: { en: '7:00 am', x: '07:00' } },
+      { place: 'Uyuni', time: { en: '10:30 am', x: '10:30' } },
+    ],
+    arriveTime: { en: '~5:00 pm', x: '~17:00' },
+    days: [
+      { start: { en: '7:00 am (Tupiza) or 10:30 am (Uyuni)', x: '07:00 (Tupiza) / 10:30 (Uyuni)' }, altitude: 3650 },
+      { start: { en: '7:30 am', x: '07:30' }, altitude: 4500 },
+      { altitude: 5000, arrive: 'Uyuni', arriveTime: { en: '~5:00 pm', x: '~17:00' } },
+    ],
+  },
+  // 3 días Uyuni–San Pedro: los días 1 y 2 son los mismos que en 3 días Uyuni–Uyuni (salida desde Tupiza a las 7:00 o
+  // desde Uyuni a las 10:30; día 2 a las 7:30). Llegada a San Pedro "around midday", según el texto del día 3.
+  'salar-de-uyuni__3-days-uyuni-san-pedro': {
+    meets: [
+      { place: 'Tupiza', time: { en: '7:00 am', x: '07:00' } },
+      { place: 'Uyuni', time: { en: '10:30 am', x: '10:30' } },
+    ],
+    arriveTime: { en: '~12:00 pm', x: '~12:00' },
+    days: [
+      { start: { en: '7:00 am (Tupiza) or 10:30 am (Uyuni)', x: '07:00 (Tupiza) / 10:30 (Uyuni)' }, altitude: 3650 },
+      { start: { en: '7:30 am', x: '07:30' }, altitude: 4500 },
+      { altitude: 5000, arrive: 'San Pedro de Atacama', arriveTime: { en: '~12:00 pm', x: '~12:00' } },
+    ],
+  },
+  // 3 días San Pedro–Uyuni: horas según el texto (salida de San Pedro entre las 6:00 y las 7:00; el día 2 sale a las
+  // 7:30; llegada a Uyuni entre la 1 y las 2 pm). Las alturas de cada día ya vienen de tourDays.json.
+  'salar-de-uyuni__3-days-san-pedro-uyuni': {
+    meetTime: { en: '6:00 – 7:00 am', x: '06:00 – 07:00' },
+    arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
+    days: [
+      { start: { en: '6:00 – 7:00 am', x: '06:00 – 07:00' } },
+      { start: { en: '7:30 am', x: '07:30' } },
+      { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
+    ],
+  },
   // Tours de Tupiza: horas de salida de cada opción, según el texto de cada una.
   'tours-in-tupiza__jeep-tours-around-tupiza': {
     days: [
@@ -127,24 +170,117 @@ export default {
     ],
   },
   // Tours nuevos: horas y noches tal como figuran en el itinerario del dueño.
+  // Alturas máximas (pedido del dueño, 2026-12-04), del modelo de elevación SRTM: el paso de la carretera Tiquina–Copacabana
+  // (4.270 m), que se cruza a la ida y a la vuelta; son los mismos días 9 y 10 del Altiplano Tour.
   'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca': {
     days: [
-      { night: 'Copacabana' },
-      { arrive: 'La Paz' },
+      { altitude: 4250, night: 'Copacabana' },
+      { altitude: 4250, arrive: 'La Paz' },
     ],
   },
+  // Altura máxima del día 1: 4.398 m cerca de Tomarapi, en el camino de Curahuara de Carangas a Sajama (modelo SRTM).
   'tours-in-la-paz__2-days-sajama-national-park': {
     days: [
-      { night: 'Sajama / Tomarapi' },
+      { altitude: 4400, night: 'Sajama / Tomarapi' },
       { arrive: 'La Paz' },
     ],
   },
+  // Altiplano Tour (10 días): salida de Tupiza a las 7:30, como dice el itinerario PDF del dueño (10D9N Altiplano Tour) y como
+  // en los demás tours que salen de Tupiza; las horas de los días 5 y 7 son las del texto del itinerario.
+  // Dueño (2026-12-04): el tour termina en La Paz cerca de las 3–4 pm; en Deluxe las dos noches de Sajama son en Tomarapi.
+  'around-bolivia__10-days-tupiza-la-paz-altiplano-tour': {
+    meetTime: { en: '7:30 am', x: '07:30' },
+    arriveTime: { en: '3:00 pm – 4:00 pm', x: '15:00 – 16:00' },
+    // Alturas máximas de los días 4, 5 y 7 a 10 (el texto no las da; pedido del dueño, 2026-12-04): del modelo de elevación
+    // SRTM sobre la ruta del mapa, redondeadas. Día 4: 3.803 m en el camino de la orilla norte del salar a Garci Mendoza.
+    // Día 5: 4.351 m entre Laguna Macaya y Sajama (un par de puntos de 4.370 m cerca de Sabaya caen en un tramo recto del
+    // trazo). Día 7: 4.398 m cerca de Tomarapi. Día 8: El Alto, adonde sube el teleférico (4.103 m en el borde de la ciudad).
+    // Días 9 y 10: 4.270 m en el paso de la carretera Tiquina–Copacabana (carretera de OpenStreetMap), que se cruza a la ida
+    // y a la vuelta.
+    days: [
+      { start: { en: '7:30 am', x: '07:30' } },
+      {}, {},
+      { altitude: 3800 },
+      { start: { en: '7:30 am', x: '07:30' }, altitude: 4350, night: 'Sajama / Tomarapi' },
+      { night: 'Sajama / Tomarapi' },
+      { start: { en: '8:00 am', x: '08:00' }, altitude: 4400 },
+      { altitude: 4100 },
+      { altitude: 4250 },
+      { altitude: 4250, arrive: 'La Paz', arriveTime: { en: '3:00 pm – 4:00 pm', x: '15:00 – 16:00' } },
+    ],
+  },
+  // Cities and Nature (10 días): salida de Tupiza a las 7:30 (itinerario PDF del dueño); el día 6 empieza a las 7:00 con el
+  // tour a la mina (texto). El día 10 es el mismo del Altiplano Tour, así que lleva su hora de llegada (dueño, 2026-12-04).
+  // Alturas máximas de los días 5 a 10 (el texto no las da), del modelo de elevación SRTM, redondeadas. Día 5: 4.219 m en la
+  // carretera Uyuni–Potosí. Día 6: las bocaminas del Cerro Rico están entre unos 4.200 y 4.350 m (Pailaviri 4.190 m, una
+  // bocamina de OpenStreetMap a 4.321 m); se pone 4.300 m como aproximación.
+  // Día 7 (entero en Sucre desde que el vuelo pasó a la mañana del día 8; dueño, 2026-12-04): el Parque Cretácico, 2.946 m.
+  // Día 8: el vuelo aterriza en El Alto (4.061 m) y el teleférico sube a El Alto (4.103 m). Días 9 y 10: como en el Altiplano Tour.
+  // El dueño dio por buena la altura de la mina (4.300 m) el 2026-12-04.
+  'around-bolivia__10-days-tupiza-la-paz-cities-and-nature': {
+    meetTime: { en: '7:30 am', x: '07:30' },
+    arriveTime: { en: '3:00 pm – 4:00 pm', x: '15:00 – 16:00' },
+    days: [
+      { start: { en: '7:30 am', x: '07:30' } },
+      {}, {}, {},
+      { altitude: 4200 },
+      { start: { en: '7:00 am', x: '07:00' }, altitude: 4300 },
+      { altitude: 2950 },
+      { altitude: 4100 },
+      { altitude: 4250 },
+      { altitude: 4250, arrive: 'La Paz', arriveTime: { en: '3:00 pm – 4:00 pm', x: '15:00 – 16:00' } },
+    ],
+  },
+  // Explore Bolivia (18 días). Horas: las del texto (mina a las 7:00, salida de Huayllajara 7:30, de Garci Mendoza 7:30 y
+  // de Sajama 8:00) y la salida de Tupiza de siempre (7:30). Alturas máximas (pedido del dueño, 2026-12-04), del modelo de
+  // elevación SRTM sobre la ruta del mapa, redondeadas. Día 1: el aeropuerto de Alcantarí, donde aterriza el vuelo (3.117 m).
+  // Día 2: Parque Cretácico (2.946 m). Día 3: 4.173 m al entrar a Potosí. Día 4: 4.345 m en la carretera al sur de Potosí
+  // (la mina está a unos 4.300 m). Día 5: 3.112 m en el Cañón del Inca. Día 6: 4.719 m entre San Pablo de Lípez y Guadalupe
+  // (como en el Full Lípez). Día 7: 4.606 m entre Relave y Laguna Celeste. Días 9 y 10: los del Full Lípez (días 4 y 5).
+  // Días 11 a 16: los del Altiplano Tour (días 4 a 9). Día 17: Yumani, en lo alto de la Isla del Sol (3.983–3.994 m).
+  // Día 18: el paso de la carretera Copacabana–Tiquina (4.270 m).
+  // Dueño (2026-12-04): la hora de inicio depende de cuándo lleguen los clientes a Santa Cruz (no se pone hora); el tour
+  // termina en La Paz cerca de las 4–5 pm; en Deluxe las dos noches de Sajama son en Tomarapi.
+  'around-bolivia__18-days-explore-bolivia': {
+    arriveTime: { en: '4:00 pm – 5:00 pm', x: '16:00 – 17:00' },
+    days: [
+      { altitude: 3100 },
+      { altitude: 2950 },
+      { altitude: 4150 },
+      { start: { en: '7:00 am', x: '07:00' }, altitude: 4350 },
+      { altitude: 3100 },
+      { start: { en: '7:30 am', x: '07:30' }, altitude: 4700 },
+      { altitude: 4600 },
+      {},
+      { start: { en: '7:30 am', x: '07:30' }, altitude: 4650 },
+      { altitude: 4250 },
+      { altitude: 3800 },
+      { start: { en: '7:30 am', x: '07:30' }, altitude: 4350, night: 'Sajama / Tomarapi' },
+      { night: 'Sajama / Tomarapi' },
+      { start: { en: '8:00 am', x: '08:00' }, altitude: 4400 },
+      { altitude: 4100 },
+      { altitude: 4250 },
+      { altitude: 4000 },
+      { altitude: 4250, arrive: 'La Paz', arriveTime: { en: '4:00 pm – 5:00 pm', x: '16:00 – 17:00' } },
+    ],
+  },
+  // Uyuni–Sajama–La Paz (dueño, 2026-12-04): se sale de Uyuni a las 7:00 y se cruza el salar hasta Garci Mendoza.
   'salar-de-uyuni__3-days-uyuni-la-paz-sajama': {
+    // Punto más alto de la ruta, para la tarjeta "Altitude medication" de "What to bring" (el circuito del salar llega a 5.000 m;
+    // este no): el mirador Huallaqueri del día 2, que es la altura máxima que da el itinerario.
+    // Comprobado el 2026-12-04 con el modelo de elevación SRTM sobre la ruta del mapa: los días 1 y 3 no pasan de 4.398 m
+    // (cerca de Tomarapi) y el punto del mirador da 4.405 m. El final de la línea de los géiseres da 4.792 m, pero ese
+    // extremo (y la parada de los géiseres, puesta a mano por el dueño) cae en la ladera: el itinerario dice que desde los
+    // géiseres se SUBE al mirador de 4.410 m, así que no cuenta.
+    top: 4410,
+    meetTime: { en: '7:00 am', x: '07:00' },
     arriveTime: { en: '~4:00 pm', x: '~16:00' },
     days: [
-      { start: { en: '7:30 am', x: '07:30' }, night: 'Sajama' },
-      { night: 'Sajama' },
-      { start: { en: '8:00 am', x: '08:00' }, arrive: 'La Paz', arriveTime: { en: '~4:00 pm', x: '~16:00' } },
+      // Alturas máximas de los días 1 y 3: las de los mismos tramos en el Altiplano Tour (modelo de elevación SRTM).
+      { start: { en: '7:00 am', x: '07:00' }, altitude: 4350, night: 'Sajama' },
+      // Noche 2: Comfort sigue en el hostal de Sajama; Deluxe duerme en el Ecolodge Tomarapi (dueño, 2026-12-04).
+      { night: 'Sajama / Tomarapi' },
+      { start: { en: '8:00 am', x: '08:00' }, altitude: 4400, arrive: 'La Paz', arriveTime: { en: '~4:00 pm', x: '~16:00' } },
     ],
   },
 };

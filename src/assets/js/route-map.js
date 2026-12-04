@@ -86,7 +86,20 @@
       const w = s.flight ? 3 : 5;
       const casing = L.polyline(s.lines, { color: '#fff', weight: s.flight ? 0 : 9, opacity: 0.95, lineJoin: 'round', lineCap: 'round', interactive: false }).addTo(map);
       const line = L.polyline(s.lines, { color: colorOf(s.block), weight: w, opacity: 1, lineJoin: 'round', lineCap: 'round', dashArray: s.flight ? '2 9' : null }).addTo(map);
-      return { block: s.block, casing, line, w };
+      // Un vuelo lleva un avión en medio de su línea (pedido del dueño): del color de su día y apuntando hacia donde va.
+      // El punto medio y el giro se calculan sobre el mapa plano, donde la línea del vuelo es una recta.
+      let plane = null;
+      if (s.flight) {
+        const ln = s.lines[0];
+        const a = map.project(ln[0], 6);
+        const b = map.project(ln[ln.length - 1], 6);
+        const turn = Math.round((Math.atan2(b.y - a.y, b.x - a.x) * 180) / Math.PI);
+        plane = L.marker(map.unproject([(a.x + b.x) / 2, (a.y + b.y) / 2], 6), {
+          icon: L.divIcon({ className: '', html: `<span class="stop stop--flight" style="width:28px;height:28px;color:${colorOf(s.block)}"><svg class="ico" aria-hidden="true" style="transform:rotate(${turn}deg)"><use href="#i-plane"></use></svg></span>`, iconSize: [28, 28], iconAnchor: [14, 14] }),
+          interactive: false, keyboard: false, zIndexOffset: 50,
+        }).addTo(map);
+      }
+      return { block: s.block, casing, line, w, plane };
     });
 
     // Paradas y sus nombres. Los nombres van en una capa propia, por encima de las paradas.
@@ -197,6 +210,7 @@
         const on = !active || s.block === active;
         s.line.setStyle({ opacity: on ? 1 : 0.28, weight: s.block === active ? s.w + 2 : s.w });
         s.casing.setStyle({ opacity: on ? 0.95 : 0.3 });
+        if (s.plane) s.plane.setOpacity(on ? 1 : 0.35);
         if (s.block === active) { s.casing.bringToFront(); s.line.bringToFront(); }
       });
       legend.forEach((b) => b.setAttribute('aria-pressed', String(Number(b.dataset.block) === active)));

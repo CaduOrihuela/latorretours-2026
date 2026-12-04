@@ -15,23 +15,24 @@
    {
     "card": {
      "en": [
-      "Quetena → Villamar",
-      "Hot springs, Desierto Dalí, Laguna Verde, Sol de Mañana Geysers, Laguna Colorada"
+      "Quetena → Huayllajara",
+      "Hot springs, Laguna Verde, Desierto Dalí, Sol de Mañana Geysers, Laguna Colorada"
      ]
     },
-    "night": "Villamar",
-    "nightAlt": 4010,
+    "nightNear": "Laguna Colorada",
+    "nightAlt": 4300,
     "altitude": 5000
    },
    {
     "card": {
      "en": [
-      "Villamar → Candelaria",
-      "Valle de Rocas, Italia Perdida, Laguna Catal, Cañón de la Anaconda"
+      "Siloli Desert → Candelaria",
+      "Árbol de Piedra, Andean lagoons, Laguna Negra, Salar de Uyuni sunset"
      ]
     },
     "night": "Candelaria",
-    "nightAlt": 3700
+    "nightAlt": 3700,
+    "altitude": 4500
    },
    {
     "card": {
@@ -47,7 +48,7 @@
     "card": {
      "en": [
       "Garci Mendoza → Sajama",
-      "Coipasa viewpoint, Chipaya village, Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon"
+      "Chipaya village, Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon"
      ]
     },
     "night": "Sajama",
@@ -120,23 +121,24 @@
    {
     "card": {
      "en": [
-      "Quetena → Villamar",
-      "Hot springs, Desierto Dalí, Laguna Verde, Sol de Mañana Geysers, Laguna Colorada"
+      "Quetena → Huayllajara",
+      "Hot springs, Laguna Verde, Desierto Dalí, Sol de Mañana Geysers, Laguna Colorada"
      ]
     },
-    "night": "Villamar",
-    "nightAlt": 4010,
+    "nightNear": "Laguna Colorada",
+    "nightAlt": 4300,
     "altitude": 5000
    },
    {
     "card": {
      "en": [
-      "Villamar → Candelaria",
-      "Valle de Rocas, Italia Perdida, Laguna Catal, Cañón de la Anaconda"
+      "Siloli Desert → Candelaria",
+      "Árbol de Piedra, Andean lagoons, Laguna Negra, Salar de Uyuni sunset"
      ]
     },
     "night": "Candelaria",
-    "nightAlt": 3700
+    "nightAlt": 3700,
+    "altitude": 4500
    },
    {
     "card": {
@@ -172,18 +174,18 @@
    {
     "card": {
      "en": [
-      "Sucre → La Paz",
-      "Palacio de la Glorieta, local market, La Recoleta sunset, evening flight to La Paz"
+      "Full day in Sucre",
+      "Palacio de la Glorieta, local cemetery, local market, sunset view from La Recoleta"
      ]
     },
-    "night": "La Paz",
-    "nightAlt": 3620
+    "night": "Sucre",
+    "nightAlt": 2830
    },
    {
     "card": {
      "en": [
-      "La Paz city tour",
-      "Mirador Killi Killi, Plaza Murillo, San Francisco, Mercado de las Brujas, Teleférico"
+      "Sucre → La Paz",
+      "Morning flight to La Paz, Mirador Killi Killi, Plaza Murillo, Mercado de las Brujas, Teleférico"
      ]
     },
     "night": "La Paz",
@@ -327,7 +329,7 @@
     "card": {
      "en": [
       "Garci Mendoza → Sajama",
-      "Coipasa viewpoint, Chipaya village, Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon"
+      "Chipaya village, Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon"
      ]
     },
     "night": "Sajama",
@@ -434,8 +436,8 @@
    {
     "card": {
      "en": [
-      "Garci Mendoza → Sajama",
-      "Coipasa viewpoint, Chipaya village, Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon"
+      "Uyuni → Sajama",
+      "Salar de Uyuni crossing, Chipaya village, Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon"
      ]
     },
     "night": "Sajama",

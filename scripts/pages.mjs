@@ -47,7 +47,7 @@ export const PAGES = [
   { path: '/around-bolivia/', type: 'hub', section: 'bolivia' },
   { path: '/around-bolivia/10-days-tupiza-la-paz-altiplano-tour/', type: 'tour', section: 'bolivia', days: 10, start: 'Tupiza', end: 'La Paz' },
   { path: '/around-bolivia/10-days-tupiza-la-paz-cities-and-nature/', type: 'tour', section: 'bolivia', days: 10, start: 'Tupiza', end: 'La Paz' },
-  { path: '/around-bolivia/18-days-explore-bolivia/', type: 'tour', section: 'bolivia', days: 18 },
+  { path: '/around-bolivia/18-days-explore-bolivia/', type: 'tour', section: 'bolivia', days: 18, start: 'Santa Cruz', end: 'La Paz' },
 
   { path: '/contact-us/', type: 'contact' },
   { path: '/how-to-arrive-tupiza/', type: 'info' },
@@ -65,7 +65,7 @@ export const NEW_PAGES = [
   { path: '/tours-in-la-paz/la-paz-city-tour/', type: 'tour', section: 'lapaz', start: 'La Paz' },
   { path: '/tours-in-la-paz/2-days-tiwanaku-and-lake-titicaca/', type: 'tour', section: 'lapaz', days: 2, start: 'La Paz', end: 'La Paz' },
   { path: '/tours-in-la-paz/2-days-sajama-national-park/', type: 'tour', section: 'lapaz', days: 2, start: 'La Paz', end: 'La Paz' },
-  { path: '/salar-de-uyuni/3-days-uyuni-la-paz-sajama/', type: 'tour', section: 'salar', origin: 'uyuni', days: 3, end: 'La Paz' },
+  { path: '/salar-de-uyuni/3-days-uyuni-la-paz-sajama/', type: 'tour', section: 'salar', origin: 'uyuni', days: 3, start: 'Uyuni', end: 'La Paz' },
 ];
 
 // Nombre de archivo estable para una ruta: "/a/b/" -> "a__b", "/" -> "index".

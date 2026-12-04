@@ -60,7 +60,8 @@ export default {
 
   // Total en bolivianos que conviene llevar, por importe de entradas en dólares (dato del dueño, 30-11-2026).
   // Ese total cubre las entradas y los extras del camino: WiFi, duchas y baños públicos (dueño, 3-12-2026).
-  feesBs: { 32: '300–350' },
+  // Los tours de 3 días Uyuni–Uyuni y Uyuni–San Pedro pagan USD 30 de entradas y llevan el mismo total (dueño, 4-12-2026).
+  feesBs: { 32: '300–350', 30: '300–350' },
 
   // Temas reconocidos en la lista "no incluido" de cada tour.
   excluded: {
@@ -229,11 +230,11 @@ export default {
     { icon: 'pills',
       title: { en: 'Altitude medication', es: 'Medicación para la altura', pt: 'Medicação para a altitude', fr: 'Médicaments contre le mal d’altitude', it: 'Farmaci per l’altitudine' },
       text: {
-        en: 'The route reaches 5,000 m. Ask your doctor before the trip; coca tea also helps.',
-        es: 'La ruta llega a 5.000 m. Consulta a tu médico antes del viaje; el mate de coca también ayuda.',
-        pt: 'O roteiro chega a 5.000 m. Consulte seu médico antes da viagem; o chá de coca também ajuda.',
-        fr: 'Le parcours atteint 5 000 m. Demandez conseil à votre médecin avant le départ ; le maté de coca aide aussi.',
-        it: 'Il percorso arriva a 5.000 m. Chiedete al vostro medico prima del viaggio; anche il tè di coca aiuta.',
+        en: 'The route reaches {top}. Ask your doctor before the trip; coca tea also helps.',
+        es: 'La ruta llega a {top}. Consulta a tu médico antes del viaje; el mate de coca también ayuda.',
+        pt: 'O roteiro chega a {top}. Consulte seu médico antes da viagem; o chá de coca também ajuda.',
+        fr: 'Le parcours atteint {top}. Demandez conseil à votre médecin avant le départ ; le maté de coca aide aussi.',
+        it: 'Il percorso arriva a {top}. Chiedete al vostro medico prima del viaggio; anche il tè di coca aiuta.',
       } },
   ],
   // "What to bring" propio de los tours de un día en Tupiza (pedido del dueño, 2026-12-04). Los puntos están en TUPIZA_BRING.
