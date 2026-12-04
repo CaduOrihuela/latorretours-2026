@@ -81,7 +81,8 @@ export default {
       soft: { en: 'Basic only', es: 'Solo en Basic', pt: 'Só no Basic', fr: 'Basic uniquement', it: 'Solo in Basic' },
       title: { en: 'Hot shower', es: 'Ducha caliente', pt: 'Chuveiro quente', fr: 'Douche chaude', it: 'Doccia calda' },
       text: {
-        en: 'Included in Comfort, Comfort+, and Deluxe. On Basic it costs about Bs 20 per shower, per person, and is not always available.',
+        // {versions}: las versiones del tour que no son Basic (catalog.js), p. ej. "Comfort, Comfort+, and Deluxe".
+        en: 'Included in {versions}. On Basic it costs about Bs 20 per shower, per person, and is not always available.',
         es: 'Incluida en Comfort y Deluxe. En Basic cuesta unos 20 Bs por ducha, por persona, y no siempre hay.',
         pt: 'Incluído em Comfort e Deluxe. No Basic custa cerca de 20 Bs por banho, por pessoa, e nem sempre há.',
         fr: 'Incluse en Comfort et Deluxe. En Basic, elle coûte environ 20 Bs par douche et par personne, et n’est pas toujours disponible.',

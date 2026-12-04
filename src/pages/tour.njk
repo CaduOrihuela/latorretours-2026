@@ -82,9 +82,9 @@ layout: base.njk
       {#- Un bloque por cada bloque del itinerario (un día o, en los tours de Tupiza, una opción), con su resumen (facts.js)
           y el color que tiene en el itinerario (dc0…).
           Van debajo del mapa. Al tocar uno, el mapa resalta ese día y se abre en el itinerario (route-map.js). #}
-      {#- Con más de ocho bloques (tours largos), en pantallas anchas los bloques van en una fila con flechas en vez de
-          llenar varias filas. #}
-      {%- set longTour = c.itinerary.length > 8 %}
+      {#- Con más de cuatro bloques, en pantallas anchas los bloques van en una sola fila que se desliza, con flechas, como en
+          el teléfono, en vez de partirse en dos filas (pedido del dueño, 2026-12-03). #}
+      {%- set longTour = c.itinerary.length > 4 %}
       <div class="day-cards-box"{% if longTour %} data-carousel data-prev="{{ dayHint.prev or ui.en.tour.dayHint.prev }}" data-next="{{ dayHint.next or ui.en.tour.dayHint.next }}"{% endif %}>
       <ol class="day-cards{% if longTour %} day-cards--row{% endif %}" data-day-cards data-strip>
         {%- for s in c.itinerary %}

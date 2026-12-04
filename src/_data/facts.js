@@ -22,6 +22,36 @@ export default {
         card: { en: ['Salt Flat → Uyuni', 'Sunrise on the Salar, Incahuasi Island, Ojos de Agua, Train Cemetery'] } },
     ],
   },
+  // Salida a las 7:30 como en el itinerario PDF del dueño (6D5N Tupiza–Celeste, mismo día 1); llegada según el texto del día 5.
+  // Primera noche (dueño, 2026-12-03): Basic duerme en Guadalupe; Comfort, Comfort+ y Deluxe, en San Pablo de Lípez.
+  'salar-de-uyuni__5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste': {
+    meetTime: { en: '7:30 am', x: '07:30' },
+    arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
+    days: [
+      { start: { en: '7:30 am', x: '07:30' }, night: 'Guadalupe / San Pablo de Lípez' },
+      // Día 2: el itinerario PDF del dueño solo da Laguna Hedionda Sur (4.532 m); según el modelo de elevación SRTM, el camino
+      // sube a unos 4.700 m entre Guadalupe y San Pablo (4.719) y entre Quetena y Laguna Hedionda Sur (4.715).
+      // (Entre Laguna Celeste y Quetena sale un pico de 5.054 m, pero ahí el trazo es una recta que cruza un cerro: no cuenta.)
+      { altitude: 4700 },
+      {}, {},
+      { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
+    ],
+  },
+  // Mismo día 1 que el tour de 5 días con Laguna Celeste (salida 7:30; Basic duerme en Guadalupe, Comfort y Deluxe en
+  // San Pablo de Lípez); llegada según el texto del día 6.
+  'salar-de-uyuni__6-day-trip-tupiza-uyuni-full-lipez-tour': {
+    meetTime: { en: '7:30 am', x: '07:30' },
+    arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
+    days: [
+      { start: { en: '7:30 am', x: '07:30' }, night: 'Guadalupe / San Pablo de Lípez' },
+      // Alturas máximas de los días 2, 4 y 5: el texto no las da; salen del modelo de elevación SRTM sobre la ruta del mapa,
+      // redondeadas. Día 2: 4.719 m entre Guadalupe y San Pablo (lo mismo que el día 2 del tour de 5 días con Laguna Celeste;
+      // los picos de más de 4.750 m caen en tramos rectos del trazo que cruzan cerros). Día 4: 4.655 m al norte de Árbol de
+      // Piedra, camino a Laguna Honda. Día 5: 4.249 m al sur de San Agustín.
+      { altitude: 4700 }, {}, { altitude: 4650 }, { altitude: 4250 },
+      { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
+    ],
+  },
   // Tours nuevos: horas y noches tal como figuran en el itinerario del dueño.
   'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca': {
     days: [

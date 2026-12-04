@@ -115,11 +115,22 @@
       panels.forEach((p) => p.classList.toggle('on', p.dataset.key === key));
     };
 
+    // Al cambiar de grupo (2, 3 o 4 personas) o de tipo de tour, queda elegida la misma versión que antes
+    // (Deluxe sigue en Deluxe), si el grupo nuevo la tiene; si no, el grupo conserva la suya.
+    const chosen = () => { const i = box.querySelector('.mode.on .group.on input:checked'); return i ? i.dataset.name : ''; };
+    const keep = (name) => {
+      const same = [...box.querySelectorAll('.mode.on .group.on input')].find((i) => i.dataset.name === name);
+      if (same) same.checked = true;
+    };
     box.addEventListener('click', (e) => {
       const m = e.target.closest('[data-mode]');
-      if (m) { pick(box.querySelectorAll('[data-mode]'), box.querySelectorAll(':scope > .mode'), m.dataset.mode); refresh(); return; }
-      const g = e.target.closest('[data-group]');
-      if (g) { const mode = g.closest('.mode'); pick(mode.querySelectorAll('[data-group]'), mode.querySelectorAll('.group'), g.dataset.group); refresh(); }
+      const g = !m && e.target.closest('[data-group]');
+      if (!m && !g) return;
+      const was = chosen();
+      if (m) pick(box.querySelectorAll('[data-mode]'), box.querySelectorAll(':scope > .mode'), m.dataset.mode);
+      else { const mode = g.closest('.mode'); pick(mode.querySelectorAll('[data-group]'), mode.querySelectorAll('.group'), g.dataset.group); }
+      keep(was);
+      refresh();
     });
     box.addEventListener('change', refresh);
     refresh();
@@ -231,7 +242,7 @@
     });
   });
 
-  // ── Carrusel (fotos de Our hotels y bloques de día de los tours largos): flechas para pasar de uno a otro;
+  // ── Carrusel (fotos de Our hotels y bloques de día de los tours de más de cuatro bloques): flechas para pasar de uno a otro;
   //    también se desliza con el dedo ──
   // Sin JavaScript no hay flechas y la fila de fotos se sigue pudiendo deslizar.
   document.querySelectorAll('[data-carousel]').forEach((box) => {

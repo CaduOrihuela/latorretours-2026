@@ -543,7 +543,8 @@ body.lb-open { overflow: hidden; }
 /* Caja de los bloques: en los tours largos lleva las flechas del carrusel (solo en pantallas anchas: en el teléfono se desliza con el dedo). */
 .day-cards-box { position: relative; }
 .day-cards-box .car-btn { display: none; }
-@media (min-width: 760px) { .day-cards-box .car-btn:not([hidden]) { display: grid; } .day-cards-box .car-prev { left: -14px; } .day-cards-box .car-next { right: -14px; } }
+/* Flechas algo más chicas y más afuera que las de las fotos, para no tapar el texto de los bloques. */
+@media (min-width: 760px) { .day-cards-box .car-btn:not([hidden]) { display: grid; width: 32px; height: 32px; font-size: 22px; } .day-cards-box .car-prev { left: -18px; } .day-cards-box .car-next { right: -18px; } }
 /* position: relative: el texto para lectores de pantalla (.sr, en posición absoluta) queda dentro del bloque;
    si no, se sale de la fila deslizable y ensancha la página en el teléfono. */
 .day-card { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 5px; width: 100%; padding: 10px 11px 11px; border: 1px solid var(--line); border-top: 4px solid var(--dc); border-radius: 12px; background: #fff; box-shadow: var(--shadow); color: var(--text); font: 400 .8rem/1.4 var(--body); text-align: left; cursor: pointer; transition: border-color .15s, background .15s, box-shadow .15s; }
@@ -593,7 +594,7 @@ body.lb-open { overflow: hidden; }
   .map { height: clamp(420px, calc(100vh - var(--hdr) - var(--tnav) - 190px), 640px); }
   .day-cards { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin: 14px 0 0; padding: 0; overflow: visible; }
   .day-cards li { flex: none; }
-  /* Tour largo (más de ocho bloques): una fila de cuatro a la vista, con flechas, en vez de varias filas. */
+  /* Tour de más de cuatro bloques: una fila de cuatro a la vista, con flechas, en vez de varias filas. */
   .day-cards--row { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 2px; padding: 2px 2px 8px; margin: 12px -2px 0; scrollbar-width: none; }
   .day-cards--row li { flex: 0 0 calc((100% - 30px) / 4); scroll-snap-align: start; }
   .day-hint { margin-top: 10px; }

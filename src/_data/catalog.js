@@ -117,6 +117,13 @@ const sheetKeyOf = (groupKey, privateGroups, planName) => groupKey === 'shared'
   : `private_${privateGroups > 1 ? groupKey + '_' : ''}${sheetSlug(planName)}`;
 // Lo que Comfort+ añade a Comfort (los demás idiomas usan el inglés hasta que se traduzca).
 const STARLINK = { en: 'Starlink internet in the car' };
+// Tours compartidos con Comfort+ (igual que Comfort, con 4 por vehículo y Starlink) y su precio.
+// Ojo: la hoja de precios (site.sheetCsv) manda sobre este número cuando la ficha se abre; tienen que decir lo mismo.
+const COMFORT_PLUS = {
+  'salar-de-uyuni__4-days-tupiza-uyuni': 490,
+  'salar-de-uyuni__5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste': 590,
+  'salar-de-uyuni__6-day-trip-tupiza-uyuni-full-lipez-tour': 690,
+};
 // Etiqueta de la versión más reservada (los demás idiomas usan el inglés hasta que se traduzca).
 const MOST_BOOKED = { en: 'Most booked' };
 
@@ -225,7 +232,8 @@ function badge(enAmount, ownAmount, lang) {
 
 // Tarjetas de "No incluido": el diseño y los iconos son los de la landing; el importe es el de cada tour.
 // En las rutas del salar los temas conocidos usan el texto resumido de la landing; el resto, el del tour.
-function excludedCards(p, lang, enItems, items) {
+// versions: nombres de las versiones del tour que no son Basic, para la tarjeta de la ducha caliente.
+function excludedCards(p, lang, enItems, items, versions = []) {
   const units = cards.units[lang];
   const salar = p.section === 'salar';
   const out = [];
@@ -239,6 +247,10 @@ function excludedCards(p, lang, enItems, items) {
       card.text = known.text[lang];
       if (known.soft) { card.badge = known.soft[lang]; card.soft = true; }
       else if (known.badge) card.badge = known.badge.replace('{use}', units.use);
+    }
+    if (key === 'shower') {
+      const v = versions.length > 2 ? versions.slice(0, -1).join(', ') + ', and ' + versions[versions.length - 1] : versions.join(' and ');
+      card.text = card.text.replace('{versions}', v || 'every version except Basic');
     }
     if (key === 'fees') {
       // Las entradas son un importe aproximado: "~USD 32/persona". El total en bolivianos va en el texto.
@@ -316,11 +328,14 @@ function includedCards(features, lang) {
 // base: lo que incluyen todas las versiones del tour. Va en la sección "Included" de la ficha, así que la caja de precios
 // no lo repite: cada versión muestra solo lo suyo. Un tour sin nada en común entre todas sus versiones (base vacía)
 // conserva la lista plegable "Included in every version" de cada grupo.
+// Starlink va siempre primero en las listas de lo que incluye cada versión, en todas las fichas (pedido del dueño, 2026-12-03).
+const STARLINK_RE = /starlink/i;
+const starlinkFirst = (list) => [...list.filter((x) => STARLINK_RE.test(x)), ...list.filter((x) => !STARLINK_RE.test(x))];
 function withDiffs(group, base = []) {
   const lists = group.plans.map((pl) => pl.features);
-  group.common = base.length || lists.length < 2 ? [] : lists[0].filter((f) => lists.every((l) => l.includes(f)));
+  group.common = base.length || lists.length < 2 ? [] : starlinkFirst(lists[0].filter((f) => lists.every((l) => l.includes(f))));
   const out = base.length ? base : group.common;
-  for (const pl of group.plans) pl.diff = [...(pl.note ? [pl.note] : []), ...pl.features.filter((f) => !out.includes(f))];
+  for (const pl of group.plans) pl.diff = starlinkFirst([...(pl.note ? [pl.note] : []), ...pl.features.filter((f) => !out.includes(f))]);
   // Filas de la tabla comparativa: primero lo que cambia entre niveles, después lo común a todos.
   const seen = new Set();
   const rows = [];
@@ -329,6 +344,7 @@ function withDiffs(group, base = []) {
     seen.add(text);
     rows.push({ text, has: group.plans.map((x) => x.diff.includes(text)) });
   }
+  rows.sort((a, b) => STARLINK_RE.test(b.text) - STARLINK_RE.test(a.text));
   if (group.common.length && rows.length) rows.push({ head: true });
   for (const text of group.common) rows.push({ text, has: group.plans.map(() => true) });
   group.rows = rows;
@@ -373,17 +389,16 @@ function tourLang(p, lang) {
   const shared = t.groups.filter((g) => g.key === 'shared').map(group);
   const priv = t.groups.filter((g) => g.key !== 'shared').map(group);
 
-  // Tour de 4 días: Comfort+ (490) es igual que Comfort, con 4 por vehículo y Starlink.
-  // Ojo: la hoja de precios (site.sheetCsv) manda sobre este número cuando la ficha se abre; tienen que decir lo mismo.
-  if (p.star && shared[0] && shared[0].plans[1] && shared[0].plans.length === 2) {
+  // Comfort+ en el compartido (COMFORT_PLUS): igual que Comfort, con 4 por vehículo y Starlink.
+  if (COMFORT_PLUS[key] && shared[0] && shared[0].plans[1] && shared[0].plans.length === 2) {
     const comfort = shared[0].plans[1];
-    shared[0].plans.push({ ...comfort, name: comfort.name + '+', note: comfort.note.replace('5', '4'), price: 490, features: [...comfort.features, STARLINK[lang] || STARLINK.en], ribbon: '', sheetKey: 'shared_comfort_plus' });
+    shared[0].plans.push({ ...comfort, name: comfort.name + '+', note: comfort.note.replace('5', '4'), price: COMFORT_PLUS[key], features: [...comfort.features, STARLINK[lang] || STARLINK.en], ribbon: '', sheetKey: 'shared_comfort_plus' });
   }
   // Tour de 4 días: Comfort lleva la etiqueta "Most booked", en compartido y en privado (así lo marca también la hoja de precios del dueño).
   if (p.star) [...shared, ...priv].forEach((g) => { if (g.plans[1]) g.plans[1].ribbon = MOST_BOOKED[lang] || MOST_BOOKED.en; });
   // Lo que incluyen todas las versiones, en compartido y en privado: va en la sección "Included" y sale de la caja de precios.
   const allPlans = [...shared, ...priv].flatMap((g) => g.plans);
-  const includedAll = allPlans.length ? allPlans[0].features.filter((x) => allPlans.every((pl) => pl.features.includes(x))) : [];
+  const includedAll = allPlans.length ? starlinkFirst(allPlans[0].features.filter((x) => allPlans.every((pl) => pl.features.includes(x)))) : [];
   shared.forEach((g) => withDiffs(g, includedAll));
   priv.forEach((g) => withDiffs(g, includedAll));
 
@@ -412,7 +427,7 @@ function tourLang(p, lang) {
     sheetId: modes.length ? SHEET_IDS[key] || p.path.split('/').filter(Boolean).pop() : '',
     included: includedCards(includedAll, lang),
     versions: allPlans.length,
-    excluded: t.extras[0] ? excludedCards(p, lang, extraItems(en.extras[0].html).items, extraItems(t.extras[0].html).items) : [],
+    excluded: t.extras[0] ? excludedCards(p, lang, extraItems(en.extras[0].html).items, extraItems(t.extras[0].html).items, [...new Set(allPlans.map((pl) => pl.name))].filter((n) => !/^basic$/i.test(n))) : [],
     bring: t.extras[1] ? bringCards(lang) : [],
   };
 }
