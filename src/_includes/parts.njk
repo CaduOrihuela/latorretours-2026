@@ -115,7 +115,8 @@
 {#- "No incluido" (tarjetas con icono e importe) y "Qué llevar" (filas con icono), como en la landing. -#}
 {#- "Not included" y "What to bring" usan el mismo molde que "Included" (tour.njk): ícono a la izquierda, centrado en alto,
     y a su derecha el título, el texto y, si lo hay, el importe. Cada sección lleva su color (ver .icards en site.css). -#}
-{% macro infoCards(excluded, bring, T) %}
+{#- note: el aviso que en la web actual va después de la lista de "No incluido" (pantalones largos para el caballo). #}
+{% macro infoCards(excluded, bring, T, note) %}
 {%- if excluded.length %}
 <section class="t-extra" id="not-included">
   <h2>{{ T.notIncluded }}</h2>
@@ -131,6 +132,7 @@
     </div>
     {%- endfor %}
   </div>
+  {%- if note %}<div class="prose extra-note">{{ note | safe }}</div>{% endif %}
 </section>
 {%- endif %}
 {%- if bring.length %}

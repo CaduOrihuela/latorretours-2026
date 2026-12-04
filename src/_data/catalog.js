@@ -8,6 +8,7 @@ import { PAGES, NEW_PAGES, LANGS, fileKey } from '../../scripts/pages.mjs';
 import ui from './ui.js';
 import facts from './facts.js';
 import cards from './cards.js';
+import dayCards, { LANG_INDEX } from './dayCards.js';
 import { bannerOf } from './banners.js';
 import { num } from '../../scripts/format.mjs';
 
@@ -115,8 +116,8 @@ const sheetSlug = (name) => String(name).toLowerCase().replace(/\+/g, ' plus').r
 const sheetKeyOf = (groupKey, privateGroups, planName) => groupKey === 'shared'
   ? `shared_${sheetSlug(planName)}`
   : `private_${privateGroups > 1 ? groupKey + '_' : ''}${sheetSlug(planName)}`;
-// Lo que Comfort+ añade a Comfort (los demás idiomas usan el inglés hasta que se traduzca).
-const STARLINK = { en: 'Starlink internet in the car' };
+// Lo que Comfort+ añade a Comfort.
+const STARLINK = { en: 'Starlink internet in the car', es: 'Internet Starlink en el vehículo', pt: 'Internet Starlink no veículo', fr: 'Internet Starlink dans le véhicule', it: 'Internet Starlink in auto' };
 // Tours compartidos con Comfort+ (igual que Comfort, con 4 por vehículo y Starlink) y su precio.
 // Ojo: la hoja de precios (site.sheetCsv) manda sobre este número cuando la ficha se abre; tienen que decir lo mismo.
 const COMFORT_PLUS = {
@@ -128,8 +129,8 @@ const COMFORT_PLUS = {
   'salar-de-uyuni__5-days-tupiza-uyuni-tunupa': 590,
   'salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni': 1090,
 };
-// Etiqueta de la versión más reservada (los demás idiomas usan el inglés hasta que se traduzca).
-const MOST_BOOKED = { en: 'Most booked' };
+// Etiqueta de la versión más reservada.
+const MOST_BOOKED = { en: 'Most booked', es: 'El más reservado', pt: 'O mais reservado', fr: 'Le plus réservé', it: 'Il più prenotato' };
 
 function bookLink(href) {
   if (!href) return null;
@@ -153,7 +154,7 @@ function withNotes(html) {
 
 // Itinerario: "Day 1: A - B - C" pasa a número 1 y título "A → B → C"; el resumen del día sale de facts.js.
 const DAY_RE = /^(day|d[ií]a|jour|giorno)\s*(\d+)\s*[:.\-–]?\s*/i;
-function step(s, i, lang, f, tl = lang) {
+function step(s, i, lang, f, tl = lang, options = false) {
   const T = ui[lang].tour;
   let title = titleCase(s.title, tl);
   let n = null;
@@ -172,7 +173,11 @@ function step(s, i, lang, f, tl = lang) {
   // Bloque del día junto al mapa de ruta: título corto, resumen y, al pie, la altura de la noche (o la máxima del día,
   // si ese día no se duerme en ruta). Sin datos en facts.js, el bloque lleva el título del itinerario.
   const E = ui.en.tour;
-  const [cardTitle, cardText] = (d && d.card && (d.card[lang] || d.card.en)) || [];
+  // El bloque se escribe en inglés; los demás idiomas usan su propio texto si lo tienen (d.card[lang]) o la traducción
+  // de dayCards.js. En los tours de un día (options), el título en otros idiomas es el de la opción en ese idioma.
+  const tr = (table, text) => (lang !== 'en' && text && table[text] && table[text][LANG_INDEX[lang]]) || text;
+  const enCard = (d && d.card && d.card.en) || [];
+  const [cardTitle, cardText] = (d && d.card && d.card[lang]) || [options && lang !== 'en' ? '' : tr(dayCards.titles, enCard[0]), tr(dayCards.texts, enCard[1])];
   const foot = [];
   if (d && d.nightAlt) foot.push({ icon: 'moon', text: (T.nightAt || E.nightAt).replace('{a}', num(d.nightAlt, lang) + ' m') });
   else if (d && d.altitude) foot.push({ icon: 'mountain', text: (T.altAt || E.altAt).replace('{a}', num(d.altitude, lang) + ' m') });
@@ -253,7 +258,8 @@ function excludedCards(p, lang, enItems, items, versions = []) {
       else if (known.badge) card.badge = known.badge.replace('{use}', units.use);
     }
     if (key === 'shower') {
-      const v = versions.length > 2 ? versions.slice(0, -1).join(', ') + ', and ' + versions[versions.length - 1] : versions.join(' and ');
+      // "Comfort, Comfort+, and Deluxe" en inglés; "Comfort, Comfort+ y Deluxe" y sus equivalentes en los demás idiomas.
+      const v = new Intl.ListFormat(lang === 'en' ? 'en-US' : lang, { type: 'conjunction' }).format(versions);
       card.text = card.text.replace('{versions}', v || 'every version except Basic');
     }
     if (key === 'fees') {
@@ -388,9 +394,12 @@ function tourLang(p, lang) {
   const card = cardIndex[lang][p.path] || data.card || {};
   // La clave de cada precio en la hoja usa el nombre en inglés, para que sea la misma en los cinco idiomas.
   const privateGroups = en.groups.filter((g) => g.key !== 'shared').length;
+  const enPlans = (g) => (en.groups.find((x) => x.key === g.key) || g).plans;
   const group = (g) => ({
     key: g.key,
     label: titleCase(t.groupLabels[g.key] || '', tl),
+    // Las opciones son cantidades de personas ("2 People", triatlón): la caja dice "Group size" en vez de "Choose your version".
+    bySize: enPlans(g).every((pl) => /^\d+\s*people$/i.test(String(pl.name).trim())),
     plans: g.plans.map((pl, i) => ({
       name: titleCase(pl.name, tl),
       note: g.key === 'shared' ? pl.note : '',
@@ -432,7 +441,7 @@ function tourLang(p, lang) {
     // Tour sin precios en su archivo: lo que se lee donde iría el precio. Mientras un idioma no tenga el texto, usa el inglés.
     priceNote: T.onRequest || ui.en.tour.onRequest,
     facts: headFacts(p, lang, f),
-    itinerary: t.itinerary.map((s, i) => step(s, i, lang, f, tl)),
+    itinerary: t.itinerary.map((s, i) => step(s, i, lang, f, tl, p.section === 'tupiza')),
     gallery: t.gallery,
     routeImage: t.routeImage,
     routeIntro: t.routeIntro,
@@ -442,7 +451,12 @@ function tourLang(p, lang) {
     included: includedCards(includedAll, lang),
     versions: allPlans.length,
     excluded: t.extras[0] ? excludedCards(p, lang, enExcluded(key, en), extraItems(t.extras[0].html).items, [...new Set(allPlans.map((pl) => pl.name))].filter((n) => !/^basic$/i.test(n))) : [],
-    bring: t.extras[1] ? bringCards(lang) : [],
+    // Aviso suelto después de la lista de "No incluido" (pantalones largos en los tours a caballo), en recuadro.
+    excludedNote: t.extras[0] ? withNotes(extraItems(t.extras[0].html).rest) : '',
+    // "What to bring": la lista propia del tour (cards.bringTours, tours de Tupiza) o la general del Salar.
+    bring: cards.bringTours[key]
+      ? cards.bringTours[key].map((b) => ({ icon: b.icon, title: b.title[lang] || b.title.en, text: b.text[lang] || b.text.en }))
+      : t.extras[1] ? bringCards(lang) : [],
   };
 }
 

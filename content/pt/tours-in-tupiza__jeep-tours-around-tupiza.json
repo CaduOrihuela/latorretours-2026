@@ -301,7 +301,7 @@
             "price": 70,
             "period": "Por pessoa",
             "features": [
-              "Você precisa escolher UMA das opções descritas",
+              "Um passeio à sua escolha: Passeio de Meio Dia A ou B",
               "Transporte em 4x4",
               "Saída garantida",
               "Motorista-guia que fala espanhol"
@@ -315,7 +315,7 @@
             "price": 120,
             "period": "Por pessoa",
             "features": [
-              "Combinaremos AS DUAS opções descritas",
+              "Os dois passeios de meio dia: A de manhã e B à tarde",
               "Transporte em 4x4",
               "Saída garantida",
               "Motorista-guia que fala espanhol",
@@ -337,7 +337,7 @@
             "price": 47,
             "period": "Por pessoa",
             "features": [
-              "Você precisa escolher UMA das opções descritas",
+              "Um passeio à sua escolha: Passeio de Meio Dia A ou B",
               "Transporte em 4x4",
               "Saída garantida",
               "Motorista-guia que fala espanhol"
@@ -351,7 +351,7 @@
             "price": 80,
             "period": "Por pessoa",
             "features": [
-              "Combinaremos AS DUAS opções descritas",
+              "Os dois passeios de meio dia: A de manhã e B à tarde",
               "Transporte em 4x4",
               "Saída garantida",
               "Motorista-guia que fala espanhol",
@@ -373,7 +373,7 @@
             "price": 35,
             "period": "Por pessoa",
             "features": [
-              "Você precisa escolher UMA das opções descritas",
+              "Um passeio à sua escolha: Passeio de Meio Dia A ou B",
               "Transporte em 4x4",
               "Saída garantida",
               "Motorista-guia que fala espanhol"
@@ -387,7 +387,7 @@
             "price": 60,
             "period": "Por pessoa",
             "features": [
-              "Combinaremos AS DUAS opções descritas",
+              "Os dois passeios de meio dia: A de manhã e B à tarde",
               "Transporte em 4x4",
               "Saída garantida",
               "Motorista-guia que fala espanhol",
@@ -403,7 +403,7 @@
     "groupLabels": {
       "2": "2 PESSOAS",
       "3": "3 PESSOAS",
-      "4": "4 PESSOAS"
+      "4": "4–5 PESSOAS"
     },
     "modeLabels": {},
     "sharedIntro": "",
@@ -414,7 +414,7 @@
     "extras": [
       {
         "title": "NÃO INCLUÍDO",
-        "html": "<ul><li><strong>Guia em inglês, USD 30 no passeio de meio dia e USD 50 no passeio de dia inteiro:</strong> esse valor é para o passeio inteiro e para o grupo todo, e é totalmente opcional.</li><li><strong>Alimentos e bebidas</strong>, apenas no passeio de meio dia. O passeio de dia inteiro já inclui almoço e água mineral.</li><li><strong>Gorjetas,</strong> totalmente opcionais; não há valor mínimo nem máximo.</li></ul>"
+        "html": "<ul><li><strong>Guia em inglês, USD 50 no passeio de meio dia e USD 70 no passeio de dia inteiro:</strong> esse valor é para o passeio inteiro e para o grupo todo, e é totalmente opcional.</li><li><strong>Alimentos e bebidas</strong>, apenas no passeio de meio dia. O passeio de dia inteiro já inclui almoço e água mineral.</li><li><strong>Gorjetas,</strong> totalmente opcionais; não há valor mínimo nem máximo.</li></ul>"
       }
     ]
   }

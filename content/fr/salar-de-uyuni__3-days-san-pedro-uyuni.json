@@ -730,8 +730,8 @@
       "shared": "CIRCUIT PARTAGÉ",
       "private": "CIRCUIT PRIVÉ"
     },
-    "sharedIntro": "<p>Un <strong>circuit partagé</strong> est la meilleure option si vous voyagez seul ou si vous souhaitez rencontrer d’autres personnes pendant cette aventure extraordinaire. Nous compléterons le groupe avec d’autres voyageurs, vous n’avez donc pas à vous en préoccuper.</p>",
-    "privateIntro": "<p>Un <strong>circuit privé</strong> est la meilleure option si vous souhaitez voyager plus confortablement et en toute indépendance, sans horaires imposés pour les arrêts et les photos.</p>",
+    "sharedIntro": "<p>Un <strong>circuit partagé</strong> est idéal si vous voyagez seul ou si vous souhaitez rencontrer d’autres voyageurs. Nous complétons le groupe pour vous.</p>",
+    "privateIntro": "<p>Un <strong>circuit privé</strong> est idéal si vous souhaitez plus de confort et voyager à votre rythme, sans horaires imposés pour les arrêts et les photos.</p>",
     "book": {
       "shared": "https://book.latorretours-tupiza.com/3d-sp-uyuni-s",
       "private": "https://book.latorretours-tupiza.com/3d-sp-uyuni-p"

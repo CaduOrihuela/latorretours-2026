@@ -301,7 +301,7 @@
             "price": 70,
             "period": "Per person",
             "features": [
-              "You need to choose ONE of the options described",
+              "One trip of your choice: Half Day Trip A or B",
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Spanish-speaking driver-guide"
@@ -315,7 +315,7 @@
             "price": 120,
             "period": "Per person",
             "features": [
-              "We will combine BOTH options described",
+              "Both trips: A in the morning and B in the afternoon",
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Spanish-speaking driver-guide",
@@ -337,7 +337,7 @@
             "price": 47,
             "period": "Per person",
             "features": [
-              "You need to choose ONE of the options described",
+              "One trip of your choice: Half Day Trip A or B",
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Spanish-speaking driver-guide"
@@ -351,7 +351,7 @@
             "price": 80,
             "period": "Per person",
             "features": [
-              "We will combine BOTH options described",
+              "Both trips: A in the morning and B in the afternoon",
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Spanish-speaking driver-guide",
@@ -373,7 +373,7 @@
             "price": 35,
             "period": "Per person",
             "features": [
-              "You need to choose ONE of the options described",
+              "One trip of your choice: Half Day Trip A or B",
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Spanish-speaking driver-guide"
@@ -387,7 +387,7 @@
             "price": 60,
             "period": "Per person",
             "features": [
-              "We will combine BOTH options described",
+              "Both trips: A in the morning and B in the afternoon",
               "Transportation in a 4x4",
               "Guaranteed departure",
               "Spanish-speaking driver-guide",
@@ -403,7 +403,7 @@
     "groupLabels": {
       "2": "2 PEOPLE",
       "3": "3 PEOPLE",
-      "4": "4 PEOPLE"
+      "4": "4–5 PEOPLE"
     },
     "modeLabels": {},
     "sharedIntro": "",
@@ -414,7 +414,7 @@
     "extras": [
       {
         "title": "NOT INCLUDED",
-        "html": "<ul><li><strong>English-speaking guide, USD 30 for a Half Day Tour and USD 50 for a Full Day Tour:</strong> This cost covers the whole trip and the whole group, and it is entirely optional.</li><li><strong>Food and drinks</strong>, on the Half Day Tour only. The Full Day Tour already includes lunch and mineral water.</li><li><strong>Tips:</strong> These are entirely optional, and there is no minimum or maximum amount.</li></ul>"
+        "html": "<ul><li><strong>English-speaking guide, USD 50 for a Half Day Tour and USD 70 for a Full Day Tour:</strong> This cost covers the whole trip and the whole group, and it is entirely optional.</li><li><strong>Food and drinks</strong>, on the Half Day Tour only. The Full Day Tour already includes lunch and mineral water.</li><li><strong>Tips:</strong> These are entirely optional, and there is no minimum or maximum amount.</li></ul>"
       }
     ]
   }

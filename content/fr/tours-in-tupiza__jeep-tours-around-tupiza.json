@@ -301,7 +301,7 @@
             "price": 70,
             "period": "Par personne",
             "features": [
-              "Vous devez choisir UNE des options décrites",
+              "Une excursion au choix : Excursion demi-journée A ou B",
               "Transport en 4x4",
               "Départ garanti",
               "Chauffeur-guide hispanophone"
@@ -315,7 +315,7 @@
             "price": 120,
             "period": "Par personne",
             "features": [
-              "Nous combinerons LES DEUX options décrites",
+              "Les deux excursions demi-journée : A le matin et B l’après-midi",
               "Transport en 4x4",
               "Départ garanti",
               "Chauffeur-guide hispanophone",
@@ -337,7 +337,7 @@
             "price": 47,
             "period": "Par personne",
             "features": [
-              "Vous devez choisir UNE des options décrites",
+              "Une excursion au choix : Excursion demi-journée A ou B",
               "Transport en 4x4",
               "Départ garanti",
               "Chauffeur-guide hispanophone"
@@ -351,7 +351,7 @@
             "price": 80,
             "period": "Par personne",
             "features": [
-              "Nous combinerons LES DEUX options décrites",
+              "Les deux excursions demi-journée : A le matin et B l’après-midi",
               "Transport en 4x4",
               "Départ garanti",
               "Chauffeur-guide hispanophone",
@@ -373,7 +373,7 @@
             "price": 35,
             "period": "Par personne",
             "features": [
-              "Vous devez choisir UNE des options décrites",
+              "Une excursion au choix : Excursion demi-journée A ou B",
               "Transport en 4x4",
               "Départ garanti",
               "Chauffeur-guide hispanophone"
@@ -387,7 +387,7 @@
             "price": 60,
             "period": "Par personne",
             "features": [
-              "Nous combinerons LES DEUX options décrites",
+              "Les deux excursions demi-journée : A le matin et B l’après-midi",
               "Transport en 4x4",
               "Départ garanti",
               "Chauffeur-guide hispanophone",
@@ -403,7 +403,7 @@
     "groupLabels": {
       "2": "2 PERSONNES",
       "3": "3 PERSONNES",
-      "4": "4 PERSONNES"
+      "4": "4–5 PERSONNES"
     },
     "modeLabels": {},
     "sharedIntro": "",
@@ -414,7 +414,7 @@
     "extras": [
       {
         "title": "NON INCLUS",
-        "html": "<ul><li><strong>Guide anglophone, 30 USD pour une excursion demi-journée et 50 USD pour une excursion journée complète :</strong> ce tarif vaut pour l’ensemble de l’excursion et pour tout le groupe ; ce service est entièrement facultatif.</li><li><strong>Repas et boissons</strong>, uniquement pour l’excursion demi-journée. L’excursion journée complète comprend déjà le déjeuner et l’eau minérale.</li><li><strong>Pourboires :</strong> entièrement facultatifs, sans montant minimum ni maximum.</li></ul>"
+        "html": "<ul><li><strong>Guide anglophone, USD 50 pour une excursion demi-journée et USD 70 pour une excursion journée complète :</strong> ce tarif vaut pour l’ensemble de l’excursion et pour tout le groupe ; ce service est entièrement facultatif.</li><li><strong>Repas et boissons</strong>, uniquement pour l’excursion demi-journée. L’excursion journée complète comprend déjà le déjeuner et l’eau minérale.</li><li><strong>Pourboires :</strong> entièrement facultatifs, sans montant minimum ni maximum.</li></ul>"
       }
     ]
   }

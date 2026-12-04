@@ -301,7 +301,7 @@
             "price": 70,
             "period": "A persona",
             "features": [
-              "Dovete scegliere UNA delle opzioni descritte",
+              "Un’escursione a scelta: Escursione di mezza giornata A o B",
               "Trasporto in 4x4",
               "Partenza garantita",
               "Autista-guida di lingua spagnola"
@@ -315,7 +315,7 @@
             "price": 120,
             "period": "A persona",
             "features": [
-              "Combineremo ENTRAMBE le opzioni descritte",
+              "Entrambe le escursioni di mezza giornata: A al mattino e B al pomeriggio",
               "Trasporto in 4x4",
               "Partenza garantita",
               "Autista-guida di lingua spagnola",
@@ -337,7 +337,7 @@
             "price": 47,
             "period": "A persona",
             "features": [
-              "Dovete scegliere UNA delle opzioni descritte",
+              "Un’escursione a scelta: Escursione di mezza giornata A o B",
               "Trasporto in 4x4",
               "Partenza garantita",
               "Autista-guida di lingua spagnola"
@@ -351,7 +351,7 @@
             "price": 80,
             "period": "A persona",
             "features": [
-              "Combineremo ENTRAMBE le opzioni descritte",
+              "Entrambe le escursioni di mezza giornata: A al mattino e B al pomeriggio",
               "Trasporto in 4x4",
               "Partenza garantita",
               "Autista-guida di lingua spagnola",
@@ -373,7 +373,7 @@
             "price": 35,
             "period": "A persona",
             "features": [
-              "Dovete scegliere UNA delle opzioni descritte",
+              "Un’escursione a scelta: Escursione di mezza giornata A o B",
               "Trasporto in 4x4",
               "Partenza garantita",
               "Autista-guida di lingua spagnola"
@@ -387,7 +387,7 @@
             "price": 60,
             "period": "A persona",
             "features": [
-              "Combineremo ENTRAMBE le opzioni descritte",
+              "Entrambe le escursioni di mezza giornata: A al mattino e B al pomeriggio",
               "Trasporto in 4x4",
               "Partenza garantita",
               "Autista-guida di lingua spagnola",
@@ -403,7 +403,7 @@
     "groupLabels": {
       "2": "2 PERSONE",
       "3": "3 PERSONE",
-      "4": "4 PERSONE"
+      "4": "4–5 PERSONE"
     },
     "modeLabels": {},
     "sharedIntro": "",
@@ -414,7 +414,7 @@
     "extras": [
       {
         "title": "NON INCLUSO",
-        "html": "<ul><li><strong>Guida in lingua inglese, 30 USD per l’escursione di mezza giornata e 50 USD per l’escursione di una giornata intera:</strong> questo costo vale per tutta l’escursione e per tutto il gruppo ed è del tutto facoltativo.</li><li><strong>Cibo e bevande</strong>, solo per l’escursione di mezza giornata. L’escursione di una giornata intera include già il pranzo e l’acqua minerale.</li><li><strong>Mance:</strong> sono del tutto facoltative e non c’è un importo minimo né massimo.</li></ul>"
+        "html": "<ul><li><strong>Guida in lingua inglese, USD 50 per l’escursione di mezza giornata e USD 70 per l’escursione di una giornata intera:</strong> questo costo vale per tutta l’escursione e per tutto il gruppo ed è del tutto facoltativo.</li><li><strong>Cibo e bevande</strong>, solo per l’escursione di mezza giornata. L’escursione di una giornata intera include già il pranzo e l’acqua minerale.</li><li><strong>Mance:</strong> sono del tutto facoltative e non c’è un importo minimo né massimo.</li></ul>"
       }
     ]
   }

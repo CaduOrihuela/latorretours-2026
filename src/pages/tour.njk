@@ -16,6 +16,8 @@ layout: base.njk
 {%- set onRequestText = T.onRequestText or ui.en.tour.onRequestText -%}
 {%- set mapKey = T.mapKey or ui.en.tour.mapKey -%}
 {%- set dayHint = T.dayHint or ui.en.tour.dayHint -%}
+{#- Tours de un solo día (Tupiza): cada bloque del itinerario es una opción, no un día. -#}
+{%- set optionCards = tour.section == 'tupiza' -%}
 {#- Botón de reserva: nombra el tipo de tour elegido; un idioma que aún no tenga ese texto usa su "Reservar este tour". -#}
 {%- set bookMode = T.bookMode or {} -%}
 {%- set firstBook = bookMode[first.key] or T.book -%}
@@ -86,13 +88,19 @@ layout: base.njk
           el teléfono, en vez de partirse en dos filas (pedido del dueño, 2026-12-03). #}
       {%- set longTour = c.itinerary.length > 4 %}
       <div class="day-cards-box"{% if longTour %} data-carousel data-prev="{{ dayHint.prev or ui.en.tour.dayHint.prev }}" data-next="{{ dayHint.next or ui.en.tour.dayHint.next }}"{% endif %}>
+      {#- Tours de un solo día (Tupiza): cada bloque es una opción, no un día; en lugar del número va el nombre de la
+          opción ("Half Day Trip A", "3 Hours", "By Car"), con el color y la letra del número. #}
       <ol class="day-cards{% if longTour %} day-cards--row{% endif %}" data-day-cards data-strip>
         {%- for s in c.itinerary %}
         {%- set n = loop.index %}
         <li>
           <button type="button" class="day-card dc{{ (n - 1) % 7 }}" data-block="{{ n }}" aria-pressed="false">
+            {%- if optionCards %}
+            <span class="day-card-n day-card-opt">{{ s.card.title }}</span>
+            {%- else %}
             <span class="day-card-n" aria-hidden="true">{% if n < 10 %}0{% endif %}{{ n }}</span>
             <span class="day-card-t">{% if s.n %}<span class="sr">{{ t.c.day | capitalize }} {{ n }}: </span>{% endif %}{{ s.card.title }}</span>
+            {%- endif %}
             {%- if s.card.text %}<span class="day-card-x">{{ s.card.text }}</span>{% endif %}
             {%- if s.card.foot.length %}
             <span class="day-card-f">{% for ft in s.card.foot %}<span>{{ icon(ft.icon) }}{{ ft.text }}</span>{% endfor %}</span>
@@ -103,7 +111,8 @@ layout: base.njk
       </ol>
       </div>
       {#- Qué hacer con los bloques: tocar uno (y, en el teléfono, deslizar la fila). Solo se ve con el mapa cargado. #}
-      <p class="day-hint"><span class="day-hint-swipe">{{ dayHint.swipe }}</span><span class="day-hint-click">{{ dayHint.click }}</span></p>
+      {%- set hint = (T.optionHint or ui.en.tour.optionHint) if optionCards else dayHint %}
+      <p class="day-hint"><span class="day-hint-swipe">{{ hint.swipe }}</span><span class="day-hint-click">{{ hint.click }}</span></p>
       {%- endif %}
     </section>
     {%- endif %}
@@ -177,8 +186,8 @@ layout: base.njk
         </div>
         {%- endif %}
         {%- for g in m.groups %}
-        <div class="group{% if loop.first %} on{% endif %}" data-panel="group" data-key="{{ g.key }}" data-label="{{ g.label }}">
-          {%- if g.plans.length > 1 %}<p class="lbl">{{ T.level }}</p>{% endif %}
+        <div class="group{% if loop.first %} on{% endif %}{% if not g.plans[0].diff.length %} no-diff{% endif %}" data-panel="group" data-key="{{ g.key }}" data-label="{{ g.label }}">
+          {%- if g.plans.length > 1 %}<p class="lbl">{% if g.bySize %}{{ T.travellers }}{% else %}{{ T.level }}{% endif %}</p>{% endif %}
           {%- if site.priceBox == 'table' and g.plans.length > 1 %}
           {#- Variante en tabla: los niveles son las columnas; cada prestación lleva un visto o una raya por nivel. -#}
           <div class="cmp cmp-{{ g.plans.length }}" data-sel="0">
@@ -216,13 +225,15 @@ layout: base.njk
           {%- if pl.diff.length %}
           <div class="level-panel{% if loop.first %} on{% endif %}" data-level="{{ loop.index0 }}">
             {#- Con sección "Included" en la ficha, la versión muestra solo lo que suma a esa lista. #}
-            <p class="lbl lbl-accent">{% if c.included.length and T.alsoIn %}{{ T.alsoIn | fill({ v: pl.name }) }}{% else %}{% if g.common.length or c.included.length %}{{ T.adds }}{% else %}{{ T.included }}{% endif %}{% if p.lang == 'fr' %}&nbsp;{% endif %}: {{ pl.name }}{% endif %}</p>
+            <p class="lbl lbl-accent">{% if c.included.length and T.alsoIn %}{{ ((T.includedIn or ui.en.tour.includedIn) if optionCards else T.alsoIn) | fill({ v: pl.name }) }}{% else %}{% if g.common.length or c.included.length %}{{ T.adds }}{% else %}{{ T.included }}{% endif %}{% if p.lang == 'fr' %}&nbsp;{% endif %}: {{ pl.name }}{% endif %}</p>
             <ul class="feat feat-diff">{% for f in pl.diff %}<li>{{ f }}</li>{% endfor %}</ul>
           </div>
           {%- endif %}
           {%- endfor %}
           {%- if c.included.length %}
-          <a class="book-inc" href="#included">{{ icon('check') }}<span>{{ T.plusIncluded or ui.en.tour.plusIncluded }}</span></a>
+          {#- "Plus everything…" cuando la versión elegida suma algo a lo de Included; si no suma nada (triatlón, caballo de
+              3 horas), "Everything included…". site.js marca el grupo con no-diff según la versión elegida. #}
+          <a class="book-inc" href="#included">{{ icon('check') }}<span class="inc-plus">{{ T.plusIncluded or ui.en.tour.plusIncluded }}</span><span class="inc-all">{{ T.allIncluded or ui.en.tour.allIncluded }}</span></a>
           {%- endif %}
           {%- if g.common.length %}
           <details class="common">
@@ -259,7 +270,7 @@ layout: base.njk
     </section>
     {%- endif %}
 
-    {{ infoCards(c.excluded, c.bring, T) }}
+    {{ infoCards(c.excluded, c.bring, T, c.excludedNote) }}
 
   </div>
 

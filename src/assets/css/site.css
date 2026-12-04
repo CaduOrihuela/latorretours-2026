@@ -158,6 +158,25 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
 /* Cabecera con foto (banner corto) para páginas de sección: mismo contenido que .page-head, en blanco sobre la foto oscurecida. */
 .page-hero { position: relative; display: flex; align-items: flex-end; min-height: 300px; background: var(--dark); color: #fff; }
 .page-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+/* Encuadre de cada foto de banner, para que se vea lo importante (pedido del dueño, 2026-12-04). El primer valor manda en
+   pantallas angostas, donde la foto se recorta por los lados y solo se ve un tercio de su ancho; el segundo, en pantallas
+   anchas, donde se recorta por arriba y por abajo. Una foto sin regla se centra. */
+.page-hero-img[src$="/laguna-colorada.jpg"] { object-position: 22% 50%; }   /* el volcán, a la izquierda */
+.page-hero-img[src$="/ciudad-de-roma.jpg"] { object-position: 73% 35%; }    /* las agujas de roca, a la derecha */
+.page-hero-img[src$="/uturuncu.jpg"] { object-position: 55% 18%; }          /* la cumbre nevada, arriba */
+.page-hero-img[src$="/laguna-verde.jpg"] { object-position: 56% 25%; }      /* la punta del Licancabur */
+.page-hero-img[src$="/tunupa.jpg"] { object-position: 44% 50%; }
+.page-hero-img[src$="/tunupa-2.jpg"] { object-position: 50% 8%; }           /* la cumbre, pegada al borde de arriba */
+.page-hero-img[src$="/salar-atardecer.jpg"] { object-position: 100% 50%; }  /* el fotógrafo, en el borde derecho */
+.page-hero-img[src$="/tupiza-jeep.jpg"] { object-position: 68% 90%; }       /* los jeeps, abajo a la derecha */
+.page-hero-img[src$="/tupiza-caballos.jpg"] { object-position: 45% 80%; }   /* los jinetes y sus caballos, abajo */
+.page-hero-img[src$="/tupiza-triatlon.jpg"] { object-position: 44% 50%; }
+.page-hero-img[src$="/bolivia-altiplano.jpg"] { object-position: 62% 15%; } /* el Sajama, arriba a la derecha */
+.page-hero-img[src$="/bolivia-ciudades.jpg"] { object-position: 15% 50%; }  /* una de las dos fotos entera, no la unión */
+.page-hero-img[src$="/grupo-king-top.jpg"] { object-position: 50% 40%; }
+.page-hero-img[src$="/la-paz.jpg"] { object-position: 45% 12%; }             /* el Illimani, arriba */
+.page-hero-img[src$="/sajama.jpg"] { object-position: 60% 42%; }            /* el nevado y la torre de la iglesia */
+.page-hero-img[src$="/salar-agua.jpg"] { object-position: 42% 50%; }        /* la persona que camina sobre el salar */
 /* Velo: casi nada arriba y en el centro, para que la foto se vea; se oscurece solo abajo, donde va el texto. */
 .page-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 40, 50, .12) 0%, rgba(20, 40, 50, .1) 35%, rgba(20, 40, 50, .42) 70%, rgba(20, 40, 50, .7) 100%); }
 .page-hero-in { position: relative; z-index: 1; padding-top: 26px; padding-bottom: 22px; }
@@ -385,6 +404,7 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
 .card-img { flex: none; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; }
 /* Fotos cuyo atractivo está arriba (las rocas del triatlón): se recortan por abajo y no por el centro. */
 img[src$="/toroyoj-444.jpg"] { object-position: 50% 0; }
+img[src$="/la_paz-444.jpg"] { object-position: 50% 12%; } /* el Illimani */
 .card-body { flex: 1; display: flex; flex-direction: column; min-width: 0; padding: 16px 16px 18px; }
 /* Los espacios entre etiquetas, título, texto, precio y botón se ven iguales: cada margen descuenta el aire que ya trae su letra.
    El título puede ser h3 o h4 según dónde vaya la tarjeta, así que su letra y su margen se fijan aquí enteros. */
@@ -549,6 +569,8 @@ body.lb-open { overflow: hidden; }
    si no, se sale de la fila deslizable y ensancha la página en el teléfono. */
 .day-card { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 5px; width: 100%; padding: 10px 11px 11px; border: 1px solid var(--line); border-top: 4px solid var(--dc); border-radius: 12px; background: #fff; box-shadow: var(--shadow); color: var(--text); font: 400 .8rem/1.4 var(--body); text-align: left; cursor: pointer; transition: border-color .15s, background .15s, box-shadow .15s; }
 .day-card-n { font: 800 1.7rem/1 var(--head); color: var(--dc); opacity: .5; }
+/* Tours de un día: el nombre de la opción ocupa el lugar del número, con su misma letra y color. */
+.day-card-opt { font-size: 1.3rem; line-height: 1.1; }
 .day-card-t { font: 700 .9rem/1.25 var(--head); color: var(--dark); }
 .day-card-x { color: var(--muted); }
 .day-card-f { display: flex; flex-direction: column; gap: 2px; margin-top: auto; padding-top: 3px; font-weight: 700; color: var(--dc); }
@@ -626,6 +648,9 @@ body.lb-open { overflow: hidden; }
 .book-inc { display: flex; align-items: center; gap: 8px; margin-top: 10px; font: 600 .88rem var(--body); color: var(--teal-dark); text-decoration: none; }
 .book-inc svg { flex: none; font-size: .8rem; }
 .book-inc span { text-decoration: underline; text-underline-offset: 3px; }
+/* Versión que no suma nada a Included: "Everything included…" en vez de "Plus everything…". */
+.book-inc .inc-all, .no-diff .book-inc .inc-plus { display: none; }
+.no-diff .book-inc .inc-all { display: inline; }
 
 /* Precios y reserva: se elige un nivel y se ve qué lo distingue */
 .book { background: #fff; border: 1.5px solid var(--dark); border-radius: 18px; padding: 16px; }

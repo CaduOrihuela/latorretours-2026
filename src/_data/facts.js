@@ -107,6 +107,25 @@ export default {
       { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
     ],
   },
+  // Tours de Tupiza: horas de salida de cada opción, según el texto de cada una.
+  'tours-in-tupiza__jeep-tours-around-tupiza': {
+    days: [
+      { start: { en: '9:30 am or 2:30 pm', x: '09:30 / 14:30' } },
+      { start: { en: '9:30 am or 2:30 pm', x: '09:30 / 14:30' } },
+    ],
+  },
+  // Triatlón (dueño, 2026-12-04): empieza a las 9:30 y termina hacia las 16:30.
+  'tours-in-tupiza__triathlon-in-tupiza': {
+    meetTime: { en: '9:30 am', x: '09:30' },
+    arriveTime: { en: '~4:30 pm', x: '~16:30' },
+  },
+  'tours-in-tupiza__horse-tours-around-tupiza': {
+    days: [
+      { start: { en: 'between 9:00 am and 3:00 pm', x: '09:00 – 15:00' } },
+      { start: { en: 'between 9:00 am and 1:00 pm', x: '09:00 – 13:00' } },
+      { start: { en: '9:00 or 10:00 am', x: '09:00 / 10:00' } },
+    ],
+  },
   // Tours nuevos: horas y noches tal como figuran en el itinerario del dueño.
   'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca': {
     days: [

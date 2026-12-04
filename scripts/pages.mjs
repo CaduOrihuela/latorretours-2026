@@ -42,7 +42,7 @@ export const PAGES = [
   { path: '/tours-in-tupiza/', type: 'hub', section: 'tupiza' },
   { path: '/tours-in-tupiza/jeep-tours-around-tupiza/', type: 'tour', section: 'tupiza', start: 'Tupiza' },
   { path: '/tours-in-tupiza/horse-tours-around-tupiza/', type: 'tour', section: 'tupiza', start: 'Tupiza' },
-  { path: '/tours-in-tupiza/triathlon-in-tupiza/', type: 'tour', section: 'tupiza', start: 'Tupiza' },
+  { path: '/tours-in-tupiza/triathlon-in-tupiza/', type: 'tour', section: 'tupiza', start: 'Tupiza', end: 'Tupiza' },
 
   { path: '/around-bolivia/', type: 'hub', section: 'bolivia' },
   { path: '/around-bolivia/10-days-tupiza-la-paz-altiplano-tour/', type: 'tour', section: 'bolivia', days: 10, start: 'Tupiza', end: 'La Paz' },

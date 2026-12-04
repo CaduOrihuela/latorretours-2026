@@ -748,8 +748,8 @@
       "shared": "TOUR COMPARTIDO",
       "private": "TOUR PRIVADO"
     },
-    "sharedIntro": "<p>Un <strong>tour compartido</strong> es la mejor opción si viajas solo o si quieres conocer a otras personas durante esta increíble aventura. Completaremos el grupo con otras personas, así que no tienes que preocuparte por eso.</p>",
-    "privateIntro": "<p>Un <strong>tour privado</strong> es la mejor opción si quieres viajar con más comodidad y te gusta ir por tu cuenta, sin ajustarte a los tiempos estándar de las paradas y las fotos.</p>",
+    "sharedIntro": "<p>Un <strong>tour compartido</strong> es lo mejor si viajas solo o quieres conocer a otros viajeros. Nosotros completamos el grupo.</p>",
+    "privateIntro": "<p>Un <strong>tour privado</strong> es lo mejor si quieres más comodidad y viajar a tu ritmo, sin horarios fijos para las paradas y las fotos.</p>",
     "book": {
       "shared": "https://book.latorretours-tupiza.com/3d-uyuni-uyuni-s",
       "private": "https://book.latorretours-tupiza.com/3d-uyuni-uyuni-p"

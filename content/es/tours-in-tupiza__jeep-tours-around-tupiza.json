@@ -301,7 +301,7 @@
             "price": 70,
             "period": "Por persona",
             "features": [
-              "Tienes que elegir UNA de las opciones descritas",
+              "Un tour a elección: Tour de medio día A o B",
               "Transporte en 4x4",
               "Salida garantizada",
               "Conductor-guía de habla hispana"
@@ -315,7 +315,7 @@
             "price": 120,
             "period": "Por persona",
             "features": [
-              "Combinaremos LAS DOS opciones descritas",
+              "Los dos tours de medio día: A por la mañana y B por la tarde",
               "Transporte en 4x4",
               "Salida garantizada",
               "Conductor-guía de habla hispana",
@@ -337,7 +337,7 @@
             "price": 47,
             "period": "Por persona",
             "features": [
-              "Tienes que elegir UNA de las opciones descritas",
+              "Un tour a elección: Tour de medio día A o B",
               "Transporte en 4x4",
               "Salida garantizada",
               "Conductor-guía de habla hispana"
@@ -351,7 +351,7 @@
             "price": 80,
             "period": "Por persona",
             "features": [
-              "Combinaremos LAS DOS opciones descritas",
+              "Los dos tours de medio día: A por la mañana y B por la tarde",
               "Transporte en 4x4",
               "Salida garantizada",
               "Conductor-guía de habla hispana",
@@ -373,7 +373,7 @@
             "price": 35,
             "period": "Por persona",
             "features": [
-              "Tienes que elegir UNA de las opciones descritas",
+              "Un tour a elección: Tour de medio día A o B",
               "Transporte en 4x4",
               "Salida garantizada",
               "Conductor-guía de habla hispana"
@@ -387,7 +387,7 @@
             "price": 60,
             "period": "Por persona",
             "features": [
-              "Combinaremos LAS DOS opciones descritas",
+              "Los dos tours de medio día: A por la mañana y B por la tarde",
               "Transporte en 4x4",
               "Salida garantizada",
               "Conductor-guía de habla hispana",
@@ -403,7 +403,7 @@
     "groupLabels": {
       "2": "2 PERSONAS",
       "3": "3 PERSONAS",
-      "4": "4 PERSONAS"
+      "4": "4–5 PERSONAS"
     },
     "modeLabels": {},
     "sharedIntro": "",
@@ -414,7 +414,7 @@
     "extras": [
       {
         "title": "NO INCLUIDO",
-        "html": "<ul><li><strong>Guía en inglés, USD 30 para el tour de medio día y USD 50 para el tour de día completo:</strong> Este costo es por todo el tour y por todo el grupo, y es totalmente opcional.</li><li><strong>Comidas y bebidas</strong>, solo en el tour de medio día. El tour de día completo ya incluye almuerzo y agua mineral.</li><li><strong>Propinas,</strong> son totalmente opcionales y no hay un monto mínimo ni máximo.</li></ul>"
+        "html": "<ul><li><strong>Guía en inglés, USD 50 para el tour de medio día y USD 70 para el tour de día completo:</strong> Este costo es por todo el tour y por todo el grupo, y es totalmente opcional.</li><li><strong>Comidas y bebidas</strong>, solo en el tour de medio día. El tour de día completo ya incluye almuerzo y agua mineral.</li><li><strong>Propinas,</strong> son totalmente opcionales y no hay un monto mínimo ni máximo.</li></ul>"
       }
     ]
   }
