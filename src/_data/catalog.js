@@ -126,6 +126,7 @@ const COMFORT_PLUS = {
   'salar-de-uyuni__5-days-tupiza-uyuni-uturuncu': 590,
   'salar-de-uyuni__5-days-tupiza-uyuni-licancabur': 590,
   'salar-de-uyuni__5-days-tupiza-uyuni-tunupa': 590,
+  'salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni': 1090,
 };
 // Etiqueta de la versión más reservada (los demás idiomas usan el inglés hasta que se traduzca).
 const MOST_BOOKED = { en: 'Most booked' };

@@ -91,6 +91,22 @@ export default {
       { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
     ],
   },
+  // San Pedro de Atacama: mismo día 1 y mismo día final que el tour de 4 días; horas de los días 3 y 4 según el texto.
+  // Alturas máximas de los días 2 y 3 (el texto no las da), del modelo de elevación SRTM sobre la ruta, redondeadas:
+  // día 2, unos 4.700 m pasando el Desierto Dalí (el pico de 4.913 m cae en un tramo recto del trazo que cruza un cerro);
+  // día 3, 4.427 m en el camino a los Géiseres del Tatio.
+  'salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni': {
+    meetTime: { en: '7:30 am', x: '07:30' },
+    arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
+    days: [
+      { start: { en: '7:30 am', x: '07:30' } },
+      { altitude: 4700 },
+      { start: { en: '5:30 am', x: '05:30' }, altitude: 4400 },
+      { start: { en: '6:00 – 7:00 am', x: '06:00 – 07:00' } },
+      {},
+      { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
+    ],
+  },
   // Tours nuevos: horas y noches tal como figuran en el itinerario del dueño.
   'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca': {
     days: [
