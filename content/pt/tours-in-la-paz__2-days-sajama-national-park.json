@@ -1,0 +1,98 @@
+{
+  "key": "tours-in-la-paz__2-days-sajama-national-park",
+  "path": "/tours-in-la-paz/2-days-sajama-national-park/",
+  "lang": "pt",
+  "type": "tour",
+  "section": "lapaz",
+  "card": {
+    "title": "Parque Nacional Sajama",
+    "subtitle": "Tour de 2 dias",
+    "text": "Dois dias saindo de La Paz: a “Capela Sistina do Altiplano” em Curahuara de Carangas, chullpares antigos e um dia inteiro no Parque Nacional Sajama.",
+    "image": "/assets/img/tours/sajama-444.jpg"
+  },
+  "tour": {
+    "title": "Tour de 2 dias saindo de La Paz",
+    "subtitle": "Parque Nacional Sajama",
+    "routeImage": null,
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "Dia 1: La Paz - Patacamaya - Curahuara de Carangas - Sajama",
+        "html": "<p>Sairemos de La Paz às 9h e atravessaremos o Altiplano até <b>Patacamaya</b>, onde pegaremos a estrada internacional Patacamaya-Tambo Quemado rumo a Sajama.</p><p>No caminho, faremos uma parada nos <b>Chullpares de Pataj Chullpa</b>, construções retangulares de adobe onde há restos ósseos de múmias e também vestígios das roupas com que os habitantes enterravam seus mortos.</p><p>Continuando a viagem, chegaremos às <b>Rocas Volcánicas</b>. Essas rochas são formadas por um tipo de lava de sílica com oxidação vermelha, e sua forma se deve à erosão do vento. Aqui faremos uma pausa para um almoço em estilo piquenique.</p><p>Em seguida, viajaremos cerca de 40 minutos até a igreja colonial de <b>Curahuara de Carangas</b>, considerada a “Capela Sistina do Altiplano” pela qualidade das obras de arte de seu interior, como as pinturas que cobrem as paredes; vários dos afrescos representam cenas bíblicas. Faremos uma parada de 30 minutos para tirar algumas fotos.</p><p>Por fim, levaremos cerca de 2 horas para chegar a <strong>Sajama</strong>. Passaremos a noite no povoado de Sajama ou em Tomarapi.</p>"
+      },
+      {
+        "title": "Dia 2: Parque Nacional Sajama - La Paz",
+        "html": "<p>Após o café da manhã, exploraremos as maravilhas do <b>Parque Nacional Sajama</b> e de seus arredores, onde se ergue o nevado vulcão Sajama (a montanha mais alta da Bolívia, com 6.542 metros acima do nível do mar).</p><p>Na <b>lagoa Huayna Kota</b>, faremos uma parada para observar as vicunhas e os flamingos que se alimentam na lagoa andina. Aqui poderemos tirar algumas fotos dessa bela paisagem. Seguiremos para as <b>fontes termais</b>, onde você terá tempo de se banhar e almoçar.</p><p>Após o almoço, viajaremos até os <b>gêiseres</b>. No caminho, poderemos ver camelídeos andinos, como alpacas e lhamas, e também os nevados gêmeos “Parinacota” e “Pomerape”. Ao chegar aos gêiseres, veremos o vapor das fumarolas e depois caminharemos até o <b>mirante de Huallaqueri</b> (4.410 m), de onde teremos uma vista panorâmica maravilhosa do parque e do vulcão Sajama.</p><p>Também visitaremos o <b>Bosque de las Queñuas</b> (a floresta de queñuas). A queñua é uma subespécie endêmica da região e a árvore que cresce na maior altitude do mundo. Aqui faremos uma pequena caminhada, apreciaremos a paisagem e observaremos camelídeos (vicunhas, lhamas, alpacas).</p><p>Depois da visita, retornaremos a La Paz, onde o tour termina entre 16h e 17h.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/tours/sajama_volcan-639.webp",
+        "alt": "Vulcão Sajama"
+      },
+      {
+        "src": "/assets/img/tours/sajama_chullpares-639.webp",
+        "alt": "Chullpares"
+      }
+    ],
+    "groups": [
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "2 Pessoas",
+            "note": "",
+            "currency": "$",
+            "price": 400,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte privativo",
+              "Guia bilíngue (espanhol e inglês)",
+              "Ingressos",
+              "Refeições durante o tour (2 almoços, 1 jantar e 1 café da manhã)",
+              "1 noite em Sajama ou Tomarapi"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "3 Pessoas",
+            "note": "",
+            "currency": "$",
+            "price": 350,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte privativo",
+              "Guia bilíngue (espanhol e inglês)",
+              "Ingressos",
+              "Refeições durante o tour (2 almoços, 1 jantar e 1 café da manhã)",
+              "1 noite em Sajama ou Tomarapi"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "4 Pessoas",
+            "note": "",
+            "currency": "$",
+            "price": 300,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte privativo",
+              "Guia bilíngue (espanhol e inglês)",
+              "Ingressos",
+              "Refeições durante o tour (2 almoços, 1 jantar e 1 café da manhã)",
+              "1 noite em Sajama ou Tomarapi"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {},
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {},
+    "extras": []
+  }
+}

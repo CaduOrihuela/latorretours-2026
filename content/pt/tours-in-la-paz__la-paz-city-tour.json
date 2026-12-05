@@ -1,0 +1,134 @@
+{
+  "key": "tours-in-la-paz__la-paz-city-tour",
+  "path": "/tours-in-la-paz/la-paz-city-tour/",
+  "lang": "pt",
+  "type": "tour",
+  "section": "lapaz",
+  "card": {
+    "title": "City tour em La Paz",
+    "subtitle": "Dia inteiro",
+    "text": "Um dia em La Paz: o mirante Killi Killi, a Plaza Murillo, San Francisco, o Mercado das Bruxas, um passeio de teleférico até El Alto e o Valle de la Luna.",
+    "image": "/assets/img/tours/la_paz-444.jpg"
+  },
+  "tour": {
+    "title": "City tour em La Paz",
+    "subtitle": "Dia inteiro",
+    "routeImage": null,
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "Mirador Killi Killi",
+        "html": "<p>O city tour começa às 9h. Nossa primeira parada é o <b>Mirador Killi Killi</b>, um mirante com vistas extraordinárias de La Paz.</p>"
+      },
+      {
+        "title": "Plaza Murillo",
+        "html": "<p>Em seguida, faremos uma parada na <b>Plaza Murillo</b>, no centro de La Paz. Ali fica o Palácio Presidencial, também conhecido como Palacio Quemado (palácio queimado) pelo número de vezes que foi incendiado.</p>"
+      },
+      {
+        "title": "Plaza Mayor de San Francisco",
+        "html": "<p>Depois, visitaremos a <b>Plaza Mayor de San Francisco</b>, também no centro da cidade. É um átrio urbano que se abre em frente à Basílica de San Francisco e ao Centro Cultural Museo San Francisco.</p>"
+      },
+      {
+        "title": "Mercado de las Brujas",
+        "html": "<p>Depois, iremos ao <b>Mercado de las Brujas</b> (o Mercado das Bruxas), um mercado de rua localizado na rua Linares, nas proximidades da Basílica de San Francisco. Ele é mantido por feiticeiros locais conhecidos como yatiris, e entre as principais mercadorias vendidas ali estão poções, sapos secos, plantas medicinais, como a giesta, e tatus usados nos rituais andinos.</p>"
+      },
+      {
+        "title": "Teleférico até El Alto",
+        "html": "<p>À tarde, faremos uma viagem de ida e volta a El Alto de <b>Teleférico</b> (bondinho), de onde você terá vistas da cidade de outra perspectiva.</p>"
+      },
+      {
+        "title": "Valle de la Luna",
+        "html": "<p>Terminaremos o dia no <b>Valle de la Luna</b> (Vale da Lua), em Mallasa, na zona sul da cidade. A erosão esculpiu suas colinas de argila em um labirinto de pináculos e ravinas, e caminharemos por uma das trilhas que passam entre eles.</p><p>O tour termina por volta das 16h.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/tours/la_paz_mirador-639.webp",
+        "alt": "La Paz vista do alto"
+      },
+      {
+        "src": "/assets/img/tours/la_paz_plaza_murillo-639.webp",
+        "alt": "Plaza Murillo"
+      },
+      {
+        "src": "/assets/img/tours/la_paz_san_francisco-639.webp",
+        "alt": "Basílica de San Francisco"
+      },
+      {
+        "src": "/assets/img/tours/la_paz_mercado-639.webp",
+        "alt": "Bancas de artesanato no centro de La Paz"
+      },
+      {
+        "src": "/assets/img/tours/la_paz_teleferico-639.webp",
+        "alt": "Teleférico sobre La Paz"
+      },
+      {
+        "src": "/assets/img/tours/la_paz_valle_de_la_luna-639.webp",
+        "alt": "Valle de la Luna"
+      },
+      {
+        "src": "/assets/img/tours/la_paz-639.webp",
+        "alt": "La Paz à noite"
+      }
+    ],
+    "groups": [
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "2 Pessoas",
+            "note": "",
+            "currency": "$",
+            "price": 125,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte privativo",
+              "Guia bilíngue (espanhol e inglês)",
+              "Ingressos",
+              "Bilhetes do teleférico",
+              "Almoço"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "3 Pessoas",
+            "note": "",
+            "currency": "$",
+            "price": 95,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte privativo",
+              "Guia bilíngue (espanhol e inglês)",
+              "Ingressos",
+              "Bilhetes do teleférico",
+              "Almoço"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "4 Pessoas",
+            "note": "",
+            "currency": "$",
+            "price": 85,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte privativo",
+              "Guia bilíngue (espanhol e inglês)",
+              "Ingressos",
+              "Bilhetes do teleférico",
+              "Almoço"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {},
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {},
+    "extras": []
+  }
+}

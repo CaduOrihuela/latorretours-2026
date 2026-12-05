@@ -1,0 +1,109 @@
+{
+  "key": "tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca",
+  "path": "/tours-in-la-paz/2-days-tiwanaku-and-lake-titicaca/",
+  "lang": "pt",
+  "type": "tour",
+  "section": "lapaz",
+  "card": {
+    "title": "Tiwanaku e lago Titicaca",
+    "subtitle": "Tour de 2 dias",
+    "text": "Dois dias saindo de La Paz: as ruínas de Tiwanaku, uma noite em Copacabana e um passeio de barco até a Isla del Sol, no lago Titicaca.",
+    "image": "/assets/img/tours/titicaca-444.jpg"
+  },
+  "tour": {
+    "title": "Tour de 2 dias saindo de La Paz",
+    "subtitle": "Tiwanaku e lago Titicaca",
+    "routeImage": null,
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "Dia 1: La Paz - Tiwanaku - Copacabana",
+        "html": "<p>Sairemos de La Paz às 9h e viajaremos ao centro arqueológico de <strong>Tiahuanaco-Tiwanaku</strong>, a cerca de 2 horas de viagem.</p><p>Com o ingresso de Tiwanaku, você pode visitar dois museus dentro do complexo. Não é permitido tirar fotos dentro dos museus.</p><p>No Museo Lítico, poderemos admirar o monumental <b>Monolito Bennett</b>, erroneamente chamado «de la Pachamama». A <b>Pirâmide de Akapana</b> era uma pirâmide de 800 m de perímetro e 18 m de altura, formada por 7 terraços escalonados. A <b>Puerta del Sol</b> é a atração mais importante de Tiahuanaco; tem uma imagem do Deus Sol segurando em cada mão um cetro com figuras de pássaros. O <b>Kalasasaya</b>, ou Templo das Pedras Erguidas, tem um desenho preciso ligado à astrologia: a partir desse local verificavam-se a duração do ano solar e a mudança de cada estação. O <b>Monolito Ponce</b> leva o nome do arqueólogo boliviano (Carlos Ponce) que o descobriu em 1957. É uma das figuras mais bem-acabadas e conservadas de todo o Tiahuanaco.</p><p>Ao final da visita ao centro arqueológico, almoçaremos. Continuaremos a viagem rumo a Copacabana, o que levará aproximadamente 3 horas. Chegando lá, visitaremos a <b>Catedral de Copacabana</b> e <b>o Calvário</b>, que fica no alto de um morro a 900 metros do centro de Copacabana; a subida é uma tradição dos peregrinos, especialmente na Páscoa ou no dia da Virgem.</p><p>Passaremos a noite em Copacabana.</p>"
+      },
+      {
+        "title": "Dia 2: Copacabana - Isla del Sol - La Paz",
+        "html": "<p>O Lago Titicaca é o lago navegável mais alto do mundo. Fica no altiplano andino, nos Andes centrais, a uma altitude média de 3.812 m, entre os territórios do Peru e da Bolívia. Sua profundidade máxima é estimada em 281 m e a profundidade média, em 107 m. Seu nível é irregular e sobe durante o verão austral.</p><p>Após o café da manhã, começaremos nosso passeio à <b>Isla del Sol</b> em um barco compartilhado, navegando pelo lago por cerca de uma hora e meia até chegar à parte sul da ilha, onde visitaremos as <b>ruínas arqueológicas de Pilkokaina – Templo do Inca</b>, um centro religioso. Em seguida, faremos uma curta caminhada pelas <b>escadarias de Yumani</b>, construídas por nossos antepassados, até chegar à <b>Fonte da Juventude</b>, onde é possível se purificar bebendo um pouco de água sagrada; acredita-se que ela seja a fonte da eterna juventude. Também apreciaremos a beleza do <b>jardim inca</b>.</p><p>Depois da visita, retornaremos a Copacabana e, à tarde, viajaremos de volta a La Paz, onde o tour termina entre 16h e 17h.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/tours/copacabana-639.webp",
+        "alt": "Copacabana"
+      },
+      {
+        "src": "/assets/img/tours/titicaca_calvario-639.webp",
+        "alt": "Calvário de Copacabana"
+      },
+      {
+        "src": "/assets/img/tours/titicaca_copacabana-639.webp",
+        "alt": "Lago Titicaca"
+      },
+      {
+        "src": "/assets/img/tours/titicaca_isla_del_sol-639.webp",
+        "alt": "Escadarias de Yumani, Isla del Sol"
+      }
+    ],
+    "groups": [
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "2 Pessoas",
+            "note": "",
+            "currency": "$",
+            "price": 400,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte privativo",
+              "Guia bilíngue (espanhol e inglês)",
+              "Ingressos",
+              "Barco compartilhado até a Isla del Sol",
+              "Refeições durante o tour (2 almoços, 1 jantar e 1 café da manhã)",
+              "1 noite em Copacabana ou na Isla del Sol"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "3 Pessoas",
+            "note": "",
+            "currency": "$",
+            "price": 350,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte privativo",
+              "Guia bilíngue (espanhol e inglês)",
+              "Ingressos",
+              "Barco compartilhado até a Isla del Sol",
+              "Refeições durante o tour (2 almoços, 1 jantar e 1 café da manhã)",
+              "1 noite em Copacabana ou na Isla del Sol"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "4 Pessoas",
+            "note": "",
+            "currency": "$",
+            "price": 300,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte privativo",
+              "Guia bilíngue (espanhol e inglês)",
+              "Ingressos",
+              "Barco compartilhado até a Isla del Sol",
+              "Refeições durante o tour (2 almoços, 1 jantar e 1 café da manhã)",
+              "1 noite em Copacabana ou na Isla del Sol"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {},
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {},
+    "extras": []
+  }
+}

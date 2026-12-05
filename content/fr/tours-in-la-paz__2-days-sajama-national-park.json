@@ -1,0 +1,98 @@
+{
+  "key": "tours-in-la-paz__2-days-sajama-national-park",
+  "path": "/tours-in-la-paz/2-days-sajama-national-park/",
+  "lang": "fr",
+  "type": "tour",
+  "section": "lapaz",
+  "card": {
+    "title": "Parc national Sajama",
+    "subtitle": "Circuit de 2 jours",
+    "text": "Deux jours au départ de La Paz : la « chapelle Sixtine de l’Altiplano » à Curahuara de Carangas, d’anciens chullpares et une journée complète dans le parc national Sajama.",
+    "image": "/assets/img/tours/sajama-444.jpg"
+  },
+  "tour": {
+    "title": "Circuit de 2 jours depuis La Paz",
+    "subtitle": "Parc national Sajama",
+    "routeImage": null,
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "Jour 1 : La Paz - Patacamaya - Curahuara de Carangas - Sajama",
+        "html": "<p>Nous quitterons La Paz à 9 h et traverserons l’Altiplano jusqu’à <b>Patacamaya</b>, où nous prendrons la route internationale Patacamaya-Tambo Quemado en direction de Sajama.</p><p>En chemin, nous nous arrêterons aux <b>Chullpares de Pataj Chullpa</b>, des constructions rectangulaires en adobe où l’on trouve des ossements de momies ; on y distingue aussi des restes des vêtements dans lesquels les habitants enterraient leurs morts.</p><p>En poursuivant notre route, nous arriverons aux <b>Rocas Volcánicas</b>. Ce sont des roches de lave siliceuse teintées de rouge par l’oxydation, dont la forme est due à l’érosion du vent. Nous y ferons une pause pour un déjeuner pique-nique.</p><p>Nous roulerons ensuite environ 40 minutes jusqu’à l’église coloniale de <b>Curahuara de Carangas</b>, considérée comme la « chapelle Sixtine de l’Altiplano » en raison de la qualité des œuvres d’art qu’elle abrite, notamment les peintures qui couvrent ses murs ; plusieurs fresques représentent des scènes bibliques. Nous nous y arrêterons 30 minutes pour prendre quelques photos.</p><p>Il nous faudra enfin environ 2 heures pour rejoindre <strong>Sajama</strong>. Nous passerons la nuit au village de Sajama ou à Tomarapi.</p>"
+      },
+      {
+        "title": "Jour 2 : Parc national Sajama - La Paz",
+        "html": "<p>Après le petit-déjeuner, nous explorerons les merveilles du <b>parc national Sajama</b> et de ses environs, où se dresse le volcan enneigé Sajama (la plus haute montagne de Bolivie, à 6542 mètres d’altitude).</p><p>À la <b>lagune Huayna Kota</b>, nous nous arrêterons pour observer les flamants roses qui se nourrissent dans cette lagune andine, ainsi que les vigognes. Vous pourrez y prendre quelques photos de ce magnifique paysage. Nous poursuivrons ensuite vers les <b>sources chaudes</b>, où vous aurez le temps de vous baigner et de déjeuner.</p><p>Après le déjeuner, nous roulerons jusqu’aux <b>geysers</b>. En chemin, vous pourrez voir des camélidés andins comme les alpagas et les lamas, ainsi que les sommets jumeaux enneigés « Parinacota » et « Pomerape ». En arrivant aux geysers, nous verrons la vapeur s’échapper des fumerolles, puis nous monterons à pied jusqu’au <b>belvédère de Huallaqueri</b> (4410 m), d’où vous aurez un panorama magnifique sur le parc et le volcan Sajama.</p><p>Nous visiterons aussi le <b>Bosque de las Queñuas</b> (la forêt de queñuas). La queñua, sous-espèce endémique de la région, est l’arbre qui pousse à la plus haute altitude au monde. Nous y ferons une petite promenade pour admirer le paysage et observer des camélidés (vigognes, lamas, alpagas).</p><p>Après la visite, nous reprendrons la route pour La Paz, où le circuit se termine entre 16 h et 17 h.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/tours/sajama_volcan-639.webp",
+        "alt": "Volcan Sajama"
+      },
+      {
+        "src": "/assets/img/tours/sajama_chullpares-639.webp",
+        "alt": "Chullpares"
+      }
+    ],
+    "groups": [
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "2 personnes",
+            "note": "",
+            "currency": "$",
+            "price": 400,
+            "period": "Par personne",
+            "features": [
+              "Transport privé",
+              "Guide bilingue (espagnol et anglais)",
+              "Droits d’entrée",
+              "Repas pendant le circuit (2 déjeuners, 1 dîner et 1 petit-déjeuner)",
+              "1 nuit à Sajama ou à Tomarapi"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "3 personnes",
+            "note": "",
+            "currency": "$",
+            "price": 350,
+            "period": "Par personne",
+            "features": [
+              "Transport privé",
+              "Guide bilingue (espagnol et anglais)",
+              "Droits d’entrée",
+              "Repas pendant le circuit (2 déjeuners, 1 dîner et 1 petit-déjeuner)",
+              "1 nuit à Sajama ou à Tomarapi"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "4 personnes",
+            "note": "",
+            "currency": "$",
+            "price": 300,
+            "period": "Par personne",
+            "features": [
+              "Transport privé",
+              "Guide bilingue (espagnol et anglais)",
+              "Droits d’entrée",
+              "Repas pendant le circuit (2 déjeuners, 1 dîner et 1 petit-déjeuner)",
+              "1 nuit à Sajama ou à Tomarapi"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {},
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {},
+    "extras": []
+  }
+}

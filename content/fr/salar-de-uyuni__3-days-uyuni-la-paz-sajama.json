@@ -1,0 +1,213 @@
+{
+  "key": "salar-de-uyuni__3-days-uyuni-la-paz-sajama",
+  "path": "/salar-de-uyuni/3-days-uyuni-la-paz-sajama/",
+  "lang": "fr",
+  "type": "tour",
+  "section": "salar",
+  "card": {
+    "title": "Circuit de 3 jours d’Uyuni à La Paz",
+    "subtitle": "Parc national Sajama",
+    "text": "D’Uyuni à La Paz en traversant le salar : le village de Chipaya et deux nuits dans le parc national Sajama.",
+    "image": "/assets/img/tours/sajama-444.jpg"
+  },
+  "tour": {
+    "title": "Circuit de 3 jours d’Uyuni à La Paz",
+    "subtitle": "Parc national Sajama",
+    "routeImage": null,
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "Jour 1 : Uyuni - Garci Mendoza - Chipaya - Sajama",
+        "html": "<p>Nous quitterons Uyuni à 7 h et traverserons le <b>Salar d’Uyuni</b> pour rejoindre <b>Garci Mendoza</b>, à environ 2 heures de route. C’est la journée la plus longue du circuit : le trajet d’Uyuni à Sajama dure environ 12 heures au total.</p><p>Depuis Garci Mendoza, nous irons directement au village ancestral de <b>Chipaya</b>, où vous découvrirez les maisons de cette culture, dont la forme rappelle celle d’un four. Nous y ferons un arrêt de 30 minutes pour prendre des photos.</p><p>Nous roulerons ensuite environ 2 h 30 jusqu’au Rio Lauca, où vous pourrez admirer la <b>lagune Sakewa</b>, qui couvre 11 km² pour 20 à 40 cm de profondeur. La plus grande partie de son eau provient de canaux souterrains ; elle contient donc des minéraux comme le soufre et le borax, qui la rendent alcaline. C’est ce qui en fait l’habitat idéal des micro-organismes dont se nourrissent les oiseaux de la région, comme les flamants roses. Nous y resterons 30 minutes.</p><p>Le deuxième arrêt au Rio Lauca sera consacré aux <b>Chullpares</b>, hérités de cultures millénaires ; il nous faudra 20 minutes pour y arriver, et nous disposerons de 15 minutes pour les photos. En continuant vers le nord, nous verrons la deuxième lagune, appelée <b>Macaya</b>, semblable à la première mais d’une superficie de 6 km².</p><p>Il nous faudra enfin entre 2 h et 2 h 30 pour rejoindre le <strong>village de Sajama</strong>, où nous passerons la nuit dans une auberge.</p><aside class=\"note\"><strong class=\"note-tag\">Toutes les versions</strong><p>Si vous enchaînez ce circuit avec un autre qui se termine à Uyuni (nous arrivons généralement entre 13 h et 14 h), nous pouvons rejoindre Garci Mendoza l’après-midi même et partir de là le lendemain matin.</p></aside>"
+      },
+      {
+        "title": "Jour 2 : Parc national Sajama",
+        "html": "<p>Après le petit-déjeuner, nous explorerons les merveilles du <b>parc national Sajama</b> et de ses environs, où se dresse le volcan enneigé Sajama (la plus haute montagne de Bolivie, à 6542 mètres d’altitude).</p><p>Il nous faudra 30 minutes pour atteindre la <b>lagune Huayna Kota</b>, où nous nous arrêterons 15 minutes pour observer les flamants roses qui se nourrissent dans cette lagune andine, ainsi que les vigognes. Vous pourrez y prendre quelques photos de ce magnifique paysage.</p><p>Nous poursuivrons ensuite vers les <b>sources chaudes</b>, situées à 40 minutes, où nous nous arrêterons environ une heure : vous aurez le temps de vous baigner et de déjeuner.</p><p>Après le déjeuner, nous roulerons environ une heure jusqu’aux <b>geysers</b> ; en chemin, vous pourrez voir des camélidés andins comme les alpagas et les lamas, ainsi que les sommets jumeaux enneigés « Parinacota » et « Pomerape ». En arrivant aux geysers, nous verrons la vapeur s’échapper des fumerolles, puis nous monterons à pied jusqu’au <b>belvédère de Huallaqueri</b> (4410 m), d’où vous aurez un panorama magnifique sur le parc et le volcan Sajama, et où nous disposerons de 30 minutes pour les photos.</p><p>Nous continuerons vers le <b>Bosque de las Queñuas</b> (la forêt de queñuas), que nous atteindrons en environ 30 minutes. La queñua, sous-espèce endémique de la région, est l’arbre qui pousse à la plus haute altitude au monde. Nous y observerons aussi des camélidés (vigognes, lamas, alpagas). Nous ferons une petite promenade pour admirer la beauté du paysage.</p><p>Nous rentrerons enfin à notre auberge au village de Sajama.</p><aside class=\"note\"><strong class=\"note-tag\">Version Deluxe</strong><p>Vous passerez cette deuxième nuit à l’Ecolodge Tomarapi, dans le village de Tomarapi, au lieu de l’auberge du village de Sajama.</p></aside>"
+      },
+      {
+        "title": "Jour 3 : Sajama - Curahuara de Carangas - La Paz",
+        "html": "<p>Après le petit-déjeuner, à 8 h, nous poursuivrons notre route vers la ville de La Paz. En chemin, nous visiterons l’église coloniale de <b>Curahuara de Carangas</b> (à deux heures de route), considérée comme la « chapelle Sixtine de l’Altiplano » en raison de la qualité des œuvres d’art qu’elle abrite, notamment les peintures qui couvrent ses murs ; plusieurs fresques représentent des scènes bibliques. Nous nous y arrêterons 30 minutes pour prendre quelques photos.</p><p>Nous roulerons ensuite environ 40 minutes jusqu’aux <b>Rocas Volcánicas</b>, des roches de lave siliceuse teintées de rouge par l’oxydation, dont la forme est due à l’érosion du vent. Nous y ferons une pause pour un déjeuner pique-nique.</p><p>En continuant sur la route internationale Patacamaya-Tambo Quemado, nous pourrons observer des constructions rectangulaires en adobe appelées <b>Chullpares de Pataj Chullpa</b>, où l’on trouve des ossements de momies ; on y distingue aussi des restes des vêtements dans lesquels les habitants enterraient leurs morts.</p><p>Nous arriverons enfin vers 16 h à La Paz, où le circuit se termine.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/tours/sajama_volcan-639.webp",
+        "alt": "Volcan Sajama"
+      },
+      {
+        "src": "/assets/img/tours/sajama_chipaya-639.webp",
+        "alt": "Chipaya"
+      },
+      {
+        "src": "/assets/img/tours/sajama_chullpares-639.webp",
+        "alt": "Chullpares"
+      }
+    ],
+    "groups": [
+      {
+        "key": "2",
+        "plans": [
+          {
+            "name": "COMFORT",
+            "note": "Base 2 personnes",
+            "currency": "$",
+            "price": 750,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone",
+              "Tous les repas pendant le circuit, préparés par notre cuisinier ou par un cuisinier local",
+              "Sacs de couchage",
+              "Prise en charge dans n’importe quel hébergement d’Uyuni",
+              "2 nuits dans une auberge à Sajama",
+              "Chambre twin ou double avec salle de bain privée",
+              "Douche chaude dans la chambre",
+              "Internet Starlink dans le véhicule"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Base 2 personnes",
+            "currency": "$",
+            "price": 1250,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone",
+              "Tous les repas pendant le circuit, préparés par notre cuisinier ou par un cuisinier local",
+              "Sacs de couchage",
+              "Prise en charge dans n’importe quel hébergement d’Uyuni",
+              "1 nuit dans une auberge à Sajama",
+              "1 nuit à l’Ecolodge Tomarapi",
+              "Chambre twin ou double avec salle de bain privée",
+              "Douche chaude dans la chambre",
+              "Internet Starlink dans le véhicule"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "3",
+        "plans": [
+          {
+            "name": "COMFORT",
+            "note": "Base 3 personnes",
+            "currency": "$",
+            "price": 550,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone",
+              "Tous les repas pendant le circuit, préparés par notre cuisinier ou par un cuisinier local",
+              "Sacs de couchage",
+              "Prise en charge dans n’importe quel hébergement d’Uyuni",
+              "2 nuits dans une auberge à Sajama",
+              "Chambre triple avec salle de bain privée",
+              "Douche chaude dans la chambre",
+              "Internet Starlink dans le véhicule"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Base 3 personnes",
+            "currency": "$",
+            "price": 900,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone",
+              "Tous les repas pendant le circuit, préparés par notre cuisinier ou par un cuisinier local",
+              "Sacs de couchage",
+              "Prise en charge dans n’importe quel hébergement d’Uyuni",
+              "1 nuit dans une auberge à Sajama",
+              "1 nuit à l’Ecolodge Tomarapi",
+              "Chambre triple avec salle de bain privée",
+              "Douche chaude dans la chambre",
+              "Internet Starlink dans le véhicule"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "COMFORT",
+            "note": "Base 4 personnes",
+            "currency": "$",
+            "price": 450,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone",
+              "Tous les repas pendant le circuit, préparés par notre cuisinier ou par un cuisinier local",
+              "Sacs de couchage",
+              "Prise en charge dans n’importe quel hébergement d’Uyuni",
+              "2 nuits dans une auberge à Sajama",
+              "2 chambres twin ou doubles avec salle de bain privée",
+              "Douche chaude dans la chambre",
+              "Internet Starlink dans le véhicule"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Base 4 personnes",
+            "currency": "$",
+            "price": 900,
+            "period": "Par personne",
+            "features": [
+              "Transport en 4x4",
+              "Départ garanti",
+              "Oxygène pour les urgences",
+              "Chauffeur-guide hispanophone",
+              "Tous les repas pendant le circuit, préparés par notre cuisinier ou par un cuisinier local",
+              "Sacs de couchage",
+              "Prise en charge dans n’importe quel hébergement d’Uyuni",
+              "1 nuit dans une auberge à Sajama",
+              "1 nuit à l’Ecolodge Tomarapi",
+              "2 chambres twin ou doubles avec salle de bain privée",
+              "Douche chaude dans la chambre",
+              "Internet Starlink dans le véhicule"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {
+      "2": "2 PERSONNES",
+      "3": "3 PERSONNES",
+      "4": "4 PERSONNES"
+    },
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {},
+    "extras": [
+      {
+        "title": "NON INCLUS",
+        "html": "<ul><li><strong>Droits d’entrée, USD 30 par personne :</strong> plusieurs droits d’entrée sont à payer pendant le circuit ; pour l’ensemble du voyage, ils s’élèvent au total à environ USD 30. *Vous devez disposer de ce montant en bolivianos.</li><li><strong>Guide anglophone, USD 260 par groupe :</strong> ce tarif vaut pour tout le circuit et pour l’ensemble du groupe ; ce service est entièrement facultatif.</li><li><strong>Utilisation des toilettes publiques</strong>, lorsqu’il y en a. Environ Bs 5 à 7 (USD 1) par passage.</li><li><strong>Pourboires :</strong> entièrement facultatifs, sans montant minimum ni maximum.</li></ul>"
+      },
+      {
+        "title": "À EMPORTER",
+        "html": "<ul><li>Vêtements chauds</li><li>Chaussures confortables</li><li>Crème solaire</li><li>Lunettes de soleil</li><li>Papier toilette</li><li>Serviette de toilette</li><li>Articles de toilette</li></ul>"
+      }
+    ]
+  }
+}

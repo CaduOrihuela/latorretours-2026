@@ -1,0 +1,213 @@
+{
+  "key": "salar-de-uyuni__3-days-uyuni-la-paz-sajama",
+  "path": "/salar-de-uyuni/3-days-uyuni-la-paz-sajama/",
+  "lang": "pt",
+  "type": "tour",
+  "section": "salar",
+  "card": {
+    "title": "Tour de 3 dias de Uyuni a La Paz",
+    "subtitle": "Parque Nacional Sajama",
+    "text": "De Uyuni a La Paz atravessando o salar: o povoado de Chipaya e duas noites no Parque Nacional Sajama.",
+    "image": "/assets/img/tours/sajama-444.jpg"
+  },
+  "tour": {
+    "title": "Tour de 3 dias de Uyuni a La Paz",
+    "subtitle": "Parque Nacional Sajama",
+    "routeImage": null,
+    "routeIntro": "",
+    "itinerary": [
+      {
+        "title": "Dia 1: Uyuni - Garci Mendoza - Chipaya - Sajama",
+        "html": "<p>Sairemos de Uyuni às 7h e atravessaremos o <b>Salar de Uyuni</b> até <b>Garci Mendoza</b>, a cerca de 2 horas. Este é o dia mais longo do tour: a viagem de Uyuni a Sajama leva cerca de 12 horas no total.</p><p>De Garci Mendoza, seguiremos direto para o antigo povoado de <b>Chipaya</b>, onde veremos as casas dessa cultura, que lembram fornos. Faremos aqui uma parada de 30 minutos para tirar fotos.</p><p>Depois, viajaremos cerca de duas horas e 30 minutos até o rio Lauca, onde veremos a <b>lagoa Sakewa</b>, que tem 11 km² e de 20 a 40 cm de profundidade. A maior parte da sua água vem de canais subterrâneos e, por isso, carrega minerais como enxofre e bórax, que a tornam alcalina. Isso faz dela o habitat perfeito para os microrganismos de que se alimentam aves locais como os flamingos. Ficaremos aqui por 30 minutos.</p><p>A segunda parada no rio Lauca serão os <b>Chullpares</b> de culturas milenares; levaremos 20 minutos para chegar a esse local, onde teremos 15 minutos para fotos. Seguindo para o norte, veremos a segunda lagoa, chamada <b>Macaya</b>, com as mesmas características da primeira, mas com uma área de 6 km².</p><p>Por fim, levaremos de 2 a 2,5 horas para chegar ao <strong>povoado de Sajama</strong>, onde passaremos a noite em um hostel.</p><aside class=\"note\"><strong class=\"note-tag\">Todas as versões</strong><p>Se você fizer este tour depois de outro que termina em Uyuni (normalmente chegamos entre 13h e 14h), podemos seguir para Garci Mendoza na mesma tarde e sair de lá na manhã seguinte.</p></aside>"
+      },
+      {
+        "title": "Dia 2: Parque Nacional Sajama",
+        "html": "<p>Após o café da manhã, exploraremos as maravilhas do <b>Parque Nacional Sajama</b> e de seus arredores, onde se ergue o nevado vulcão Sajama (a montanha mais alta da Bolívia, com 6.542 metros acima do nível do mar).</p><p>Levaremos 30 minutos para chegar à <b>lagoa Huayna Kota</b>, onde faremos uma parada de 15 minutos para observar as vicunhas e os flamingos que se alimentam na lagoa andina. Aqui poderemos tirar algumas fotos dessa bela paisagem.</p><p>Continuando a viagem rumo às <b>fontes termais</b>, que ficam a 40 minutos, faremos uma parada de cerca de uma hora, para que você tenha tempo de se banhar e almoçar.</p><p>Após o almoço, viajaremos aproximadamente uma hora até os <b>gêiseres</b>; no caminho, poderemos ver camelídeos andinos, como alpacas e lhamas, e também os nevados gêmeos “Parinacota” e “Pomerape”. Ao chegar aos gêiseres, veremos o vapor das fumarolas e depois caminharemos até o <b>mirante de Huallaqueri</b> (4.410 m), de onde teremos uma vista panorâmica maravilhosa do parque e do vulcão Sajama, com 30 minutos para fotos.</p><p>Continuando a viagem, iremos ao <b>Bosque de las Queñuas</b> (a floresta de queñuas), aonde chegaremos em aproximadamente 30 minutos. A queñua é uma subespécie endêmica da região e a árvore que cresce na maior altitude do mundo. Ali também observaremos camelídeos em seu habitat (vicunhas, lhamas, alpacas). Faremos uma pequena caminhada apreciando a bela paisagem.</p><p>Por fim, retornaremos ao nosso hostel no povoado de Sajama.</p><aside class=\"note\"><strong class=\"note-tag\">Versão Deluxe</strong><p>Você passará esta segunda noite no Ecolodge Tomarapi, no povoado de Tomarapi, em vez do hostel do povoado de Sajama.</p></aside>"
+      },
+      {
+        "title": "Dia 3: Sajama - Curahuara de Carangas - La Paz",
+        "html": "<p>Após o café da manhã, às 8h, continuaremos a viagem rumo à cidade de La Paz. No caminho, visitaremos a igreja colonial de <b>Curahuara de Carangas</b> (levaremos duas horas para chegar), considerada a “Capela Sistina do Altiplano” pela qualidade das obras de arte de seu interior, como as pinturas que cobrem as paredes; vários dos afrescos representam cenas bíblicas. Faremos uma parada de 30 minutos para tirar algumas fotos.</p><p>Em seguida, viajaremos cerca de 40 minutos até as <b>Rocas Volcánicas</b>; essas rochas são formadas por um tipo de lava de sílica com oxidação vermelha, e sua forma se deve à erosão do vento. Aqui faremos uma pausa para um almoço em estilo piquenique.</p><p>Continuando pela estrada internacional Patacamaya-Tambo Quemado, poderemos observar construções retangulares de adobe chamadas <b>Chullpares de Pataj Chullpa</b>, onde há restos ósseos de múmias e também vestígios das roupas com que os habitantes enterravam seus mortos.</p><p>Por fim, chegaremos a La Paz por volta das 16h, onde o tour termina.</p>"
+      }
+    ],
+    "itineraryKind": "toggle",
+    "gallery": [
+      {
+        "src": "/assets/img/tours/sajama_volcan-639.webp",
+        "alt": "Vulcão Sajama"
+      },
+      {
+        "src": "/assets/img/tours/sajama_chipaya-639.webp",
+        "alt": "Chipaya"
+      },
+      {
+        "src": "/assets/img/tours/sajama_chullpares-639.webp",
+        "alt": "Chullpares"
+      }
+    ],
+    "groups": [
+      {
+        "key": "2",
+        "plans": [
+          {
+            "name": "COMFORT",
+            "note": "Preço para 2 pessoas",
+            "currency": "$",
+            "price": 750,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte em 4x4",
+              "Saída garantida",
+              "Oxigênio para emergências",
+              "Motorista-guia que fala espanhol",
+              "Todas as refeições durante o tour, preparadas pelo nosso cozinheiro ou por um cozinheiro local",
+              "Sacos de dormir",
+              "Busca em qualquer hospedagem de Uyuni",
+              "2 noites em um hostel em Sajama",
+              "Quarto duplo ou de casal com banheiro privativo",
+              "Chuveiro quente no quarto",
+              "Internet Starlink no veículo"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Preço para 2 pessoas",
+            "currency": "$",
+            "price": 1250,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte em 4x4",
+              "Saída garantida",
+              "Oxigênio para emergências",
+              "Motorista-guia que fala espanhol",
+              "Todas as refeições durante o tour, preparadas pelo nosso cozinheiro ou por um cozinheiro local",
+              "Sacos de dormir",
+              "Busca em qualquer hospedagem de Uyuni",
+              "1 noite em um hostel em Sajama",
+              "1 noite no Ecolodge Tomarapi",
+              "Quarto duplo ou de casal com banheiro privativo",
+              "Chuveiro quente no quarto",
+              "Internet Starlink no veículo"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "3",
+        "plans": [
+          {
+            "name": "COMFORT",
+            "note": "Preço para 3 pessoas",
+            "currency": "$",
+            "price": 550,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte em 4x4",
+              "Saída garantida",
+              "Oxigênio para emergências",
+              "Motorista-guia que fala espanhol",
+              "Todas as refeições durante o tour, preparadas pelo nosso cozinheiro ou por um cozinheiro local",
+              "Sacos de dormir",
+              "Busca em qualquer hospedagem de Uyuni",
+              "2 noites em um hostel em Sajama",
+              "Quarto triplo com banheiro privativo",
+              "Chuveiro quente no quarto",
+              "Internet Starlink no veículo"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Preço para 3 pessoas",
+            "currency": "$",
+            "price": 900,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte em 4x4",
+              "Saída garantida",
+              "Oxigênio para emergências",
+              "Motorista-guia que fala espanhol",
+              "Todas as refeições durante o tour, preparadas pelo nosso cozinheiro ou por um cozinheiro local",
+              "Sacos de dormir",
+              "Busca em qualquer hospedagem de Uyuni",
+              "1 noite em um hostel em Sajama",
+              "1 noite no Ecolodge Tomarapi",
+              "Quarto triplo com banheiro privativo",
+              "Chuveiro quente no quarto",
+              "Internet Starlink no veículo"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "4",
+        "plans": [
+          {
+            "name": "COMFORT",
+            "note": "Preço para 4 pessoas",
+            "currency": "$",
+            "price": 450,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte em 4x4",
+              "Saída garantida",
+              "Oxigênio para emergências",
+              "Motorista-guia que fala espanhol",
+              "Todas as refeições durante o tour, preparadas pelo nosso cozinheiro ou por um cozinheiro local",
+              "Sacos de dormir",
+              "Busca em qualquer hospedagem de Uyuni",
+              "2 noites em um hostel em Sajama",
+              "2 quartos duplos ou de casal com banheiro privativo",
+              "Chuveiro quente no quarto",
+              "Internet Starlink no veículo"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "Preço para 4 pessoas",
+            "currency": "$",
+            "price": 900,
+            "period": "Por pessoa",
+            "features": [
+              "Transporte em 4x4",
+              "Saída garantida",
+              "Oxigênio para emergências",
+              "Motorista-guia que fala espanhol",
+              "Todas as refeições durante o tour, preparadas pelo nosso cozinheiro ou por um cozinheiro local",
+              "Sacos de dormir",
+              "Busca em qualquer hospedagem de Uyuni",
+              "1 noite em um hostel em Sajama",
+              "1 noite no Ecolodge Tomarapi",
+              "2 quartos duplos ou de casal com banheiro privativo",
+              "Chuveiro quente no quarto",
+              "Internet Starlink no veículo"
+            ],
+            "ribbon": ""
+          }
+        ]
+      }
+    ],
+    "groupLabels": {
+      "2": "2 PESSOAS",
+      "3": "3 PESSOAS",
+      "4": "4 PESSOAS"
+    },
+    "modeLabels": {},
+    "sharedIntro": "",
+    "privateIntro": "",
+    "book": {},
+    "extras": [
+      {
+        "title": "NÃO INCLUÍDO",
+        "html": "<ul><li><strong>Ingressos, USD 30 por pessoa:</strong> há vários ingressos a pagar durante o tour; no total, para toda a viagem, são cerca de USD 30. *Você precisa levar esse valor em bolivianos.</li><li><strong>Guia em inglês, USD 260 por grupo:</strong> este valor é para toda a viagem e para o grupo inteiro, e o serviço é totalmente opcional.</li><li><strong>Uso de banheiros públicos</strong>, quando disponíveis. Cerca de Bs 5-7 (USD 1) por uso.</li><li><strong>Gorjetas,</strong> totalmente opcionais; não há valor mínimo nem máximo.</li></ul>"
+      },
+      {
+        "title": "O QUE LEVAR",
+        "html": "<ul><li>Roupas quentes</li><li>Calçados confortáveis</li><li>Protetor solar</li><li>Óculos de sol</li><li>Papel higiênico</li><li>Toalha</li><li>Produtos de higiene pessoal</li></ul>"
+      }
+    ]
+  }
+}
