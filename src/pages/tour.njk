@@ -15,6 +15,7 @@ layout: base.njk
 {#- Textos nuevos: mientras un idioma no tenga el suyo, usa el inglés. -#}
 {%- set onRequestText = T.onRequestText or ui.en.tour.onRequestText -%}
 {%- set mapKey = T.mapKey or ui.en.tour.mapKey -%}
+{%- set mapNames = T.mapNames or ui.en.tour.mapNames -%}
 {%- set dayHint = T.dayHint or ui.en.tour.dayHint -%}
 {#- Tours de un solo día (Tupiza): cada bloque del itinerario es una opción, no un día. -#}
 {%- set optionCards = tour.section == 'tupiza' -%}
@@ -68,7 +69,7 @@ layout: base.njk
       {%- if tour.map %}
       {#- Mapa de ruta (route-map.js): el mapa y la clave de íconos. Queda oculto hasta que el mapa carga; si no carga,
           se ve la imagen de ruta de abajo. #}
-      <div class="map-box" data-route-map data-key="{{ tour.key }}" data-tiles="{{ site.mapTiles.url }}" data-credit="{{ site.mapTiles.credit }}" data-credit-url="{{ site.mapTiles.creditUrl }}">
+      <div class="map-box" data-route-map data-key="{{ tour.key }}" data-tiles="{{ site.mapTiles.url }}" data-credit="{{ site.mapTiles.credit }}" data-credit-url="{{ site.mapTiles.creditUrl }}" data-names-hide="{{ mapNames.hide }}" data-names-show="{{ mapNames.show }}">
         <div class="map" id="route-map" aria-label="{{ T.map }}"></div>
         <ul class="map-key">
           {%- for k in tour.map.types %}

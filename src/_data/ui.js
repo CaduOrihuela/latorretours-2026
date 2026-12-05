@@ -76,6 +76,8 @@ export default {
       close: 'Close', prev: 'Previous photo', next: 'Next photo',
       // Mapa de ruta: qué significa cada ícono (va bajo el mapa y al tocar una parada).
       mapKey: { start: 'Start and end', sleep: 'Overnight stop', summit: 'Summit', town: 'Town on the way', stop: 'Stop' },
+      // Botón del mapa de ruta que oculta o vuelve a mostrar los nombres de las paradas.
+      mapNames: { hide: 'Hide names', show: 'Show names' },
       // Tour sin precios cargados todavía: onRequest va donde iría el precio y onRequestText en la caja de precios.
       onRequest: 'Price on request', onRequestText: 'Tell us your travel dates and how many people are in your group, and we will send you the price on WhatsApp.',
     },
@@ -220,6 +222,7 @@ export default {
       optionHint: { swipe: 'Desliza para ver todas las opciones y toca una para ver su ruta con más detalle en el mapa de arriba.', click: 'Haz clic en una opción para ver su ruta con más detalle en el mapa de arriba.' },
       bookMode: { shared: 'Reservar este tour compartido', private: 'Reservar este tour privado' }, onThisPage: 'En esta página',
       mapKey: { start: 'Inicio y fin', sleep: 'Lugar donde se duerme', summit: 'Cumbre', town: 'Pueblo de paso', stop: 'Parada' },
+      mapNames: { hide: 'Ocultar nombres', show: 'Mostrar nombres' },
       onRequest: 'Precio a consultar', onRequestText: 'Cuéntanos tus fechas de viaje y cuántas personas son, y te enviamos el precio por WhatsApp.',
       meet: 'Punto de encuentro', timeIn: '{t} en {p}', or: 'o', arriveIn: 'Llegada a {p}', endsIn: 'Termina en', distance: 'Distancia total',
       dayStart: 'Salida {t}', maxAlt: 'Altura máx. {a}', night: 'Noche en {p}', nightNear: 'Noche cerca de {p}', arriveAt: 'Llegada a {p} {t}',
@@ -354,6 +357,7 @@ export default {
       optionHint: { swipe: 'Deslize para ver todas as opções e toque em uma para ver a rota com mais detalhes no mapa acima.', click: 'Clique em uma opção para ver a rota com mais detalhes no mapa acima.' },
       bookMode: { shared: 'Reservar este tour compartilhado', private: 'Reservar este tour privativo' }, onThisPage: 'Nesta página',
       mapKey: { start: 'Início e fim', sleep: 'Local de pernoite', summit: 'Cume', town: 'Vilarejo no caminho', stop: 'Parada' },
+      mapNames: { hide: 'Ocultar nomes', show: 'Mostrar nomes' },
       onRequest: 'Preço sob consulta', onRequestText: 'Conte-nos as datas da viagem e quantas pessoas são, e enviaremos o preço pelo WhatsApp.',
       meet: 'Ponto de encontro', timeIn: '{t} em {p}', or: 'ou', arriveIn: 'Chegada a {p}', endsIn: 'Termina em', distance: 'Distância total',
       dayStart: 'Saída {t}', maxAlt: 'Altitude máx. {a}', night: 'Noite em {p}', nightNear: 'Noite perto de {p}', arriveAt: 'Chegada a {p} {t}',
@@ -488,6 +492,7 @@ export default {
       optionHint: { swipe: 'Faites défiler pour voir toutes les options et touchez-en une pour voir son parcours plus en détail sur la carte ci-dessus.', click: 'Cliquez sur une option pour voir son parcours plus en détail sur la carte ci-dessus.' },
       bookMode: { shared: 'Réserver ce circuit partagé', private: 'Réserver ce circuit privé' }, onThisPage: 'Sur cette page',
       mapKey: { start: 'Départ et arrivée', sleep: 'Étape pour la nuit', summit: 'Sommet', town: 'Village sur la route', stop: 'Arrêt' },
+      mapNames: { hide: 'Masquer les noms', show: 'Afficher les noms' },
       onRequest: 'Prix sur demande', onRequestText: 'Indiquez-nous vos dates de voyage et le nombre de personnes, et nous vous enverrons le prix sur WhatsApp.',
       meet: 'Point de rendez-vous', timeIn: '{t} à {p}', or: 'ou', arriveIn: 'Arrivée à {p}', endsIn: 'Fin du circuit', distance: 'Distance totale',
       dayStart: 'Départ {t}', maxAlt: 'Altitude max. {a}', night: 'Nuit à {p}', nightNear: 'Nuit près de {p}', arriveAt: 'Arrivée à {p} {t}',
@@ -622,6 +627,7 @@ export default {
       optionHint: { swipe: 'Scorri per vedere tutte le opzioni e toccane una per vedere il percorso più in dettaglio sulla mappa qui sopra.', click: 'Clicca su un’opzione per vedere il percorso più in dettaglio sulla mappa qui sopra.' },
       bookMode: { shared: 'Prenota questo tour condiviso', private: 'Prenota questo tour privato' }, onThisPage: 'In questa pagina',
       mapKey: { start: 'Partenza e arrivo', sleep: 'Tappa per la notte', summit: 'Vetta', town: 'Paese lungo il percorso', stop: 'Tappa' },
+      mapNames: { hide: 'Nascondi i nomi', show: 'Mostra i nomi' },
       onRequest: 'Prezzo su richiesta', onRequestText: 'Indicaci le date del viaggio e quante persone siete: ti invieremo il prezzo su WhatsApp.',
       meet: 'Punto d’incontro', timeIn: '{t} a {p}', or: 'o', arriveIn: 'Arrivo a {p}', endsIn: 'Termina a', distance: 'Distanza totale',
       dayStart: 'Partenza {t}', maxAlt: 'Altitudine max {a}', night: 'Notte a {p}', nightNear: 'Notte vicino a {p}', arriveAt: 'Arrivo a {p} {t}',

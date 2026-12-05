@@ -604,6 +604,12 @@ body.lb-open { overflow: hidden; }
 .map-name--sleep { background: #F28C00; color: #fff; font: 700 11px/1.2 var(--head); letter-spacing: .05em; text-transform: uppercase; padding: 3px 7px; box-shadow: none; }
 .map-name--start { font: 800 14px/1.1 var(--head); letter-spacing: .03em; text-transform: uppercase; color: var(--dark); padding: 3px 8px; }
 .map-name[hidden] { display: none; }
+/* Botón sobre el mapa (arriba a la derecha) para ocultar o mostrar los nombres de las paradas. */
+/* Fondo azul oscuro de la marca y letra blanca, para que se distinga de los nombres (blancos) y del mapa (pedido del dueño). */
+.map-names-btn { font: 600 12px/1 var(--body); color: #fff; background: var(--dark); border: 1px solid var(--dark); border-radius: 6px; box-shadow: 0 1px 4px rgba(0, 0, 0, .35); padding: 10px 12px; cursor: pointer; }
+.map-names-btn:hover { background: var(--dark-2); border-color: var(--dark-2); }
+.map-names-btn:focus-visible { outline: 2px solid var(--sun); outline-offset: 2px; }
+.map-box.names-off .leaflet-names-pane { display: none; }
 /* Al tocar una parada: su nombre y qué es. */
 .map .leaflet-popup-content-wrapper { border-radius: 12px; }
 .map .leaflet-popup-content { margin: 10px 14px; font: 14px/1.4 var(--body); }
