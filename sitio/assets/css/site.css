@@ -248,11 +248,13 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
 
 /* Portada */
 .hero { position: relative; min-height: 520px; display: flex; align-items: flex-end; color: #fff; background: var(--dark); }
-/* La foto es panorámica: en teléfono solo cabe una franja, y se elige la del sol y el cactus grande. */
-.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 88% center; }
+/* La foto es panorámica: en teléfono solo cabe una franja. Va corrida hacia el centro, para que se vean cactus y salar
+   y del sol quede solo el resplandor a la derecha (pedido del dueño; antes mostraba el sol y el cactus grande). */
+.hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 64% center; }
 @media (min-width: 760px) { .hero-img { object-position: center; } }
-/* Velo oscuro para que el texto se lea. En teléfono va de arriba abajo; en pantallas anchas, de izquierda (texto) a derecha (foto limpia). */
-.hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 40, 50, .3) 0%, rgba(20, 40, 50, .66) 34%, rgba(20, 40, 50, .86) 100%); }
+/* Velo oscuro para que el texto se lea. En teléfono va de arriba abajo; en pantallas anchas, de izquierda (texto) a derecha (foto limpia).
+   Es suave a propósito: el dueño pidió que se vea más la foto. Arriba queda lo justo para leer el menú. */
+.hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 40, 50, .34) 0%, rgba(20, 40, 50, .2) 26%, rgba(20, 40, 50, .4) 58%, rgba(20, 40, 50, .62) 100%); }
 .hero-in { position: relative; z-index: 1; padding-top: 40px; padding-bottom: 26px; }
 /* En la portada el banner empieza desde arriba del todo, por debajo del menú transparente. */
 .js .k-home .hero { margin-top: calc(-1 * var(--hdr)); min-height: calc(520px + var(--hdr)); }
@@ -260,12 +262,6 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
 .hero h1 { color: #fff; font-size: 2rem; max-width: 15em; text-shadow: 0 1px 14px rgba(10, 25, 32, .45); }
 .hero .lead { color: rgba(255, 255, 255, .95); max-width: 36em; text-shadow: 0 1px 10px rgba(10, 25, 32, .5); }
 .hero .rating { color: #fff; font-weight: 500; font-size: .95rem; }
-/* Cajitas del banner: un dato grande y, debajo, lo que significa. */
-.hero-stats { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; padding: 0; margin: 18px 0 0; }
-.hero-stats li { min-width: 128px; background: rgba(255, 255, 255, .95); border-radius: 12px; padding: 9px 16px 10px; text-align: center; box-shadow: 0 6px 18px rgba(0, 0, 0, .18); }
-.hero-stats strong { display: block; font: 800 1.4rem/1.2 var(--head); color: var(--dark); }
-.hero-stats span { font-size: .8rem; color: var(--muted); }
-.hero-stats .stars { font-size: .8em; color: var(--star); margin-right: 2px; }
 .eyebrow { font: 600 .78rem var(--body); letter-spacing: .08em; text-transform: uppercase; color: #bfe8e2; margin-bottom: 10px; }
 /* Línea pequeña dentro del título del banner: dice qué vendemos; debajo va el eslogan en grande. */
 .hero h1 .eyebrow { display: block; font-size: .85rem; line-height: 1.4; }
@@ -295,7 +291,9 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
   .start-row:not([open]):hover { transform: translateY(-2px); border-left-color: var(--sun); box-shadow: 0 10px 24px rgba(20, 40, 50, .14); }
 }
 .start-in { padding: 4px 16px 18px; border-top: 1px solid var(--line); }
-.start-in h3 { font-size: 1.1rem; margin: 16px 0 12px; }
+/* El título "Why start in…" va en verde azulado oscuro y con aire debajo, para que no se confunda con los subtítulos
+   de cada razón, que son del mismo tamaño y van en azul petróleo (pedido del dueño, sobre todo por el teléfono). */
+.start-in h3 { font-size: 1.1rem; color: var(--teal-dark); margin: 18px 0 22px; }
 .start-grid { display: grid; gap: 14px; margin-bottom: 18px; }
 .start-grid h4 { font: 700 1rem/1.25 var(--head); color: var(--dark); margin: 0; }
 .start-grid p { margin: 3px 0 0; color: var(--muted); font-size: .93rem; }
@@ -312,21 +310,21 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
   .start-grid div { padding-top: 12px; border-top: 3px solid var(--teal); }
   .hero { min-height: 620px; }
   .js .k-home .hero { min-height: calc(620px + var(--hdr)); }
-  .hero::after { background: linear-gradient(90deg, rgba(20, 40, 50, .8) 0%, rgba(20, 40, 50, .58) 42%, rgba(20, 40, 50, .1) 78%, rgba(20, 40, 50, 0) 100%), linear-gradient(180deg, rgba(20, 40, 50, 0) 60%, rgba(20, 40, 50, .4) 100%); }
+  .hero::after { background: linear-gradient(90deg, rgba(20, 40, 50, .5) 0%, rgba(20, 40, 50, .32) 42%, rgba(20, 40, 50, .04) 78%, rgba(20, 40, 50, 0) 100%), linear-gradient(180deg, rgba(20, 40, 50, .26) 0%, rgba(20, 40, 50, 0) 22%, rgba(20, 40, 50, 0) 62%, rgba(20, 40, 50, .26) 100%); }
   .hero h1 { font-size: 3.1rem; }
   .hero-in { padding-bottom: 56px; }
 }
 
-/* Franja de respiro entre dos filas de tarjetas: una frase centrada sobre una foto a todo el ancho y el botón de WhatsApp. */
+/* Franja de respiro entre dos filas de tarjetas: una frase centrada sobre una foto a todo el ancho, sin botón. */
 .pause { position: relative; display: flex; align-items: center; min-height: 340px; padding: 48px 0; overflow: hidden; background: var(--dark); color: #fff; text-align: center; }
 .pause-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 .pause::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 40, 50, .5), rgba(20, 40, 50, .72)); }
 .pause-in { position: relative; z-index: 1; }
 /* text-wrap: balance reparte la frase en líneas parejas (en pantallas anchas, una oración por línea). */
-.pause h2 { max-width: 20em; margin: 0 auto 22px; color: #fff; font-size: 1.7rem; text-wrap: balance; text-shadow: 0 1px 14px rgba(10, 25, 32, .5); }
+.pause h2 { max-width: 20em; margin: 0 auto; color: #fff; font-size: 1.7rem; text-wrap: balance; text-shadow: 0 1px 14px rgba(10, 25, 32, .5); }
 @media (min-width: 760px) {
   .pause { min-height: 430px; padding: 72px 0; }
-  .pause h2 { font-size: 2.5rem; margin-bottom: 28px; }
+  .pause h2 { font-size: 2.5rem; }
 }
 
 /* Tarjetas destacadas (rutas clásicas y "More with us") */
