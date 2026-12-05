@@ -563,12 +563,13 @@ const BOLIVIA = {
   daysMin: boliviaDays[0], daysMax: boliviaDays[boliviaDays.length - 1], image: '/assets/img/wp/laguna_colorada_2-444.jpg',
 };
 
-// Rutas clásicas de la portada, una por punto de partida. Cada una lleva una foto distinta de las que ya usan las tarjetas de origen.
+// Rutas clásicas de la portada, una por punto de partida. Cada una lleva la misma foto que la tarjeta de ese tour
+// en la página del Salar de Uyuni, para que se reconozca como el mismo tour (pedido del dueño).
 const CLASSICS = [
-  ['/salar-de-uyuni/4-days-tupiza-uyuni/', 'laguna_honda-639.webp'],
-  ['/salar-de-uyuni/3-days-uyuni-uyuni/', 'crazy_photo_salar_4-639.webp'],
-  ['/salar-de-uyuni/3-days-san-pedro-uyuni/', 'aguas_termales-639.webp'],
-].map(([path, img]) => ({ tour: tours.find((t) => t.path === path), image: '/assets/img/wp/' + img }));
+  '/salar-de-uyuni/4-days-tupiza-uyuni/',
+  '/salar-de-uyuni/3-days-uyuni-uyuni/',
+  '/salar-de-uyuni/3-days-san-pedro-uyuni/',
+].map((path) => { const tour = tours.find((t) => t.path === path); return { tour, image: tour.image }; });
 
 const homePages = CODES.map((lang) => page(lang, '/', ui[lang].home.title, ui[lang].home.desc, { kind: 'home', star, classics: CLASSICS, origins: ORIGINS, bolivia: BOLIVIA }));
 const salarPages = CODES.map((lang) => page(lang, '/salar-de-uyuni/', ui[lang].salar.title, ui[lang].salar.desc, { kind: 'salar', origins: ORIGINS, total: bySection('salar').length }));

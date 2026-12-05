@@ -15,13 +15,7 @@ layout: base.njk
   <div class="wrap hero-in">
     <h1>{% if H.h1Top %}<span class="eyebrow">{{ H.h1Top }}</span> {% endif %}{{ H.h1 }}</h1>
     <p class="lead">{{ H.lead }}</p>
-    {#- Cajitas: año de inicio y nota. Mientras un idioma no tenga sus textos, usa el inglés. #}
-    {%- set S = H.stats or ui.en.home.stats %}
-    <ul class="hero-stats">
-      <li><strong>{{ site.since }}</strong><span>{{ S.since }}</span></li>
-      <li><strong><span class="stars" aria-hidden="true">★</span>{{ site.rating.value | dec(p.lang) }}/5</strong><span>{{ site.rating.count | num(p.lang) }} {{ S.reviews }}</span></li>
-    </ul>
-    {#- El botón baja a "elige tu punto de partida". Mientras un idioma no tenga su texto, usa "Ver tours". #}
+    {#- Sin cajitas de datos (año de inicio y nota): el dueño pidió quitarlas. El botón baja a "elige tu punto de partida". Mientras un idioma no tenga su texto, usa "Ver tours". #}
     <p class="hero-cta"><a class="btn" href="#start">{{ H.cta or t.c.seeTours }}</a></p>
   </div>
 </section>
@@ -77,14 +71,13 @@ layout: base.njk
   </div>
 </section>
 
-{#- Franja de respiro entre las dos filas de tarjetas: una frase sobre una foto a todo el ancho y el botón de WhatsApp.
+{#- Franja de respiro entre las dos filas de tarjetas: una frase sobre una foto a todo el ancho, sin botón (el dueño pidió quitar el de WhatsApp).
     Solo sale en los idiomas que ya tienen la frase. #}
 {%- if H.pause %}
 <section class="pause">
   <img class="pause-img" src="/assets/img/hero-salar.jpg" alt="" loading="lazy" width="1280" height="720">
   <div class="wrap pause-in">
     <h2>{{ H.pause.title }}</h2>
-    <a class="btn btn-wa" href="{{ t.wa.generic | wa }}">{{ t.wa.label }}</a>
   </div>
 </section>
 {%- endif %}

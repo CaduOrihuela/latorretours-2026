@@ -76,10 +76,11 @@
   <div class="wrap">
     {#- Tres filas centradas: marca, submenú (en otro color) e íconos. Debajo, la línea legal. #}
     <div class="ftr-brand">
-      <strong>La Torre Tours</strong>
+      {#- En el pie el nombre va como en el logo: "Torre Tours" (pedido del dueño). #}
+      <strong>Torre Tours</strong>
       <p>{{ t.foot.tagline }}</p>
     </div>
-    <nav class="ftr-links" aria-label="La Torre Tours">
+    <nav class="ftr-links" aria-label="Torre Tours">
       <a href="{{ '/contact-us/' | loc(p.lang) }}">{{ t.nav.contact }}</a>
       <a href="{{ '/faqs/' | loc(p.lang) }}">{{ t.nav.plan }}</a>
       <a href="{{ '/terms-and-conditions/' | loc(p.lang) }}">{{ t.nav.terms }}</a>
@@ -95,7 +96,7 @@
       {%- endif %}
       {%- endfor %}
     </div>
-    <p class="ftr-copy">© {{ year }} La Torre Tours - {{ t.foot.rights }}</p>
+    <p class="ftr-copy">© {{ year }} Torre Tours - {{ t.foot.rights }}</p>
   </div>
 </footer>
 
