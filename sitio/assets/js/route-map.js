@@ -102,6 +102,23 @@
       return { block: s.block, casing, line, w, plane };
     });
 
+    // Centro de la ruta: el promedio de sus tramos según su largo. "Afuera" es el lado contrario a este punto.
+    const midLL = (() => {
+      let x = 0;
+      let y = 0;
+      let len = 0;
+      data.segments.forEach((sg) => sg.lines.forEach((ln) => ln.forEach((ll, i) => {
+        if (!i) return;
+        const a = map.project(ln[i - 1], 8);
+        const b = map.project(ll, 8);
+        const d = a.distanceTo(b);
+        x += ((a.x + b.x) / 2) * d;
+        y += ((a.y + b.y) / 2) * d;
+        len += d;
+      })));
+      return len ? map.unproject([x / len, y / len], 8) : L.latLng(data.stops[0].ll);
+    })();
+
     // Paradas y sus nombres. Los nombres van en una capa propia, por encima de las paradas.
     map.createPane('names').style.zIndex = 620;
     const namesPane = map.getPane('names');
@@ -119,60 +136,184 @@
       return { ...s, size, marker, name };
     }).sort((a, b) => (ORDER[a.type] || 0) - (ORDER[b.type] || 0));
 
+    // Botón para ocultar los nombres (pedido del dueño, 2026-12-04): algunos son largos y, con muchos, tapan la ruta.
+    // El mapa empieza siempre con los nombres a la vista. Con ellos ocultos, tocar una parada sigue mostrando el suyo.
+    // Los textos del botón vienen de la página (tour.njk), en el idioma de la ficha.
+    let namesOn = true;
+    const label = { hide: box.dataset.namesHide || 'Hide names', show: box.dataset.namesShow || 'Show names' };
+    const NamesButton = L.Control.extend({
+      options: { position: 'topright' },
+      onAdd() {
+        const b = L.DomUtil.create('button', 'map-names-btn');
+        b.type = 'button';
+        b.textContent = label.hide;
+        L.DomEvent.disableClickPropagation(b);
+        L.DomEvent.on(b, 'click', () => {
+          namesOn = !namesOn;
+          box.classList.toggle('names-off', !namesOn);
+          b.textContent = namesOn ? label.hide : label.show;
+          if (namesOn) placeNames(); // mientras estaban ocultos no se recolocaron
+        });
+        return b;
+      },
+    });
+    map.addControl(new NamesButton());
+
+    // Lado de afuera de cada parada (pedido del dueño, 2026-12-04: los nombres van del lado externo del recorrido).
+    // Es el costado de la ruta, al pasar por la parada, que mira en sentido contrario al centro del recorrido: en un
+    // tramo que baja por el oeste, la izquierda; en uno que cruza por el sur, abajo. Una parada apartada de la línea
+    // mira hacia donde se aleja de ella. Donde la ruta no tiene una dirección clara (un cruce, una curva cerrada) o el
+    // centro queda justo en la prolongación del tramo (los extremos), vale la dirección contraria al centro.
+    // proj: de coordenadas a puntos del mapa. Devuelve también los puntos de la ruta (uno cada 7 px) y el centro.
+    const outside = (proj) => {
+      const route = [];
+      data.segments.forEach((sg) => sg.lines.forEach((ln) => ln.forEach((ll, i) => {
+        if (!i) return;
+        const a = proj(ln[i - 1]);
+        const b = proj(ll);
+        const n = Math.max(1, Math.ceil(a.distanceTo(b) / 7));
+        for (let k = 0; k <= n; k++) route.push({ x: a.x + ((b.x - a.x) * k) / n, y: a.y + ((b.y - a.y) * k) / n });
+      })));
+      const mid = proj(midLL);
+      const out = new Map();
+      stops.forEach((s) => {
+        const p = proj(s.ll);
+        const away = { x: p.x - mid.x, y: p.y - mid.y };
+        let ang = Math.atan2(away.y, away.x);
+        const local = route.filter((q) => Math.abs(q.x - p.x) < 45 && Math.abs(q.y - p.y) < 45);
+        if (local.length < 4) {
+          let near = null;
+          let best = Infinity;
+          route.forEach((q) => { const d = (q.x - p.x) ** 2 + (q.y - p.y) ** 2; if (d < best) { best = d; near = q; } });
+          if (near && best > 64) ang = Math.atan2(p.y - near.y, p.x - near.x);
+        } else {
+          // Dirección de la ruta junto a la parada: el eje en que más se reparten sus puntos cercanos.
+          const mx = local.reduce((t, q) => t + q.x, 0) / local.length;
+          const my = local.reduce((t, q) => t + q.y, 0) / local.length;
+          let xx = 0;
+          let xy = 0;
+          let yy = 0;
+          local.forEach((q) => { xx += (q.x - mx) ** 2; xy += (q.x - mx) * (q.y - my); yy += (q.y - my) ** 2; });
+          const th = 0.5 * Math.atan2(2 * xy, xx - yy);
+          const spread = Math.sqrt(Math.max(0, ((xx + yy) / 2) ** 2 - (xx * yy - xy * xy)));
+          const straight = (xx + yy) / 2 + spread > 0 && ((xx + yy) / 2 - spread) / ((xx + yy) / 2 + spread) < 0.35;
+          const nx = -Math.sin(th);
+          const ny = Math.cos(th);
+          const side = (away.x * nx + away.y * ny) / (Math.hypot(away.x, away.y) || 1);
+          if (straight && Math.abs(side) >= 0.25) ang = Math.atan2(ny * Math.sign(side), nx * Math.sign(side));
+        }
+        out.set(s, ang);
+      });
+      return { route, mid, out };
+    };
+
     // Coloca cada nombre junto a su parada: prueba ocho lados y se queda con el que menos tapa (otros nombres,
-    // otras paradas y la ruta). Un nombre que no cabe sin encimarse o sin salirse del mapa se oculta:
-    // la parada sigue a la vista y al tocarla aparece su nombre.
+    // otras paradas y la ruta). Entre los lados libres prefiere el de afuera del recorrido (outside, arriba), para que
+    // los nombres no llenen el interior ni tapen la línea.
+    // Un nombre que no cabe sin encimarse o sin salirse del mapa se oculta: la parada sigue a la vista y al tocarla
+    // aparece su nombre.
+    // Los pesos se probaron en ocho mapas (4 días, Full Lípez, 3 días, Licancabur, 18 días, Sajama, jeep y city tour), en
+    // pantalla ancha y de teléfono: con estos quedan más nombres afuera, menos ocultos y menos ruta tapada que antes.
+    const OUTSIDE = 10;  // costo por cada 45° que un lado se aparta del de afuera (el de adentro cuesta 40)
+    const ROUTE = 35;    // costo por cada punto de la ruta que el nombre taparía: antes adentro que encima de la línea
+    const FAR = 10;      // segunda vuelta de lados, estos píxeles más lejos de la parada
+    const HALF = 3;      // lo que cuesta un lado a medio paso: se prefiere el nombre centrado en su costado
+    const PASSES = 3;    // intentos de acomodo (ver abajo)
+    const BLOCKED = 400; // un lado que dejaría el nombre oculto solo se elige si no hay otro
+    const Q = Math.PI / 4;
+    const turn = (a, b) => Math.abs(Math.atan2(Math.sin(a - b), Math.cos(a - b)));
     const overlap = (a, b) => Math.max(0, Math.min(a.x2, b.x2) - Math.max(a.x1, b.x1)) * Math.max(0, Math.min(a.y2, b.y2) - Math.max(a.y1, b.y1));
     function placeNames() {
-      if (gone) return;
+      if (gone || !namesOn) return;
       const pt = (ll) => map.latLngToLayerPoint(ll);
       const size = map.getSize();
       const nw = map.containerPointToLayerPoint([0, 0]);
       const se = map.containerPointToLayerPoint([size.x, size.y]);
       const icons = stops.map((s) => { const p = pt(s.ll); const r = s.size / 2 + 1; return { s, x1: p.x - r, y1: p.y - r, x2: p.x + r, y2: p.y + r }; });
-      const route = [];
-      data.segments.forEach((sg) => sg.lines.forEach((ln) => ln.forEach((ll, i) => {
-        if (!i) return;
-        const a = pt(ln[i - 1]);
-        const b = pt(ll);
-        const n = Math.max(1, Math.ceil(a.distanceTo(b) / 7));
-        for (let k = 0; k <= n; k++) route.push({ x: a.x + ((b.x - a.x) * k) / n, y: a.y + ((b.y - a.y) * k) / n });
-      })));
-      // Los botones de zoom y el crédito del fondo también ocupan sitio: ningún nombre se pone encima.
+      const { route, out: outOf } = outside(pt);
+      // Los botones del mapa (zoom, ocultar nombres) y el crédito del fondo también ocupan sitio: ningún nombre se pone encima.
       const frame = el.getBoundingClientRect();
-      const placed = [...el.querySelectorAll('.leaflet-control')].map((c) => {
+      const controls = [...el.querySelectorAll('.leaflet-control')].map((c) => {
         const r = c.getBoundingClientRect();
         const a = map.containerPointToLayerPoint([r.left - frame.left - 3, r.top - frame.top - 3]);
         const b = map.containerPointToLayerPoint([r.right - frame.left + 3, r.bottom - frame.top + 3]);
         return { x1: a.x, y1: a.y, x2: b.x, y2: b.y };
       });
       stops.forEach((s) => { s.name.hidden = false; }); // un nombre oculto mide cero: hay que mostrarlo antes de medirlo
+      // Lados posibles de cada nombre. Una parada que quedó fuera de la vista no lleva nombre.
+      // Cada lado lleva su ángulo visto desde la parada (0 = derecha, 90° = abajo), para compararlo con el de afuera.
+      // Son dieciséis: los ocho de siempre (centrado a cada costado, arriba, abajo y las cuatro esquinas) y ocho a medio
+      // paso (a un costado pero subido o bajado; arriba o abajo pero corrido), para que un nombre entre en el hueco que
+      // dejan otros dos (pedido del dueño, 2026-12-04: Laguna Colorada a la izquierda, bajo Árbol de Piedra).
+      // Se prueban pegados a la parada y también un poco más lejos (FAR): así un nombre que quedaría encimado por un
+      // par de píxeles encuentra sitio en vez de ocultarse.
+      const todo = [];
       stops.forEach((s) => {
         const p = pt(s.ll);
-        // Una parada que quedó fuera de la vista no lleva nombre.
         if (p.x < nw.x || p.x > se.x || p.y < nw.y || p.y > se.y) { s.name.hidden = true; return; }
         const w = s.name.offsetWidth;
         const h = s.name.offsetHeight;
-        const g = s.size / 2 + 5;
-        const k = g * 0.72;
-        const tries = [[p.x + g, p.y - h / 2], [p.x - g - w, p.y - h / 2], [p.x - w / 2, p.y - g - h], [p.x - w / 2, p.y + g],
-          [p.x + k, p.y - k - h], [p.x + k, p.y + k], [p.x - k - w, p.y - k - h], [p.x - k - w, p.y + k]];
-        let best = null;
-        let bestCost = Infinity;
-        tries.forEach(([x, y], i) => {
-          const r = { x1: x, y1: y, x2: x + w, y2: y + h };
-          let cost = i * 0.5; // a igualdad, se prefiere la derecha
-          placed.forEach((q) => { cost += overlap(r, q) * 4; });
-          icons.forEach((q) => { if (q.s !== s) cost += overlap(r, q) * 3; });
-          route.forEach((q) => { if (q.x > r.x1 - 2 && q.x < r.x2 + 2 && q.y > r.y1 - 2 && q.y < r.y2 + 2) cost += 14; });
-          cost += (Math.max(0, nw.x + 4 - r.x1) + Math.max(0, r.x2 - se.x + 4) + Math.max(0, nw.y + 4 - r.y1) + Math.max(0, r.y2 - se.y + 4)) * 40;
-          if (cost < bestCost) { bestCost = cost; best = r; }
+        s.w = w; // el encuadre (fit) usa este ancho para saber si el nombre cabe del lado de afuera
+        const out = outOf.get(s);
+        const reach = s.size / 2 + 5 + FAR + 4;
+        const near = route.filter((q) => Math.abs(q.x - p.x) < w + reach && Math.abs(q.y - p.y) < h + reach);
+        const tries = [];
+        [0, FAR].forEach((far) => {
+          const g = s.size / 2 + 5 + far;
+          const k = g * 0.72;
+          [[p.x + g, p.y - h / 2, 0], [p.x - g - w, p.y - h / 2, 4 * Q], [p.x - w / 2, p.y - g - h, -2 * Q], [p.x - w / 2, p.y + g, 2 * Q],
+            [p.x + k, p.y - k - h, -Q], [p.x + k, p.y + k, Q], [p.x - k - w, p.y - k - h, -3 * Q], [p.x - k - w, p.y + k, 3 * Q],
+            [p.x + g, p.y - h, -0.5 * Q, HALF], [p.x + g, p.y, 0.5 * Q, HALF], [p.x - g - w, p.y - h, -3.5 * Q, HALF], [p.x - g - w, p.y, 3.5 * Q, HALF],
+            [p.x, p.y - g - h, -1.5 * Q, HALF], [p.x - w, p.y - g - h, -2.5 * Q, HALF], [p.x, p.y + g, 1.5 * Q, HALF], [p.x - w, p.y + g, 2.5 * Q, HALF]].forEach(([x, y, side, half = 0], i) => {
+            const r = { x1: x, y1: y, x2: x + w, y2: y + h };
+            // Lo que no depende de los demás nombres: primero el lado de afuera y pegado a la parada (a igualdad, la derecha),
+            // sin tapar la ruta ni otras paradas y sin salirse del mapa.
+            let cost = i * 0.05 + (turn(side, out) / Q) * OUTSIDE + far * 0.6 + half;
+            let bad = r.x1 < nw.x + 2 || r.x2 > se.x - 2 || r.y1 < nw.y + 2 || r.y2 > se.y - 2 || controls.some((c) => overlap(r, c) > 0);
+            near.forEach((q) => { if (q.x > r.x1 - 2 && q.x < r.x2 + 2 && q.y > r.y1 - 2 && q.y < r.y2 + 2) cost += ROUTE; });
+            icons.forEach((c) => { if (c.s === s) return; const o = overlap(r, c); cost += o * 3; if (o > w * h * 0.2) bad = true; });
+            cost += (Math.max(0, nw.x + 4 - r.x1) + Math.max(0, r.x2 - se.x + 4) + Math.max(0, nw.y + 4 - r.y1) + Math.max(0, r.y2 - se.y + 4)) * 40;
+            tries.push({ r, cost: cost + (bad ? BLOCKED : 0), bad });
+          });
         });
-        const cut = best.x1 < nw.x + 2 || best.x2 > se.x - 2 || best.y1 < nw.y + 2 || best.y2 > se.y - 2;
-        const crowded = placed.some((q) => overlap(best, q) > 0) || icons.some((q) => q.s !== s && overlap(best, q) > w * h * 0.2);
-        s.name.hidden = cut || crowded;
-        s.name.style.transform = `translate(${Math.round(best.x1)}px,${Math.round(best.y1)}px)`;
-        if (!s.name.hidden) placed.push(best);
+        todo.push({ s, tries });
+      });
+      // Un acomodo: cada nombre, en orden, toma su mejor lado entre los que dejaron libres los anteriores.
+      const arrange = (order) => {
+        const taken = [];
+        const lost = [];
+        let total = 0;
+        const at = new Map();
+        order.forEach((t) => {
+          let best = null;
+          let bestCost = Infinity;
+          let hide = true;
+          t.tries.forEach((c) => {
+            let cost = c.cost;
+            let bad = c.bad;
+            taken.forEach((q) => { const o = overlap(c.r, q); if (o > 0) { cost += o * 4; if (!bad) { bad = true; cost += BLOCKED; } } });
+            if (cost < bestCost) { bestCost = cost; best = c.r; hide = bad; }
+          });
+          at.set(t.s, { r: best, hide });
+          total += bestCost;
+          // Cada nombre colocado reserva un píxel más a su alrededor, para que dos nombres apilados no se toquen.
+          if (hide) lost.push(t); else taken.push({ x1: best.x1 - 1, y1: best.y1 - 1, x2: best.x2 + 1, y2: best.y2 + 1 });
+        });
+        return { at, lost, total };
+      };
+      // El primer acomodo va por importancia (inicio y fin, dónde se duerme, cumbre, pueblo, parada). Si algún nombre se
+      // quedó sin sitio, se prueba otra vez dándole el turno antes que a los demás de su mismo tipo (nunca antes que a uno
+      // más importante), y vale el acomodo que deja menos nombres ocultos (a igualdad, el de menor costo).
+      let plan = arrange(todo);
+      let last = plan;
+      for (let n = 1; n < PASSES && last.lost.length; n++) {
+        const first = new Set(last.lost);
+        last = arrange([...todo].sort((a, b) => (ORDER[a.s.type] || 0) - (ORDER[b.s.type] || 0) || first.has(b) - first.has(a)));
+        if (last.lost.length < plan.lost.length || (last.lost.length === plan.lost.length && last.total < plan.total)) plan = last;
+      }
+      plan.at.forEach(({ r, hide }, s) => {
+        s.name.hidden = hide;
+        s.name.style.transform = `translate(${Math.round(r.x1)}px,${Math.round(r.y1)}px)`;
       });
     }
 
@@ -188,9 +329,37 @@
       return b;
     };
     // Margen para que quepan los nombres de los extremos; en el teléfono se reduce para no achicar la ruta.
+    // Es el encuadre de fitBounds, con un añadido: si a un nombre de la orilla le falta sitio del lado de afuera y del
+    // otro lado sobra, la vista se corre hacia donde sobra (pedido del dueño, 2026-12-04: Laguna Negra a la izquierda).
+    // La ruta no cambia de tamaño: solo se mueve unos píxeles.
+    const widthOf = (s) => { if (!s.w && s.name.offsetWidth) s.w = s.name.offsetWidth; return s.w || 0; };
     const fit = (bounds) => {
-      const w = map.getSize().x;
-      map.fitBounds(bounds, { paddingTopLeft: [Math.min(70, w * 0.07), 30], paddingBottomRight: [Math.min(90, w * 0.09), 30] });
+      const size = map.getSize();
+      const tl = L.point(Math.min(70, size.x * 0.07), 30);
+      const br = L.point(Math.min(90, size.x * 0.09), 30);
+      const zoom = Math.min(map.getMaxZoom(), map.getBoundsZoom(bounds, false, tl.add(br)));
+      const c = map.project(bounds.getSouthWest(), zoom).add(map.project(bounds.getNorthEast(), zoom)).divideBy(2).add(br.subtract(tl).divideBy(2));
+      if (namesOn) {
+        const at = (ll) => map.project(ll, zoom).subtract(c).add(size.divideBy(2)); // dónde quedará en el mapa
+        const outOf = outside(at).out;
+        let left = -Infinity; // cuánto le falta (o, en negativo, le sobra) al nombre más justo de cada costado
+        let right = -Infinity;
+        stops.forEach((s) => {
+          const p = at(s.ll);
+          const w = widthOf(s);
+          if (!w || p.x < 0 || p.x > size.x || p.y < 0 || p.y > size.y) return;
+          const out = outOf.get(s);
+          const reach = s.size / 2 + 5 + w + 6;
+          if (turn(out, Math.PI) < 1.4 * Q) left = Math.max(left, reach - p.x);
+          if (turn(out, 0) < 1.4 * Q) right = Math.max(right, p.x + reach - size.x);
+        });
+        // Corre el contenido a la derecha (dx > 0) o a la izquierda, sin acercar la ruta a menos de 12 px del borde.
+        let dx = 0;
+        if (left > 0 && right < 0) dx = Math.min(left, -right, br.x - 12);
+        else if (right > 0 && left < 0) dx = -Math.min(right, -left, tl.x - 12);
+        if (Number.isFinite(dx)) c.x -= Math.round(dx);
+      }
+      map.setView(map.unproject(c, zoom), zoom);
     };
     fit(all);
     // El acercamiento se limita a unos tres niveles sobre la vista general: las líneas están dibujadas a mano y de cerca cortan curvas.
