@@ -1,0 +1,9 @@
+---
+// Grilla de tarjetas de tour.
+import Card from './Card.astro';
+
+const { list, lang, t, h = 3 } = Astro.props;
+---
+<div class="cards">
+  {list.map((tour) => <Card tour={tour} lang={lang} t={t} h={h} />)}
+</div>

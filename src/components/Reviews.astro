@@ -1,0 +1,14 @@
+---
+// Bloque de reseñas: la frase de entrada y el widget que ya usa la web actual (TripAdvisor vía Elfsight).
+// Mientras un idioma no tenga su frase, muestra la nota de la empresa: total de reseñas en Google, TripAdvisor y Facebook
+// sumados (el texto no nombra las fuentes).
+import site from '../_data/site.js';
+import { dec, num, fill, yearsRunning } from '../lib/helpers.js';
+
+const { t, lang } = Astro.props;
+---
+{t.rating.intro
+  ? <p class="reviews-intro">{fill(t.rating.intro, { y: yearsRunning })}</p>
+  : <p class="rating"><span class="stars" aria-hidden="true">★</span> {fill(t.rating.line, { v: dec(site.rating.value, lang), n: num(site.rating.count, lang) })}</p>}
+<div class={`elfsight-app-${site.elfsight}`} data-elfsight-app-lazy></div>
+<script is:inline src="https://static.elfsight.com/platform/platform.js" async></script>

@@ -1,6 +1,6 @@
 // Descarga al repositorio todas las imágenes que usa el contenido extraído y reescribe sus rutas.
 // Uso: node scripts/images.mjs   (después de scripts/extract.mjs)
-// Salida: src/assets/img/wp/<nombre> y content/ con rutas /assets/img/wp/<nombre>
+// Salida: public/assets/img/wp/<nombre> y content/ con rutas /assets/img/wp/<nombre>
 
 import { readFile, writeFile, mkdir, readdir, access } from 'node:fs/promises';
 import { dirname, join, basename } from 'node:path';
@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { ORIGIN, LANGS } from './pages.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
-const DEST = join(ROOT, 'src', 'assets', 'img', 'wp');
+const DEST = join(ROOT, 'public', 'assets', 'img', 'wp');
 const PUBLIC = '/assets/img/wp/';
 const EXTRA = [ORIGIN + '/wp-content/uploads/2023/04/Logo_LaTorre_transparente.svg'];
 const exists = (p) => access(p).then(() => true, () => false);

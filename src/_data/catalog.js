@@ -2,8 +2,7 @@
 // tours, orígenes y una lista de páginas por tipo, cada una en todos los idiomas.
 
 import { readFileSync, existsSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
 import { PAGES, NEW_PAGES, LANGS, fileKey } from '../../scripts/pages.mjs';
 import ui from './ui.js';
 import facts from './facts.js';
@@ -12,7 +11,9 @@ import dayCards, { LANG_INDEX } from './dayCards.js';
 import { bannerOf } from './banners.js';
 import { num } from '../../scripts/format.mjs';
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
+// La raíz del proyecto es la carpeta desde la que se genera el sitio (npm run dev / build). No se calcula desde la ubicación de
+// este archivo porque Astro lo empaqueta al generar y esa ubicación cambia.
+const ROOT = process.cwd();
 // El inglés que se muestra es el revisado (content/en-us). El de la web actual (content/en) no se muestra:
 // es la clave de las traducciones y de él se leen los importes, que siguen un formato fijo.
 const FOLDER = { en: 'en-us' };
@@ -24,6 +25,21 @@ const load = (lang, key) => { const own = file(FOLDER[lang] || lang, key); retur
 const source = (key) => { const own = file('en', key); return read(existsSync(own) ? own : file('en-us', key)); };
 const PREFIX = Object.fromEntries(LANGS.map((l) => [l.code, l.prefix]));
 const CODES = LANGS.map((l) => l.code);
+// Días compartidos: un día de itinerario que es igual en varias fichas se escribe una sola vez, en content/days/<idioma>.json,
+// y cada ficha lo nombra por su clave ({ "day": "siloli-candelaria" }). Al cambiar ese texto, cambia en todas las fichas que lo usan.
+// Cada uno trae el recorrido (title), el relato (html) y las notas por versión del final (notes); una ficha con otras notas
+// (otro hotel, otra noche anterior) lleva las suyas: { "day": "…", "notes": "…" }; y una cuyo recorrido empieza en otro lugar
+// con el mismo relato lleva su título: { "day": "…", "title": "…" }.
+// Aquí vuelve a ser un día como los demás, con el número que le toca en esa ficha ("DAY 3: …").
+// Los pasa a compartidos scripts/share-days.py, que solo junta los que ya son idénticos en los cinco idiomas.
+const DAY_PREFIX = { en: 'DAY {n}: ', es: 'DÍA {n}: ', pt: 'DIA {n}: ', fr: 'JOUR {n} : ', it: 'GIORNO {n}: ' };
+const sharedDays = Object.fromEntries(CODES.map((c) => { const f = join(ROOT, 'content', 'days', (FOLDER[c] || c) + '.json'); return [c, existsSync(f) ? read(f) : {}]; }));
+function dayOf(s, i, lang, key) {
+  if (!s.day) return s;
+  const d = sharedDays[lang][s.day];
+  if (!d) throw new Error(`${key}: el día compartido "${s.day}" no está en content/days/${FOLDER[lang] || lang}.json`);
+  return { title: DAY_PREFIX[lang].replace('{n}', i + 1) + (s.title ?? d.title), html: d.html + (s.notes ?? d.notes ?? '') };
+}
 const loc = (lang, path) => PREFIX[lang] + path;
 const alt = (path) => Object.fromEntries(CODES.map((c) => [c, loc(c, path)]));
 const stripLang = (href) => (href || '').replace(/^\/(es|pt|fr|it)(?=\/)/, '');
@@ -454,7 +470,7 @@ function tourLang(p, lang) {
     // Tour sin precios en su archivo: lo que se lee donde iría el precio. Mientras un idioma no tenga el texto, usa el inglés.
     priceNote: T.onRequest || ui.en.tour.onRequest,
     facts: headFacts(p, lang, f),
-    itinerary: t.itinerary.map((s, i) => step(s, i, lang, f, tl, p.section === 'tupiza')),
+    itinerary: t.itinerary.map((s, i) => step(dayOf(s, i, tl, key), i, lang, f, tl, p.section === 'tupiza')),
     gallery: t.gallery,
     routeImage: t.routeImage,
     routeIntro: t.routeIntro,
@@ -475,12 +491,12 @@ function tourLang(p, lang) {
   };
 }
 
-// Mapa de ruta de un tour: sus datos están en src/assets/maps/<clave>.json (tramos y paradas sacados del mapa que el dueño
+// Mapa de ruta de un tour: sus datos están en public/assets/maps/<clave>.json (tramos y paradas sacados del mapa que el dueño
 // dibujó en Google My Maps; el archivo original está en mapas-web/). Un tour sin ese archivo muestra solo su imagen de ruta.
 // blocks: el bloque del itinerario de cada tramo, en orden. types: los tipos de parada que tiene, para la clave de íconos.
 const STOP_TYPES = ['start', 'sleep', 'summit', 'town', 'stop'];
 function routeMap(key) {
-  const f = join(ROOT, 'src', 'assets', 'maps', key + '.json');
+  const f = join(ROOT, 'public', 'assets', 'maps', key + '.json');
   if (!existsSync(f)) return null;
   const d = read(f);
   return { blocks: d.segments.map((s) => s.block), types: STOP_TYPES.filter((t) => d.stops.some((s) => s.type === t)) };

@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "engines": {
-    "node": ">=20"
+    "node": ">=22.23.4"
   },
   "scripts": {
     "snapshot": "node scripts/snapshot.mjs",
@@ -11,14 +11,14 @@
     "images": "node scripts/images.mjs",
     "i18n:export": "node scripts/i18n-export.mjs",
     "i18n:apply": "node scripts/i18n-apply.mjs",
-    "build": "eleventy",
-    "build:preview": "PATH_PREFIX=/latorretours-2026/sitio/ NOINDEX=1 OUT_DIR=dist-preview eleventy",
-    "dev": "eleventy --serve --port=8080",
+    "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
+    "build:preview": "ASTRO_TELEMETRY_DISABLED=1 PATH_PREFIX=/latorretours-2026/sitio/ NOINDEX=1 OUT_DIR=dist-preview astro build",
+    "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev --port 8080",
     "check": "node scripts/check-site.mjs"
   },
   "devDependencies": {
-    "@11ty/eleventy": "^3.1.8",
     "@fortawesome/fontawesome-free": "^6.7.2",
+    "astro": "^7.4.14",
     "cheerio": "^1.2.0"
   }
 }

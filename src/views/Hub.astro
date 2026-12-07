@@ -1,0 +1,62 @@
+---
+// Páginas de sección: tours en Tupiza, tours en La Paz, Bolivia y Our hotels.
+import site from '../_data/site.js';
+import ui from '../_data/ui.js';
+import PageHero from '../components/PageHero.astro';
+import Cards from '../components/Cards.astro';
+import { loc, fill } from '../lib/helpers.js';
+
+const { p } = Astro.props;
+const t = ui[p.lang];
+// Mientras un idioma no tenga el texto de una página nueva (La Paz, Our hotels), usa el inglés.
+const H = t.hubs[p.hub] || ui.en.hubs[p.hub];
+---
+<PageHero src={p.banner}>
+    <h1>{H.title}</h1>
+    <p class="lead">{H.lead}</p>
+</PageHero>
+
+<section class="band">
+  <div class="wrap">
+    {/* Our hotels: un bloque por hotel con su categoría en estrellas, su resumen, sus datos, un carrusel de fotos
+        (las de su web; flechas en site.js, y al tocar una foto se abre el visor) y el botón a su web (site.hotels). */}
+    {H.list ? (
+      <div class="stays">
+        {H.list.map((h) => (
+          <article class="stay">
+            <div class="chips"><span class="chip">{h.kind}</span>{h.stars ? <span class="stay-stars" role="img" aria-label={fill(H.starsLabel, { n: h.stars })}>{'★'.repeat(h.stars)}</span> : null}</div>
+            <h2 class="stay-name">{h.name}</h2>
+            <p class="stay-addr">{h.address}</p>
+            <p class="stay-text">{h.text}</p>
+            <ul class="feat stay-facts">{h.facts.map((f) => <li>{f}</li>)}</ul>
+            <p class="stay-note">{H.rates}</p>
+            {h.photos && h.photos.length ? (
+              <div class="stay-gal" data-carousel>
+                <div class="gal" data-gallery>
+                  {h.photos.map((ph) => <a class="gal-item" href={`/assets/img/hotels/${ph[0]}.webp`} data-caption={`${h.name} · ${ph[1]}`}><img src={`/assets/img/hotels/${ph[0]}.webp`} alt={`${h.name}: ${ph[1]}`} loading="lazy" width="960" height="640"><span>{ph[1]}</span></a>)}
+                </div>
+              </div>
+            ) : null}
+            <a class="btn btn-block" href={site.hotels[h.key]} target="_blank" rel="noopener">{H.visit}</a>
+          </article>
+        ))}
+      </div>
+    ) : null}
+    {p.tours.length ? <Cards list={p.tours} lang={p.lang} t={t} /> : null}
+    {/* Lo anunciado que todavía no tiene ficha (un tour de La Paz, los hoteles): nombre, un dato si lo hay (duración) y
+        "próximamente". Si la página ya tiene tours con ficha, va debajo de ellos. */}
+    {H.tours && H.tours.length ? (
+      <div class={`cards${p.tours.length ? ' cards-after' : ''}`}>
+        {H.tours.map((s) => (
+          <div class="card card-soon">
+            <div class="card-body">
+              <div class="chips">{s[1] ? <span class="chip">{s[1]}</span> : null}<span class="chip chip-alt">{H.soon}</span></div>
+              <h2 class="card-title">{s[0]}</h2>
+            </div>
+          </div>
+        ))}
+      </div>
+    ) : null}
+    {p.hub === 'tupiza' ? <p class="more-link"><a href={loc('/how-to-arrive-tupiza/', p.lang)}>{H.arrive} →</a></p> : null}
+  </div>
+</section>

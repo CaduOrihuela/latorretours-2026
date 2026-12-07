@@ -1,0 +1,39 @@
+---
+// "Not included" y "What to bring" de la ficha de tour, con el mismo molde que "Included": ícono a la izquierda, centrado en
+// alto, y a su derecha el título, el texto y, si lo hay, el importe. Cada sección lleva su color (ver .icards en site.css).
+// note: el aviso que en la web actual va después de la lista de "No incluido" (pantalones largos para el caballo).
+import { icon } from '../lib/icons.js';
+
+const { excluded = [], bring = [], T, note } = Astro.props;
+---
+{excluded.length ? (
+  <section class="t-extra" id="not-included">
+    <h2>{T.notIncluded}</h2>
+    <div class="icards icards-no">
+      {excluded.map((c) => (
+        <div class="icard">
+          <span class="icard-ico" set:html={icon(c.icon)} />
+          <div>
+            <h3>{c.title}</h3>
+            {c.text ? <p set:html={c.text} /> : null}
+            {c.badge ? <span class={`icard-badge${c.soft ? ' soft' : ''}`}>{c.badge}</span> : null}
+          </div>
+        </div>
+      ))}
+    </div>
+    {note ? <div class="prose extra-note" set:html={note} /> : null}
+  </section>
+) : null}
+{bring.length ? (
+  <section class="t-extra" id="what-to-bring">
+    <h2>{T.bring}</h2>
+    <div class="icards icards-bring">
+      {bring.map((c) => (
+        <div class="icard">
+          <span class="icard-ico" set:html={icon(c.icon)} />
+          <div><h3>{c.title}</h3><p>{c.text}</p></div>
+        </div>
+      ))}
+    </div>
+  </section>
+) : null}

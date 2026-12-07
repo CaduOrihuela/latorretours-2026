@@ -1,0 +1,11 @@
+---
+// Cabecera con foto (banner corto) de todas las páginas menos la de inicio: la foto de la página (p.banner, ver banners.js)
+// y, encima, lo que la página ponga dentro (título, frase, etiquetas). Sin ruta de migas.
+const { src } = Astro.props;
+---
+<header class="page-hero">
+  <img class="page-hero-img" src={src} alt="" fetchpriority="high">
+  <div class="wrap page-hero-in">
+    <slot />
+  </div>
+</header>

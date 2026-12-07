@@ -1,0 +1,141 @@
+---
+// Página de inicio.
+import site from '../_data/site.js';
+import ui from '../_data/ui.js';
+import Reviews from '../components/Reviews.astro';
+import { loc, usd, fill, span } from '../lib/helpers.js';
+
+const { p } = Astro.props;
+const t = ui[p.lang];
+const H = t.home;
+// "More with us": mientras un idioma no tenga el texto del botón, usa "Ver tours".
+const more = H.check || t.c.seeTours;
+// Fotos de Instagram. Mientras un idioma no tenga el título, usa el inglés.
+const insta = H.instaTitle || ui.en.home.instaTitle;
+---
+<section class="hero">
+  {/* Banner provisional: Isla Incahuasi, el mismo de la web actual (banners.js). Se cambiará por una foto del salar seco con hexágonos. */}
+  <img class="hero-img" src={p.banner} alt="" width="2048" height="744" fetchpriority="high">
+  <div class="wrap hero-in">
+    <h1>{H.h1Top ? <><span class="eyebrow">{H.h1Top}</span>{' '}</> : null}{H.h1}</h1>
+    <p class="lead">{H.lead}</p>
+    {/* Sin cajitas de datos (año de inicio y nota): el dueño pidió quitarlas. El botón baja a "elige tu punto de partida".
+        Mientras un idioma no tenga su texto, usa "Ver tours". */}
+    <p class="hero-cta"><a class="btn" href="#start">{H.cta || t.c.seeTours}</a></p>
+  </div>
+</section>
+
+{/* Punto de partida y "por qué empezar ahí", juntos, en acordeón: una fila por lugar; al tocarla se despliegan sus razones
+    y el botón a sus rutas, y las otras se cierran (el atributo name las agrupa). La primera empieza abierta.
+    El título y el botón salen de whyFor y seeRoutes; un lugar puede traer los suyos (title, cta) si la frase hecha no encaja en su idioma. */}
+<section class="band" id="start">
+  <div class="wrap">
+    <h2>{H.originsTitle}</h2>
+    <div class="start-acc">
+      {p.origins.map((o, i) => {
+        const g = H.whys[o.key];
+        return (
+          <details class="start-row" name="start" open={i === 0}>
+            <summary>
+              <img src={o.image} alt="" loading="lazy" width="444" height="296">
+              <span><strong>{t.origins[o.key].nav}</strong><small>{o.count} {o.count === 1 ? t.c.route : t.c.routes} · {span(o.daysMin, o.daysMax)} {t.c.days} · <span class="nw">{t.c.from} {usd(o.minPrice)}</span></small></span>
+            </summary>
+            <div class="start-in">
+              <h3>{g.title || fill(H.whyFor, { p: g.name })}</h3>
+              <div class="start-grid">
+                {g.items.map((w) => <div><h4>{w[0]}</h4><p>{w[1]}</p></div>)}
+              </div>
+              <a class="btn" href={loc(o.path, p.lang)}>{g.cta || fill(H.seeRoutes, { p: g.tab })}</a>
+            </div>
+          </details>
+        );
+      })}
+    </div>
+  </div>
+</section>
+
+<section class="band band-alt">
+  <div class="wrap">
+    <h2>{H.starTitle}</h2>
+    {/* Tres rutas clásicas, una por punto de partida, con la misma foto que la tarjeta de ese tour en la página del Salar.
+        features-tours les da el mismo ritmo de espacios que a las tarjetas de tour. */}
+    <div class="features features-3 features-tours">
+      {p.classics.map((it) => {
+        const c = it.tour.i18n[p.lang];
+        return (
+          <a class="feature" href={loc(it.tour.path, p.lang)}>
+            <img src={it.image} alt="" loading="lazy" width="639" height="426">
+            <div class="feature-body">
+              <div class="chips"><span class="chip">{it.tour.days} {t.c.days}</span><span class="chip chip-alt">{t.origins[it.tour.origin].nav}</span></div>
+              <h3>{c.cardTitle}</h3>
+              <p>{c.cardText}</p>
+              <p class="price"><small>{t.c.from}</small> {usd(it.tour.minPrice)} <small>{t.c.perPerson}</small></p>
+              <span class="btn btn-block">{H.want || t.c.seeTour}</span>
+            </div>
+          </a>
+        );
+      })}
+    </div>
+  </div>
+</section>
+
+{/* Franja de respiro entre las dos filas de tarjetas: una frase sobre una foto a todo el ancho, sin botón (el dueño pidió
+    quitar el de WhatsApp). Solo sale en los idiomas que ya tienen la frase. */}
+{H.pause ? (
+  <section class="pause">
+    <img class="pause-img" src="/assets/img/hero-salar.jpg" alt="" loading="lazy" width="1280" height="720">
+    <div class="wrap pause-in">
+      <h2>{H.pause.title}</h2>
+    </div>
+  </section>
+) : null}
+
+<section class="band">
+  <div class="wrap">
+    <h2>{H.moreTitle}</h2>
+    {/* Tres tarjetas: Tupiza, La Paz y Bolivia a medida. */}
+    <div class="features features-3">
+      <a class="feature" href={loc('/tours-in-tupiza/', p.lang)}>
+        <img src="/assets/img/wp/el_sillar-639.webp" alt="" loading="lazy" width="639" height="426">
+        <div class="feature-body">
+          <h3>{H.tupizaTitle}</h3>
+          <p>{H.tupizaText}</p>
+          <span class="btn btn-block">{more}</span>
+        </div>
+      </a>
+      {/* La Paz. Mientras un idioma no tenga su texto, usa el inglés. */}
+      <a class="feature" href={loc('/tours-in-la-paz/', p.lang)}>
+        <img src="/assets/img/wp/copacabana-444.jpg" alt="" loading="lazy" width="444" height="296">
+        <div class="feature-body">
+          <h3>{H.lapazTitle || ui.en.home.lapazTitle}</h3>
+          <p>{H.lapazText || ui.en.home.lapazText}</p>
+          <span class="btn btn-block">{more}</span>
+        </div>
+      </a>
+      <a class="feature" href={loc(p.bolivia.path, p.lang)}>
+        <img src="/assets/img/wp/laguna_colorada_2-639.webp" alt="" loading="lazy" width="639" height="426">
+        <div class="feature-body">
+          <h3>{H.boliviaTitle}</h3>
+          <p>{H.boliviaText}</p>
+          <span class="btn btn-block">{more}</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="band band-alt">
+  <div class="wrap">
+    <h2>{t.rating.title || t.tour.reviews}</h2>
+    <Reviews t={t} lang={p.lang} />
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <h2>{insta}</h2>
+    {/* LightWidget, el código que da su panel. El script ajusta la altura del recuadro a las fotos. */}
+    <script is:inline src="https://cdn.lightwidget.com/widgets/lightwidget.js" defer></script>
+    <iframe src={`https://cdn.lightwidget.com/widgets/${site.lightwidget}.html`} title={insta} scrolling="no" allowtransparency="true" class="lightwidget-widget" style="width:100%;border:0;overflow:hidden;"></iframe>
+  </div>
+</section>

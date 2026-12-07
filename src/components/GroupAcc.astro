@@ -1,0 +1,23 @@
+---
+// Bloques de un origen con muchos tours (Tupiza), en acordeón: una fila por bloque con su foto, cuántas rutas trae,
+// los días y el precio más bajo. Al tocarla se despliegan sus tours y las otras se cierran (el atributo name las agrupa).
+// La primera empieza abierta. G son los títulos de los bloques y h el nivel del título de la fila.
+import Cards from './Cards.astro';
+import { usd, span } from '../lib/helpers.js';
+
+const { o, G, lang, t, h = 3 } = Astro.props;
+const Title = `h${h}`;
+---
+<div class="start-acc">
+  {o.groups.map((g, i) => (
+    <details class="start-row" name={`groups-${o.key}`} open={i === 0}>
+      <summary>
+        <img src={g.image} alt="" loading="lazy" width="444" height="296">
+        <span><Title class="start-name">{G[g.key]}</Title><small>{g.count} {g.count === 1 ? t.c.route : t.c.routes} · {span(g.daysMin, g.daysMax)} {t.c.days} · <span class="nw">{t.c.from} {usd(g.minPrice)}</span></small></span>
+      </summary>
+      <div class="start-in start-tours">
+        <Cards list={g.tours} lang={lang} t={t} h={h + 1} />
+      </div>
+    </details>
+  ))}
+</div>

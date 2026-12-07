@@ -1,0 +1,296 @@
+---
+// Ficha de tour.
+import site from '../_data/site.js';
+import ui from '../_data/ui.js';
+import PageHero from '../components/PageHero.astro';
+import Cards from '../components/Cards.astro';
+import Reviews from '../components/Reviews.astro';
+import InfoCards from '../components/InfoCards.astro';
+import { usd, wa, fill, capitalize, colon } from '../lib/helpers.js';
+import { icon } from '../lib/icons.js';
+
+const { p } = Astro.props;
+const t = ui[p.lang];
+const T = t.tour;
+// Textos nuevos: mientras un idioma no tenga el suyo, usa el inglés.
+const E = ui.en.tour;
+const tour = p.tour;
+const c = p.c;
+const first = c.modes[0];
+const onRequestText = T.onRequestText || E.onRequestText;
+const mapKey = T.mapKey || E.mapKey;
+const mapNames = T.mapNames || E.mapNames;
+const dayHint = T.dayHint || E.dayHint;
+const includedTitle = T.includedTitle || E.includedTitle;
+// Tours de un solo día (Tupiza): cada bloque del itinerario es una opción, no un día.
+const optionCards = tour.section === 'tupiza';
+// Botón de reserva: nombra el tipo de tour elegido; un idioma que aún no tenga ese texto usa su "Reservar este tour".
+const bookMode = T.bookMode || {};
+const firstBook = (first && bookMode[first.key]) || T.book;
+const firstPlan = first ? first.groups[0].plans[0] : null;
+// Reserva en línea del primer tipo de tour; si no la tiene, WhatsApp con el pedido escrito.
+const firstHref = first && first.book && first.book.href ? first.book.href : wa(p.wa);
+// Ícono de cada tipo de parada del mapa de ruta (un pueblo de paso es un aro, sin ícono).
+const stopIcon = { start: 'star', sleep: 'bed', summit: 'mountain', stop: 'camera' };
+const hasRoute = c.routeImage || tour.map;
+// Con más de cuatro bloques, en pantallas anchas los bloques van en una sola fila que se desliza, con flechas, como en
+// el teléfono, en vez de partirse en dos filas (pedido del dueño, 2026-12-03).
+const longTour = c.itinerary.length > 4;
+// Qué hacer con los bloques: tocar uno (y, en el teléfono, deslizar la fila). Solo se ve con el mapa cargado.
+const hint = optionCards ? (T.optionHint || E.optionHint) : dayHint;
+const sep = colon(p.lang);
+// Título de lo que trae la versión elegida. Con sección "Included" en la ficha, la versión muestra solo lo que suma a esa lista.
+const levelLabel = (g, pl) => (c.included.length && T.alsoIn
+  ? fill(optionCards ? (T.includedIn || E.includedIn) : T.alsoIn, { v: pl.name })
+  : ((g.common && g.common.length) || c.included.length ? T.adds : T.included) + sep + pl.name);
+---
+<article class="tour">
+  {/* Banner con la foto del tour (la misma de la web actual): título y etiquetas. */}
+  <PageHero src={p.banner}>
+      <h1>{c.title}{c.subtitle ? <>{' '}<span class="h1-sub">{c.subtitle}</span></> : null}</h1>
+      <div class="chips">{tour.days ? <span class="chip">{tour.days} {t.c.days}</span> : null}{p.origin ? <span class="chip">{t.origins[p.origin.key].nav}</span> : null}{tour.tag ? <span class="chip chip-alt">{t.tags[tour.tag]}</span> : null}</div>
+  </PageHero>
+  {/* Submenú de la ficha: Route, Itinerary, Prices e Included, en ese orden en el teléfono y en computadora (así lo pidió
+      el dueño). Un tour sin sección "Included" enlaza a "Not included". Empieza bajo el banner y, al bajar, se queda fijo
+      debajo del menú (site.js marca la parte que se está viendo). WhatsApp no va aquí: es el botón flotante (Base.astro). */}
+  <nav class="tnav" aria-label={T.onThisPage || E.onThisPage} data-tnav>
+    <div class="wrap">
+      <ul class="tnav-links">
+        {hasRoute ? <li><a href="#route">{T.route}</a></li> : null}
+        <li><a href="#itinerary">{T.itinerary}</a></li>
+        <li class="tnav-book"><a href="#book">{T.prices}</a></li>
+        {c.included.length ? <li><a href="#included">{includedTitle}</a></li>
+          : c.excluded.length ? <li><a href="#not-included">{T.notIncluded}</a></li> : null}
+      </ul>
+    </div>
+  </nav>
+  {/* Bajo el submenú, en una franja blanca: los datos del tour. */}
+  {c.facts.length ? (
+    <div class="page-head tour-head">
+      <div class="wrap">
+        <ul class="facts">
+          {c.facts.map((f) => <li><Fragment set:html={icon(f.icon)} /><span>{f.label}{sep}<strong>{f.value}</strong></span></li>)}
+        </ul>
+      </div>
+    </div>
+  ) : null}
+
+  <div class="wrap tour-grid">
+    {hasRoute ? (
+      <section class="t-route" id="route">
+        <h2>{T.route}</h2>
+        {/* Mapa de ruta (route-map.js): el mapa y la clave de íconos. Queda oculto hasta que el mapa carga; si no carga,
+            se ve la imagen de ruta de abajo. */}
+        {tour.map ? (
+          <div class="map-box" data-route-map data-key={tour.key} data-tiles={site.mapTiles.url} data-credit={site.mapTiles.credit} data-credit-url={site.mapTiles.creditUrl} data-names-hide={mapNames.hide} data-names-show={mapNames.show}>
+            <div class="map" id="route-map" aria-label={T.map}></div>
+            <ul class="map-key">
+              {tour.map.types.map((k) => <li data-type={k}><span class={`stop stop--${k}`}>{stopIcon[k] ? <Fragment set:html={icon(stopIcon[k])} /> : null}</span>{mapKey[k]}</li>)}
+            </ul>
+          </div>
+        ) : null}
+        {c.routeImage ? <a class={`route-img${tour.map ? ' map-fallback' : ''}`} href={c.routeImage.src}><img src={c.routeImage.src} alt={T.map} loading="lazy"></a> : null}
+        {/* Un bloque por cada bloque del itinerario (un día o, en los tours de Tupiza, una opción), con su resumen (facts.js)
+            y el color que tiene en el itinerario (dc0…). Van debajo del mapa. Al tocar uno, el mapa resalta ese día y se abre
+            en el itinerario (route-map.js). En los tours de un solo día, en lugar del número va el nombre de la opción
+            ("Half Day Trip A", "3 Hours", "By Car"), con el color y la letra del número. */}
+        {tour.map ? (
+          <div class="day-cards-box" data-carousel={longTour ? '' : undefined} data-prev={longTour ? (dayHint.prev || E.dayHint.prev) : undefined} data-next={longTour ? (dayHint.next || E.dayHint.next) : undefined}>
+            <ol class={`day-cards${longTour ? ' day-cards--row' : ''}`} data-day-cards data-strip>
+              {c.itinerary.map((s, i) => {
+                const n = i + 1;
+                return (
+                  <li>
+                    <button type="button" class={`day-card dc${i % 7}`} data-block={n} aria-pressed="false">
+                      {optionCards
+                        ? <span class="day-card-n day-card-opt">{s.card.title}</span>
+                        : <><span class="day-card-n" aria-hidden="true">{n < 10 ? '0' : ''}{n}</span>
+                          <span class="day-card-t">{s.n ? <span class="sr">{capitalize(t.c.day)} {n}: </span> : null}{s.card.title}</span></>}
+                      {s.card.text ? <span class="day-card-x">{s.card.text}</span> : null}
+                      {s.card.foot && s.card.foot.length ? <span class="day-card-f">{s.card.foot.map((ft) => <span><Fragment set:html={icon(ft.icon)} />{ft.text}</span>)}</span> : null}
+                    </button>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
+        ) : null}
+        {tour.map ? <p class="day-hint"><span class="day-hint-swipe">{hint.swipe}</span><span class="day-hint-click">{hint.click}</span></p> : null}
+      </section>
+    ) : null}
+
+    <section class="t-itin" id="itinerary">
+      <h2>{T.itinerary}</h2>
+      {c.routeIntro ? <div class="prose" set:html={c.routeIntro} /> : null}
+      <ol class="days">
+        {c.itinerary.map((s, i) => (
+          <li class={`dayx dc${i % 7}`}>
+            <div class="day-marker"><span class="day-n">{s.n || i + 1}</span><span class="day-line" aria-hidden="true"></span></div>
+            <details class="day" name="itinerary" data-day={i + 1} open={i === 0}>
+              <summary>
+                <span class="day-h">
+                  <span class="day-t">{s.title}</span>
+                  {s.meta && s.meta.length ? <span class="day-meta">{s.meta.map((m) => <span><Fragment set:html={icon(m.icon)} />{m.text}</span>)}</span> : null}
+                </span>
+              </summary>
+              <div class="day-body">
+                <div class="prose" set:html={s.html} />
+              </div>
+            </details>
+          </li>
+        ))}
+      </ol>
+    </section>
+
+    {c.gallery.length ? (
+      <section class="t-gallery" aria-label={T.gallery}>
+        <div class="gal" data-gallery>
+          {c.gallery.map((g) => <a class="gal-item" href={g.src} data-caption={g.alt || ''}><img src={g.src} alt={g.alt || T.photo} loading="lazy" width="639" height="426">{g.alt ? <span>{g.alt}</span> : null}</a>)}
+        </div>
+      </section>
+    ) : null}
+
+    {/* Precios: en el teléfono van después de las fotos y antes de "Not included"; en computadora, a la derecha. */}
+    {!c.modes.length ? (
+      /* Tour sin precios cargados todavía: la caja pide fechas y personas y lleva a WhatsApp con el botón de reserva
+         (naranja, como en las demás fichas; la caja de precios no lleva botón verde de WhatsApp). */
+      <section class="t-book book" id="book">
+        <h2>{T.prices}</h2>
+        <p class="book-ask"><strong>{c.priceNote}</strong>{onRequestText}</p>
+        <a class="btn btn-block" href={wa(p.wa)}>{T.book}</a>
+      </section>
+    ) : (
+      <section class="t-book book" id="book" data-booking data-tour={c.name} data-wa={site.whatsapp} data-wa-text={t.wa.tour} data-sheet={c.sheetId ? c.sheetId : undefined} data-sheet-url={c.sheetId ? site.sheetCsv : undefined}>
+        <h2>{T.prices}</h2>
+        {c.modes.length > 1 ? (
+          <div class="seg" role="group" aria-label={T.prices}>
+            {c.modes.map((m, i) => <button type="button" class={`seg-btn${i === 0 ? ' on' : ''}`} data-mode={m.key} aria-pressed={i === 0 ? 'true' : 'false'}>{m.label}</button>)}
+          </div>
+        ) : null}
+        {c.modes.map((m, mi) => (
+          <div class={`mode${mi === 0 ? ' on' : ''}`} data-panel="mode" data-key={m.key} data-label={m.label} data-book-label={bookMode[m.key] || T.book} data-book={m.book && m.book.href ? m.book.href : undefined}>
+            {/* Qué es este tipo de tour (compartido o privado): va arriba, antes de elegir la versión. */}
+            {m.intro ? <div class="mode-intro prose" set:html={m.intro} /> : null}
+            {m.groups.length > 1 ? (
+              <>
+                <p class="lbl">{T.travellers}</p>
+                <div class="seg seg-sm" role="group" aria-label={T.travellers}>
+                  {m.groups.map((g, i) => <button type="button" class={`seg-btn${i === 0 ? ' on' : ''}`} data-group={g.key} aria-pressed={i === 0 ? 'true' : 'false'}>{g.label || g.key}</button>)}
+                </div>
+              </>
+            ) : null}
+            {m.groups.map((g, gi) => (
+              <div class={`group${gi === 0 ? ' on' : ''}${!(g.plans[0].diff && g.plans[0].diff.length) ? ' no-diff' : ''}`} data-panel="group" data-key={g.key} data-label={g.label || ''}>
+                {g.plans.length > 1 ? <p class="lbl">{g.bySize ? T.travellers : T.level}</p> : null}
+                {site.priceBox === 'table' && g.plans.length > 1 ? (
+                  /* Variante en tabla: los niveles son las columnas; cada prestación lleva un visto o una raya por nivel. */
+                  <div class={`cmp cmp-${g.plans.length}`} data-sel="0">
+                    {g.plans.map((pl, i) => (
+                      <label class="level">
+                        <input type="radio" name={`plan-${m.key}-${g.key}`} value={pl.price} data-name={pl.name} data-i={i} checked={i === 0} data-sheet-key={pl.sheetKey ? pl.sheetKey : undefined}>
+                        {pl.ribbon ? <span class="level-rib">{pl.ribbon}</span> : null}
+                        <span class="level-name">{pl.name}</span>
+                        <span class="level-price" data-price>{usd(pl.price)}</span>
+                      </label>
+                    ))}
+                    {g.rows.map((row) => (row.head
+                      ? <p class="cmp-sub">{T.common}</p>
+                      : <><p class="cmp-feat">{row.text}</p>{row.has.map((has, i) => <span class={`cmp-mark c${i}${has ? ' yes' : ''}`} aria-label={`${g.plans[i].name}: ${has ? T.yes : T.no}`}>{has ? '✓' : '–'}</span>)}</>
+                    ))}
+                  </div>
+                ) : (
+                  <>
+                    <div class={`levels levels-${g.plans.length}`}>
+                      {g.plans.map((pl, i) => (
+                        <label class="level">
+                          <input type="radio" name={`plan-${m.key}-${g.key}`} value={pl.price} data-name={pl.name} data-i={i} checked={i === 0} data-sheet-key={pl.sheetKey ? pl.sheetKey : undefined}>
+                          {pl.ribbon ? <span class="level-rib">{pl.ribbon}</span> : null}
+                          <span class="level-name">{pl.name}</span>
+                          <span class="level-price" data-price>{usd(pl.price)}</span>
+                        </label>
+                      ))}
+                    </div>
+                    {g.plans.map((pl, i) => (pl.diff && pl.diff.length ? (
+                      <div class={`level-panel${i === 0 ? ' on' : ''}`} data-level={i}>
+                        <p class="lbl lbl-accent">{levelLabel(g, pl)}</p>
+                        <ul class="feat feat-diff">{pl.diff.map((f) => <li>{f}</li>)}</ul>
+                      </div>
+                    ) : null))}
+                    {/* "Plus everything…" cuando la versión elegida suma algo a lo de Included; si no suma nada (triatlón, caballo de
+                        3 horas), "Everything included…". site.js marca el grupo con no-diff según la versión elegida. */}
+                    {c.included.length ? <a class="book-inc" href="#included"><Fragment set:html={icon('check')} /><span class="inc-plus">{T.plusIncluded || E.plusIncluded}</span><span class="inc-all">{T.allIncluded || E.allIncluded}</span></a> : null}
+                    {g.common && g.common.length ? (
+                      <details class="common">
+                        <summary>{T.common} <small>{g.common.length}</small></summary>
+                        <ul class="feat">{g.common.map((f) => <li>{f}</li>)}</ul>
+                      </details>
+                    ) : null}
+                  </>
+                )}
+              </div>
+            ))}
+          </div>
+        ))}
+        {/* Un solo botón: reserva en línea del tipo de tour elegido; si ese tour no la tiene, abre WhatsApp con el pedido escrito (site.js). */}
+        <div class="book-foot">
+          <div class="book-total"><span>{T.total}</span><strong data-total>{usd(firstPlan.price)}</strong></div>
+          <a class="btn btn-block" data-book-btn href={firstHref}>{firstBook}</a>
+        </div>
+      </section>
+    )}
+
+    {/* Lo que incluyen todas las versiones del tour, en tarjetas: así la caja de precios solo muestra lo propio de cada versión. */}
+    {c.included.length ? (
+      <section class="t-extra" id="included">
+        <h2>{includedTitle}</h2>
+        {c.versions > 1 ? <p class="t-extra-lead">{T.includedLead || E.includedLead}</p> : null}
+        <div class="icards">
+          {c.included.map((i) => (
+            <div class="icard">
+              <span class="icard-ico" set:html={icon(i.icon)} />
+              <div><h3>{i.title}</h3>{i.text ? <p>{i.text}</p> : null}</div>
+            </div>
+          ))}
+        </div>
+      </section>
+    ) : null}
+
+    <InfoCards excluded={c.excluded} bring={c.bring} T={T} note={c.excludedNote} />
+
+  </div>
+
+  {/* Reseñas: franja propia a todo el ancho, como en la página de inicio. */}
+  <section class="band band-alt" id="reviews">
+    <div class="wrap">
+      <h2>{t.rating.title || T.reviews}</h2>
+      <Reviews t={t} lang={p.lang} />
+    </div>
+  </section>
+
+  {p.related && p.related.length ? (
+    <section class="band">
+      <div class="wrap">
+        <h2>{T.more}</h2>
+        <Cards list={p.related} lang={p.lang} t={t} />
+      </div>
+    </section>
+  ) : null}
+</article>
+
+{/* Franja fija con el nivel elegido, su precio y el botón de reserva. En el teléfono va siempre que la caja de precios
+    no está a la vista; en computadora, cuando ya se pasó de ella (ahí lleva además el nombre del tour). */}
+<div class="bar" data-bar>
+  <strong class="bar-name">{c.name}</strong>
+  {tour.minPrice ? (
+    <>
+      <div class="bar-price"><small data-bar-plan>{firstPlan.name || t.c.from}</small><strong data-bar-total>{usd(firstPlan.price)}</strong></div>
+      <a class="btn" data-bar-book href={firstHref}>{firstBook}</a>
+    </>
+  ) : (
+    <>
+      <div class="bar-price bar-ask"><strong>{c.priceNote}</strong></div>
+      <a class="btn" href={wa(p.wa)}>{T.book}</a>
+    </>
+  )}
+</div>
+{tour.map ? <script is:inline src="/assets/js/route-map.js" defer></script> : null}

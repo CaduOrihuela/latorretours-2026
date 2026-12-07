@@ -1,0 +1,23 @@
+---
+// Todas las páginas del sitio salen de aquí. La lista (una por página y por idioma) la arma src/_data/catalog.js;
+// cada página dice de qué tipo es (kind) y con eso se elige su plantilla en src/views/.
+import catalog from '../_data/catalog.js';
+import Base from '../layouts/Base.astro';
+import Home from '../views/Home.astro';
+import Salar from '../views/Salar.astro';
+import Hub from '../views/Hub.astro';
+import Tour from '../views/Tour.astro';
+import Plan from '../views/Plan.astro';
+import Info from '../views/Info.astro';
+import Contact from '../views/Contact.astro';
+
+export function getStaticPaths() {
+  const pages = [catalog.homePages, catalog.salarPages, catalog.hubPages, catalog.tourPages, catalog.planPages, catalog.infoPages, catalog.contactPages].flat();
+  // "/es/contact-us/" -> "es/contact-us"; la página de inicio en inglés ("/") va sin ruta.
+  return pages.map((p) => ({ params: { path: p.url.replace(/^\/|\/$/g, '') || undefined }, props: { p } }));
+}
+
+const { p } = Astro.props;
+const View = { home: Home, salar: Salar, hub: Hub, tour: Tour, plan: Plan, info: Info, contact: Contact }[p.kind];
+---
+<Base p={p}><View p={p} /></Base>

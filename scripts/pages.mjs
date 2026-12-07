@@ -62,7 +62,7 @@ export const PAGES = [
 // section: lapaz = tours que salen de La Paz (página /tours-in-la-paz/).
 // Un tour sin precios en su archivo se muestra con "precio a consultar".
 // Galería del city tour de La Paz: el dueño no tenía fotos propias y pidió usar fotos libres (2026-12-04). Ninguna exige
-// atribución; aquí queda de dónde salió cada una (src/assets/img/tours/la_paz_<nombre>-639.webp):
+// atribución; aquí queda de dónde salió cada una (public/assets/img/tours/la_paz_<nombre>-639.webp):
 //   mirador           Unsplash, Milly Fernández Varela, unsplash.com/photos/1Q8GECh3Ko8 (licencia de Unsplash)
 //   san_francisco     Unsplash, Falco Negenman, unsplash.com/photos/OSZER5bzppo (licencia de Unsplash)
 //   mercado           Unsplash, Gabriel Ramos, unsplash.com/photos/1-kyNZhQn8s (licencia de Unsplash)

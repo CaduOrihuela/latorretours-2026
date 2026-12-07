@@ -1,0 +1,47 @@
+---
+// Página de contacto.
+import site from '../_data/site.js';
+import ui from '../_data/ui.js';
+import PageHero from '../components/PageHero.astro';
+import { wa, fill } from '../lib/helpers.js';
+import { socialIcons } from '../lib/icons.js';
+
+const { p } = Astro.props;
+const t = ui[p.lang];
+// Textos nuevos: mientras un idioma no tenga el suyo, usa el inglés.
+const C = t.contact;
+const E = ui.en.contact;
+// Un contacto: ícono, qué es, el dato y su enlace. ext = se abre en otra pestaña; wide = ocupa todo el ancho.
+// Una red sin enlace en site.js no se muestra. La dirección va al final, a todo el ancho, con el mapa debajo.
+const items = [
+  { svg: socialIcons.whatsapp, label: C.whatsapp, value: site.whatsappLabel, href: wa(t.wa.generic), ext: true },
+  { svg: socialIcons.phone, label: C.phone, value: site.phone, href: site.phoneHref },
+  { svg: socialIcons.email, label: C.email, value: site.email, href: 'mailto:' + site.email },
+  { svg: socialIcons.instagram, label: 'Instagram', value: site.instagramLabel, href: site.instagram, ext: true },
+  { svg: socialIcons.facebook, label: 'Facebook', value: site.facebookLabel, href: site.facebook, ext: true },
+  site.tiktok ? { svg: socialIcons.tiktok, label: 'TikTok', value: site.tiktokLabel, href: site.tiktok, ext: true } : null,
+  { svg: socialIcons.address, label: C.address || E.address, value: site.address, href: site.google, ext: true, wide: true },
+].filter(Boolean);
+---
+<PageHero src={p.banner}>
+    <h1>{C.title}</h1>
+    <p class="lead">{C.lead}</p>
+</PageHero>
+
+<section class="band">
+  <div class="wrap narrow">
+    <div class="contact-list">
+      {items.map((i) => (
+        <a class={`contact-item${i.wide ? ' contact-wide' : ''}`} href={i.href} target={i.ext ? '_blank' : undefined} rel={i.ext ? 'noopener' : undefined}>
+          <span class="contact-ico" set:html={i.svg} />
+          <span class="contact-txt"><small>{i.label}</small><strong>{i.value}</strong></span>
+        </a>
+      ))}
+    </div>
+    {/* El mismo mapa de Google que tiene la web actual (ficha de La Torre Tours), en el idioma de la página. */}
+    <div class="contact-map">
+      <iframe src={fill(site.mapEmbed, { l: p.htmlLang })} title={C.mapTitle || E.mapTitle} loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+    </div>
+    <p class="muted">{t.c.since}</p>
+  </div>
+</section>

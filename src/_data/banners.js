@@ -1,4 +1,4 @@
-// Foto de banner de cada página. Los archivos están en src/assets/img/banners/ (unos 2048 px de ancho, como en la web actual).
+// Foto de banner de cada página. Los archivos están en public/assets/img/banners/ (unos 2048 px de ancho, como en la web actual).
 // La clave es la ruta de la página en inglés y vale para todos los idiomas; el valor, el nombre del archivo sin ".jpg".
 // Las páginas que ya existían llevan el mismo banner que en la web actual. Las nuevas (los tres puntos de partida,
 // La Paz, Our hotels y FAQs) llevan uno elegido entre esos. Una página que no esté en la lista usa FALLBACK.

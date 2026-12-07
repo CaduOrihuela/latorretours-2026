@@ -1,0 +1,16 @@
+---
+// Páginas de información: cómo llegar a Tupiza, hospedaje básico, términos y privacidad.
+import PageHero from '../components/PageHero.astro';
+import Blocks from '../components/Blocks.astro';
+
+const { p } = Astro.props;
+---
+<PageHero src={p.banner}>
+    <h1>{p.title}</h1>
+</PageHero>
+
+<section class="band">
+  <div class="wrap narrow article">
+    <Blocks list={p.blocks} />
+  </div>
+</section>
