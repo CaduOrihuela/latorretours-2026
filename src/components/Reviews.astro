@@ -10,5 +10,6 @@ const { t, lang } = Astro.props;
 {t.rating.intro
   ? <p class="reviews-intro">{fill(t.rating.intro, { y: yearsRunning })}</p>
   : <p class="rating"><span class="stars" aria-hidden="true">★</span> {fill(t.rating.line, { v: dec(site.rating.value, lang), n: num(site.rating.count, lang) })}</p>}
-<div class={`elfsight-app-${site.elfsight}`} data-elfsight-app-lazy></div>
-<script is:inline src="https://static.elfsight.com/platform/platform.js" async></script>
+{/* El programa del widget se pide cuando este bloque se acerca a la pantalla (site.js, data-widget-src): así no compite
+    con la carga del inicio de la página. */}
+<div class={`elfsight-app-${site.elfsight}`} data-elfsight-app-lazy data-widget-src="https://static.elfsight.com/platform/platform.js"></div>

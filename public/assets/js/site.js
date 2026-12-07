@@ -337,3 +337,15 @@
     });
   }
 })();
+
+// Widgets de terceros (reseñas): su programa se pide recién cuando el bloque se acerca a la pantalla, no al abrir la página.
+(() => {
+  const load = (el) => { const s = document.createElement('script'); s.src = el.dataset.widgetSrc; s.async = true; document.head.appendChild(s); };
+  const boxes = [...document.querySelectorAll('[data-widget-src]')];
+  if (!boxes.length) return;
+  if (!('IntersectionObserver' in window)) { boxes.forEach(load); return; }
+  const io = new IntersectionObserver((entries) => {
+    entries.filter((e) => e.isIntersecting).forEach((e) => { io.unobserve(e.target); load(e.target); });
+  }, { rootMargin: '1200px' });
+  boxes.forEach((el) => io.observe(el));
+})();

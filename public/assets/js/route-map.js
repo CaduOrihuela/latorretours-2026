@@ -3,7 +3,8 @@
 // Google My Maps (cada archivo dice en "source" si algún tramo se corrigió después).
 // Los bloques de día (el resumen de cada día, debajo del mapa) y la clave de íconos ya vienen escritos en la página
 // (tour.njk); aquí solo se dibuja el mapa y se enlaza con ellos y con el itinerario.
-// Leaflet y los datos se cargan cuando el mapa se acerca a la pantalla, para no frenar el resto de la página.
+// Leaflet y los datos se cargan cuando la página ya terminó de cargar y el mapa se acerca a la pantalla, para no competir
+// con lo primero que se ve (la foto del banner y el texto).
 // El lugar del mapa está reservado desde el inicio (site.css), así que al llegar no mueve nada.
 // Si algo no carga (Leaflet, los datos o el fondo), la caja se marca con "is-failed" y la ficha muestra la imagen de ruta de siempre.
 (() => {
@@ -424,8 +425,14 @@
     segs.forEach((s) => s.line.on('click', () => pick(s.block)));
   }
 
-  if ('IntersectionObserver' in window) {
-    const io = new IntersectionObserver((entries) => { if (entries[0].isIntersecting) { io.disconnect(); init(); } }, { rootMargin: '600px' });
-    io.observe(box.parentElement);
-  } else init();
+  // El mapa espera a que la página termine de cargar y el navegador esté libre; recién ahí, si está cerca de la pantalla, empieza.
+  const start = () => {
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => { if (entries[0].isIntersecting) { io.disconnect(); init(); } }, { rootMargin: '600px' });
+      io.observe(box.parentElement);
+    } else init();
+  };
+  const whenFree = () => ('requestIdleCallback' in window ? window.requestIdleCallback(start, { timeout: 1500 }) : setTimeout(start, 200));
+  if (document.readyState === 'complete') whenFree();
+  else window.addEventListener('load', whenFree, { once: true });
 })();
