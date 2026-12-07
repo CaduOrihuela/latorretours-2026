@@ -17,12 +17,12 @@
     "routeIntro": "",
     "itinerary": [
       {
-        "title": "Día 1: La Paz - Tiwanaku - Copacabana",
-        "html": "<p>Saldremos de La Paz a las 9:00 am y viajaremos al centro arqueológico de <strong>Tiahuanaco-Tiwanaku</strong>, a unas 2 horas de viaje.</p><p>Con la entrada a Tiwanaku puedes visitar dos museos dentro del recinto. No se permite tomar fotos dentro de los museos.</p><p>En el Museo Lítico podremos admirar el monumental <b>Monolito Bennett</b>, erróneamente llamado «de la Pachamama». La <b>Pirámide de Akapana</b> era una pirámide de 800 m de perímetro y 18 m de altura, formada por 7 terrazas escalonadas. La <b>Puerta del Sol</b> es el atractivo más importante de Tiahuanaco; tiene una imagen del dios Sol que sostiene en cada mano un cetro con figuras de aves. <b>Kalasasaya</b>, o Templo de las Piedras Paradas, tiene un diseño exacto ligado a la astronomía: desde este sitio se verificaban la duración del año solar y el cambio de cada estación. El <b>Monolito Ponce</b> lleva el nombre del arqueólogo boliviano (Carlos Ponce) que lo descubrió en 1957. Es una de las figuras mejor logradas y conservadas de todo Tiahuanaco.</p><p>Al terminar la visita al centro arqueológico, almorzaremos. Seguiremos viaje hacia Copacabana, a unas 3 horas de camino. Una vez allí, visitaremos la <b>Catedral de Copacabana</b> y <b>El Calvario</b>, que está en la cima de un cerro a 900 metros del centro de Copacabana; subirlo es una tradición de los peregrinos, sobre todo en Semana Santa o el día de la Virgen.</p><p>Pasaremos la noche en Copacabana.</p>"
+        "day": "la-paz-tiwanaku-copacabana",
+        "notes": ""
       },
       {
-        "title": "Día 2: Copacabana - Isla del Sol - La Paz",
-        "html": "<p>El lago Titicaca es el lago navegable más alto del mundo. Está en el altiplano andino, en los Andes centrales, a una altitud promedio de 3.812 msnm, entre los territorios de Perú y Bolivia. Su profundidad máxima se estima en 281 m y su profundidad media, en 107 m. Su nivel es irregular y sube durante el verano austral.</p><p>Después del desayuno, saldremos hacia la <b>Isla del Sol</b> en un bote compartido: cruzaremos el lago durante aproximadamente una hora y media hasta llegar a la parte sur de la isla, donde visitaremos los <b>restos arqueológicos de Pilkokaina - Templo del Inca</b>, un centro religioso. Luego haremos una caminata corta por las <b>escalinatas de Yumani</b>, construidas por nuestros antepasados, hasta llegar a la <b>Fuente de la Juventud</b>; allí uno puede purificarse tomando un poco de agua sagrada, pues se cree que esta fuente es la fuente de la eterna juventud. También disfrutaremos de la belleza del <b>jardín inca</b>.</p><p>Después de la visita regresaremos a Copacabana y por la tarde viajaremos de vuelta a La Paz, donde el tour termina entre las 4:00 y las 5:00 pm.</p>"
+        "day": "titicaca-la-paz-or-puno",
+        "title": "Copacabana - Isla del Sol - La Paz"
       }
     ],
     "itineraryKind": "toggle",

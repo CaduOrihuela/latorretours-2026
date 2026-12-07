@@ -479,8 +479,7 @@
     "routeIntro": "",
     "itinerary": [
       {
-        "title": "JOUR 1 : TUPIZA - SILLAR - CIUDAD DEL ENCANTO - LÍPEZ - QUETENA",
-        "html": "<p>Aujourd’hui, vous visiterez la <b>Quebrada de Palala</b>, une spectaculaire formation rocheuse déchiquetée, façonnée au fil des ans par l’intense érosion de la montagne. Vous poursuivrez ensuite vers <b>El Sillar</b>, où vous aurez quelques minutes pour descendre du véhicule et profiter de ce paysage saisissant, avant de continuer par Nazarenito, un petit village de mineurs d’or. Nous irons ensuite visiter la <b>Ciudad del Encanto</b>, où vous verrez d’impressionnantes formations rocheuses. Puis vous atteindrez <b>San Pablo de Lípez (4250 m)</b>. Vous irez ensuite à <b>San Antonio de Lípez</b> et enfin à <b>Quetena</b>, où vous passerez votre première nuit dans un hébergement basique.</p>"
+        "day": "tupiza-lipez-quetena"
       },
       {
         "title": "JOUR 2 : QUETENA - VOLCÁN UTURUNCU - LAGUNA CELESTE - QUETENA",
@@ -499,8 +498,8 @@
         "html": "<p>Si vous n’êtes pas trop fatigué, nous vous recommandons de partir tôt le matin pour aller aux Geysers Sol de Mañana et y voir le lever du soleil. Nous roulerons ensuite environ 2 à 3 heures jusqu’à Villamar et commencerons par visiter la <b>Valle de Rocas</b>, où vous verrez de nombreuses formations rocheuses comme la <b>Copa del Mundo</b> et <b>El Camello</b>. Nous irons ensuite à <b>Italia Perdida</b>, où vous aurez un peu de temps pour vous promener parmi les rochers. Puis nous nous rendrons à la <b>Laguna Catal ou Laguna Negra</b>. Vient ensuite le <b>Cañón de la Anaconda</b>, un canyon où coule la rivière Anaconda. Nous traverserons quelques villages comme <b>San Agustín et Julaca</b> pour arriver à <b>Villa Candelaria</b>, où nous passerons la nuit. Cette nuit-là, vous dormirez dans un hébergement basique en sel.</p><p><strong>Options Basic et Comfort :</strong> nous dormons à Candelaria en saison sèche et allons à Colchani ou à Uyuni en saison des pluies. <br><strong>Option Deluxe :</strong> nous dormons toujours à Colchani.</p>"
       },
       {
-        "title": "JOUR 6 : CANDELARIA - VOLCÁN TUNUPA - COQUESA",
-        "html": "<p>Aujourd’hui, nous gravirons le <b>volcan Tunupa</b> ; nous quitterons donc l’hébergement tôt le matin, vers 4 h 30, et roulerons environ 1 h 30 jusqu’à Coquesa, où nous prendrons le petit-déjeuner. Nous roulerons ensuite 15 minutes pour arriver au 1er belvédère du volcan (4200 m d’altitude), d’où nous commencerons l’ascension à pied du Tunupa. Il faut environ 5 heures pour atteindre le point le plus haut accessible (environ 5200 m d’altitude) ; malheureusement, l’accès au sommet n’est pas facile et exige un équipement spécial et de l’expérience. Nous redescendrons ensuite jusqu’au 1er belvédère, puis jusqu’à <b>Coquesa</b>. Vers 15 h, nous déjeunerons et nous nous reposerons un moment. Si vous le souhaitez, vous pourrez marcher un peu et admirer un beau <b>coucher de soleil au bord du salar.</b></p>"
+        "day": "candelaria-tunupa-coquesa",
+        "notes": ""
       },
       {
         "title": "JOUR 7 : COQUESA - ISLA INCAHUASI - CEMENTERIO DE TRENES - UYUNI",

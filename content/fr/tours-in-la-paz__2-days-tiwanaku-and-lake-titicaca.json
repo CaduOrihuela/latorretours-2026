@@ -17,12 +17,12 @@
     "routeIntro": "",
     "itinerary": [
       {
-        "title": "Jour 1 : La Paz - Tiwanaku - Copacabana",
-        "html": "<p>Nous quitterons La Paz à 9 h pour nous rendre au site archéologique de <strong>Tiahuanaco-Tiwanaku</strong>, à environ 2 heures de route.</p><p>Le billet d’entrée de Tiwanaku donne accès à deux musées situés dans l’enceinte du site. Les photos sont interdites à l’intérieur des musées.</p><p>Dans le Museo Lítico, nous pourrons admirer le monumental <b>Monolito Bennett</b>, appelé à tort « de la Pachamama ». La <b>pyramide d’Akapana</b> mesurait 800 m de périmètre et 18 m de hauteur ; elle était formée de 7 terrasses superposées. La <b>Puerta del Sol</b> est la principale attraction de Tiahuanaco : elle porte l’image du dieu Soleil tenant dans chaque main un sceptre orné de figures d’oiseaux. <b>Kalasasaya</b>, ou temple des Pierres dressées, a été conçu avec précision en lien avec l’astronomie : on y vérifiait la durée de l’année solaire et le changement des saisons. Le <b>Monolito Ponce</b> porte le nom de l’archéologue bolivien (Carlos Ponce) qui l’a découvert en 1957. C’est l’une des sculptures les plus abouties et les mieux conservées de tout Tiahuanaco.</p><p>À la fin de la visite du site archéologique, nous déjeunerons. Nous poursuivrons ensuite notre route vers Copacabana, soit environ 3 heures de trajet. Une fois sur place, nous visiterons la <b>cathédrale de Copacabana</b> et le <b>calvaire</b>, situé au sommet d’une colline à 900 mètres du centre de Copacabana ; son ascension est une tradition pour les pèlerins, en particulier à Pâques ou le jour de la Vierge.</p><p>Nous passerons la nuit à Copacabana.</p>"
+        "day": "la-paz-tiwanaku-copacabana",
+        "notes": ""
       },
       {
-        "title": "Jour 2 : Copacabana - Isla del Sol - La Paz",
-        "html": "<p>Le lac Titicaca est le plus haut lac navigable du monde. Situé sur le haut plateau andin, dans les Andes centrales, à une altitude moyenne de 3812 m, il s’étend entre le Pérou et la Bolivie. Sa profondeur maximale est estimée à 281 m et sa profondeur moyenne à 107 m. Son niveau est irrégulier et monte pendant l’été austral.</p><p>Après le petit-déjeuner, nous partirons en excursion vers l’<b>Isla del Sol</b> en bateau partagé : après environ une heure et demie de traversée, nous atteindrons le sud de l’île, où nous visiterons les <b>vestiges archéologiques de Pilkokaina - Temple de l’Inca</b>, un centre religieux. Une courte marche par les <b>escaliers de Yumani</b>, construits par nos ancêtres, nous mènera ensuite à la <b>fontaine de Jouvence</b> : on peut s’y purifier en prenant un peu d’eau sacrée, car cette fontaine serait la source de la jeunesse éternelle. Nous admirerons aussi le magnifique <b>jardin inca</b>.</p><p>Après la visite, nous retournerons à Copacabana et, dans l’après-midi, nous reprendrons la route pour La Paz, où le circuit se termine entre 16 h et 17 h.</p>"
+        "day": "titicaca-la-paz-or-puno",
+        "title": "Copacabana - Isla del Sol - La Paz"
       }
     ],
     "itineraryKind": "toggle",

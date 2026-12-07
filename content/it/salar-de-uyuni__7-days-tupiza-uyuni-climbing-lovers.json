@@ -479,8 +479,7 @@
     "routeIntro": "",
     "itinerary": [
       {
-        "title": "GIORNO 1: TUPIZA - SILLAR - CIUDAD DEL ENCANTO - LÍPEZ - QUETENA",
-        "html": "<p>Oggi visiterete la <b>Quebrada de Palala</b>, una spettacolare formazione rocciosa frastagliata, modellata nel corso di molti anni dall’intensa erosione del fianco della montagna. Proseguirete poi verso <b>El Sillar</b>, dove avrete qualche minuto per scendere e ammirare questo paesaggio grandioso, prima di continuare attraverso Nazarenito, una piccola comunità dedita all’estrazione dell’oro. Andremo poi a visitare la <b>Ciudad del Encanto</b>, dove vedrete impressionanti formazioni rocciose. Dopodiché arriverete a <b>San Pablo de Lípez (4250 m)</b>. Poi andrete a <b>San Antonio de Lípez</b> e infine a <b>Quetena</b>, dove trascorrerete la prima notte in un alloggio semplice.</p>"
+        "day": "tupiza-lipez-quetena"
       },
       {
         "title": "GIORNO 2: QUETENA - VOLCÁN UTURUNCU - LAGUNA CELESTE - QUETENA",
@@ -499,8 +498,8 @@
         "html": "<p>Se non siete troppo stanchi, vi consigliamo di partire di primo mattino per andare ai geyser Sol de Mañana a vedere l’alba. Poi viaggeremo per circa 2-3 ore fino a Villamar e inizieremo visitando la <b>Valle de Rocas</b>, dove vedrete molte formazioni rocciose come la <b>Copa del Mundo</b> e <b>El Camello</b>. Poi andremo a <b>Italia Perdida</b>, dove avrete un po’ di tempo per passeggiare tra le rocce. Dopodiché ci dirigeremo alla <b>Laguna Catal o Laguna Negra</b>. Segue il <b>Cañón de la Anaconda</b>, un canyon dove scorre il fiume Anaconda. Passeremo per alcuni paesi come <b>San Agustín e Julaca</b> per arrivare a <b>Villa Candelaria</b>, dove pernotteremo. Questa notte dormirete in un alloggio semplice di sale.</p><p><strong>Opzioni Basic e Comfort:</strong> pernottiamo a Candelaria durante la stagione secca e a Colchani o Uyuni durante la stagione delle piogge. <br><strong>Opzione Deluxe:</strong> pernottiamo sempre a Colchani.</p>"
       },
       {
-        "title": "GIORNO 6: CANDELARIA - VOLCÁN TUNUPA - COQUESA",
-        "html": "<p>Oggi scaleremo il <b>vulcano Tunupa</b>: partiremo dall’alloggio di primo mattino, verso le 4:30, e viaggeremo per circa 1,5 ore fino a Coquesa, dove faremo colazione. Poi proseguiremo in auto per 15 minuti fino al primo belvedere del vulcano (4200 m s.l.m.) e da lì inizieremo il trekking verso il vulcano Tunupa: ci vogliono circa 5 ore per arrivare al punto più alto raggiungibile (circa 5200 m s.l.m.). Purtroppo l’accesso alla cima della montagna non è semplice e richiede attrezzatura speciale ed esperienza. Dopodiché scenderemo al primo belvedere e poi a <b>Coquesa</b>. Verso le 15:00 pranzeremo e ci riposeremo un po’. Se volete, potrete fare una breve passeggiata e ammirare un bel <b>tramonto ai margini del salar.</b></p>"
+        "day": "candelaria-tunupa-coquesa",
+        "notes": ""
       },
       {
         "title": "GIORNO 7: COQUESA - ISLA INCAHUASI - CEMENTERIO DE TRENES - UYUNI",
