@@ -9,6 +9,7 @@
     "snapshot": "node scripts/snapshot.mjs",
     "extract": "node scripts/extract.mjs",
     "images": "node scripts/images.mjs",
+    "banners": "node scripts/banners.mjs",
     "i18n:export": "node scripts/i18n-export.mjs",
     "i18n:apply": "node scripts/i18n-apply.mjs",
     "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
@@ -19,6 +20,7 @@
   "devDependencies": {
     "@fortawesome/fontawesome-free": "^6.7.2",
     "astro": "^7.4.14",
-    "cheerio": "^1.2.0"
+    "cheerio": "^1.2.0",
+    "sharp": "^0.35.6"
   }
 }

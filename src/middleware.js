@@ -4,7 +4,11 @@ import { defineMiddleware } from 'astro:middleware';
 // 1. Vista de pruebas en una subruta: antepone PATH_PREFIX (astro.config.mjs) a todos los enlaces internos, también a los que
 //    vienen dentro del contenido de los tours. Con "/" no cambia nada.
 const BASE = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
-const withBase = (html) => (BASE ? html.replace(/(\s(?:href|src)=)(["'])\/(?!\/)/g, `$1$2${BASE}/`) : html);
+//    Un srcset trae varias direcciones separadas por comas: se antepone a cada una.
+const inSet = (list) => list.split(',').map((part) => part.replace(/^(\s*)\/(?!\/)/, `$1${BASE}/`)).join(',');
+const withBase = (html) => (BASE ? html
+  .replace(/(\s(?:href|src)=)(["'])\/(?!\/)/g, `$1$2${BASE}/`)
+  .replace(/(\s(?:image)?srcset=)(["'])(.*?)\2/g, (_all, attr, quote, list) => attr + quote + inSet(list) + quote) : html);
 
 // 2. Tipografía francesa: el espacio que va antes de : ; ! ? » y después de « es de no separación,
 //    para que el signo no quede solo al empezar una línea. Solo toca el texto visible de las páginas en francés.

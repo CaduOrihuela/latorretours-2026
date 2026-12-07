@@ -3,7 +3,7 @@
 import site from '../_data/site.js';
 import ui from '../_data/ui.js';
 import Reviews from '../components/Reviews.astro';
-import { loc, usd, fill, span } from '../lib/helpers.js';
+import { loc, usd, fill, span, bannerSet } from '../lib/helpers.js';
 
 const { p } = Astro.props;
 const t = ui[p.lang];
@@ -12,10 +12,16 @@ const H = t.home;
 const more = H.check || t.c.seeTours;
 // Fotos de Instagram. Mientras un idioma no tenga el título, usa el inglés.
 const insta = H.instaTitle || ui.en.home.instaTitle;
+// Foto del banner en versiones livianas; en el teléfono, el recorte propio de esta página (scripts/banners.mjs).
+const hero = bannerSet(p.banner, true);
 ---
 <section class="hero">
   {/* Banner provisional: Isla Incahuasi, el mismo de la web actual (banners.js). Se cambiará por una foto del salar seco con hexágonos. */}
-  <img class="hero-img" src={p.banner} alt="" width="2048" height="744" fetchpriority="high">
+  <picture>
+    {hero ? <source media={hero.phoneMedia} srcset={hero.phone} type="image/avif"> : null}
+    {hero ? <source srcset={hero.wide} sizes={hero.sizes} type="image/avif"> : null}
+    <img class="hero-img" src={p.banner} alt="" width="2048" height="744" fetchpriority="high">
+  </picture>
   <div class="wrap hero-in">
     <h1>{H.h1Top ? <><span class="eyebrow">{H.h1Top}</span>{' '}</> : null}{H.h1}</h1>
     <p class="lead">{H.lead}</p>

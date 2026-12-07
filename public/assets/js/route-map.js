@@ -4,7 +4,8 @@
 // Los bloques de día (el resumen de cada día, debajo del mapa) y la clave de íconos ya vienen escritos en la página
 // (tour.njk); aquí solo se dibuja el mapa y se enlaza con ellos y con el itinerario.
 // Leaflet y los datos se cargan cuando el mapa se acerca a la pantalla, para no frenar el resto de la página.
-// Si algo no carga (Leaflet, los datos o el fondo), la ficha muestra la imagen de ruta de siempre.
+// El lugar del mapa está reservado desde el inicio (site.css), así que al llegar no mueve nada.
+// Si algo no carga (Leaflet, los datos o el fondo), la caja se marca con "is-failed" y la ficha muestra la imagen de ruta de siempre.
 (() => {
   const box = document.querySelector('[data-route-map]');
   if (!box) return;
@@ -41,18 +42,25 @@
     document.head.appendChild(n);
   });
 
+  // Sin mapa: se retira su recuadro y queda la imagen de la ruta.
+  const fail = () => { box.classList.remove('is-ready'); box.classList.add('is-failed'); };
+
   async function init() {
     let data;
+    // Si Leaflet o los datos tardan demasiado, se muestra la imagen de la ruta mientras tanto; si después llegan, vuelve el mapa.
+    const slow = setTimeout(fail, 8000);
     try {
       const [, , res] = await Promise.all([
         load('link', { rel: 'stylesheet', href: 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.css' }),
         load('script', { src: 'https://unpkg.com/leaflet@1.9.4/dist/leaflet.js' }),
         fetch(dataUrl),
       ]);
-      if (!res.ok) return;
+      if (!res.ok) throw new Error('sin datos');
       data = await res.json();
-    } catch { return; } // sin Leaflet o sin datos queda la imagen de la ruta
+    } catch { clearTimeout(slow); fail(); return; } // sin Leaflet o sin datos queda la imagen de la ruta
 
+    clearTimeout(slow);
+    box.classList.remove('is-failed');
     box.classList.add('is-ready');
     const L = window.L;
     // En el teléfono, arrastrar con un dedo desplaza la página y no el mapa, y no hay botones de zoom: el mapa se acerca
@@ -71,7 +79,7 @@
     tiles.on('tileload', () => { loaded += 1; });
     tiles.on('tileerror', () => {
       failed += 1;
-      if (!loaded && failed >= 4 && !gone) { gone = true; map.remove(); box.classList.remove('is-ready'); }
+      if (!loaded && failed >= 4 && !gone) { gone = true; map.remove(); fail(); }
     });
     tiles.addTo(map);
 

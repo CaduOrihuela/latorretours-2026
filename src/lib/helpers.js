@@ -1,5 +1,6 @@
 // Funciones que usan las plantillas para armar direcciones, precios y números.
 import site from '../_data/site.js';
+import bannerSizes from '../_data/bannerSizes.json';
 import { num as formatNum, yearsRunning as countYears } from '../../scripts/format.mjs';
 
 const PREFIX = Object.fromEntries(site.langs.map((l) => [l.code, l.prefix]));
@@ -21,6 +22,27 @@ export const capitalize = (s) => { const v = String(s || '').toLowerCase(); retu
 export const span = (min, max) => (min === max ? String(min) : `${min}–${max}`);
 // En francés va un espacio de no separación antes de los dos puntos.
 export const colon = (lang) => (lang === 'fr' ? ' ' : '') + ': ';
+
+// Versiones livianas (AVIF) de una foto de banner, que genera scripts/banners.mjs junto al JPG original:
+//   phone  el recorte que se ve en un teléfono (pantallas de hasta 480 px de ancho); el de la página de inicio es otro (home)
+//   wide   la foto entera en uno o dos anchos, para que el navegador elija según la pantalla
+//   sizes  el ancho con que se muestra la foto, para que el navegador elija bien entre las de "wide"
+// Devuelve null si la foto no tiene versiones (entonces la página usa solo el JPG).
+export const PHONE_MAX = 480;
+// Alto mínimo de la caja del banner en site.css (con el menú encima): en pantallas angostas y desde 760 px de ancho.
+// La foto llena la caja a lo alto y se recorta por los lados, así que se muestra más ancha que la pantalla: ese ancho
+// (alto de la caja por la proporción de la foto) es el que cuenta para elegir la versión, no el de la pantalla.
+const BOX = { page: [360, 452], home: [580, 692] };
+export function bannerSet(src, home = false) {
+  const name = (src || '').split('/').pop().replace(/\.jpg$/, '');
+  const size = bannerSizes[name];
+  if (!size || (home && !size.mh)) return null;
+  const base = src.replace(/\.jpg$/, '');
+  const wide = (size.md ? `${base}-md.avif ${size.md}w, ` : '') + `${base}-lg.avif ${size.w}w`;
+  const [narrow, desk] = (home ? BOX.home : BOX.page).map((boxHeight) => Math.ceil(boxHeight * size.w / size.h));
+  const sizes = `(min-width: ${Math.max(desk, 760)}px) 100vw, (min-width: 760px) ${desk}px, ${narrow}px`;
+  return { phone: `${base}-${home ? 'mh' : 'm'}.avif`, wide, sizes, phoneMedia: `(max-width: ${PHONE_MAX}px)`, wideMedia: `(min-width: ${PHONE_MAX + 1}px)` };
+}
 
 // El sitio sale para la temporada 2027: el pie no muestra un año anterior.
 export const year = Math.max(2027, new Date().getFullYear());

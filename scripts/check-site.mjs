@@ -2,6 +2,7 @@
 // Uso: npm run build && node scripts/check-site.mjs
 
 import { readFile, readdir, access } from 'node:fs/promises';
+import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
@@ -44,6 +45,19 @@ for (const lang of LANGS) for (const page of PAGES) {
   else errors.push(`falta la ruta ${lang.prefix}${page.path}`);
 }
 
+// 1b. Los recortes de las fotos de banner para teléfono se hicieron con el encuadre que hoy tiene cada foto en site.css.
+//     Si alguien cambia el encuadre y no vuelve a generar los recortes, en el teléfono se vería otra parte de la foto.
+{
+  const made = JSON.parse(readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), '..', 'src', '_data', 'bannerSizes.json'), 'utf8'));
+  const css = await readFile(join(DIST, 'assets', 'css', 'site.css'), 'utf8').catch(() => '');
+  const now = Object.fromEntries([...css.matchAll(/\.page-hero-img\[src\$="\/([\w-]+)\.jpg"\]\s*\{\s*object-position:\s*([\d.]+)%/g)].map((m) => [m[1], Number(m[2])]));
+  const homeNow = Number((css.match(/\.hero-img\s*\{[^}]*object-position:\s*([\d.]+)%/) || [0, 50])[1]);
+  for (const [name, s] of Object.entries(made)) {
+    if ((now[name] ?? 50) !== s.x) errors.push(`banner ${name}: el encuadre en site.css es ${now[name] ?? 50}% y su recorte para teléfono se hizo con ${s.x}%; corre "npm run banners"`);
+    if (s.mh && homeNow !== s.homeX) errors.push(`banner ${name} (página de inicio): el encuadre en site.css es ${homeNow}% y su recorte se hizo con ${s.homeX}%; corre "npm run banners"`);
+  }
+}
+
 // 2. Cada página, una por una.
 const files = await walk(DIST);
 const linkCache = new Map();
@@ -69,7 +83,9 @@ for (const file of files) {
     if (dayCards.length !== blocks) errors.push(`${rel}: hay ${dayCards.length} bloques de día y ${blocks} bloques en el itinerario`);
     dayCards.each((_, b) => { if (!(Number($(b).attr('data-block')) <= blocks)) errors.push(`${rel}: un bloque de día del mapa nombra un día que no está en el itinerario`); });
   }
-  const refs = new Set([...$('a[href^="/"]').map((_, a) => $(a).attr('href')).get(), ...$('img[src^="/"], script[src^="/"], link[rel="stylesheet"][href^="/"]').map((_, e) => $(e).attr('src') || $(e).attr('href')).get()]);
+  // Direcciones dentro de un srcset ("/a.avif 1400w, /b.avif 2048w"): las fotos en varios tamaños y sus precargas.
+  const inSets = $('source[srcset], img[srcset], link[imagesrcset]').map((_, e) => ($(e).attr('srcset') || $(e).attr('imagesrcset')).split(',').map((part) => part.trim().split(/\s+/)[0])).get().filter((u) => u.startsWith('/'));
+  const refs = new Set([...$('a[href^="/"]').map((_, a) => $(a).attr('href')).get(), ...$('img[src^="/"], script[src^="/"], link[rel="stylesheet"][href^="/"], link[rel="preload"][href^="/"]').map((_, e) => $(e).attr('src') || $(e).attr('href')).get(), ...inSets]);
   for (const ref of refs) {
     if (!linkCache.has(ref)) linkCache.set(ref, await resolves(ref));
     if (!linkCache.get(ref)) errors.push(`${rel}: enlace o archivo que no existe: ${ref}`);
