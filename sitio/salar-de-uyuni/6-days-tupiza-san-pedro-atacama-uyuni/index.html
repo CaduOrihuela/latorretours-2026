@@ -17,9 +17,10 @@
 <meta property="og:image" content="https://latorretours-tupiza.com/assets/img/wp/geysers_2-444.jpg">
 <meta name="theme-color" content="#264653">
 <link rel="icon" href="/latorretours-2026/sitio/assets/img/wp/Logo_LaTorre_transparente.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="image" type="image/avif" href="/latorretours-2026/sitio/assets/img/banners/laguna-colorada-m.avif" media="(max-width: 480px)" fetchpriority="high">
+<link rel="preload" as="image" type="image/avif" imagesrcset="/latorretours-2026/sitio/assets/img/banners/laguna-colorada-md.avif 1400w, /latorretours-2026/sitio/assets/img/banners/laguna-colorada-lg.avif 2048w" imagesizes="(min-width: 1245px) 100vw, (min-width: 760px) 1245px, 991px" media="(min-width: 481px)" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="/latorretours-2026/sitio/assets/fonts/inter-latin.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/latorretours-2026/sitio/assets/fonts/montserrat-latin.woff2" crossorigin>
 <link rel="stylesheet" href="/latorretours-2026/sitio/assets/css/site.css">
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -61,7 +62,11 @@
 <article class="tour">
   
   <header class="page-hero">
-  <img class="page-hero-img" src="/latorretours-2026/sitio/assets/img/banners/laguna-colorada.jpg" alt="" fetchpriority="high">
+  <picture>
+    <source media="(max-width: 480px)" srcset="/latorretours-2026/sitio/assets/img/banners/laguna-colorada-m.avif" type="image/avif">
+    <source srcset="/latorretours-2026/sitio/assets/img/banners/laguna-colorada-md.avif 1400w, /latorretours-2026/sitio/assets/img/banners/laguna-colorada-lg.avif 2048w" sizes="(min-width: 1245px) 100vw, (min-width: 760px) 1245px, 991px" type="image/avif">
+    <img class="page-hero-img" src="/latorretours-2026/sitio/assets/img/banners/laguna-colorada.jpg" alt="" fetchpriority="high">
+  </picture>
   <div class="wrap page-hero-in">
     
       <h1>6 Day Trip from Tupiza to Uyuni <span class="h1-sub">Visiting San Pedro de Atacama</span></h1>

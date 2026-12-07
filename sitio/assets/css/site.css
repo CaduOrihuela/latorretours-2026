@@ -2,6 +2,13 @@
    Móvil primero: lo que está fuera de una media query es para teléfono (360–430 px).
    Las ampliaciones para pantallas anchas van al final de cada bloque con min-width. */
 
+/* Tipografías, alojadas en el propio sitio (assets/fonts) para no depender de Google Fonts ni esperar a su servidor.
+   Son las mismas de antes: Inter para el texto (400 a 600) y Montserrat para los títulos (600 a 800), cada una en un solo
+   archivo variable con las letras latinas (inglés, español, portugués, francés e italiano). Licencia: SIL Open Font License.
+   La página las pide por adelantado (precarga en src/layouts/Base.astro). */
+@font-face { font-family: 'Inter'; font-style: normal; font-weight: 400 600; font-display: swap; src: url('../fonts/inter-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Montserrat'; font-style: normal; font-weight: 600 800; font-display: swap; src: url('../fonts/montserrat-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
 :root {
   --teal: #2A9D8F;
   --teal-dark: #1A7A6F;
@@ -160,7 +167,9 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
 .page-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 /* Encuadre de cada foto de banner, para que se vea lo importante (pedido del dueño, 2026-12-04). El primer valor manda en
    pantallas angostas, donde la foto se recorta por los lados y solo se ve un tercio de su ancho; el segundo, en pantallas
-   anchas, donde se recorta por arriba y por abajo. Una foto sin regla se centra. */
+   anchas, donde se recorta por arriba y por abajo. Una foto sin regla se centra.
+   Si cambia el primer valor de una foto (o el de .hero-img, la de la página de inicio), hay que volver a generar su recorte
+   para teléfono con "npm run banners": ese recorte se toma en esta misma posición (scripts/banners.mjs). */
 .page-hero-img[src$="/laguna-colorada.jpg"] { object-position: 22% 50%; }   /* el volcán, a la izquierda */
 .page-hero-img[src$="/ciudad-de-roma.jpg"] { object-position: 73% 35%; }    /* las agujas de roca, a la derecha */
 .page-hero-img[src$="/roma-celeste.jpg"] { object-position: 62% 35%; }      /* en celular, la aguja de Ciudad de Roma y, al lado, la laguna con el volcán */
@@ -548,11 +557,13 @@ body.lb-open { overflow: hidden; }
 .list li { margin-bottom: .5em; }
 .block-img { border-radius: var(--radius); margin: 0 0 1em; }
 
-/* Mapa de ruta (route-map.js): mapa y clave de íconos. Oculto hasta que el mapa carga;
-   mientras tanto, y si falla, se ve la imagen de ruta (.map-fallback). */
+/* Mapa de ruta (route-map.js): mapa y clave de íconos. Su espacio queda reservado desde el inicio, para que nada se mueva
+   en la página cuando el mapa llega: mientras carga se ve el recuadro con el color de fondo del mapa.
+   La imagen de ruta (.map-fallback) se ve en su lugar si el mapa no carga (route-map.js marca la caja con is-failed)
+   o si el navegador no usa JavaScript (sin la clase js en <html>). */
 .map-box { display: none; }
-.map-box.is-ready { display: block; }
-.map-box.is-ready + .map-fallback { display: none; }
+.js .map-box:not(.is-failed) { display: block; }
+.js .map-box:not(.is-failed) + .map-fallback { display: none; }
 /* Bloques de día, debajo del mapa: el resumen de cada día, con el color que ese día tiene en el itinerario (--dc, ver .dc1… más arriba).
    Son botones: el elegido resalta su día en el mapa (route-map.js). En el teléfono van en una fila que se desliza de lado,
    para que el mapa siga a la vista mientras se pasa de un día a otro; en pantallas anchas, los cuatro en fila. */
@@ -579,10 +590,12 @@ body.lb-open { overflow: hidden; }
 .day-card:focus-visible { outline: 2px solid var(--dark); outline-offset: 2px; }
 @media (hover: hover) { .day-card:hover { border-color: var(--dc); } }
 /* Bajo los bloques: qué se puede hacer con ellos. En el teléfono, deslizar y tocar; en pantallas anchas, hacer clic.
-   Sin mapa (no cargó) no se muestra: ahí los bloques solo abren el día en el itinerario. */
+   Sin mapa (no cargó, o no hay JavaScript) no se muestra: ahí los bloques solo abren el día en el itinerario.
+   Mientras el mapa carga, su renglón queda reservado (invisible), para que no empuje lo que sigue al aparecer. */
 .day-hint { margin: 6px 0 0; font-size: .82rem; color: var(--muted); text-align: center; }
 .day-hint-click { display: none; }
-.map-box:not(.is-ready) ~ .day-hint { display: none; }
+.map-box:not(.is-ready) ~ .day-hint { visibility: hidden; }
+html:not(.js) .day-hint, .map-box.is-failed ~ .day-hint { display: none; }
 /* El mapa es más alto que ancho en el teléfono, porque casi todas las rutas lo son. Su alto deja sitio en la pantalla
    para el inicio de los bloques de día, que van debajo: así se ve el mapa y se puede tocar otro día sin mover la página.
    Dentro no vale el "overflow-wrap: anywhere" de la página: partiría el crédito y los textos de Leaflet. */
