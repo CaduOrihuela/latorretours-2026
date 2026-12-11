@@ -148,8 +148,10 @@ const COMFORT_PLUS = {
   'salar-de-uyuni__3-days-san-pedro-uyuni': 470,   // ya estaba en la hoja de precios del dueño (2026-12-04)
   'salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni': 1090,
 };
-// Tours que solo se hacen en forma privada: la caja de precios lo dice arriba (tour.privateOnly en ui.js). Pedido del dueño, 2026-12-10.
+// Tours que solo se hacen en forma privada: la caja de precios lo dice arriba (tour.privateOnly en ui.js). Pedido del dueño, 2026-12-10
+// (el de 3 días Uyuni–La Paz, 2026-12-11).
 const PRIVATE_ONLY = new Set([
+  'salar-de-uyuni__3-days-uyuni-la-paz-sajama',
   'tours-in-la-paz__la-paz-city-tour', 'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca', 'tours-in-la-paz__2-days-sajama-national-park',
   'around-bolivia__10-days-tupiza-la-paz-altiplano-tour', 'around-bolivia__10-days-tupiza-la-paz-cities-and-nature', 'around-bolivia__18-days-explore-bolivia',
 ]);

@@ -197,10 +197,11 @@ export default {
   },
   // Altiplano Tour (10 días): salida de Tupiza a las 7:30, como dice el itinerario PDF del dueño (10D9N Altiplano Tour) y como
   // en los demás tours que salen de Tupiza; las horas de los días 5 y 7 son las del texto del itinerario.
-  // Dueño (2026-12-04): el tour termina en La Paz cerca de las 3–4 pm; en Deluxe las dos noches de Sajama son en Tomarapi.
+  // Dueño: el tour termina en La Paz entre las 4 y las 5 pm (2026-12-11; antes decía 3–4 pm y el texto del día 10, 4–5 pm); en Deluxe
+  // las dos noches de Sajama son en Tomarapi (2026-12-04).
   'around-bolivia__10-days-tupiza-la-paz-altiplano-tour': {
     meetTime: { en: '7:30 am', x: '07:30' },
-    arriveTime: { en: '3:00 pm – 4:00 pm', x: '15:00 – 16:00' },
+    arriveTime: { en: '4:00 pm – 5:00 pm', x: '16:00 – 17:00' },
     // Alturas máximas de los días 4, 5 y 7 a 10 (el texto no las da; pedido del dueño, 2026-12-04): del modelo de elevación
     // SRTM sobre la ruta del mapa, redondeadas. Día 4: 3.803 m en el camino de la orilla norte del salar a Garci Mendoza.
     // Día 5: 4.351 m entre Laguna Macaya y Sajama (un par de puntos de 4.370 m cerca de Sabaya caen en un tramo recto del
@@ -216,11 +217,11 @@ export default {
       { start: { en: '8:00 am', x: '08:00' }, altitude: 4400 },
       { altitude: 4100 },
       { altitude: 4250 },
-      { altitude: 4250, arrive: 'La Paz', arriveTime: { en: '3:00 pm – 4:00 pm', x: '15:00 – 16:00' } },
+      { altitude: 4250, arrive: 'La Paz', arriveTime: { en: '4:00 pm – 5:00 pm', x: '16:00 – 17:00' } },
     ],
   },
   // Cities and Nature (10 días): salida de Tupiza a las 7:30 (itinerario PDF del dueño); el día 6 empieza a las 7:00 con el
-  // tour a la mina (texto). El día 10 es el mismo del Altiplano Tour, así que lleva su hora de llegada (dueño, 2026-12-04).
+  // tour a la mina (texto). El día 10 es el mismo del Altiplano Tour, así que lleva su hora de llegada (4–5 pm; dueño, 2026-12-11).
   // Alturas máximas de los días 5 a 10 (el texto no las da), del modelo de elevación SRTM, redondeadas. Día 5: 4.219 m en la
   // carretera Uyuni–Potosí. Día 6: las bocaminas del Cerro Rico están entre unos 4.200 y 4.350 m (Pailaviri 4.190 m, una
   // bocamina de OpenStreetMap a 4.321 m); se pone 4.300 m como aproximación.
@@ -229,7 +230,7 @@ export default {
   // El dueño dio por buena la altura de la mina (4.300 m) el 2026-12-04.
   'around-bolivia__10-days-tupiza-la-paz-cities-and-nature': {
     meetTime: { en: '7:30 am', x: '07:30' },
-    arriveTime: { en: '3:00 pm – 4:00 pm', x: '15:00 – 16:00' },
+    arriveTime: { en: '4:00 pm – 5:00 pm', x: '16:00 – 17:00' },
     days: [
       { start: { en: '7:30 am', x: '07:30' } },
       {}, {}, {},
@@ -238,7 +239,7 @@ export default {
       { altitude: 2950 },
       { altitude: 4100 },
       { altitude: 4250 },
-      { altitude: 4250, arrive: 'La Paz', arriveTime: { en: '3:00 pm – 4:00 pm', x: '15:00 – 16:00' } },
+      { altitude: 4250, arrive: 'La Paz', arriveTime: { en: '4:00 pm – 5:00 pm', x: '16:00 – 17:00' } },
     ],
   },
   // Explore Bolivia (18 días). Horas: las del texto (mina a las 7:00, salida de Huayllajara 7:30, de Garci Mendoza 7:30 y
