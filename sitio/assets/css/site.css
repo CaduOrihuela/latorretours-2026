@@ -50,7 +50,9 @@ small { font-size: .8em; }
 .muted { color: var(--muted); }
 .lead { font-size: 1.05rem; color: var(--muted); max-width: 46em; }
 .lead-sm { color: var(--muted); max-width: 46em; }
-.lbl { font: 600 .78rem var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 14px 0 8px; }
+/* Subtítulos de la caja de precios ("Choose your version", "Group size", "Included in…"): en verde azulado oscuro, para que se
+   distingan del resto del texto (pedido del dueño, 2026-12-07). */
+.lbl { font: 600 .78rem var(--body); letter-spacing: .06em; text-transform: uppercase; color: var(--teal-dark); margin: 14px 0 8px; }
 .skip { position: absolute; left: -999px; top: 0; background: var(--dark); color: #fff; padding: 10px 14px; z-index: 100; }
 .skip:focus { left: 8px; top: 8px; }
 
@@ -70,7 +72,10 @@ small { font-size: .8em; }
 /* Páginas con banner (todas: el body lleva has-hero): el menú empieza transparente sobre la foto y se oscurece al bajar.
    site.js pone --hdr-a entre 0 (arriba del todo) y 1 (ya se bajó). Sin JavaScript el menú queda oscuro, como en el resto del sitio. */
 .js .has-hero .hdr { background: rgba(38, 70, 83, var(--hdr-a, 0)); }
-.js .has-hero .hdr::before { content: ''; position: absolute; inset: 0 0 -28px; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(12, 28, 36, .6), rgba(12, 28, 36, 0)); opacity: calc(1 - var(--hdr-a, 0)); }
+.js .has-hero .hdr::before { content: ''; position: absolute; inset: 0 0 -28px; z-index: -1; pointer-events: none; background: linear-gradient(180deg, rgba(12, 28, 36, .5), rgba(12, 28, 36, 0)); opacity: calc(1 - var(--hdr-a, 0)); }
+/* La sombra del logo y de las letras del menú deja que ese oscuro de arriba sea más leve (pedido del dueño, 2026-12-10). */
+.has-hero .logo img { filter: drop-shadow(0 1px 3px rgba(10, 25, 32, .6)); }
+.has-hero .lang summary { text-shadow: 0 1px 3px rgba(10, 25, 32, .7); }
 .js .has-hero.menu-open .hdr { background: var(--dark); }
 .logo { display: flex; align-items: center; margin-right: auto; }
 .logo img { height: 40px; width: auto; }
@@ -122,6 +127,7 @@ body.menu-open { overflow: hidden; }
   .nav > * + a::before, .nav > * + .dd > summary::before { content: ''; position: absolute; left: -8px; top: 50%; width: 1px; height: 15px; margin-top: -7px; background: rgba(255, 255, 255, .5); pointer-events: none; }
   .nav > a, .nav summary { min-height: 40px; padding: 0 8px; border: 0; border-radius: 10px; font-size: .86rem; line-height: 1.2; letter-spacing: .03em; text-align: center; color: #fff; }
   .nav > a:hover, .nav summary:hover { background: rgba(255, 255, 255, .12); }
+  .has-hero .nav > a, .has-hero .nav summary { text-shadow: 0 1px 3px rgba(10, 25, 32, .7), 0 0 10px rgba(10, 25, 32, .35); }
   .nav summary { gap: 8px; }
   .nav summary::after { width: 7px; height: 7px; margin: -3px 0 0; border-color: #fff; }
   .nav details[open] summary::after { transform: rotate(45deg); }
@@ -169,10 +175,11 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
    pantallas angostas, donde la foto se recorta por los lados y solo se ve un tercio de su ancho; el segundo, en pantallas
    anchas, donde se recorta por arriba y por abajo. Una foto sin regla se centra.
    Si cambia el primer valor de una foto (o el de .hero-img, la de la página de inicio), hay que volver a generar su recorte
-   para teléfono con "npm run banners": ese recorte se toma en esta misma posición (scripts/banners.mjs). */
+   para teléfono con "npm run banners": ese recorte se toma en esta misma posición (scripts/banners.mjs).
+   Esas reglas van al principio de la línea: banners.mjs y check-site.mjs leen solo las que empiezan así. Un encuadre distinto
+   para pantallas anchas va más abajo, dentro de su @media y con sangría. */
 .page-hero-img[src$="/laguna-colorada.jpg"] { object-position: 22% 50%; }   /* el volcán, a la izquierda */
 .page-hero-img[src$="/ciudad-de-roma.jpg"] { object-position: 73% 35%; }    /* las agujas de roca, a la derecha */
-.page-hero-img[src$="/roma-celeste.jpg"] { object-position: 62% 35%; }      /* en celular, la aguja de Ciudad de Roma y, al lado, la laguna con el volcán */
 .page-hero-img[src$="/uturuncu.jpg"] { object-position: 55% 18%; }          /* la cumbre nevada, arriba */
 .page-hero-img[src$="/laguna-verde.jpg"] { object-position: 56% 25%; }      /* la punta del Licancabur */
 .page-hero-img[src$="/tunupa.jpg"] { object-position: 44% 50%; }
@@ -186,20 +193,27 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
 .page-hero-img[src$="/grupo-king-top.jpg"] { object-position: 50% 40%; }
 .page-hero-img[src$="/la-paz.jpg"] { object-position: 45% 12%; }             /* el Illimani, arriba */
 .page-hero-img[src$="/sajama.jpg"] { object-position: 60% 42%; }            /* el nevado y la torre de la iglesia */
-.page-hero-img[src$="/salar-agua.jpg"] { object-position: 42% 50%; }        /* la persona que camina sobre el salar */
-/* Velo: casi nada arriba y en el centro, para que la foto se vea; se oscurece solo abajo, donde va el texto. */
-.page-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 40, 50, .12) 0%, rgba(20, 40, 50, .1) 35%, rgba(20, 40, 50, .42) 70%, rgba(20, 40, 50, .7) 100%); }
+.page-hero-img[src$="/salar-caminante.jpg"] { object-position: 46% 50%; }   /* en celular, la persona que camina, al centro */
+/* Banner con varias fotos que se turnan (PageHero.astro, site.js): las que siguen a la primera van encima de ella, invisibles,
+   y aparecen de a una con un fundido. El encuadre de cada una es el suyo de la lista de arriba. */
+.page-hero-next { opacity: 0; transition: opacity 1.2s ease; }
+.page-hero-next.is-on { opacity: 1; }
+/* Velo: casi nada arriba y en el centro, para que la foto se vea; se oscurece solo abajo, donde va el texto. El dueño pidió bajarlo
+   en todas las páginas (2026-12-10); lo que se perdió de contraste lo pone la sombra de las letras, no la foto. */
+.page-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 40, 50, .06) 0%, rgba(20, 40, 50, .04) 40%, rgba(20, 40, 50, .3) 72%, rgba(20, 40, 50, .58) 100%); }
 .page-hero-in { position: relative; z-index: 1; padding-top: 26px; padding-bottom: 22px; }
-.page-hero h1 { color: #fff; text-shadow: 0 1px 14px rgba(10, 25, 32, .45); }
-.page-hero .lead { color: rgba(255, 255, 255, .95); text-shadow: 0 1px 10px rgba(10, 25, 32, .5); }
+.page-hero h1 { color: #fff; text-shadow: 0 1px 3px rgba(10, 25, 32, .55), 0 2px 18px rgba(10, 25, 32, .6); }
+.page-hero .lead { color: #fff; text-shadow: 0 1px 3px rgba(10, 25, 32, .65), 0 1px 14px rgba(10, 25, 32, .65); }
 /* Ficha de tour: sobre la foto van el título y las etiquetas; los datos del tour, en la franja blanca de debajo. */
-.page-hero .h1-sub { color: #bfe8e2; }
+.page-hero .h1-sub { color: var(--teal-soft); }
 .page-hero .chips { margin: 12px 0 0; }
 .tour-head .facts { margin-top: 0; }
 /* El banner empieza desde arriba del todo, por debajo del menú transparente (como en la portada): crece lo que mide el menú. */
 .js .has-hero .page-hero { margin-top: calc(-1 * var(--hdr)); min-height: calc(300px + var(--hdr)); }
 .js .has-hero .page-hero-in { padding-top: calc(var(--hdr) + 20px); }
 @media (min-width: 760px) {
+  /* En pantallas anchas la foto del Salar se pega a la izquierda: así la persona queda siempre a la derecha del título. */
+  .page-hero-img[src$="/salar-caminante.jpg"] { object-position: 0% 50%; }
   .page-hero { min-height: 380px; }
   .js .has-hero .page-hero { min-height: calc(380px + var(--hdr)); }
   .page-hero h1 { font-size: 2.8rem; }
@@ -263,13 +277,13 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
 @media (min-width: 760px) { .hero-img { object-position: center; } }
 /* Velo oscuro para que el texto se lea. En teléfono va de arriba abajo; en pantallas anchas, de izquierda (texto) a derecha (foto limpia).
    Es suave a propósito: el dueño pidió que se vea más la foto. Arriba queda lo justo para leer el menú. */
-.hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 40, 50, .34) 0%, rgba(20, 40, 50, .2) 26%, rgba(20, 40, 50, .4) 58%, rgba(20, 40, 50, .62) 100%); }
+.hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(20, 40, 50, .22) 0%, rgba(20, 40, 50, .1) 26%, rgba(20, 40, 50, .3) 58%, rgba(20, 40, 50, .52) 100%); }
 .hero-in { position: relative; z-index: 1; padding-top: 40px; padding-bottom: 26px; }
 /* En la portada el banner empieza desde arriba del todo, por debajo del menú transparente. */
 .js .k-home .hero { margin-top: calc(-1 * var(--hdr)); min-height: calc(520px + var(--hdr)); }
 .js .k-home .hero-in { padding-top: calc(var(--hdr) + 28px); }
-.hero h1 { color: #fff; font-size: 2rem; max-width: 15em; text-shadow: 0 1px 14px rgba(10, 25, 32, .45); }
-.hero .lead { color: rgba(255, 255, 255, .95); max-width: 36em; text-shadow: 0 1px 10px rgba(10, 25, 32, .5); }
+.hero h1 { color: #fff; font-size: 2rem; max-width: 15em; text-shadow: 0 1px 3px rgba(10, 25, 32, .55), 0 2px 18px rgba(10, 25, 32, .6); }
+.hero .lead { color: #fff; max-width: 36em; text-shadow: 0 1px 3px rgba(10, 25, 32, .65), 0 1px 14px rgba(10, 25, 32, .65); }
 .hero .rating { color: #fff; font-weight: 500; font-size: .95rem; }
 .eyebrow { font: 600 .78rem var(--body); letter-spacing: .08em; text-transform: uppercase; color: #bfe8e2; margin-bottom: 10px; }
 /* Línea pequeña dentro del título del banner: dice qué vendemos; debajo va el eslogan en grande. */
@@ -319,7 +333,7 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
   .start-grid div { padding-top: 12px; border-top: 3px solid var(--teal); }
   .hero { min-height: 620px; }
   .js .k-home .hero { min-height: calc(620px + var(--hdr)); }
-  .hero::after { background: linear-gradient(90deg, rgba(20, 40, 50, .5) 0%, rgba(20, 40, 50, .32) 42%, rgba(20, 40, 50, .04) 78%, rgba(20, 40, 50, 0) 100%), linear-gradient(180deg, rgba(20, 40, 50, .26) 0%, rgba(20, 40, 50, 0) 22%, rgba(20, 40, 50, 0) 62%, rgba(20, 40, 50, .26) 100%); }
+  .hero::after { background: linear-gradient(90deg, rgba(20, 40, 50, .38) 0%, rgba(20, 40, 50, .24) 42%, rgba(20, 40, 50, .03) 78%, rgba(20, 40, 50, 0) 100%), linear-gradient(180deg, rgba(20, 40, 50, .16) 0%, rgba(20, 40, 50, 0) 22%, rgba(20, 40, 50, 0) 62%, rgba(20, 40, 50, .2) 100%); }
   .hero h1 { font-size: 3.1rem; }
   .hero-in { padding-bottom: 56px; }
 }
@@ -402,6 +416,8 @@ html:has(.tnav) { scroll-padding-top: calc(var(--hdr) + var(--tnav) + 12px); }
   .why-card { width: auto; padding: 16px 18px 18px; }
 }
 @media (min-width: 1000px) { .why-cards { grid-template-columns: repeat(4, 1fr); gap: 16px; } }
+/* Un punto de partida con tres tarjetas (San Pedro, desde el 2026-12-07): las tres llenan la fila, sin hueco al final. */
+@media (min-width: 1000px) { .why-cards:has(> :nth-child(3):last-child) { grid-template-columns: repeat(3, 1fr); } }
 
 /* Tarjetas de tour: en todos los tamaños de pantalla, foto arriba y debajo etiquetas, título, descripción, precio y botón
    (en teléfono se ven igual que las rutas clásicas de la portada, una por fila). */
@@ -440,13 +456,25 @@ img[src$="/la_paz-444.jpg"] { object-position: 50% 12%; } /* el Illimani */
 .stay-addr { margin: 0 0 22px; font-weight: 600; font-size: .95rem; color: var(--muted); }
 .stay-note { margin: 0 0 16px; color: var(--muted); font-size: .92rem; }
 .stay .btn { margin-top: auto; }
-/* Categoría del hotel, en estrellas, junto a su etiqueta. */
-.stay-stars { align-self: center; color: var(--star); font-size: 1rem; line-height: 1; letter-spacing: 2px; }
+/* Categoría del hotel, en estrellas, justo debajo del nombre (pedido del dueño, 2026-12-10). */
+.stay-stars { margin: 2px 0 9px; color: var(--star); font-size: 1.15rem; line-height: 1; letter-spacing: 2px; }
 /* Fotos del hotel, bajo su información: carrusel de una foto a la vista, con flechas (site.js) y deslizable con el dedo.
    Al tocar una foto se abre el visor, como en las galerías de los tours. En pantallas anchas el carrusel y el botón
    quedan abajo, a la misma altura en los dos hoteles. */
 .stay-gal { position: relative; margin: auto 0 16px; }
-.stay-gal + .btn { margin-top: 0; }
+.stay-gal + .btn, .stay-deal + .btn { margin-top: 0; }
+/* Precio desde, por habitación y noche, sobre la foto: se queda quieto mientras las fotos pasan por debajo. */
+.stay-price { position: absolute; z-index: 1; top: 10px; left: 10px; margin: 0; padding: 8px 13px 9px; border-radius: 12px; background: var(--dark); color: #fff; line-height: 1.25; box-shadow: 0 3px 12px rgba(20, 40, 50, .3); pointer-events: none; }
+.stay-price strong { display: block; font: 800 1.05rem/1.25 var(--head); }
+.stay-price small { display: block; font-size: .8rem; color: rgba(255, 255, 255, .88); }
+/* Descuento para clientes de La Torre Tours: recuadro en ámbar, el color de la marca que más resalta sobre la tarjeta blanca (pedido
+   del dueño, 2026-12-10). Todo el recuadro abre WhatsApp con el pedido escrito. */
+.stay-deal { display: flex; flex-direction: column; gap: 3px; margin: 0 0 16px; padding: 12px 16px; border-radius: 12px; background: var(--star); color: var(--dark); text-decoration: none; }
+.stay-deal strong { flex: none; font: 800 1.5rem/1.1 var(--head); }
+.stay-deal span { font-weight: 600; font-size: .95rem; line-height: 1.35; }
+.stay-deal u { display: block; text-underline-offset: 3px; }
+@media (min-width: 480px) { .stay-deal { flex-direction: row; align-items: center; gap: 14px; } }
+@media (hover: hover) { .stay-deal:hover { box-shadow: 0 4px 14px rgba(20, 40, 50, .2); } }
 .stay .stay-gal .gal { gap: 8px; margin: 0; padding: 0; }
 .stay .stay-gal .gal-item { width: 100%; max-width: none; scroll-snap-align: start; }
 .car-btn { position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; padding: 0 0 3px; border: 0; border-radius: 50%; background: rgba(255, 255, 255, .92); color: var(--dark); box-shadow: 0 2px 8px rgba(20, 40, 50, .28); font: 400 26px/1 var(--body); display: grid; place-items: center; cursor: pointer; }
@@ -574,7 +602,7 @@ body.lb-open { overflow: hidden; }
 .day-cards-box { position: relative; }
 .day-cards-box .car-btn { display: none; }
 /* Flechas algo más chicas y más afuera que las de las fotos, para no tapar el texto de los bloques. */
-@media (min-width: 760px) { .day-cards-box .car-btn:not([hidden]) { display: grid; width: 32px; height: 32px; font-size: 22px; } .day-cards-box .car-prev { left: -18px; } .day-cards-box .car-next { right: -18px; } }
+@media (min-width: 760px) { .day-cards-box .car-btn:not([hidden]) { display: grid; width: 32px; height: 32px; font-size: 22px; } .day-cards-box .car-prev { left: -15px; } .day-cards-box .car-next { right: -15px; } }
 /* position: relative: el texto para lectores de pantalla (.sr, en posición absoluta) queda dentro del bloque;
    si no, se sale de la fila deslizable y ensancha la página en el teléfono. */
 .day-card { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 5px; width: 100%; padding: 10px 11px 11px; border: 1px solid var(--line); border-top: 4px solid var(--dc); border-radius: 12px; background: #fff; box-shadow: var(--shadow); color: var(--text); font: 400 .8rem/1.4 var(--body); text-align: left; cursor: pointer; transition: border-color .15s, background .15s, box-shadow .15s; }
@@ -775,7 +803,7 @@ html:not(.js) .day-hint, .map-box.is-failed ~ .day-hint { display: none; }
 .contact-txt { display: flex; flex-direction: column; min-width: 0; }
 .contact-item small { color: var(--muted); }
 .contact-item strong { font-size: 1.05rem; overflow-wrap: anywhere; }
-@media (hover: hover) { .contact-item:hover { border-color: var(--teal); } }
+@media (hover: hover) { a.contact-item:hover { border-color: var(--teal); } }
 /* Mapa de Google bajo la dirección. */
 .contact-map { margin-bottom: 18px; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: #dfe6ea; }
 .contact-map iframe { display: block; width: 100%; height: 300px; border: 0; }

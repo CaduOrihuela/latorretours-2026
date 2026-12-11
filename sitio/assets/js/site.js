@@ -349,3 +349,30 @@
   }, { rootMargin: '1200px' });
   boxes.forEach((el) => io.observe(el));
 })();
+
+// Banner con varias fotos que se turnan (pedido del dueño, 2026-12-07): la primera se ve al abrir; las demás se piden cuando
+// la página ya cargó y después cada foto queda SHOW ms a la vista antes de dar paso a la siguiente, con un fundido (site.css).
+// Con "reducir movimiento" activado en el sistema, el banner se queda quieto en la primera foto.
+(() => {
+  const SHOW = 5000;
+  const hero = document.querySelector('.page-hero[data-rotate]');
+  if (!hero || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const next = [...hero.querySelectorAll('.page-hero-next')];
+  const start = () => {
+    next.forEach((img) => {
+      img.parentNode.querySelectorAll('source[data-srcset]').forEach((s) => { s.srcset = s.dataset.srcset; });
+      img.src = img.dataset.src;
+    });
+    // Recién cuando todas llegaron empieza el turno: así nunca aparece una foto a medio cargar.
+    Promise.all(next.map((img) => (img.decode ? img.decode() : Promise.resolve()).catch(() => {}))).then(() => {
+      let at = 0;   // 0 = la primera foto; n = la foto n de las que siguen
+      setInterval(() => {
+        if (document.hidden) return;
+        at = (at + 1) % (next.length + 1);
+        next.forEach((img, i) => img.classList.toggle('is-on', i < at));
+      }, SHOW);
+    });
+  };
+  const idle = () => (window.requestIdleCallback ? requestIdleCallback(start, { timeout: 3000 }) : setTimeout(start, 600));
+  if (document.readyState === 'complete') idle(); else window.addEventListener('load', idle);
+})();
