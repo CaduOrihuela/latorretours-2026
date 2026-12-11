@@ -6,11 +6,17 @@ const FALLBACK = 'salar-latorre';
 const FILES = {
   '/': 'isla-incahuasi',
 
-  '/salar-de-uyuni/': 'salar-agua',
+  // La persona que camina sobre el salar con agua. Es un recorte de la foto de la web actual (salar-agua.jpg, guardada fuera del
+  // sitio en docs/fotos-originales/): 1,4 veces más cerca, pegado a la izquierda y abajo, y un 12 % más claro, para que la
+  // persona quede a la derecha del título y no detrás de él (pedido del dueño, 2026-12-07). Con sharp:
+  //   extract({ left: 0, top: 213, width: 1463, height: 531 }).modulate({ brightness: 1.12 })
+  '/salar-de-uyuni/': 'salar-caminante',
   // Puntos de partida (páginas nuevas)
   '/salar-de-uyuni/4-days-tupiza-uyuni/': 'laguna-colorada',
-  // Foto armada con las de Ciudad de Roma y Laguna Celeste (scripts/banner-roma-celeste.py), pedida por el dueño el 2026-12-04.
-  '/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/': 'roma-celeste',
+  // Dos fotos enteras que se turnan solas, Ciudad de Roma y Laguna Celeste (pedido del dueño, 2026-12-07; antes era una sola
+  // foto armada con las dos, roma-celeste.jpg). Una página con varias fotos las lleva en una lista: la primera es la que se
+  // ve al abrir y las demás entran después (PageHero.astro y site.js).
+  '/salar-de-uyuni/5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste/': ['ciudad-de-roma', 'uturuncu'],
   '/salar-de-uyuni/6-day-trip-tupiza-uyuni-full-lipez-tour/': 'ciudad-de-roma',
   '/salar-de-uyuni/6-days-tupiza-san-pedro-atacama-uyuni/': 'laguna-colorada',
   '/salar-de-uyuni/5-days-tupiza-uyuni-uturuncu/': 'uturuncu',
@@ -31,7 +37,8 @@ const FILES = {
   '/around-bolivia/10-days-tupiza-la-paz-cities-and-nature/': 'bolivia-ciudades',
   '/around-bolivia/18-days-explore-bolivia/': 'grupo-king-top',
 
-  // Páginas nuevas
+  // Páginas nuevas. La foto de Copacabana va aclarada (curva de 1,28 y un 8 % más de color): el dueño la vio muy oscura (2026-12-10) y,
+  // aun con el velo más suave, la oscura era la foto. La original está en docs/fotos-originales/copacabana.jpg.
   '/tours-in-la-paz/': 'copacabana',
   // Tours nuevos: la foto sale de los itinerarios del dueño (más pequeñas que las demás: 1600 y 1920 px de ancho).
   '/tours-in-la-paz/la-paz-city-tour/': 'la-paz',
@@ -49,6 +56,9 @@ const FILES = {
 };
 
 const file = (name) => `/assets/img/banners/${name}.jpg`;
-// Dirección de la foto de banner de una página, a partir de su ruta en inglés.
-export const bannerOf = (path) => file(FILES[path] || FALLBACK);
-export default Object.fromEntries(Object.entries(FILES).map(([path, name]) => [path, file(name)]));
+const names = (path) => [].concat(FILES[path] || FALLBACK);
+// Dirección de la foto de banner de una página, a partir de su ruta en inglés (si lleva varias, la primera).
+export const bannerOf = (path) => file(names(path)[0]);
+// Las demás fotos del banner de una página que lleva varias (se turnan con la primera); lista vacía si lleva una sola.
+export const bannerMoreOf = (path) => names(path).slice(1).map(file);
+export default Object.fromEntries(Object.keys(FILES).map((path) => [path, bannerOf(path)]));

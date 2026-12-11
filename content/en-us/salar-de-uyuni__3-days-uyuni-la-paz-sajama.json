@@ -7,7 +7,7 @@
   "card": {
     "title": "3 day trip Uyuni to La Paz",
     "subtitle": "Sajama National Park",
-    "text": "From Uyuni across the salt flat to La Paz: the Chipaya village and two nights in Sajama National Park.",
+    "text": "From Uyuni across the salt flat to La Paz: Tunupa Volcano, a night in the village of Chipaya, and a night in Sajama National Park.",
     "image": "/assets/img/tours/sajama-444.jpg"
   },
   "tour": {
@@ -17,16 +17,16 @@
     "routeIntro": "",
     "itinerary": [
       {
-        "title": "Day 1: Uyuni - Garci Mendoza - Chipaya - Sajama",
-        "html": "<p>We will leave Uyuni at 7:00 a.m. and cross the <b>Salar de Uyuni</b> to reach <b>Garci Mendoza</b>, about 2 hours away. This is the longest day of the tour: the drive from Uyuni to Sajama takes about 12 hours in total.</p><p>From Garci Mendoza we will drive straight to the ancient town of <b>Chipaya</b>, where we will see the houses of this culture, which look like ovens. Here we will make a 30-minute stop to take pictures.</p><p>After this we will drive about two hours and 30 minutes to Río Lauca, where we will see the <b>Sakewa lagoon</b>, which covers 11 km² and is 20 to 40 cm deep. Most of its water comes from underground channels, so it carries minerals such as sulfur and borax that make it alkaline. That makes it the perfect habitat for the microorganisms that local birds such as flamingos feed on. We will stay here for 30 minutes.</p><p>Our second stop at Río Lauca will be the <b>Chullpares</b> of ancient cultures; it will take us 20 minutes to get there, and we will have 15 minutes for photos. Continuing north, we will see the second lagoon, called <b>Macaya</b>, which is similar to the first but has an area of 6 km².</p><p>Finally, it will take us about 2 to 2.5 hours to reach <strong>Sajama Town</strong>, where we will spend the night in a hostel.</p><aside class=\"note\"><strong class=\"note-tag\">All versions</strong><p>If you are joining this tour after another one that ends in Uyuni (we usually arrive between 1:00 and 2:00 pm), we can drive to Garci Mendoza that same afternoon and start from there the next morning.</p></aside>"
+        "title": "Day 1: Uyuni - Tunupa - Garci Mendoza - Alcaya - Chipaya",
+        "html": "<p>We will leave Uyuni at 8:30 a.m. and cross the <b>Salar de Uyuni</b> to the viewpoint of <b>Tunupa Volcano</b>, where we will see the mummies and the chullpares.</p><p>Then we will continue to <b>Salinas de Garci Mendoza</b> and on to the <b>Alcaya</b> archaeological site.</p><p>From Alcaya we will drive along the eastern side of the Salar de Coipasa, without crossing it, to the ancient town of <b>Chipaya</b>, where we will see the houses of this culture, which look like ovens. We will spend the first night in Chipaya, in basic accommodations with private rooms.</p><aside class=\"note\"><strong class=\"note-tag\">All versions</strong><p>The road to Chipaya is not always in good condition. If we cannot get through, we will drive from Alcaya to Sabaya and spend the first night there instead, in the same kind of accommodation. The next day we will go straight from Sabaya to the Sakewa lagoon, and we will not visit Chipaya.</p></aside>"
       },
       {
-        "day": "sajama-national-park",
-        "notes": "<aside class=\"note\"><strong class=\"note-tag\">Deluxe version</strong><p>You will spend this second night at Ecolodge Tomarapi, in the village of Tomarapi, instead of the hostel in Sajama Town.</p></aside>"
+        "title": "Day 2: Chipaya - Sakewa - Macaya - Sajama",
+        "html": "<p>After breakfast, we will drive about two hours and 30 minutes to Río Lauca, where we will see the <b>Sakewa lagoon</b>, which covers 11 km² and is 20 to 40 cm deep. Most of its water comes from underground channels, so it carries minerals such as sulfur and borax that make it alkaline. That makes it the perfect habitat for the microorganisms that local birds such as flamingos feed on. We will stay here for 30 minutes.</p><p>Our second stop at Río Lauca will be the <b>Chullpares</b> of ancient cultures; it will take us 20 minutes to get there, and we will have 15 minutes for photos. Continuing north, we will see the second lagoon, called <b>Macaya</b>, which is similar to the first but has an area of 6 km².</p><p>Finally, it will take us about 2 to 2.5 hours to reach <strong>Sajama Town</strong>, where we will spend the night in a hostel.</p><aside class=\"note\"><strong class=\"note-tag\">Deluxe version</strong><p>You will spend this second night at Ecolodge Tomarapi, in the village of Tomarapi, instead of the hostel in Sajama Town.</p></aside>"
       },
       {
-        "title": "Day 3: Sajama - Curahuara de Carangas - La Paz",
-        "html": "<p>After breakfast, at 8:00 a.m., we will continue our journey toward the city of La Paz. On the way we will visit the colonial church of <b>Curahuara de Carangas</b> (it will take us two hours to get there), known as the “Sistine Chapel of the Altiplano” for the quality of the artwork inside: paintings cover the walls, and several of the frescoes depict biblical scenes. We will stop for 30 minutes and take some pictures.</p><p>Then we will drive about 40 minutes to the <b>Rocas Volcánicas</b>. These rocks are made of a type of silica lava with red oxidation, and their shape is the result of wind erosion. Here we will take a break for a picnic lunch.</p><p>Continuing along the Patacamaya–Tambo Quemado international highway, we will see rectangular adobe structures called the <b>Chullpares de Pataj Chullpa</b>, where you will find skeletal remains of mummies, along with remnants of the clothing in which the inhabitants buried their dead.</p><p>Finally, we will arrive in La Paz around 4:00 p.m., where the tour ends.</p>"
+        "title": "Day 3: Sajama National Park - Curahuara de Carangas - La Paz",
+        "html": "<p>After breakfast, we will explore the wonders of <b>Sajama National Park</b> and its surroundings, home to the snow-covered Sajama Volcano (the highest mountain in Bolivia, at 6,542 m above sea level).</p><p>We will go first to the <b>geysers</b>. On the way we can see Andean camelids such as alpacas and llamas, as well as the snowcapped twin peaks “Parinacota” and “Pomerape.” At the geysers we will see the steam rising from the fumaroles, and then we will walk up to the <b>Huallaqueri viewpoint</b> (4,410 m), which has a wonderful panorama of the park and Sajama Volcano.</p><p>From there we will go down to the <b>hot springs</b>, where you will have time for a swim. Then we will visit the <b>Bosque de las Queñuas</b> (the queñua forest). The queñua is a subspecies endemic to the region and the tree that grows at the highest altitude in the world. After that, we will go to the <b>Huayna Kota lagoon</b>, where we will watch the flamingos feeding in this Andean lagoon, as well as vicuñas.</p><p>Then we will continue our journey toward the city of La Paz. On the way we will visit the colonial church of <b>Curahuara de Carangas</b>, known as the “Sistine Chapel of the Altiplano” for the quality of the artwork inside: paintings cover the walls, and several of the frescoes depict biblical scenes.</p><p>Then we will drive about 40 minutes to the <b>Rocas Volcánicas</b>. These rocks are made of a type of silica lava with red oxidation, and their shape is the result of wind erosion. Here we will take a break for a picnic lunch.</p><p>Continuing along the Patacamaya–Tambo Quemado international highway, we will see rectangular adobe structures called the <b>Chullpares de Pataj Chullpa</b>, where you will find skeletal remains of mummies, along with remnants of the clothing in which the inhabitants buried their dead.</p><p>Finally, we will arrive in La Paz between 5:00 and 6:00 p.m., where the tour ends.</p>"
       }
     ],
     "itineraryKind": "toggle",
@@ -62,7 +62,8 @@
               "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
               "Pickup from any accommodation in Uyuni",
-              "2 nights in a hostel in Sajama",
+              "1 night in basic accommodations in Chipaya (private room)",
+              "1 night in a hostel in Sajama",
               "Twin or double room with private bathroom",
               "Hot shower in the room",
               "Starlink internet in the car"
@@ -83,7 +84,7 @@
               "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
               "Pickup from any accommodation in Uyuni",
-              "1 night in a hostel in Sajama",
+              "1 night in basic accommodations in Chipaya (private room)",
               "1 night at Ecolodge Tomarapi",
               "Twin or double room with private bathroom",
               "Hot shower in the room",
@@ -110,7 +111,8 @@
               "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
               "Pickup from any accommodation in Uyuni",
-              "2 nights in a hostel in Sajama",
+              "1 night in basic accommodations in Chipaya (private room)",
+              "1 night in a hostel in Sajama",
               "Triple room with private bathroom",
               "Hot shower in the room",
               "Starlink internet in the car"
@@ -131,7 +133,7 @@
               "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
               "Pickup from any accommodation in Uyuni",
-              "1 night in a hostel in Sajama",
+              "1 night in basic accommodations in Chipaya (private room)",
               "1 night at Ecolodge Tomarapi",
               "Triple room with private bathroom",
               "Hot shower in the room",
@@ -158,7 +160,8 @@
               "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
               "Pickup from any accommodation in Uyuni",
-              "2 nights in a hostel in Sajama",
+              "1 night in basic accommodations in Chipaya (private room)",
+              "1 night in a hostel in Sajama",
               "2 twin or double rooms with private bathroom",
               "Hot shower in the room",
               "Starlink internet in the car"
@@ -179,7 +182,7 @@
               "All meals during the tour, prepared by our own cook or a local cook",
               "Sleeping bags",
               "Pickup from any accommodation in Uyuni",
-              "1 night in a hostel in Sajama",
+              "1 night in basic accommodations in Chipaya (private room)",
               "1 night at Ecolodge Tomarapi",
               "2 twin or double rooms with private bathroom",
               "Hot shower in the room",

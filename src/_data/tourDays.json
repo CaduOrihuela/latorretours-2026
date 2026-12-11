@@ -58,7 +58,7 @@
     "card": {
      "en": [
       "Sajama National Park",
-      "Huayna Kota lagoon, hot springs, geysers, Huallaqueri viewpoint, queñua forest"
+      "Geysers, Huallaqueri viewpoint, hot springs, queñua forest, Huayna Kota lagoon"
      ]
     },
     "night": "Sajama",
@@ -339,7 +339,7 @@
     "card": {
      "en": [
       "Sajama National Park",
-      "Huayna Kota lagoon, hot springs, geysers, Huallaqueri viewpoint, queñua forest"
+      "Geysers, Huallaqueri viewpoint, hot springs, queñua forest, Huayna Kota lagoon"
      ]
     },
     "night": "Sajama",
@@ -384,7 +384,7 @@
      ]
     },
     "night": "Isla del Sol",
-    "nightAlt": 3820
+    "nightAlt": 3990
    },
    {
     "card": {
@@ -436,8 +436,18 @@
    {
     "card": {
      "en": [
-      "Uyuni → Sajama",
-      "Salar de Uyuni crossing, Chipaya village, Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon"
+      "Uyuni → Chipaya",
+      "Salar de Uyuni crossing, Tunupa Volcano viewpoint, Salinas de Garci Mendoza, Alcaya, Chipaya village"
+     ]
+    },
+    "night": "Chipaya",
+    "nightAlt": 3680
+   },
+   {
+    "card": {
+     "en": [
+      "Chipaya → Sajama",
+      "Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon"
      ]
     },
     "night": "Sajama",
@@ -446,21 +456,11 @@
    {
     "card": {
      "en": [
-      "Sajama National Park",
-      "Huayna Kota lagoon, hot springs, geysers, Huallaqueri viewpoint, queñua forest"
+      "Sajama National Park → La Paz",
+      "Geysers, Huallaqueri viewpoint, hot springs, queñua forest, Huayna Kota lagoon, Curahuara de Carangas church"
      ]
     },
-    "night": "Sajama",
-    "nightAlt": 4240,
     "altitude": 4410
-   },
-   {
-    "card": {
-     "en": [
-      "Sajama → La Paz",
-      "Curahuara de Carangas colonial church, Rocas Volcánicas, Chullpares de Pataj Chullpa"
-     ]
-    }
    }
   ]
  },
@@ -544,18 +544,18 @@
    {
     "card": {
      "en": [
-      "Guadalupe → Polques",
-      "Laguna Amarilla, Laguna Celeste, Uturuncu Volcano, Quetena, hot springs under the stars"
+      "Guadalupe → Quetena",
+      "San Pablo de Lípez, Relave, Laguna Amarilla, Laguna Celeste at the foot of Uturuncu"
      ]
     },
-    "night": "Polques",
-    "nightAlt": 4390
+    "night": "Quetena",
+    "nightAlt": 4190
    },
    {
     "card": {
      "en": [
-      "Polques → Huayllajara",
-      "Hot springs sunrise, Desierto Dalí, Laguna Verde, Sol de Mañana Geysers, Laguna Colorada"
+      "Quetena → Huayllajara",
+      "Hot springs, Laguna Verde, Desierto Dalí, Sol de Mañana Geysers, Laguna Colorada"
      ]
     },
     "nightNear": "Laguna Colorada",
@@ -677,21 +677,21 @@
     "card": {
      "en": [
       "Candelaria → Coquesa",
-      "Early drive to Coquesa, Tunupa Volcano viewpoint, trek up the volcano, salt flat sunset"
+      "Salar de Uyuni, Incahuasi Island, Ojos de Agua, salt flat sunset"
      ]
     },
     "night": "Coquesa",
     "nightAlt": 3670,
-    "altitude": 5200
+    "altitude": 3650
    },
    {
     "card": {
      "en": [
       "Coquesa → Uyuni",
-      "Sunrise on the Salar, Incahuasi Island, Ojos de Agua, Train Cemetery"
+      "Tunupa Volcano viewpoint, trek up the volcano, crossing the salt flat to Uyuni"
      ]
     },
-    "altitude": 3650
+    "altitude": 5200
    }
   ]
  },
@@ -711,19 +711,19 @@
    {
     "card": {
      "en": [
-      "Quetena → Polques",
-      "Uturuncu Volcano summit trek, Laguna Kollpa, Polques hot springs under the stars"
+      "Quetena → Uturuncu → Quetena",
+      "Uturuncu Volcano summit trek, afternoon in Quetena"
      ]
     },
-    "night": "Polques",
-    "nightAlt": 4390,
+    "night": "Quetena",
+    "nightAlt": 4190,
     "altitude": 6008
    },
    {
     "card": {
      "en": [
-      "Polques → Huayllajara",
-      "Hot springs sunrise, Desierto Dalí, Laguna Verde, Sol de Mañana Geysers, Laguna Colorada"
+      "Quetena → Huayllajara",
+      "Hot springs, Laguna Verde, Desierto Dalí, Sol de Mañana Geysers, Laguna Colorada"
      ]
     },
     "nightNear": "Laguna Colorada",
@@ -976,7 +976,7 @@
     "card": {
      "en": [
       "Sajama National Park → La Paz",
-      "Huayna Kota lagoon, hot springs, geysers, Huallaqueri viewpoint, queñua forest"
+      "Geysers, Huallaqueri viewpoint, hot springs, queñua forest, Huayna Kota lagoon"
      ]
     },
     "altitude": 4410

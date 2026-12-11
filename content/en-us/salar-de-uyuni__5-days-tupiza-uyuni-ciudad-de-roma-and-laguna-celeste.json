@@ -464,11 +464,11 @@
         "day": "tupiza-ciudad-de-roma-guadalupe"
       },
       {
-        "title": "DAY 2: GUADALUPE - LAGUNA AMARILLA - LAGUNA CELESTE - QUETENA - POLQUES",
-        "html": "<p>After breakfast, we will go back to San Pablo de Lípez and then on to Relave, a small town in the region. Then we will visit <strong>Laguna Amarilla</strong> and <strong>Laguna Celeste</strong>, which lies at the foot of Uturuncu Volcano. After lunch, we will travel for about 2 hours to get to Quetena. In the afternoon, we will continue our trip past two small lagoons, <strong>Laguna Hedionda</strong> and <strong>Laguna Kollpa</strong>. Finally, we will arrive at <strong>Polques, the hot springs,</strong> where we will spend our second night. Here you can swim while enjoying a beautiful view of the stars.</p><aside class=\"note\"><strong class=\"note-tag\">All versions</strong><p>Polques has few accommodations, and it is usually quite difficult to find space there. If we cannot find space in Polques, we will stay in Quetena and visit Polques the next morning.</p></aside>"
+        "day": "guadalupe-celeste-quetena"
       },
       {
-        "day": "polques-huayllajara"
+        "day": "quetena-huayllajara",
+        "notes": "<aside class=\"note\"><strong class=\"note-tag\">Deluxe version</strong><p>After Laguna Colorada, we drive about 2 more hours to spend the night at Hotel Tayka Desierto, in Desierto de Siloli, or at a similar hotel such as Hotel Mallku Cueva, in Villamar.</p></aside>"
       },
       {
         "day": "siloli-candelaria"
@@ -479,6 +479,14 @@
     ],
     "itineraryKind": "toggle",
     "gallery": [
+      {
+        "src": "/assets/img/tours/ciudad_de_roma-639.webp",
+        "alt": "Ciudad de Roma"
+      },
+      {
+        "src": "/assets/img/tours/laguna_celeste-639.webp",
+        "alt": "Laguna Celeste"
+      },
       {
         "src": "/assets/img/wp/el_sillar-639.webp",
         "alt": "El Sillar"
@@ -498,10 +506,6 @@
       {
         "src": "/assets/img/wp/laguna_colorada_2-639.webp",
         "alt": "Laguna Colorada"
-      },
-      {
-        "src": "/assets/img/wp/laguna_honda-639.webp",
-        "alt": "Laguna Honda"
       },
       {
         "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",

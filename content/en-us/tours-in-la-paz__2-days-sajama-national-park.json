@@ -18,11 +18,11 @@
     "itinerary": [
       {
         "title": "Day 1: La Paz - Patacamaya - Curahuara de Carangas - Sajama",
-        "html": "<p>We will leave La Paz at 9:00 am and drive across the Altiplano to <b>Patacamaya</b>, where we will take the Patacamaya–Tambo Quemado international highway toward Sajama.</p><p>On the way we will stop at the <b>Chullpares de Pataj Chullpa</b>, rectangular adobe structures where you will find skeletal remains of mummies, along with remnants of the clothing in which the inhabitants buried their dead.</p><p>Continuing the trip, we will reach the <b>Rocas Volcánicas</b>. These rocks are made of a type of silica lava with red oxidation, and their shape is the result of wind erosion. Here we will take a break for a picnic lunch.</p><p>Then we will drive about 40 minutes to the colonial church of <b>Curahuara de Carangas</b>, known as the “Sistine Chapel of the Altiplano” for the quality of the artwork inside: paintings cover the walls, and several of the frescoes depict biblical scenes. We will stop for 30 minutes and take some pictures.</p><p>Finally, it will take us about 2 hours to reach <strong>Sajama</strong>. We will spend the night in Sajama Town or in Tomarapi.</p>"
+        "html": "<p>We will leave La Paz at 9:00 am and drive across the Altiplano to <b>Patacamaya</b>, where we will take the Patacamaya–Tambo Quemado international highway toward Sajama.</p><p>On the way we will stop at the <b>Chullpares de Pataj Chullpa</b>, rectangular adobe structures where you will find skeletal remains of mummies, along with remnants of the clothing in which the inhabitants buried their dead.</p><p>Continuing the trip, we will reach the <b>Rocas Volcánicas</b>. These rocks are made of a type of silica lava with red oxidation, and their shape is the result of wind erosion. Here we will take a break for a picnic lunch.</p><p>Then we will drive about 40 minutes to the colonial church of <b>Curahuara de Carangas</b>, known as the “Sistine Chapel of the Altiplano” for the quality of the artwork inside: paintings cover the walls, and several of the frescoes depict biblical scenes. We will stop for 30 minutes and take some pictures.</p><p>Finally, it will take us about 2 hours to reach <strong>Sajama</strong>. We will spend the night in a hostel in Sajama Town.</p><aside class=\"note\"><strong class=\"note-tag\">Deluxe version</strong><p>You will spend the night at Ecolodge Tomarapi, in the village of Tomarapi, instead of the hostel in Sajama Town.</p></aside>"
       },
       {
         "title": "Day 2: Sajama National Park - La Paz",
-        "html": "<p>After breakfast, we will explore the wonders of <b>Sajama National Park</b> and its surroundings, home to the snow-covered Sajama Volcano (the highest mountain in Bolivia, at 6,542 m above sea level).</p><p>At the <b>Huayna Kota lagoon</b> we will stop to watch the flamingos feeding in this Andean lagoon, as well as vicuñas. Here we can take some pictures of the beautiful landscape. We will then continue to the <b>hot springs</b>, where you will have time for a swim and lunch.</p><p>After lunch, we will drive to the <b>geysers</b>. On the way we can see Andean camelids such as alpacas and llamas, as well as the snowcapped twin peaks “Parinacota” and “Pomerape.” At the geysers we will see the steam rising from the fumaroles, and then we will walk up to the <b>Huallaqueri viewpoint</b> (4,410 m), which has a wonderful panorama of the park and Sajama Volcano.</p><p>We will also visit the <b>Bosque de las Queñuas</b> (the queñua forest). The queñua is a subspecies endemic to the region and the tree that grows at the highest altitude in the world. Here we will take a short walk, enjoy the landscape, and watch for camelids (vicuñas, llamas, alpacas).</p><p>After the visit, we will drive back to La Paz, where the tour ends between 4:00 and 5:00 pm.</p>"
+        "html": "<p>After breakfast, we will explore the wonders of <b>Sajama National Park</b> and its surroundings, home to the snow-covered Sajama Volcano (the highest mountain in Bolivia, at 6,542 m above sea level).</p><p>We will go first to the <b>geysers</b>. On the way we can see Andean camelids such as alpacas and llamas, as well as the snowcapped twin peaks “Parinacota” and “Pomerape.” At the geysers we will see the steam rising from the fumaroles, and then we will walk up to the <b>Huallaqueri viewpoint</b> (4,410 m), which has a wonderful panorama of the park and Sajama Volcano.</p><p>From there we will go down to the <b>hot springs</b>, where you will have time for a swim and lunch.</p><p>After lunch, we will visit the <b>Bosque de las Queñuas</b> (the queñua forest). The queñua is a subspecies endemic to the region and the tree that grows at the highest altitude in the world. Here we will take a short walk, enjoy the landscape, and watch for camelids (vicuñas, llamas, alpacas).</p><p>Then we will go to the <b>Huayna Kota lagoon</b>, where we will watch the flamingos feeding in this Andean lagoon, as well as vicuñas, and take some pictures of the beautiful landscape.</p><p>After the visit, we will drive back to La Paz, where the tour ends between 4:00 and 5:00 pm.</p>"
       }
     ],
     "itineraryKind": "toggle",
@@ -38,61 +38,131 @@
     ],
     "groups": [
       {
-        "key": "4",
+        "key": "2",
         "plans": [
           {
-            "name": "2 People",
-            "note": "",
-            "currency": "$",
-            "price": 400,
-            "period": "Per person",
-            "features": [
-              "Private transportation",
-              "Bilingual guide (Spanish and English)",
-              "Entrance fees",
-              "Meals during the tour (2 lunches, 1 dinner, and 1 breakfast)",
-              "1 night in Sajama or Tomarapi"
-            ],
-            "ribbon": ""
-          },
-          {
-            "name": "3 People",
-            "note": "",
-            "currency": "$",
-            "price": 350,
-            "period": "Per person",
-            "features": [
-              "Private transportation",
-              "Bilingual guide (Spanish and English)",
-              "Entrance fees",
-              "Meals during the tour (2 lunches, 1 dinner, and 1 breakfast)",
-              "1 night in Sajama or Tomarapi"
-            ],
-            "ribbon": ""
-          },
-          {
-            "name": "4 People",
+            "name": "COMFORT",
             "note": "",
             "currency": "$",
             "price": 300,
             "period": "Per person",
             "features": [
-              "Private transportation",
+              "Private transportation (a small car for up to 4 people; for 5 or more, we generally use a minivan)",
               "Bilingual guide (Spanish and English)",
-              "Entrance fees",
+              "Entrance fees (including Sajama National Park)",
               "Meals during the tour (2 lunches, 1 dinner, and 1 breakfast)",
-              "1 night in Sajama or Tomarapi"
+              "1 night in a hostel in Sajama",
+              "Twin or double room with private bathroom"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "",
+            "currency": "$",
+            "price": 400,
+            "period": "Per person",
+            "features": [
+              "Private transportation (a small car for up to 4 people; for 5 or more, we generally use a minivan)",
+              "Bilingual guide (Spanish and English)",
+              "Entrance fees (including Sajama National Park)",
+              "Meals during the tour (2 lunches, 1 dinner, and 1 breakfast)",
+              "1 night at Ecolodge Tomarapi",
+              "Twin or double room with private bathroom"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "3_6",
+        "plans": [
+          {
+            "name": "COMFORT",
+            "note": "",
+            "currency": "$",
+            "price": 200,
+            "period": "Per person",
+            "features": [
+              "Private transportation (a small car for up to 4 people; for 5 or more, we generally use a minivan)",
+              "Bilingual guide (Spanish and English)",
+              "Entrance fees (including Sajama National Park)",
+              "Meals during the tour (2 lunches, 1 dinner, and 1 breakfast)",
+              "1 night in a hostel in Sajama",
+              "Twin, double, or triple rooms with private bathroom"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "",
+            "currency": "$",
+            "price": 300,
+            "period": "Per person",
+            "features": [
+              "Private transportation (a small car for up to 4 people; for 5 or more, we generally use a minivan)",
+              "Bilingual guide (Spanish and English)",
+              "Entrance fees (including Sajama National Park)",
+              "Meals during the tour (2 lunches, 1 dinner, and 1 breakfast)",
+              "1 night at Ecolodge Tomarapi",
+              "Twin, double, or triple rooms with private bathroom"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "7_13",
+        "plans": [
+          {
+            "name": "COMFORT",
+            "note": "",
+            "currency": "$",
+            "price": 150,
+            "period": "Per person",
+            "features": [
+              "Private transportation (a small car for up to 4 people; for 5 or more, we generally use a minivan)",
+              "Bilingual guide (Spanish and English)",
+              "Entrance fees (including Sajama National Park)",
+              "Meals during the tour (2 lunches, 1 dinner, and 1 breakfast)",
+              "1 night in a hostel in Sajama",
+              "Twin, double, or triple rooms with private bathroom"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "",
+            "currency": "$",
+            "price": 250,
+            "period": "Per person",
+            "features": [
+              "Private transportation (a small car for up to 4 people; for 5 or more, we generally use a minivan)",
+              "Bilingual guide (Spanish and English)",
+              "Entrance fees (including Sajama National Park)",
+              "Meals during the tour (2 lunches, 1 dinner, and 1 breakfast)",
+              "1 night at Ecolodge Tomarapi",
+              "Twin, double, or triple rooms with private bathroom"
             ],
             "ribbon": ""
           }
         ]
       }
     ],
-    "groupLabels": {},
+    "groupLabels": {
+      "2": "2 PEOPLE",
+      "3_6": "3–6 PEOPLE",
+      "7_13": "7–13 PEOPLE"
+    },
     "modeLabels": {},
     "sharedIntro": "",
     "privateIntro": "",
     "book": {},
-    "extras": []
+    "extras": [
+      {
+        "title": "NOT INCLUDED",
+        "html": "<ul><li><strong>Snacks and bottled water:</strong> Bring your own water and some snacks for both days.</li></ul>"
+      }
+    ]
   }
 }

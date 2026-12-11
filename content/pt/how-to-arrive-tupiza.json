@@ -39,12 +39,26 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "De ônibus: Há ônibus diários que saem às 19h30 ou 20h e chegam por volta das 6h30 ou 7h. Algumas empresas são: Expreso Tupiza, Trans Illimani, Panamericana Bus, Trans del Sur 1. Peça um ônibus cama, leito ou Suite. A melhor é a Expreso Tupiza; você pode reservar on-line neste site: https://www.ticketsbolivia.com/, onde deve escolher saída de La Paz e destino Villazón (fronteira com a Argentina); a última parada ou cidade é Villazón, e Tupiza fica uma parada antes. O ônibus Suite custa geralmente cerca de USD 37, o ônibus Cama cerca de USD 27 e o ônibus Normal cerca de USD 15.",
-          "href": "https://www.ticketsbolivia.com/"
+          "html": "<strong>De ônibus:</strong> Há ônibus diários que saem às 19h30 ou 20h e chegam por volta das 6h30 às 7h30. Algumas empresas são Expreso Tupiza, Trans Illimani, Panamericana Bus e Trans del Sur 1. Recomendamos viajar em um ônibus leito ou suite. A melhor empresa é a Expreso Tupiza; você pode reservar on-line em <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a>: escolha saída de La Paz e destino Villazón (fronteira com a Argentina). Villazón é a última parada e Tupiza, a anterior. O ônibus suite custa geralmente cerca de USD 37 e o ônibus cama, cerca de USD 27."
         },
         {
-          "text": "De avião + ônibus: Você pode pegar o voo de La Paz para Uyuni. Neste site você pode comprar sua passagem aérea: https://www.boa.bo/ e depois pegar um ônibus para Tupiza ou um dos táxis compartilhados que na Bolívia são chamados de rapiditos. Às vezes, quando temos um tour que termina nesse dia, podemos ir à rodoviária de Uyuni, buscar você às 14h e levar você até Tupiza (chegando por volta das 17h – 18h); esse traslado custa USD 15.",
-          "href": ""
+          "html": "<strong>De avião e ônibus:</strong> Você pode pegar um voo de La Paz para Uyuni ou para Tarija; a passagem é vendida em <a href=\"https://www.boa.bo/\" target=\"_blank\" rel=\"noopener\">boa.bo</a>. De Uyuni, pegue uma van compartilhada para Tupiza (veja “Saindo de Uyuni”, mais abaixo). De Tarija, pegue um ônibus: prefira o das 21h, porque o das 9h nem sempre sai (veja “Saindo de Tarija”)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "SAINDO DE UYUNI"
+    },
+    {
+      "type": "icon-list",
+      "items": [
+        {
+          "html": "<strong>De van compartilhada:</strong> Vá à <em>terminal antigua</em> (antiga rodoviária) de Uyuni, onde você pode pegar uma van compartilhada (chamada de “rapidito” na Bolívia) para 7 a 9 pessoas. Elas saem a cada 1 ou 2 horas, assim que o grupo se completa. A viagem leva cerca de 3 horas e custa cerca de USD 20 por pessoa."
+        },
+        {
+          "html": "<strong>Com a La Torre Tours:</strong> Às vezes, quando temos um tour que termina nesse dia, podemos buscar você às 14h na rodoviária de Uyuni e levá-lo até Tupiza (chegada entre 17h e 18h). Esse traslado custa USD 15."
         }
       ]
     },
@@ -57,16 +71,10 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "De ônibus: Há ônibus diários às 10h, 14h e 18h, que chegam por volta das 6h30 ou 7h. Algumas empresas são: ATL, Trans Segovia, Expreso Tupiza, Trans Illimani, Panamericana Bus, Trans del Sur 1. A passagem custa geralmente cerca de USD 3. Não é possível reservar on-line, somente no guichê.",
-          "href": ""
+          "html": "<strong>De van compartilhada:</strong> Vá à <em>terminal antigua</em> (antiga rodoviária) de Villazón, onde você pode pegar uma van compartilhada (“rapidito”). Elas saem mais ou menos a cada meia hora, assim que reúnem um grupo de 6 passageiros; eles se encarregam de completar o carro, não se preocupe com isso. A passagem custa cerca de USD 5–7 por pessoa. Não é possível reservar on-line, somente no guichê."
         },
         {
-          "text": "De van compartilhada ou rapiditos: Você precisa ir à antiga rodoviária de Villazón, onde pode pegar um táxi compartilhado (na Bolívia eles são chamados de \"rapiditos\"). Eles saem quase a cada meia hora: precisam formar um grupo de 6 passageiros para sair, e reunir 6 pessoas geralmente leva cerca de meia hora; eles se encarregam de completar o carro, não se preocupe com isso. A passagem custa geralmente cerca de USD 3-4. Não é possível reservar on-line, somente no guichê.",
-          "href": ""
-        },
-        {
-          "text": "De carro privativo: Podemos ir buscar você em um traslado privativo. Custa USD 50 pelo carro, no qual podem viajar de 1 a 5 passageiros.",
-          "href": ""
+          "html": "<strong>De carro privativo:</strong> Podemos ir buscar você em um traslado privativo. Custa USD 70 para 1 a 3 pessoas e USD 100 para 4 ou 5 pessoas (preço pelo carro)."
         }
       ]
     },
@@ -79,16 +87,13 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "De ônibus: Há ônibus diários às 8h, 12h e 21h. A viagem leva 5 horas. Algumas empresas são: Expreso Tupiza, Oglobo, Panamericana Bus. A passagem custa geralmente cerca de USD 8-10. Não é possível reservar on-line, somente no guichê.",
-          "href": ""
+          "html": "<strong>De ônibus:</strong> Há ônibus diários às 8h, 12h e 20h. A viagem leva 5 horas. Recomendamos a Expreso Tupiza. A passagem custa cerca de USD 10. Você pode reservar em <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a>, no site da empresa ou na rodoviária."
         },
         {
-          "text": "De van compartilhada ou rapiditos: Você precisa ir à antiga rodoviária de Potosí, onde pode pegar um táxi compartilhado (na Bolívia eles são chamados de \"rapiditos\"). Eles saem assim que têm um grupo completo de 6 passageiros; reunir 6 pessoas geralmente leva cerca de 2 - 3 horas; eles se encarregam de completar o carro, não se preocupe com isso. A passagem custa geralmente cerca de USD 12.",
-          "href": ""
+          "html": "<strong>De van compartilhada:</strong> Vá à <em>terminal antigua</em> (antiga rodoviária) de Potosí, onde você pode pegar uma van compartilhada (“rapidito”) para 7 a 9 pessoas. Elas saem a cada 1 ou 2 horas, assim que o grupo se completa. O preço é de cerca de USD 12–15 por pessoa."
         },
         {
-          "text": "De carro privativo: Podemos ir buscar você em um traslado privativo. Custa USD 200 pelo carro, no qual podem viajar de 1 a 5 passageiros.",
-          "href": ""
+          "html": "<strong>De carro privativo:</strong> Podemos ir buscar você em um traslado privativo. Custa USD 290 pelo carro, para 1 a 5 pessoas."
         }
       ]
     },
@@ -101,12 +106,10 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "De ônibus: Há ônibus diários às 18h e 21h. A viagem leva 8 horas. Algumas empresas são: 6 de Octubre Bus, El Inca Bus. A passagem custa geralmente cerca de USD 15-20. Você pode reservar on-line: https://www.ticketsbolivia.com/. Se quiser viajar durante o dia, você precisa ir de Sucre a Potosí e depois de Potosí a Tupiza.",
-          "href": "https://www.ticketsbolivia.com/"
+          "html": "<strong>De ônibus:</strong> Há ônibus diários às 20h ou 21h. A viagem leva 8 horas. Algumas empresas são 6 de Octubre Bus e El Inca Bus. A passagem custa geralmente cerca de USD 15–20. Você pode reservar on-line em <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a>. Se quiser viajar durante o dia, você precisa ir de Sucre a Potosí e depois de Potosí a Tupiza."
         },
         {
-          "text": "De carro privativo: Podemos ir buscar você em um traslado privativo. Custa USD 300 pelo carro, no qual podem viajar de 1 a 5 passageiros.",
-          "href": ""
+          "html": "<strong>De carro privativo:</strong> Podemos ir buscar você em um traslado privativo. Custa USD 390 pelo carro, para 1 a 5 pessoas."
         }
       ]
     },
@@ -119,12 +122,10 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "De ônibus: Há ônibus diários às 9h e 21h. A viagem leva 5 horas. Algumas empresas são: Trans Juarez, Trans SAMA e Narvaez Bus. A passagem custa geralmente cerca de USD 8-12. Você pode reservar on-line: https://www.ticketsbolivia.com/.",
-          "href": "https://www.ticketsbolivia.com/"
+          "html": "<strong>De ônibus:</strong> Há ônibus diários às 9h e 21h. Prefira o das 21h, porque o das 9h nem sempre sai. A viagem leva 5 horas. Algumas empresas são Trans Juarez, Trans SAMA e Narvaez Bus. A passagem custa geralmente cerca de USD 10–15. Você pode reservar on-line em <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a>."
         },
         {
-          "text": "De carro privativo: Podemos ir buscar você em um traslado privativo. Custa USD 200 pelo carro, no qual podem viajar de 1 a 5 passageiros.",
-          "href": ""
+          "html": "<strong>De carro privativo:</strong> Podemos ir buscar você em um traslado privativo. Custa USD 340 pelo carro, para 1 a 5 pessoas."
         }
       ]
     }

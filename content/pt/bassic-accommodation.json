@@ -109,21 +109,13 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Villa Mar é um vilarejo da região de Lípez; tem cerca de 346 habitantes e uma altitude de 4.017 m acima do nível do mar.</p><p><b>SERVIÇOS BÁSICOS:</b> Neste vilarejo há eletricidade 24 horas. Mesmo assim, também é recomendável tomar banho depois de chegar a este vilarejo, por volta das 18h – 19h, porque os canos de água costumam congelar pela manhã e não é possível tomar um banho quente antes das 8h.</p><p><b>AQUECIMENTO:</b> Há aquecimento nos quartos privativos com banheiro privativo.</p>"
+      "html": "<p>Villamar é um vilarejo da região de Lípez; tem cerca de 346 habitantes e uma altitude de 4.010 m acima do nível do mar.</p><p><b>SERVIÇOS BÁSICOS:</b> Neste vilarejo há eletricidade 24 horas. Mesmo assim, também é recomendável tomar banho depois de chegar a este vilarejo, por volta das 18h – 19h, porque os canos de água costumam congelar pela manhã e não é possível tomar um banho quente antes das 8h.</p><p><b>AQUECIMENTO:</b> Há aquecimento nos quartos privativos com banheiro privativo.</p>"
     },
     {
       "type": "slides",
       "images": [
         {
           "src": "/assets/img/wp/villamar2.jpg",
-          "alt": ""
-        },
-        {
-          "src": "/assets/img/wp/polques3.jpeg",
-          "alt": ""
-        },
-        {
-          "src": "/assets/img/wp/polques5.jpeg",
           "alt": ""
         }
       ],

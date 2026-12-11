@@ -8,7 +8,7 @@ import ui from './ui.js';
 import facts from './facts.js';
 import cards from './cards.js';
 import dayCards, { LANG_INDEX } from './dayCards.js';
-import { bannerOf } from './banners.js';
+import { bannerOf, bannerMoreOf } from './banners.js';
 import { num } from '../../scripts/format.mjs';
 
 // La raíz del proyecto es la carpeta desde la que se genera el sitio (npm run dev / build). No se calcula desde la ubicación de
@@ -111,8 +111,8 @@ function titleCase(s, lang = 'en') {
 }
 
 const HTML_LANG = Object.fromEntries(LANGS.map((l) => [l.code, l.code === 'pt' ? 'pt-BR' : l.code]));
-// banner: la foto de cabecera de la página (banners.js).
-const page = (lang, path, title, desc, extra = {}) => ({ lang, htmlLang: HTML_LANG[lang], path, url: loc(lang, path), alt: alt(path), title, desc, banner: bannerOf(path), ...extra });
+// banner: la foto de cabecera de la página (banners.js). bannerMore: las otras fotos, si el banner lleva varias que se turnan.
+const page = (lang, path, title, desc, extra = {}) => ({ lang, htmlLang: HTML_LANG[lang], path, url: loc(lang, path), alt: alt(path), title, desc, banner: bannerOf(path), bannerMore: bannerMoreOf(path), ...extra });
 
 // ── Tarjetas que ya existen en las páginas de sección: texto corto e imagen de cada tour ──
 const HUB_KEYS = { salar: 'salar-de-uyuni', tupiza: 'tours-in-tupiza', bolivia: 'around-bolivia' };
@@ -148,6 +148,11 @@ const COMFORT_PLUS = {
   'salar-de-uyuni__3-days-san-pedro-uyuni': 470,   // ya estaba en la hoja de precios del dueño (2026-12-04)
   'salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni': 1090,
 };
+// Tours que solo se hacen en forma privada: la caja de precios lo dice arriba (tour.privateOnly en ui.js). Pedido del dueño, 2026-12-10.
+const PRIVATE_ONLY = new Set([
+  'tours-in-la-paz__la-paz-city-tour', 'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca', 'tours-in-la-paz__2-days-sajama-national-park',
+  'around-bolivia__10-days-tupiza-la-paz-altiplano-tour', 'around-bolivia__10-days-tupiza-la-paz-cities-and-nature', 'around-bolivia__18-days-explore-bolivia',
+]);
 // Etiqueta de la versión más reservada.
 const MOST_BOOKED = { en: 'Most booked', es: 'El más reservado', pt: 'O mais reservado', fr: 'Le plus réservé', it: 'Il più prenotato' };
 
@@ -198,7 +203,8 @@ function step(s, i, lang, f, tl = lang, options = false) {
   const enCard = (d && d.card && d.card.en) || [];
   const [cardTitle, cardText] = (d && d.card && d.card[lang]) || [options && lang !== 'en' ? '' : tr(dayCards.titles, enCard[0]), tr(dayCards.texts, enCard[1])];
   const foot = [];
-  if (d && d.nightAlt) foot.push({ icon: 'moon', text: (T.nightAt || E.nightAt).replace('{a}', num(d.nightAlt, lang) + ' m') });
+  // nightAbout (facts.js): la altura de la noche es aproximada y lleva "~".
+  if (d && d.nightAlt) foot.push({ icon: 'moon', text: (T.nightAt || E.nightAt).replace('{a}', (d.nightAbout ? '~' : '') + num(d.nightAlt, lang) + ' m') });
   else if (d && d.altitude) foot.push({ icon: 'mountain', text: (T.altAt || E.altAt).replace('{a}', num(d.altitude, lang) + ' m') });
   return { n, title, html: withNotes(s.html), meta, card: { title: cardTitle || title, text: cardText || '', foot } };
 }
@@ -250,6 +256,7 @@ function topic(title) {
   if (t.includes('transfer')) return 'transfer';
   if (t.includes('food')) return 'food';
   if (t.includes('insurance')) return 'insurance';
+  if (t.includes('snack')) return 'snacks';
   return 'other';
 }
 
@@ -262,6 +269,9 @@ function badge(enAmount, ownAmount, lang) {
   return m ? 'USD\u00a0' + num(Number(m[1].replace(/[,.]/g, '')), lang) + '/' + cards.units[lang][m[2].toLowerCase()] : ownAmount || '';
 }
 
+// Seguro de viaje: ningún tour lo incluye. Va en "No incluido" de todas las fichas, siempre al final (pedido del dueño, 2026-12-10).
+const insuranceCard = (lang) => ({ icon: cards.icons.insurance, title: cards.insurance.title[lang], text: cards.insurance.text[lang], badge: '', soft: false });
+
 // Tarjetas de "No incluido": el diseño y los iconos son los de la landing; el importe es el de cada tour.
 // En las rutas del salar los temas conocidos usan el texto resumido de la landing; el resto, el del tour.
 // versions: nombres de las versiones del tour que no son Basic, para la tarjeta de la ducha caliente.
@@ -272,6 +282,8 @@ function excludedCards(p, lang, enItems, items, versions = []) {
   enItems.forEach((en, i) => {
     const own = items[i] || en;
     const key = topic(en.title);
+    // El seguro tiene su propia tarjeta, igual en todas las fichas (insuranceCard).
+    if (key === 'insurance') return;
     const known = cards.excluded[key];
     const card = { icon: known ? known.icon : cards.icons[key] || cards.icons.other, title: own.title, text: own.html, badge: badge(en.amount, own.amount, lang), soft: false };
     if (known) card.title = known.title[lang];
@@ -366,13 +378,17 @@ function includedCards(features, lang) {
     // "All meals during the tour, prepared by…" o "Private room (twin or double)": título corto y el detalle debajo.
     const m = f.match(/^(.{6,}?)(?:,\s+|\s+\()(.+?)\)?$/);
     const [title, own] = m ? [m[1], m[2].charAt(0).toUpperCase() + m[2].slice(1).replace(/([^.!?])$/, '$1.')] : [f, ''];
-    const hit = INCLUDED_ICONS.find(([re]) => re.test(f));
+    // El ícono se busca primero en el título: la descripción puede nombrar otras cosas ("Entrance fees (museums, cable car tickets…)").
+    const hit = INCLUDED_ICONS.find(([re]) => re.test(title)) || INCLUDED_ICONS.find(([re]) => re.test(f));
     // Los puntos con frase propia (cards.included) la llevan debajo, después de su propio detalle si lo tienen;
     // mientras un idioma no la tenga, sale en inglés.
     const note = hit && hit[2] ? cards.included[hit[2]] : null;
     return { icon: hit ? hit[1] : 'check', title, text: [own, note ? note[lang] || note.en : ''].filter(Boolean).join(' ') };
   });
 }
+
+// Viajes largos (Bolivia a medida): primero las tarjetas sin descripción y debajo las que la tienen (pedido del dueño, 2026-12-10).
+const plainFirst = (list) => [...list.filter((c) => !c.text), ...list.filter((c) => c.text)];
 
 // base: lo que incluyen todas las versiones del tour. Va en la sección "Included" de la ficha, así que la caja de precios
 // no lo repite: cada versión muestra solo lo suyo. Un tour sin nada en común entre todas sus versiones (base vacía)
@@ -427,8 +443,8 @@ function tourLang(p, lang) {
   const group = (g) => ({
     key: g.key,
     label: titleCase(t.groupLabels[g.key] || '', tl),
-    // Las opciones son cantidades de personas ("2 People", triatlón): la caja dice "Group size" en vez de "Choose your version".
-    bySize: enPlans(g).every((pl) => /^\d+\s*people$/i.test(String(pl.name).trim())),
+    // Las opciones son cantidades de personas ("2 People", "3–6 People"; triatlón, tours de La Paz): la caja dice "Group size" en vez de "Choose your version".
+    bySize: enPlans(g).every((pl) => /^\d+(?:\s*[–-]\s*\d+)?\s*people$/i.test(String(pl.name).trim())),
     plans: g.plans.map((pl, i) => ({
       name: titleCase(pl.name, tl),
       note: g.key === 'shared' ? pl.note : '',
@@ -456,7 +472,7 @@ function tourLang(p, lang) {
 
   const modes = [];
   if (shared.length) modes.push({ key: 'shared', label: titleCase(t.modeLabels.shared, tl) || T.shared, intro: t.sharedIntro, groups: shared, book: bookLink(t.book.shared) });
-  if (priv.length) modes.push({ key: 'private', label: shared.length ? titleCase(t.modeLabels.private, tl) || T.private : '', intro: shared.length ? t.privateIntro : '', groups: priv, book: bookLink(t.book.private || t.book.shared) });
+  if (priv.length) modes.push({ key: 'private', label: shared.length ? titleCase(t.modeLabels.private, tl) || T.private : '', intro: shared.length ? t.privateIntro : PRIVATE_ONLY.has(key) ? T.privateOnly || ui.en.tour.privateOnly : '', groups: priv, book: bookLink(t.book.private || t.book.shared) });
 
   const title = titleCase(t.title, tl);
   const subtitle = titleCase(t.subtitle, tl);
@@ -477,11 +493,14 @@ function tourLang(p, lang) {
     modes,
     // Nombre del tour en la hoja de precios (solo si la ficha tiene precios).
     sheetId: modes.length ? SHEET_IDS[key] || p.path.split('/').filter(Boolean).pop() : '',
-    included: includedCards(includedAll, lang),
+    included: p.section === 'bolivia' ? plainFirst(includedCards(includedAll, lang)) : includedCards(includedAll, lang),
     // Cantidad de versiones. Un tour cuyas opciones son solo tamaños de grupo (city tour de La Paz, triatlón) tiene una sola,
     // así que su sección "Included" no dice "Every version of this tour comes with".
     versions: [...shared, ...priv].every((g) => g.bySize) ? Math.min(allPlans.length, 1) : allPlans.length,
-    excluded: t.extras[0] ? excludedCards(p, lang, enExcluded(key, en), extraItems(t.extras[0].html).items, [...new Set(allPlans.map((pl) => pl.name))].filter((n) => !/^basic$/i.test(n))) : [],
+    excluded: [
+      ...(t.extras[0] ? excludedCards(p, lang, enExcluded(key, en), extraItems(t.extras[0].html).items, [...new Set(allPlans.map((pl) => pl.name))].filter((n) => !/^basic$/i.test(n))) : []),
+      insuranceCard(lang),
+    ],
     // Aviso suelto después de la lista de "No incluido" (pantalones largos en los tours a caballo), en recuadro.
     excludedNote: t.extras[0] ? withNotes(extraItems(t.extras[0].html).rest) : '',
     // "What to bring": la lista propia del tour (cards.bringTours, tours de Tupiza) o la general del Salar.
@@ -550,6 +569,24 @@ function stats(list) {
 // "More tours" elegidos por el dueño para una ficha, en el orden en que se muestran.
 const MORE_TOURS = {
   'salar-de-uyuni__4-days-tupiza-uyuni': ['tours-in-tupiza__triathlon-in-tupiza', 'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca', 'salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni'],
+  // Pedidos por el dueño el 2026-12-07.
+  'salar-de-uyuni__6-day-trip-tupiza-uyuni-full-lipez-tour': ['salar-de-uyuni__4-days-tupiza-uyuni', 'salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni', 'around-bolivia__10-days-tupiza-la-paz-altiplano-tour'],
+  'salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni': ['salar-de-uyuni__4-days-tupiza-uyuni', 'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca', 'around-bolivia__10-days-tupiza-la-paz-cities-and-nature'],
+  // Pedidos por el dueño el 2026-12-09 (segunda tanda de observaciones).
+  'salar-de-uyuni__3-days-uyuni-uyuni': ['salar-de-uyuni__3-days-uyuni-san-pedro', 'salar-de-uyuni__3-days-uyuni-la-paz-sajama', 'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca'],
+  'salar-de-uyuni__3-days-uyuni-san-pedro': ['salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni', 'salar-de-uyuni__3-days-uyuni-uyuni', 'salar-de-uyuni__3-days-uyuni-la-paz-sajama'],
+  'salar-de-uyuni__3-days-uyuni-la-paz-sajama': ['tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca', 'tours-in-la-paz__la-paz-city-tour', 'salar-de-uyuni__4-days-tupiza-uyuni'],
+  'salar-de-uyuni__3-days-san-pedro-uyuni': ['salar-de-uyuni__3-days-uyuni-la-paz-sajama', 'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca', 'tours-in-la-paz__la-paz-city-tour'],
+  'tours-in-tupiza__jeep-tours-around-tupiza': ['tours-in-tupiza__horse-tours-around-tupiza', 'tours-in-tupiza__triathlon-in-tupiza', 'salar-de-uyuni__4-days-tupiza-uyuni'],
+  'tours-in-tupiza__horse-tours-around-tupiza': ['tours-in-tupiza__jeep-tours-around-tupiza', 'tours-in-tupiza__triathlon-in-tupiza', 'salar-de-uyuni__4-days-tupiza-uyuni'],
+  'tours-in-tupiza__triathlon-in-tupiza': ['tours-in-tupiza__jeep-tours-around-tupiza', 'tours-in-tupiza__horse-tours-around-tupiza', 'salar-de-uyuni__4-days-tupiza-uyuni'],
+  // Pedidos por el dueño el 2026-12-10 (tercera tanda): La Paz y los tres viajes largos, todos con el de 4 días.
+  'tours-in-la-paz__la-paz-city-tour': ['tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca', 'tours-in-la-paz__2-days-sajama-national-park', 'salar-de-uyuni__4-days-tupiza-uyuni'],
+  'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca': ['tours-in-la-paz__la-paz-city-tour', 'tours-in-la-paz__2-days-sajama-national-park', 'salar-de-uyuni__4-days-tupiza-uyuni'],
+  'tours-in-la-paz__2-days-sajama-national-park': ['salar-de-uyuni__3-days-uyuni-la-paz-sajama', 'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca', 'salar-de-uyuni__4-days-tupiza-uyuni'],
+  'around-bolivia__10-days-tupiza-la-paz-altiplano-tour': ['around-bolivia__10-days-tupiza-la-paz-cities-and-nature', 'around-bolivia__18-days-explore-bolivia', 'salar-de-uyuni__4-days-tupiza-uyuni'],
+  'around-bolivia__10-days-tupiza-la-paz-cities-and-nature': ['around-bolivia__10-days-tupiza-la-paz-altiplano-tour', 'around-bolivia__18-days-explore-bolivia', 'salar-de-uyuni__4-days-tupiza-uyuni'],
+  'around-bolivia__18-days-explore-bolivia': ['around-bolivia__10-days-tupiza-la-paz-altiplano-tour', 'around-bolivia__10-days-tupiza-la-paz-cities-and-nature', 'salar-de-uyuni__4-days-tupiza-uyuni'],
   // Tours con volcán: el de 4 días y los otros dos volcanes.
   'salar-de-uyuni__5-days-tupiza-uyuni-uturuncu': ['salar-de-uyuni__4-days-tupiza-uyuni', 'salar-de-uyuni__5-days-tupiza-uyuni-licancabur', 'salar-de-uyuni__5-days-tupiza-uyuni-tunupa'],
   'salar-de-uyuni__5-days-tupiza-uyuni-licancabur': ['salar-de-uyuni__4-days-tupiza-uyuni', 'salar-de-uyuni__5-days-tupiza-uyuni-uturuncu', 'salar-de-uyuni__5-days-tupiza-uyuni-tunupa'],
@@ -571,7 +608,7 @@ for (const t of tours) for (const lang of CODES) {
   }));
 }
 
-// Viajes por Bolivia: privados, salen de La Paz, Sucre, Santa Cruz o Tupiza. En la portada van como cuarto punto de partida.
+// Viajes por Bolivia: privados, salen de La Paz, Sucre, Santa Cruz, Tupiza o Uyuni. En la portada van como cuarto punto de partida.
 const boliviaTours = bySection('bolivia');
 const boliviaDays = [...new Set(boliviaTours.map((t) => t.days))].sort((a, b) => a - b);
 const BOLIVIA = {

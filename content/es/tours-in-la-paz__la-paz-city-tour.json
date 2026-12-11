@@ -83,40 +83,40 @@
             "price": 125,
             "period": "Por persona",
             "features": [
-              "Transporte privado",
+              "Transporte privado (un auto pequeño para hasta 4 personas; desde 5, generalmente usamos una minivan)",
+              "Recojo en tu hotel (pasamos a buscarte por tu hotel en La Paz)",
               "Guía bilingüe (español e inglés)",
-              "Entradas",
-              "Boletos de teleférico",
+              "Entradas (museos, boletos del teleférico y Valle de la Luna)",
               "Almuerzo"
             ],
             "ribbon": ""
           },
           {
-            "name": "3 personas",
+            "name": "3–6 personas",
             "note": "",
             "currency": "$",
-            "price": 95,
+            "price": 100,
             "period": "Por persona",
             "features": [
-              "Transporte privado",
+              "Transporte privado (un auto pequeño para hasta 4 personas; desde 5, generalmente usamos una minivan)",
+              "Recojo en tu hotel (pasamos a buscarte por tu hotel en La Paz)",
               "Guía bilingüe (español e inglés)",
-              "Entradas",
-              "Boletos de teleférico",
+              "Entradas (museos, boletos del teleférico y Valle de la Luna)",
               "Almuerzo"
             ],
             "ribbon": ""
           },
           {
-            "name": "4 personas",
+            "name": "7–13 personas",
             "note": "",
             "currency": "$",
-            "price": 85,
+            "price": 75,
             "period": "Por persona",
             "features": [
-              "Transporte privado",
+              "Transporte privado (un auto pequeño para hasta 4 personas; desde 5, generalmente usamos una minivan)",
+              "Recojo en tu hotel (pasamos a buscarte por tu hotel en La Paz)",
               "Guía bilingüe (español e inglés)",
-              "Entradas",
-              "Boletos de teleférico",
+              "Entradas (museos, boletos del teleférico y Valle de la Luna)",
               "Almuerzo"
             ],
             "ribbon": ""
@@ -129,6 +129,11 @@
     "sharedIntro": "",
     "privateIntro": "",
     "book": {},
-    "extras": []
+    "extras": [
+      {
+        "title": "NO INCLUIDO",
+        "html": "<ul><li><strong>Snacks y agua mineral:</strong> Lleva tu propia agua y algo para comer a media mañana o a media tarde, como galletas o papas fritas.</li></ul>"
+      }
+    ]
   }
 }

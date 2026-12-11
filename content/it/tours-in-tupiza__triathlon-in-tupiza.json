@@ -197,36 +197,28 @@
     "itineraryKind": "toggle",
     "gallery": [
       {
-        "src": "/assets/img/wp/el_sillar-639.webp",
-        "alt": "El Sillar"
+        "src": "/assets/img/wp/jeep_tour-444.jpg",
+        "alt": "Tour in jeep nei dintorni di Tupiza"
       },
       {
-        "src": "/assets/img/wp/aguas_termales-639.webp",
-        "alt": "Sorgenti termali"
+        "src": "/assets/img/tours/tupiza_caballos-639.webp",
+        "alt": "Passeggiata a cavallo a Tupiza"
       },
       {
-        "src": "/assets/img/wp/desierto_dali-639.webp",
-        "alt": "Desierto Dalí"
+        "src": "/assets/img/wp/la_torre_tupiza-444.jpg",
+        "alt": "La Torre"
       },
       {
-        "src": "/assets/img/wp/geysers_2-639.webp",
-        "alt": "Geyser"
+        "src": "/assets/img/wp/toroyoj-444.jpg",
+        "alt": "Toroyoj"
       },
       {
-        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
-        "alt": "Laguna Colorada"
+        "src": "/assets/img/tours/tupiza_canones-639.webp",
+        "alt": "Canyon di Tupiza"
       },
       {
-        "src": "/assets/img/wp/laguna_honda-639.webp",
-        "alt": "Laguna Honda"
-      },
-      {
-        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
-        "alt": "Salar de Uyuni"
-      },
-      {
-        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
-        "alt": "Salar de Uyuni"
+        "src": "/assets/img/tours/tupiza_canon-639.webp",
+        "alt": "Canyon di Tupiza"
       }
     ],
     "groups": [

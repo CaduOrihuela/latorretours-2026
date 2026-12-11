@@ -2,17 +2,27 @@
 // Cabecera con foto (banner corto) de todas las páginas menos la de inicio: la foto de la página (p.banner, ver banners.js)
 // y, encima, lo que la página ponga dentro (título, frase, etiquetas). Sin ruta de migas.
 // La foto va en versiones livianas (bannerSet): en el teléfono, solo el recorte que se ve; el JPG queda de respaldo.
+// more: otras fotos que se turnan con la primera cada pocos segundos (pedido del dueño, 2026-12-07). No se piden al abrir la
+// página, para no demorar la primera: llevan su dirección en data-*, y site.js las carga después y hace el cambio.
 import { bannerSet } from '../lib/helpers.js';
 
-const { src } = Astro.props;
+const { src, more = [] } = Astro.props;
 const set = bannerSet(src);
+const extra = more.map((s) => ({ src: s, set: bannerSet(s) }));
 ---
-<header class="page-hero">
+<header class="page-hero" data-rotate={extra.length ? '' : undefined}>
   <picture>
     {set ? <source media={set.phoneMedia} srcset={set.phone} type="image/avif"> : null}
     {set ? <source srcset={set.wide} sizes={set.sizes} type="image/avif"> : null}
     <img class="page-hero-img" src={src} alt="" fetchpriority="high">
   </picture>
+  {extra.map((x) => (
+    <picture>
+      {x.set ? <source media={x.set.phoneMedia} data-srcset={x.set.phone} type="image/avif"> : null}
+      {x.set ? <source data-srcset={x.set.wide} sizes={x.set.sizes} type="image/avif"> : null}
+      <img class="page-hero-img page-hero-next" data-src={x.src} alt="">
+    </picture>
+  ))}
   <div class="wrap page-hero-in">
     <slot />
   </div>

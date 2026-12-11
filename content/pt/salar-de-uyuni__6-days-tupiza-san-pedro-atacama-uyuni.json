@@ -485,11 +485,11 @@
       },
       {
         "title": "DIA 2: QUETENA - LAGUNA KOLLPA - LAGUNA CEJAR - LAGUNA TEBINQUINCHE",
-        "html": "<p>De manhã cedo, continuaremos a viagem passando por duas pequenas lagoas, a <strong>Laguna Hedionda</strong> e a <strong>Laguna Kollpa</strong>. Depois, seguiremos direto para a fronteira, rumo a <strong>San Pedro de Atacama</strong>, passando pelas fontes termais e pelo Desierto de Dalí, mas desta vez sem parar, porque pegaremos um transfer compartilhado até San Pedro. Chegaremos a San Pedro de Atacama por volta do meio-dia. À tarde, visitaremos a <strong>Laguna Cejar</strong>, os <strong>Ojos del Salar</strong> e a <strong>Laguna Tebinquinche.</strong></p>"
+        "html": "<p>De manhã cedo, continuaremos a viagem passando por duas pequenas lagoas, a <strong>Laguna Hedionda</strong> e a <strong>Laguna Kollpa</strong>. Depois, seguiremos direto para a fronteira, rumo a <strong>San Pedro de Atacama</strong>, passando pelas fontes termais e pelo Desierto de Dalí, mas desta vez sem parar, porque pegaremos um transfer compartilhado até San Pedro. Chegaremos a San Pedro de Atacama por volta do meio-dia. À tarde, visitaremos a <strong>Laguna Cejar</strong>, os <strong>Ojos del Salar</strong> e a <strong>Laguna Tebinquinche.</strong></p><aside class=\"note\"><strong class=\"note-tag\">Todas as versões</strong><p>Às vezes a Laguna Cejar fecha para manutenção. Se estiver fechada, nesta tarde visitaremos o Valle de la Luna no lugar dela.</p></aside>"
       },
       {
         "title": "DIA 3: GÊISERES DEL TATIO - VALLE DE LA LUNA - SAN PEDRO DE ATACAMA",
-        "html": "<p>Por volta das 5h30, sairemos da hospedagem rumo aos <strong>Gêiseres del Tatio</strong>, onde você verá o nascer do sol e tomará o café da manhã. Voltaremos à hospedagem por volta do meio-dia. Por volta das 16h, em poucos minutos de carro chegaremos ao <strong>Valle de la Luna</strong>, onde você poderá visitar os dois mirantes. Depois, veremos o <strong>pôr do sol</strong> de um mirante. Por fim, voltaremos a San Pedro.</p>"
+        "html": "<p>Por volta das 5h30, sairemos da hospedagem rumo aos <strong>Gêiseres del Tatio</strong>, onde você verá o nascer do sol e tomará o café da manhã. Voltaremos à hospedagem por volta do meio-dia. Por volta das 16h, em poucos minutos de carro chegaremos ao <strong>Valle de la Luna</strong>, onde você poderá visitar os dois mirantes. Depois, veremos o <strong>pôr do sol</strong> de um mirante. Por fim, voltaremos a San Pedro.</p><aside class=\"note\"><strong class=\"note-tag\">Todas as versões</strong><p>Se a Laguna Cejar esteve fechada para manutenção no dia 2 e nesse dia visitamos o Valle de la Luna, nesta tarde visitaremos a Laguna Cejar ou faremos outro passeio de meio dia em San Pedro de Atacama.</p></aside>"
       },
       {
         "day": "san-pedro-huayllajara"
@@ -522,10 +522,6 @@
       {
         "src": "/assets/img/wp/laguna_colorada_2-639.webp",
         "alt": "Laguna Colorada"
-      },
-      {
-        "src": "/assets/img/wp/laguna_honda-639.webp",
-        "alt": "Laguna Honda"
       },
       {
         "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
@@ -572,7 +568,7 @@
               "Todas as refeições durante o tour, preparadas pelo nosso cozinheiro ou por um cozinheiro local",
               "Sacos de dormir",
               "3 noites em hospedagens básicas (refúgios)",
-              "2 noites no Poblado Kimal ou similar (Chile)",
+              "2 noites em hotel em San Pedro de Atacama (Chile)",
               "Quarto privativo duplo ou de casal (preço para 2 pessoas dividindo o quarto)",
               "Viajando sozinho? Você tem quarto individual por USD 250 a mais no total (todas as 5 noites)",
               "Chuveiro quente no quarto",
@@ -623,7 +619,7 @@
               "Sacos de dormir",
               "Busca em qualquer hospedagem de Tupiza",
               "3 noites em hospedagens básicas (refúgios)",
-              "2 noites no Poblado Kimal ou similar (Chile)",
+              "2 noites em hotel em San Pedro de Atacama (Chile)",
               "Quarto duplo ou de casal com banheiro privativo",
               "Chuveiro quente no quarto",
               "Internet Starlink no veículo"
@@ -646,9 +642,9 @@
               "Sacos de dormir",
               "Busca em qualquer hospedagem de Tupiza",
               "1 noite em hospedagem básica (refúgios)",
+              "2 noites em hotel em San Pedro de Atacama (Chile)",
               "1 noite no Hotel Tayka Desierto ou similar",
               "1 noite no Hotel Palacio de Sal ou similar",
-              "2 noites no Cumbres de Atacama ou similar",
               "Quarto duplo ou de casal com banheiro privativo",
               "Chuveiro quente no quarto",
               "Internet Starlink no veículo"
@@ -698,7 +694,7 @@
               "Sacos de dormir",
               "Busca em qualquer hospedagem de Tupiza",
               "3 noites em hospedagens básicas (refúgios)",
-              "2 noites no Poblado Kimal ou similar (Chile)",
+              "2 noites em hotel em San Pedro de Atacama (Chile)",
               "Quarto triplo com banheiro privativo",
               "Chuveiro quente no quarto",
               "Internet Starlink no veículo"
@@ -721,9 +717,9 @@
               "Sacos de dormir",
               "Busca em qualquer hospedagem de Tupiza",
               "1 noite em hospedagem básica (refúgios)",
+              "2 noites em hotel em San Pedro de Atacama (Chile)",
               "1 noite no Hotel Tayka Desierto ou similar",
               "1 noite no Hotel Luna Salada ou similar",
-              "2 noites no Cumbres de Atacama ou similar",
               "Quarto triplo com banheiro privativo",
               "Chuveiro quente no quarto",
               "Internet Starlink no veículo"
@@ -773,7 +769,7 @@
               "Sacos de dormir",
               "Busca em qualquer hospedagem de Tupiza",
               "3 noites em hospedagens básicas (refúgios)",
-              "2 noites no Poblado Kimal ou similar (Chile)",
+              "2 noites em hotel em San Pedro de Atacama (Chile)",
               "2 quartos duplos ou de casal com banheiro privativo",
               "Chuveiro quente no quarto",
               "Internet Starlink no veículo"
@@ -796,9 +792,9 @@
               "Sacos de dormir",
               "Busca em qualquer hospedagem de Tupiza",
               "1 noite em hospedagem básica (refúgios)",
+              "2 noites em hotel em San Pedro de Atacama (Chile)",
               "1 noite no Hotel Tayka Desierto ou similar",
               "1 noite no Hotel Palacio de Sal ou similar",
-              "2 noites no Cumbres de Atacama ou similar",
               "2 quartos duplos ou de casal com banheiro privativo",
               "Chuveiro quente no quarto",
               "Internet Starlink no veículo"
@@ -826,7 +822,7 @@
     "extras": [
       {
         "title": "NÃO INCLUÍDO",
-        "html": "<ul><li><strong>Ingressos, USD 32 por pessoa na Bolívia:</strong> há vários ingressos ao longo do tour, mas o total para a viagem inteira é de Bs 221 (aproximadamente USD 32). *Você precisa levar esse valor em bolivianos.</li><li><strong>Ingressos, USD 70 por pessoa no Chile:</strong> há 3 ingressos nos passeios em San Pedro de Atacama; o total para a viagem inteira é de aproximadamente USD 70 por pessoa. *Esse valor deve ser pago antecipadamente, junto com o saldo do tour.<br></li><li><strong>Alimentação em San Pedro de Atacama,</strong> durante os passeios em San Pedro de Atacama, o almoço e o jantar são por sua conta. Há muitas opções na cidade.</li><li><strong>Guia em inglês, USD 390 por grupo:</strong> esse valor é para o trecho na Bolívia e para o grupo todo, e é totalmente opcional. Os passeios compartilhados em San Pedro de Atacama têm guia bilíngue. *Se você fizer um tour compartilhado e os outros integrantes do grupo não precisarem de guia em inglês no trecho boliviano, terá de pagar o valor integral para contar com esse serviço.</li><li><strong>Transfer privativo de Hito Cajón (fronteira boliviana) a San Pedro de Atacama (Chile)</strong>, todas as nossas opções incluem um transfer compartilhado, mas, se você preferir um transfer privativo, o custo é de USD 120 por trecho. Como esse trajeto é feito duas vezes (ida e volta), o custo total será de USD 240 se você quiser transfer privativo nos dois trechos.</li><li><strong>Passeios privativos em San Pedro de Atacama</strong>, todos os passeios em San Pedro de Atacama incluídos em nossas opções são compartilhados. Se quiser fazê-los em caráter privativo, é possível: avise-nos para calcularmos o preço correto.</li><li><strong>Uso de banheiros públicos</strong>, quando disponíveis. Cerca de Bs 5-7 (USD 1) por uso, no lado boliviano.</li><li><strong>Chuveiro quente</strong>, na opção Basic, em tours compartilhados ou privativos, nas hospedagens básicas da Bolívia.</li><li><strong>Gorjetas,</strong> totalmente opcionais; não há valor mínimo nem máximo.</li></ul>"
+        "html": "<ul><li><strong>Ingressos, USD 32 por pessoa na Bolívia:</strong> há vários ingressos ao longo do tour, mas o total para a viagem inteira é de Bs 221 (aproximadamente USD 32). *Você precisa levar esse valor em bolivianos.</li><li><strong>Ingressos, USD 70 por pessoa no Chile:</strong> há 3 ingressos nos passeios em San Pedro de Atacama; o total para a viagem inteira é de aproximadamente USD 70 por pessoa. *Esse valor deve ser pago antecipadamente, junto com o saldo do tour.<br></li><li><strong>Alimentação em San Pedro de Atacama,</strong> durante os passeios em San Pedro de Atacama, o almoço e o jantar são por sua conta. Há muitas opções na cidade.</li><li><strong>Guia em inglês, USD 390 por grupo:</strong> esse valor é para o trecho na Bolívia e para o grupo todo, e é totalmente opcional. Os passeios compartilhados em San Pedro de Atacama têm guia bilíngue. *Se você fizer um tour compartilhado e os outros integrantes do grupo não precisarem de guia em inglês no trecho boliviano, terá de pagar o valor integral para contar com esse serviço.</li><li><strong>Transfer privativo de Hito Cajón (fronteira boliviana) a San Pedro de Atacama (Chile)</strong>, todas as nossas opções incluem um transfer compartilhado, mas, se você preferir um transfer privativo, o custo é de USD 150 por trecho. Como esse trajeto é feito duas vezes (ida e volta), o custo total será de USD 300 se você quiser transfer privativo nos dois trechos.</li><li><strong>Passeios privativos em San Pedro de Atacama</strong>, todos os passeios em San Pedro de Atacama incluídos em nossas opções são compartilhados. Se quiser fazê-los em caráter privativo, é possível: avise-nos para calcularmos o preço correto.</li><li><strong>Uso de banheiros públicos</strong>, quando disponíveis. Cerca de Bs 5-7 (USD 1) por uso, no lado boliviano.</li><li><strong>Chuveiro quente</strong>, na opção Basic, em tours compartilhados ou privativos, nas hospedagens básicas da Bolívia.</li><li><strong>Gorjetas,</strong> totalmente opcionais; não há valor mínimo nem máximo.</li></ul>"
       },
       {
         "title": "O QUE LEVAR",

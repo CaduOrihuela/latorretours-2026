@@ -31,8 +31,8 @@ export default {
       // Día 1: va de San Pablo de Lípez a Guadalupe por el mismo tramo que el día 2 desanda (4.719 m), así que su altura
       // máxima es la misma, 4.700 m, y no los 4.250 m de San Pablo que da el texto (corregido el 2026-12-04).
       { start: { en: '7:30 am', x: '07:30' }, altitude: 4700, night: 'Guadalupe / San Pablo de Lípez' },
-      // Día 2: el itinerario PDF del dueño solo da Laguna Hedionda Sur (4.532 m); según el modelo de elevación SRTM, el camino
-      // sube a unos 4.700 m entre Guadalupe y San Pablo (4.719) y entre Quetena y Laguna Hedionda Sur (4.715).
+      // Día 2 (desde el 2026-12-07 termina en Quetena; antes seguía hasta Polques): según el modelo de elevación SRTM, el camino
+      // sube a unos 4.700 m entre Guadalupe y San Pablo (4.719).
       // (Entre Laguna Celeste y Quetena sale un pico de 5.054 m, pero ahí el trazo es una recta que cruza un cerro: no cuenta.)
       { altitude: 4700 },
       {}, {},
@@ -83,15 +83,16 @@ export default {
       { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
     ],
   },
-  // Tunupa: mismo día 1 que el tour de 4 días; el día 4 sale hacia el volcán a las 4:30 (texto).
+  // Tunupa: mismo día 1 que el tour de 4 días. Desde el 2026-12-07 (dueño) el día 4 es el salar, con noche en Coquesa, y el día 5
+  // la subida al volcán y el cruce a Uyuni. FALTA la hora de llegada a Uyuni (ya no es de 13:00 a 14:00) y la de salida del
+  // día 4: por eso la ficha dice solo "Ends in Uyuni". Cuando el dueño las dé, van en arriveTime (aquí y en el día 5) y en start.
   'salar-de-uyuni__5-days-tupiza-uyuni-tunupa': {
     meetTime: { en: '7:30 am', x: '07:30' },
-    arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
     days: [
       { start: { en: '7:30 am', x: '07:30' } },
       {}, {},
-      { start: { en: '4:30 am', x: '04:30' } },
-      { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
+      {},
+      { arrive: 'Uyuni' },
     ],
   },
   // San Pedro de Atacama: mismo día 1 y mismo día final que el tour de 4 días; horas de los días 3 y 4 según el texto.
@@ -105,7 +106,7 @@ export default {
       { start: { en: '7:30 am', x: '07:30' } },
       { altitude: 4700 },
       { start: { en: '5:30 am', x: '05:30' }, altitude: 4400 },
-      { start: { en: '6:00 – 7:00 am', x: '06:00 – 07:00' } },
+      { start: { en: '5:30 – 6:00 am', x: '05:30 – 06:00' } },   // la misma salida de San Pedro que el tour de 3 días (dueño, 2026-12-09)
       {},
       { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
     ],
@@ -139,13 +140,13 @@ export default {
       { altitude: 5000, arrive: 'San Pedro de Atacama', arriveTime: { en: '~12:00 pm', x: '~12:00' } },
     ],
   },
-  // 3 días San Pedro–Uyuni: horas según el texto (salida de San Pedro entre las 6:00 y las 7:00; el día 2 sale a las
-  // 7:30; llegada a Uyuni entre la 1 y las 2 pm). Las alturas de cada día ya vienen de tourDays.json.
+  // 3 días San Pedro–Uyuni: salida de San Pedro entre las 5:30 y las 6:00 (dueño, 2026-12-09; antes de 6:00 a 7:00); el día 2
+  // sale a las 7:30; llegada a Uyuni entre la 1 y las 2 pm. Las alturas de cada día ya vienen de tourDays.json.
   'salar-de-uyuni__3-days-san-pedro-uyuni': {
-    meetTime: { en: '6:00 – 7:00 am', x: '06:00 – 07:00' },
+    meetTime: { en: '5:30 – 6:00 am', x: '05:30 – 06:00' },
     arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' },
     days: [
-      { start: { en: '6:00 – 7:00 am', x: '06:00 – 07:00' } },
+      { start: { en: '5:30 – 6:00 am', x: '05:30 – 06:00' } },
       { start: { en: '7:30 am', x: '07:30' } },
       { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
     ],
@@ -250,6 +251,7 @@ export default {
   // Día 18: el paso de la carretera Copacabana–Tiquina (4.270 m).
   // Dueño (2026-12-04): la hora de inicio depende de cuándo lleguen los clientes a Santa Cruz (no se pone hora); el tour
   // termina en La Paz cerca de las 4–5 pm; en Deluxe las dos noches de Sajama son en Tomarapi.
+  // Dueño (2026-12-10): la noche en la Isla del Sol es a unos 3.990 m, sin decir en qué parte de la isla (nightAbout pone la "~").
   'around-bolivia__18-days-explore-bolivia': {
     arriveTime: { en: '4:00 pm – 5:00 pm', x: '16:00 – 17:00' },
     days: [
@@ -269,7 +271,7 @@ export default {
       { start: { en: '8:00 am', x: '08:00' }, altitude: 4400 },
       { altitude: 4100 },
       { altitude: 4250 },
-      { altitude: 4000 },
+      { altitude: 4000, nightAbout: true },
       { altitude: 4250, arrive: 'La Paz', arriveTime: { en: '4:00 pm – 5:00 pm', x: '16:00 – 17:00' } },
     ],
   },
@@ -282,14 +284,17 @@ export default {
     // extremo (y la parada de los géiseres, puesta a mano por el dueño) cae en la ladera: el itinerario dice que desde los
     // géiseres se SUBE al mirador de 4.410 m, así que no cuenta.
     top: 4410,
-    meetTime: { en: '7:00 am', x: '07:00' },
-    arriveTime: { en: '~4:00 pm', x: '~16:00' },
+    // Itinerario nuevo del dueño (2026-12-09): sale de Uyuni a las 8:30, duerme en Chipaya (o en Sabaya si el camino no está bien)
+    // y en Sajama, y llega a La Paz entre las 5 y las 6 de la tarde.
+    meetTime: { en: '8:30 am', x: '08:30' },
+    arriveTime: { en: '5:00 – 6:00 pm', x: '17:00 – 18:00' },
     days: [
-      // Alturas máximas de los días 1 y 3: las de los mismos tramos en el Altiplano Tour (modelo de elevación SRTM).
-      { start: { en: '7:00 am', x: '07:00' }, altitude: 4350, night: 'Sajama' },
-      // Noche 2: Comfort sigue en el hostal de Sajama; Deluxe duerme en el Ecolodge Tomarapi (dueño, 2026-12-04).
-      { night: 'Sajama / Tomarapi' },
-      { start: { en: '8:00 am', x: '08:00' }, altitude: 4400, arrive: 'La Paz', arriveTime: { en: '~4:00 pm', x: '~16:00' } },
+      // Alturas máximas, del modelo de elevación SRTM sobre la ruta del mapa: día 1, unos 4.100 m en el mirador del Tunupa (el resto
+      // del día no pasa de 4.034 m); día 2, 4.346 m entre el río Lauca y Sajama; día 3, el mirador Huallaqueri (4.410 m, del texto).
+      { start: { en: '8:30 am', x: '08:30' }, altitude: 4100, night: 'Chipaya' },
+      // Noche 2: Comfort en el hostal del pueblo de Sajama; Deluxe en el Ecolodge Tomarapi (dueño, 2026-12-04 y 2026-12-09).
+      { altitude: 4350, night: 'Sajama / Tomarapi' },
+      { altitude: 4410, arrive: 'La Paz', arriveTime: { en: '5:00 – 6:00 pm', x: '17:00 – 18:00' } },
     ],
   },
 };

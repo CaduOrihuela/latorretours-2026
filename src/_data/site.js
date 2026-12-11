@@ -5,8 +5,6 @@ export default {
   since: 2004,
   sinceMonth: 5, // mayo: con esto se calculan los años que lleva operando
   email: 'latorretours@gmail.com',
-  phone: '+591 26942633',
-  phoneHref: 'tel:+59126942633',
   whatsapp: '59176751355',
   whatsappLabel: '+591 76751355',
   instagram: 'https://www.instagram.com/torretours/',

@@ -480,6 +480,18 @@
     "itineraryKind": "toggle",
     "gallery": [
       {
+        "src": "/assets/img/wp/volcan_licancabur_4-444.jpg",
+        "alt": "Cumbre del Licancabur"
+      },
+      {
+        "src": "/assets/img/tours/laguna_verde-639.webp",
+        "alt": "Laguna Verde y volcán Licancabur"
+      },
+      {
+        "src": "/assets/img/wp/volcan_licancabur_2-444.jpg",
+        "alt": "Subida al Licancabur"
+      },
+      {
         "src": "/assets/img/wp/el_sillar-639.webp",
         "alt": "El Sillar"
       },
@@ -498,10 +510,6 @@
       {
         "src": "/assets/img/wp/laguna_colorada_2-639.webp",
         "alt": "Laguna Colorada"
-      },
-      {
-        "src": "/assets/img/wp/laguna_honda-639.webp",
-        "alt": "Laguna Honda"
       },
       {
         "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",

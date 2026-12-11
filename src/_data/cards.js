@@ -43,6 +43,40 @@ const B = {
   sneakers: item('shoe-prints', { en: 'Comfortable sneakers', es: 'Zapatos deportivos cómodos', pt: 'Tênis confortáveis', fr: 'Baskets confortables', it: 'Scarpe da ginnastica comode' },
     { en: 'For cycling, riding, and short walks.', es: 'Para la bicicleta, el caballo y las caminatas cortas.', pt: 'Para pedalar, cavalgar e fazer caminhadas curtas.', fr: 'Pour le vélo, le cheval et les petites marches.', it: 'Per la bici, il cavallo e le brevi camminate.' }),
 };
+// Puntos de "What to bring" de los tours que salen de La Paz (pedido del dueño, 2026-12-10).
+const WARM = { en: 'Warm clothes', es: 'Ropa abrigada', pt: 'Roupas quentes', fr: 'Vêtements chauds', it: 'Abbigliamento caldo' };
+const L = {
+  warmCity: item('mitten', WARM, {
+    en: 'The weather in La Paz changes fast: it can be sunny when we start and windy, cold, or even rainy an hour later. Keep a jacket at hand.',
+    es: 'En La Paz el tiempo cambia rápido: puede haber sol al empezar y, una hora después, viento, frío o incluso lluvia. Ten una chaqueta a mano.',
+    pt: 'Em La Paz, o tempo muda rápido: pode fazer sol no começo e, uma hora depois, ventar, esfriar ou até chover. Tenha uma jaqueta à mão.',
+    fr: 'À La Paz, le temps change vite : il peut faire beau au départ et, une heure plus tard, y avoir du vent, du froid ou même de la pluie. Gardez une veste à portée de main.',
+    it: 'A La Paz il tempo cambia in fretta: può esserci il sole alla partenza e, un’ora dopo, vento, freddo o persino pioggia. Tenete una giacca a portata di mano.' }),
+  warmLake: item('mitten', WARM, {
+    en: 'The weather changes fast on the Altiplano and by the lake: it can be sunny one moment and windy, cold, or rainy the next. Keep a jacket at hand.',
+    es: 'En el Altiplano y junto al lago el tiempo cambia rápido: puede haber sol y, al rato, viento, frío o lluvia. Ten una chaqueta a mano.',
+    pt: 'No Altiplano e à beira do lago, o tempo muda rápido: pode fazer sol e, logo depois, ventar, esfriar ou chover. Tenha uma jaqueta à mão.',
+    fr: 'Sur l’Altiplano et au bord du lac, le temps change vite : du soleil, puis du vent, du froid ou de la pluie. Gardez une veste à portée de main.',
+    it: 'Sull’Altiplano e in riva al lago il tempo cambia in fretta: può esserci il sole e, poco dopo, vento, freddo o pioggia. Tenete una giacca a portata di mano.' }),
+  warmSajama: item('mitten', WARM, {
+    en: 'It gets cold in Sajama, especially at night and early in the morning.', es: 'En Sajama hace frío, sobre todo de noche y temprano por la mañana.',
+    pt: 'Em Sajama faz frio, principalmente à noite e no começo da manhã.', fr: 'Il fait froid à Sajama, surtout la nuit et tôt le matin.', it: 'A Sajama fa freddo, soprattutto di notte e al mattino presto.' }),
+  sun: item('sun', B.sunscreen.title, {
+    en: 'At this altitude, the sun burns more than you expect.', es: 'A esta altura, el sol quema más de lo que parece.', pt: 'Nesta altitude, o sol queima mais do que parece.',
+    fr: 'À cette altitude, le soleil brûle plus qu’on ne le croit.', it: 'A questa altitudine il sole scotta più di quanto sembri.' }),
+  shoesCity: item('shoe-prints', B.shoes.title, {
+    en: 'We walk a good part of the day, so sandals are not recommended.', es: 'Caminamos buena parte del día, así que no recomendamos sandalias.', pt: 'Caminhamos boa parte do dia, por isso não recomendamos sandálias.',
+    fr: 'Nous marchons une bonne partie de la journée : les sandales sont déconseillées.', it: 'Camminiamo per buona parte della giornata: i sandali sono sconsigliati.' }),
+  shoesIsland: item('shoe-prints', B.shoes.title, {
+    en: 'You will need them especially for the walk on Isla del Sol.', es: 'Los necesitarás sobre todo para la caminata en la Isla del Sol.', pt: 'Você vai precisar deles principalmente para a caminhada na Isla del Sol.',
+    fr: 'Vous en aurez surtout besoin pour la marche sur l’Isla del Sol.', it: 'Vi serviranno soprattutto per la camminata sull’Isla del Sol.' }),
+  shoesSajama: item('shoe-prints', B.shoes.title, {
+    en: 'For the walks in the park: the Huallaqueri viewpoint and the queñua forest.', es: 'Para las caminatas en el parque: el mirador de Huallaqueri y el bosque de queñuas.', pt: 'Para as caminhadas no parque: o mirante de Huallaqueri e a floresta de queñuas.',
+    fr: 'Pour les marches dans le parc : le belvédère de Huallaqueri et la forêt de queñuas.', it: 'Per le camminate nel parco: il belvedere di Huallaqueri e il bosco di queñua.' }),
+  swimSajama: item('person-swimming', SWIM, {
+    en: 'If you want to swim in the hot springs.', es: 'Si quieres bañarte en las aguas termales.', pt: 'Se quiser tomar banho nas fontes termais.',
+    fr: 'Si vous souhaitez vous baigner dans les sources chaudes.', it: 'Se volete fare il bagno alle sorgenti termali.' }),
+};
 
 export default {
   units: {
@@ -179,7 +213,16 @@ export default {
   },
 
   // Iconos de los temas que conservan el texto propio de cada tour.
-  icons: { localGuide: 'person-hiking', transfer: 'van-shuttle', food: 'utensils', insurance: 'shield-halved', other: 'circle-plus' },
+  icons: { localGuide: 'person-hiking', transfer: 'van-shuttle', food: 'utensils', insurance: 'shield-halved', snacks: 'bottle-water', other: 'circle-plus' },
+
+  // Seguro de viaje: la última tarjeta de "No incluido" en todas las fichas (pedido del dueño, 2026-12-10). Recomendar comprarlo en
+  // el país de cada uno es lo que él pidió decir en las preguntas frecuentes, que llevan el detalle.
+  insurance: {
+    title: { en: 'Travel insurance', es: 'Seguro de viaje', pt: 'Seguro viagem', fr: 'Assurance voyage', it: 'Assicurazione di viaggio' },
+    text: {
+      en: 'We recommend buying it in your home country before you travel.', es: 'Recomendamos contratarlo en tu país antes de viajar.', pt: 'Recomendamos contratar no seu país antes de viajar.',
+      fr: 'Nous vous recommandons de la souscrire dans votre pays avant de partir.', it: 'Vi consigliamo di stipularla nel vostro Paese prima di partire.' },
+  },
 
   bring: [
     { icon: 'mitten',
@@ -237,8 +280,12 @@ export default {
         it: 'Il percorso arriva a {top}. Chiedete al vostro medico prima del viaggio; anche il tè di coca aiuta.',
       } },
   ],
-  // "What to bring" propio de los tours de un día en Tupiza (pedido del dueño, 2026-12-04). Los puntos están en TUPIZA_BRING.
+  // "What to bring" propio de los tours de un día en Tupiza (pedido del dueño, 2026-12-04; sus puntos están en B) y de los que salen
+  // de La Paz (2026-12-10; en L). Los demás tours llevan la lista general (bring).
   bringTours: {
+    'tours-in-la-paz__la-paz-city-tour': [L.warmCity, L.sun, L.shoesCity],
+    'tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca': [L.sun, L.warmLake, L.shoesIsland],
+    'tours-in-la-paz__2-days-sajama-national-park': [L.swimSajama, L.shoesSajama, L.warmSajama, L.sun],
     'tours-in-tupiza__jeep-tours-around-tupiza': [B.sunscreen, B.sunglasses, B.hatCanyons, B.waterJeep, B.shoes, B.swimJeep],
     'tours-in-tupiza__horse-tours-around-tupiza': [B.pantsRide, B.ridingShoes, B.sunscreen, B.sunglasses, B.hatWay, B.waterHorse],
     'tours-in-tupiza__triathlon-in-tupiza': [B.pantsHorsePart, B.sneakers, B.sunscreen, B.sunglasses, B.hatWay, B.swim],

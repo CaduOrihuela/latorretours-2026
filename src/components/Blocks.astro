@@ -1,11 +1,12 @@
 ---
 // Bloques genéricos de las páginas de información (cómo llegar, hospedaje básico, términos, privacidad).
+// Un punto de lista puede traer html (con enlaces y negritas) en vez de text.
 const { list = [] } = Astro.props;
 ---
 {list.map((b) => (
   b.type === 'heading' ? <h2>{b.text}</h2>
   : b.type === 'text-editor' ? <div class="prose" set:html={b.html} />
-  : b.type === 'icon-list' ? <ul class="list">{b.items.map((i) => <li>{i.text}</li>)}</ul>
+  : b.type === 'icon-list' ? <ul class="list">{b.items.map((i) => (i.html ? <li set:html={i.html} /> : <li>{i.text}</li>))}</ul>
   : b.type === 'slides' ? <div class="gal" data-gallery>{b.images.map((i) => <a class="gal-item" href={i.src}><img src={i.src} alt="" loading="lazy" width="639" height="426"></a>)}</div>
   : b.type === 'image' && b.src ? <img class="block-img" src={b.src} alt={b.alt || ''} loading="lazy">
   : b.type === 'toggle' || b.type === 'tabs' ? b.items.map((i) => <details class="day"><summary>{i.title}</summary><div class="prose" set:html={i.html} /></details>)

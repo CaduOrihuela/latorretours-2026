@@ -39,12 +39,26 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "By bus: There are daily buses that depart at 7:30 pm or 8:00 pm and arrive around 6:30 am or 7:00 am. Some of the companies are Expreso Tupiza, Trans Illimani, Panamericana Bus, and Trans del Sur 1. Please ask for a cama, leito, or suite bus. The best is Expreso Tupiza, which you can book online at this site: https://www.ticketsbolivia.com/, choosing La Paz as the departure city and Villazón (on the border with Argentina) as the destination; Villazón is the last stop, and Tupiza is one stop before it. A suite bus generally costs around USD 37, a cama bus around USD 27, and a regular bus around USD 15.",
-          "href": "https://www.ticketsbolivia.com/"
+          "html": "<strong>By bus:</strong> Daily buses depart at 7:30 pm or 8:00 pm and arrive around 6:30–7:30 am. Some of the companies are Expreso Tupiza, Trans Illimani, Panamericana Bus, and Trans del Sur 1. We recommend traveling in a leito or suite bus. The best company is Expreso Tupiza, which you can book online at <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a>: choose La Paz as the departure city and Villazón (on the border with Argentina) as the destination. Villazón is the last stop, and Tupiza is one stop before it. A suite bus generally costs around USD 37, and a cama bus around USD 27."
         },
         {
-          "text": "By plane + bus: You can fly from La Paz to Uyuni. You can buy your plane ticket at this website: https://www.boa.bo/ and then take a bus to Tupiza or a shared taxi, known in Bolivia as a rapidito. Sometimes, when one of our tours ends that day, we can pick you up at the bus station in Uyuni at 2:00 pm and drive you to Tupiza (arriving between 5:00 and 6:00 pm). This transfer costs USD 15.",
-          "href": ""
+          "html": "<strong>By plane and bus:</strong> You can fly from La Paz to Uyuni or Tarija; you can buy your ticket at <a href=\"https://www.boa.bo/\" target=\"_blank\" rel=\"noopener\">boa.bo</a>. From Uyuni, take a shared minivan to Tupiza (see “From Uyuni” below). From Tarija, take a bus: the 9:00 pm one is more reliable, because the 9:00 am one does not always run (see “From Tarija” below)."
+        }
+      ]
+    },
+    {
+      "type": "heading",
+      "level": 2,
+      "text": "FROM UYUNI"
+    },
+    {
+      "type": "icon-list",
+      "items": [
+        {
+          "html": "<strong>By shared minivan:</strong> Go to the <em>terminal antigua</em> (old bus terminal) in Uyuni, where you can take a shared minivan, known in Bolivia as a “rapidito,” for 7 to 9 people. They leave about every 1 to 2 hours, as soon as the group is complete. The trip takes about 3 hours and costs about USD 20 per person."
+        },
+        {
+          "html": "<strong>With La Torre Tours:</strong> Sometimes, when one of our tours ends that day, we can pick you up at the bus station in Uyuni at 2:00 pm and drive you to Tupiza (arriving between 5:00 and 6:00 pm). This transfer costs USD 15."
         }
       ]
     },
@@ -57,16 +71,10 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "By bus: There are daily buses at 10:00 am, 2:00 pm, and 6:00 pm, arriving around 6:30 am or 7:00 am. Some of the companies are ATL, Trans Segovia, Expreso Tupiza, Trans Illimani, Panamericana Bus, and Trans del Sur 1. A ticket generally costs about USD 3. You cannot book online, only at the ticket counter.",
-          "href": ""
+          "html": "<strong>By shared minivan:</strong> Go to the <em>terminal antigua</em> (old bus terminal) in Villazón, where you can take a shared minivan, known in Bolivia as a “rapidito.” They leave about every half hour, as soon as they have a group of 6 passengers; they fill the car themselves, so do not worry about it. A ticket costs about USD 5–7 per person. You cannot book online, only at the ticket counter."
         },
         {
-          "text": "By shared van or rapidito: Go to the former bus station in Villazón, where you can take a shared taxi (known in Bolivia as a “rapidito”). They depart about every half hour, as soon as they have a group of 6 passengers; it generally takes about half an hour to gather 6 people. They will fill the car, so do not worry about it. A ticket generally costs about USD 3–4. You cannot book online, only at the ticket counter.",
-          "href": ""
-        },
-        {
-          "text": "By private car: We can pick you up with a private transfer. It costs USD 50 for the car, which carries 1 to 5 passengers.",
-          "href": ""
+          "html": "<strong>By private car:</strong> We can pick you up with a private transfer. It costs USD 70 for 1 to 3 people and USD 100 for 4 or 5 people (price for the car)."
         }
       ]
     },
@@ -79,16 +87,13 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "By bus: There are daily buses at 8:00 am, 12:00 pm, and 9:00 pm. The trip takes 5 hours. Some of the companies are Expreso Tupiza, Oglobo, and Panamericana Bus. A ticket generally costs about USD 8–10. You cannot book online, only at the ticket counter.",
-          "href": ""
+          "html": "<strong>By bus:</strong> There are daily buses at 8:00 am, 12:00 pm, and 8:00 pm. The trip takes 5 hours. We recommend Expreso Tupiza. A ticket costs about USD 10. You can book at <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a>, on the company’s website, or at the bus terminal."
         },
         {
-          "text": "By shared van or rapidito: Go to the former bus station in Potosí, where you can take a shared taxi (known in Bolivia as a “rapidito”). They depart as soon as they have a full group of 6 passengers; it generally takes about 2–3 hours to gather 6 people. They will fill the car, so do not worry about it. A ticket generally costs about USD 12.",
-          "href": ""
+          "html": "<strong>By shared minivan:</strong> Go to the <em>terminal antigua</em> (old bus terminal) in Potosí, where you can take a shared minivan (“rapidito”) for 7 to 9 people. They leave about every 1 to 2 hours, as soon as the group is complete. The price is about USD 12–15 per person."
         },
         {
-          "text": "By private car: We can pick you up with a private transfer. It costs USD 200 for the car, which carries 1 to 5 passengers.",
-          "href": ""
+          "html": "<strong>By private car:</strong> We can pick you up with a private transfer. It costs USD 290 for the car, for 1 to 5 people."
         }
       ]
     },
@@ -101,12 +106,10 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "By bus: There are daily buses at 6:00 pm and 9:00 pm. The trip takes 8 hours. Some of the companies are 6 de Octubre Bus and El Inca Bus. A ticket generally costs about USD 15–20. You can book online: https://www.ticketsbolivia.com/. If you want to travel during the day, you need to go from Sucre to Potosí and then from Potosí to Tupiza.",
-          "href": "https://www.ticketsbolivia.com/"
+          "html": "<strong>By bus:</strong> There are daily buses at 8:00 pm or 9:00 pm. The trip takes 8 hours. Some of the companies are 6 de Octubre Bus and El Inca Bus. A ticket generally costs about USD 15–20. You can book online at <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a>. If you want to travel during the day, you need to go from Sucre to Potosí and then from Potosí to Tupiza."
         },
         {
-          "text": "By private car: We can pick you up with a private transfer. It costs USD 300 for the car, which carries 1 to 5 passengers.",
-          "href": ""
+          "html": "<strong>By private car:</strong> We can pick you up with a private transfer. It costs USD 390 for the car, for 1 to 5 people."
         }
       ]
     },
@@ -119,12 +122,10 @@
       "type": "icon-list",
       "items": [
         {
-          "text": "By bus: There are daily buses at 9:00 am and 9:00 pm. The trip takes 5 hours. Some of the companies are Trans Juarez, Trans SAMA, and Narvaez Bus. A ticket generally costs about USD 8–12. You can book online: https://www.ticketsbolivia.com/.",
-          "href": "https://www.ticketsbolivia.com/"
+          "html": "<strong>By bus:</strong> There are daily buses at 9:00 am and 9:00 pm. The 9:00 pm bus is more reliable, because the 9:00 am one does not always run. The trip takes 5 hours. Some of the companies are Trans Juarez, Trans SAMA, and Narvaez Bus. A ticket generally costs about USD 10–15. You can book online at <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a>."
         },
         {
-          "text": "By private car: We can pick you up with a private transfer. It costs USD 200 for the car, which carries 1 to 5 passengers.",
-          "href": ""
+          "html": "<strong>By private car:</strong> We can pick you up with a private transfer. It costs USD 340 for the car, for 1 to 5 people."
         }
       ]
     }

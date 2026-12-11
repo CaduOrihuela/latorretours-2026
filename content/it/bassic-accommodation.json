@@ -109,21 +109,13 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Villa Mar è un villaggio nell’area del Lípez, con circa 346 abitanti e un’altitudine di 4.017 m s.l.m.</p><p><b>SERVIZI DI BASE:</b> In questo villaggio c’è elettricità 24 ore su 24. Anche qui, però, è consigliabile fare la doccia dopo l’arrivo, verso le 18:00 – 19:00, perché le tubature dell’acqua di solito gelano al mattino e non è possibile fare una doccia calda prima delle 8:00.</p><p><b>RISCALDAMENTO:</b> Nelle camere private con bagno privato c’è il riscaldamento.</p>"
+      "html": "<p>Villamar è un villaggio nell’area del Lípez, con circa 346 abitanti e un’altitudine di 4.010 m s.l.m.</p><p><b>SERVIZI DI BASE:</b> In questo villaggio c’è elettricità 24 ore su 24. Anche qui, però, è consigliabile fare la doccia dopo l’arrivo, verso le 18:00 – 19:00, perché le tubature dell’acqua di solito gelano al mattino e non è possibile fare una doccia calda prima delle 8:00.</p><p><b>RISCALDAMENTO:</b> Nelle camere private con bagno privato c’è il riscaldamento.</p>"
     },
     {
       "type": "slides",
       "images": [
         {
           "src": "/assets/img/wp/villamar2.jpg",
-          "alt": ""
-        },
-        {
-          "src": "/assets/img/wp/polques3.jpeg",
-          "alt": ""
-        },
-        {
-          "src": "/assets/img/wp/polques5.jpeg",
           "alt": ""
         }
       ],

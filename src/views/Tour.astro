@@ -40,13 +40,14 @@ const longTour = c.itinerary.length > 4;
 const hint = optionCards ? (T.optionHint || E.optionHint) : dayHint;
 const sep = colon(p.lang);
 // Título de lo que trae la versión elegida. Con sección "Included" en la ficha, la versión muestra solo lo que suma a esa lista.
+// Si las opciones son tamaños de grupo (Tiwanaku: "2 People", "3–6 People"), dice "Included for 2 People".
 const levelLabel = (g, pl) => (c.included.length && T.alsoIn
-  ? fill(optionCards ? (T.includedIn || E.includedIn) : T.alsoIn, { v: pl.name })
+  ? fill(g.bySize ? (T.includedFor || E.includedFor) : optionCards ? (T.includedIn || E.includedIn) : T.alsoIn, { v: pl.name })
   : ((g.common && g.common.length) || c.included.length ? T.adds : T.included) + sep + pl.name);
 ---
 <article class="tour">
   {/* Banner con la foto del tour (la misma de la web actual): título y etiquetas. */}
-  <PageHero src={p.banner}>
+  <PageHero src={p.banner} more={p.bannerMore}>
       <h1>{c.title}{c.subtitle ? <>{' '}<span class="h1-sub">{c.subtitle}</span></> : null}</h1>
       <div class="chips">{tour.days ? <span class="chip">{tour.days} {t.c.days}</span> : null}{p.origin ? <span class="chip">{t.origins[p.origin.key].nav}</span> : null}{tour.tag ? <span class="chip chip-alt">{t.tags[tour.tag]}</span> : null}</div>
   </PageHero>

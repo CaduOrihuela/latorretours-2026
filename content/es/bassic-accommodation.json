@@ -109,21 +109,13 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Villa Mar es un pueblo de la zona de Lípez; tiene alrededor de 346 habitantes y una altitud de 4.017 msnm.</p><p><b>SERVICIOS BÁSICOS:</b> En este pueblo hay electricidad las 24 horas. Aun así, también es recomendable que te duches después de llegar a este pueblo, entre las 6:00 pm y las 7:00 pm, porque las tuberías de agua suelen congelarse por la mañana y no es posible tomar una ducha caliente antes de las 8:00 am.</p><p><b>CALEFACCIÓN:</b> Hay calefacción en las habitaciones privadas con baño privado.</p>"
+      "html": "<p>Villamar es un pueblo de la zona de Lípez; tiene alrededor de 346 habitantes y una altitud de 4.010 msnm.</p><p><b>SERVICIOS BÁSICOS:</b> En este pueblo hay electricidad las 24 horas. Aun así, también es recomendable que te duches después de llegar a este pueblo, entre las 6:00 pm y las 7:00 pm, porque las tuberías de agua suelen congelarse por la mañana y no es posible tomar una ducha caliente antes de las 8:00 am.</p><p><b>CALEFACCIÓN:</b> Hay calefacción en las habitaciones privadas con baño privado.</p>"
     },
     {
       "type": "slides",
       "images": [
         {
           "src": "/assets/img/wp/villamar2.jpg",
-          "alt": ""
-        },
-        {
-          "src": "/assets/img/wp/polques3.jpeg",
-          "alt": ""
-        },
-        {
-          "src": "/assets/img/wp/polques5.jpeg",
           "alt": ""
         }
       ],

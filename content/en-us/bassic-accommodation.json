@@ -109,21 +109,13 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Villa Mar is a village in the Lípez region with about 346 residents and an elevation of 4,017 m above sea level.</p><p><b>BASIC SERVICES:</b> This village has electricity 24 hours a day. Even so, we recommend taking a shower after you arrive, between 6:00 and 7:00 pm, because the water pipes usually freeze in the morning and a hot shower is not possible before 8:00 am.</p><p><b>HEATING:</b> There is heating in the private rooms with private bathrooms.</p>"
+      "html": "<p>Villamar is a village in the Lípez region with about 346 residents and an elevation of 4,010 m above sea level.</p><p><b>BASIC SERVICES:</b> This village has electricity 24 hours a day. Even so, we recommend taking a shower after you arrive, between 6:00 and 7:00 pm, because the water pipes usually freeze in the morning and a hot shower is not possible before 8:00 am.</p><p><b>HEATING:</b> There is heating in the private rooms with private bathrooms.</p>"
     },
     {
       "type": "slides",
       "images": [
         {
           "src": "/assets/img/wp/villamar2.jpg",
-          "alt": ""
-        },
-        {
-          "src": "/assets/img/wp/polques3.jpeg",
-          "alt": ""
-        },
-        {
-          "src": "/assets/img/wp/polques5.jpeg",
           "alt": ""
         }
       ],

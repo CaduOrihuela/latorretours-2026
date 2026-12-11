@@ -83,40 +83,40 @@
             "price": 125,
             "period": "Par personne",
             "features": [
-              "Transport privé",
+              "Transport privé (une petite voiture jusqu’à 4 personnes ; à partir de 5, généralement un minibus)",
+              "Prise en charge à l’hôtel (nous venons vous chercher à votre hôtel à La Paz)",
               "Guide bilingue (espagnol et anglais)",
-              "Droits d’entrée",
-              "Billets de téléphérique",
+              "Droits d’entrée (musées, billets de téléphérique et Valle de la Luna)",
               "Déjeuner"
             ],
             "ribbon": ""
           },
           {
-            "name": "3 personnes",
+            "name": "3–6 personnes",
             "note": "",
             "currency": "$",
-            "price": 95,
+            "price": 100,
             "period": "Par personne",
             "features": [
-              "Transport privé",
+              "Transport privé (une petite voiture jusqu’à 4 personnes ; à partir de 5, généralement un minibus)",
+              "Prise en charge à l’hôtel (nous venons vous chercher à votre hôtel à La Paz)",
               "Guide bilingue (espagnol et anglais)",
-              "Droits d’entrée",
-              "Billets de téléphérique",
+              "Droits d’entrée (musées, billets de téléphérique et Valle de la Luna)",
               "Déjeuner"
             ],
             "ribbon": ""
           },
           {
-            "name": "4 personnes",
+            "name": "7–13 personnes",
             "note": "",
             "currency": "$",
-            "price": 85,
+            "price": 75,
             "period": "Par personne",
             "features": [
-              "Transport privé",
+              "Transport privé (une petite voiture jusqu’à 4 personnes ; à partir de 5, généralement un minibus)",
+              "Prise en charge à l’hôtel (nous venons vous chercher à votre hôtel à La Paz)",
               "Guide bilingue (espagnol et anglais)",
-              "Droits d’entrée",
-              "Billets de téléphérique",
+              "Droits d’entrée (musées, billets de téléphérique et Valle de la Luna)",
               "Déjeuner"
             ],
             "ribbon": ""
@@ -129,6 +129,11 @@
     "sharedIntro": "",
     "privateIntro": "",
     "book": {},
-    "extras": []
+    "extras": [
+      {
+        "title": "NON INCLUS",
+        "html": "<ul><li><strong>En-cas et eau en bouteille :</strong> Apportez votre eau et de quoi grignoter dans la matinée ou l’après-midi, par exemple des biscuits ou des chips.</li></ul>"
+      }
+    ]
   }
 }

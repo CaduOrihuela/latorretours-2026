@@ -476,8 +476,7 @@
         "day": "tupiza-ciudad-de-roma-guadalupe"
       },
       {
-        "title": "DIA 2: GUADALUPE - LAGUNA AMARILLA - LAGUNA CELESTE - QUETENA",
-        "html": "<p>Depois do café da manhã, voltaremos a San Pablo de Lípez e seguiremos para Relave, um pequeno povoado da região. De lá, iremos à <strong>Laguna Amarilla</strong> e à <strong>Laguna Celeste</strong>, que fica ao pé do vulcão Uturuncu. Depois do almoço, viajaremos cerca de 2 horas até Quetena, onde passaremos a segunda noite.</p>"
+        "day": "guadalupe-celeste-quetena"
       },
       {
         "day": "quetena-huayllajara",
@@ -488,7 +487,7 @@
       },
       {
         "day": "villamar-italia-perdida-candelaria",
-        "notes": "<aside class=\"note\"><strong class=\"note-tag\">Basic, Comfort e Comfort+</strong><p>Na estação das chuvas (normalmente de janeiro a abril), se o salar estiver com muita água, não podemos nos hospedar em Villa Candelaria. Do Cañón de la Anaconda, seguiremos para Uyuni ou Colchani, onde nos hospedaremos.</p></aside><aside class=\"note\"><strong class=\"note-tag\">Versão Deluxe</strong><p>Do Cañón de la Anaconda, seguimos para Uyuni e, de lá, para Colchani, onde você ficará hospedado no Hotel Palacio de Sal ou em um hotel similar; os grupos de 3 ficam no Hotel Luna Salada.</p></aside>"
+        "notes": "<aside class=\"note\"><strong class=\"note-tag\">Todas as versões</strong><p>Por problemas políticos no povoado, o acesso à Laguna Catal (Laguna Negra) não está permitido no momento; por isso, é provável que não possamos visitá-la.</p></aside><aside class=\"note\"><strong class=\"note-tag\">Basic, Comfort e Comfort+</strong><p>Na estação das chuvas (normalmente de janeiro a abril), se o salar estiver com muita água, não podemos nos hospedar em Villa Candelaria. Do Cañón de la Anaconda, seguiremos para Uyuni ou Colchani, onde nos hospedaremos.</p></aside><aside class=\"note\"><strong class=\"note-tag\">Versão Deluxe</strong><p>Do Cañón de la Anaconda, seguimos para Uyuni e, de lá, para Colchani, onde você ficará hospedado no Hotel Palacio de Sal ou em um hotel similar; os grupos de 3 ficam no Hotel Luna Salada.</p></aside>"
       },
       {
         "day": "candelaria-salar-uyuni"
@@ -497,12 +496,28 @@
     "itineraryKind": "toggle",
     "gallery": [
       {
+        "src": "/assets/img/tours/ciudad_de_roma-639.webp",
+        "alt": "Ciudad de Roma"
+      },
+      {
+        "src": "/assets/img/tours/laguna_celeste-639.webp",
+        "alt": "Laguna Celeste"
+      },
+      {
         "src": "/assets/img/wp/el_sillar-639.webp",
         "alt": "El Sillar"
       },
       {
+        "src": "/assets/img/tours/ciudad_del_encanto-639.webp",
+        "alt": "Ciudad del Encanto"
+      },
+      {
         "src": "/assets/img/wp/aguas_termales-639.webp",
         "alt": "Fontes Termais"
+      },
+      {
+        "src": "/assets/img/tours/laguna_verde-639.webp",
+        "alt": "Laguna Verde"
       },
       {
         "src": "/assets/img/wp/desierto_dali-639.webp",
@@ -519,6 +534,14 @@
       {
         "src": "/assets/img/wp/laguna_honda-639.webp",
         "alt": "Laguna Honda"
+      },
+      {
+        "src": "/assets/img/tours/laguna_hedionda-639.webp",
+        "alt": "Laguna Hedionda"
+      },
+      {
+        "src": "/assets/img/tours/isla_incahuasi-639.webp",
+        "alt": "Isla Incahuasi"
       },
       {
         "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",

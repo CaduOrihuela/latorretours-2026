@@ -18,7 +18,7 @@
     "itinerary": [
       {
         "day": "la-paz-tiwanaku-copacabana",
-        "notes": ""
+        "notes": "<aside class=\"note\"><strong class=\"note-tag\">Isla del Sol option</strong><p>We plan to spend the night in Copacabana. If you prefer, we can adjust the itinerary a little so that you sleep on Isla del Sol instead. The price is the same, but accommodations on the island are a little more basic than the hotel in Copacabana.</p></aside>"
       },
       {
         "day": "titicaca-la-paz-or-puno",
@@ -55,44 +55,47 @@
             "price": 400,
             "period": "Per person",
             "features": [
-              "Private transportation",
+              "Private transportation (a small car for up to 4 people; for 5 or more, we generally use a minivan)",
               "Bilingual guide (Spanish and English)",
-              "Entrance fees",
-              "Shared boat to Isla del Sol",
+              "Entrance fees (Tiwanaku and Isla del Sol)",
+              "Shared boat to Isla del Sol (you share the boat with other travelers)",
               "Meals during the tour (2 lunches, 1 dinner, and 1 breakfast)",
-              "1 night in Copacabana or on Isla del Sol"
+              "1 night in Copacabana or on Isla del Sol",
+              "Twin or double room with private bathroom"
             ],
             "ribbon": ""
           },
           {
-            "name": "3 People",
-            "note": "",
-            "currency": "$",
-            "price": 350,
-            "period": "Per person",
-            "features": [
-              "Private transportation",
-              "Bilingual guide (Spanish and English)",
-              "Entrance fees",
-              "Shared boat to Isla del Sol",
-              "Meals during the tour (2 lunches, 1 dinner, and 1 breakfast)",
-              "1 night in Copacabana or on Isla del Sol"
-            ],
-            "ribbon": ""
-          },
-          {
-            "name": "4 People",
+            "name": "3–6 People",
             "note": "",
             "currency": "$",
             "price": 300,
             "period": "Per person",
             "features": [
-              "Private transportation",
+              "Private transportation (a small car for up to 4 people; for 5 or more, we generally use a minivan)",
               "Bilingual guide (Spanish and English)",
-              "Entrance fees",
-              "Shared boat to Isla del Sol",
+              "Entrance fees (Tiwanaku and Isla del Sol)",
+              "Shared boat to Isla del Sol (you share the boat with other travelers)",
               "Meals during the tour (2 lunches, 1 dinner, and 1 breakfast)",
-              "1 night in Copacabana or on Isla del Sol"
+              "1 night in Copacabana or on Isla del Sol",
+              "Twin, double, or triple rooms with private bathroom"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "7–13 People",
+            "note": "",
+            "currency": "$",
+            "price": 250,
+            "period": "Per person",
+            "features": [
+              "Private transportation (a small car for up to 4 people; for 5 or more, we generally use a minivan)",
+              "Bilingual guide (Spanish and English)",
+              "Entrance fees (Tiwanaku and Isla del Sol)",
+              "Shared boat to Isla del Sol (you share the boat with other travelers)",
+              "Meals during the tour (2 lunches, 1 dinner, and 1 breakfast)",
+              "1 night in Copacabana or on Isla del Sol",
+              "Twin, double, or triple rooms with private bathroom"
             ],
             "ribbon": ""
           }
@@ -104,6 +107,11 @@
     "sharedIntro": "",
     "privateIntro": "",
     "book": {},
-    "extras": []
+    "extras": [
+      {
+        "title": "NOT INCLUDED",
+        "html": "<ul><li><strong>Snacks and bottled water:</strong> Bring your own water and some snacks for both days.</li></ul>"
+      }
+    ]
   }
 }

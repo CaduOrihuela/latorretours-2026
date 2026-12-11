@@ -8,6 +8,7 @@
 // El banner llena su caja recortando los lados (object-fit: cover). En un teléfono la caja es angosta y alta, así que solo
 // se ve una franja de la foto: ese recorte pesa mucho menos y se ve exactamente igual, con la misma nitidez.
 // Qué franja se ve lo decide el encuadre de cada foto en site.css (object-position; el primer valor es el horizontal).
+// Solo cuentan las reglas escritas al principio de la línea; las de pantallas anchas (dentro de un @media, con sangría) no.
 // El recorte se toma en esa misma posición, así el mismo estilo muestra la misma parte de la foto, entera o recortada.
 // OJO: si cambia el encuadre horizontal de una foto en site.css, hay que volver a correr este programa
 // (scripts/check-site.mjs avisa si los recortes quedaron con un encuadre viejo).
@@ -34,7 +35,7 @@ const HOME = { name: bannerOf('/').split('/').pop().replace(/\.jpg$/, ''), ratio
 
 // Encuadre horizontal de cada foto (0 a 100), leído de site.css. Una foto sin regla va centrada (50).
 const css = await readFile(join(ROOT, 'public', 'assets', 'css', 'site.css'), 'utf8');
-const framing = Object.fromEntries([...css.matchAll(/\.page-hero-img\[src\$="\/([\w-]+)\.jpg"\]\s*\{\s*object-position:\s*([\d.]+)%/g)].map((m) => [m[1], Number(m[2])]));
+const framing = Object.fromEntries([...css.matchAll(/^\.page-hero-img\[src\$="\/([\w-]+)\.jpg"\]\s*\{\s*object-position:\s*([\d.]+)%/gm)].map((m) => [m[1], Number(m[2])]));
 // El de la página de inicio en pantallas angostas: la primera regla de .hero-img.
 const homeX = Number((css.match(/\.hero-img\s*\{[^}]*object-position:\s*([\d.]+)%/) || [0, 50])[1]);
 

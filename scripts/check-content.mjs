@@ -16,7 +16,10 @@ for (const page of PAGES) {
   const key = fileKey(page.path);
   const byLang = {};
   for (const { code } of LANGS) {
-    try { byLang[code] = await load(code, key); files++; } catch { errors.push(`${code}/${key}: falta el archivo`); }
+    // Las páginas de información en inglés que se muestran son las de content/en-us, y a ellas se comparan los otros idiomas
+    // (content/en es la web anterior: "Cómo llegar" no tenía la sección "Desde Uyuni").
+    const folder = code === 'en' && page.type === 'info' ? 'en-us' : code;
+    try { byLang[code] = await load(folder, key); files++; } catch { errors.push(`${code}/${key}: falta el archivo`); }
   }
   const en = byLang.en;
   if (!en) continue;

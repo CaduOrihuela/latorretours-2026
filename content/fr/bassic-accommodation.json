@@ -109,21 +109,13 @@
     },
     {
       "type": "text-editor",
-      "html": "<p>Villa Mar est un village de la région du Lípez, qui compte environ 346 habitants et se trouve à 4017 m d’altitude.</p><p><b>SERVICES DE BASE :</b> Ce village dispose de l’électricité 24 h sur 24. Il est toutefois recommandé, là aussi, de prendre votre douche dès votre arrivée, entre 18 h et 19 h, car les canalisations d’eau gèlent généralement le matin et il n’est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Les chambres privées avec salle de bain privée sont chauffées.</p>"
+      "html": "<p>Villamar est un village de la région du Lípez, qui compte environ 346 habitants et se trouve à 4010 m d’altitude.</p><p><b>SERVICES DE BASE :</b> Ce village dispose de l’électricité 24 h sur 24. Il est toutefois recommandé, là aussi, de prendre votre douche dès votre arrivée, entre 18 h et 19 h, car les canalisations d’eau gèlent généralement le matin et il n’est pas possible de prendre une douche chaude avant 8 h.</p><p><b>CHAUFFAGE :</b> Les chambres privées avec salle de bain privée sont chauffées.</p>"
     },
     {
       "type": "slides",
       "images": [
         {
           "src": "/assets/img/wp/villamar2.jpg",
-          "alt": ""
-        },
-        {
-          "src": "/assets/img/wp/polques3.jpeg",
-          "alt": ""
-        },
-        {
-          "src": "/assets/img/wp/polques5.jpeg",
           "alt": ""
         }
       ],

@@ -83,40 +83,40 @@
             "price": 125,
             "period": "A persona",
             "features": [
-              "Trasporto privato",
+              "Trasporto privato (un’auto piccola fino a 4 persone; da 5 in su, di solito un minivan)",
+              "Pick-up in hotel (veniamo a prendervi al vostro hotel a La Paz)",
               "Guida bilingue (spagnolo e inglese)",
-              "Biglietti d’ingresso",
-              "Biglietti della funivia",
+              "Biglietti d’ingresso (musei, biglietti della funivia e Valle de la Luna)",
               "Pranzo"
             ],
             "ribbon": ""
           },
           {
-            "name": "3 persone",
+            "name": "3–6 persone",
             "note": "",
             "currency": "$",
-            "price": 95,
+            "price": 100,
             "period": "A persona",
             "features": [
-              "Trasporto privato",
+              "Trasporto privato (un’auto piccola fino a 4 persone; da 5 in su, di solito un minivan)",
+              "Pick-up in hotel (veniamo a prendervi al vostro hotel a La Paz)",
               "Guida bilingue (spagnolo e inglese)",
-              "Biglietti d’ingresso",
-              "Biglietti della funivia",
+              "Biglietti d’ingresso (musei, biglietti della funivia e Valle de la Luna)",
               "Pranzo"
             ],
             "ribbon": ""
           },
           {
-            "name": "4 persone",
+            "name": "7–13 persone",
             "note": "",
             "currency": "$",
-            "price": 85,
+            "price": 75,
             "period": "A persona",
             "features": [
-              "Trasporto privato",
+              "Trasporto privato (un’auto piccola fino a 4 persone; da 5 in su, di solito un minivan)",
+              "Pick-up in hotel (veniamo a prendervi al vostro hotel a La Paz)",
               "Guida bilingue (spagnolo e inglese)",
-              "Biglietti d’ingresso",
-              "Biglietti della funivia",
+              "Biglietti d’ingresso (musei, biglietti della funivia e Valle de la Luna)",
               "Pranzo"
             ],
             "ribbon": ""
@@ -129,6 +129,11 @@
     "sharedIntro": "",
     "privateIntro": "",
     "book": {},
-    "extras": []
+    "extras": [
+      {
+        "title": "NON INCLUSO",
+        "html": "<ul><li><strong>Snack e acqua minerale:</strong> Portate la vostra acqua e qualcosa da mangiare a metà mattina o a metà pomeriggio, come biscotti o patatine.</li></ul>"
+      }
+    ]
   }
 }

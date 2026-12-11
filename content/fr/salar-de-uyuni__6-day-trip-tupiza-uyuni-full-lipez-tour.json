@@ -476,8 +476,7 @@
         "day": "tupiza-ciudad-de-roma-guadalupe"
       },
       {
-        "title": "JOUR 2 : GUADALUPE - LAGUNA AMARILLA - LAGUNA CELESTE - QUETENA",
-        "html": "<p>Après le petit-déjeuner, nous retournerons à San Pablo de Lípez, puis nous irons à Relave, un petit village de la région. Nous nous rendrons ensuite à la <strong>Laguna Amarilla</strong> et à la <strong>Laguna Celeste</strong>, située au pied du volcan Uturuncu. Après le déjeuner, nous roulerons environ 2 heures pour atteindre Quetena, où nous passerons notre deuxième nuit.</p>"
+        "day": "guadalupe-celeste-quetena"
       },
       {
         "day": "quetena-huayllajara",
@@ -488,7 +487,7 @@
       },
       {
         "day": "villamar-italia-perdida-candelaria",
-        "notes": "<aside class=\"note\"><strong class=\"note-tag\">Basic, Comfort et Comfort+</strong><p>Pendant la saison des pluies (généralement de janvier à avril), si le salar est très inondé, nous ne pouvons pas dormir à Villa Candelaria. Depuis le Cañón de la Anaconda, nous irons alors passer la nuit à Uyuni ou à Colchani.</p></aside><aside class=\"note\"><strong class=\"note-tag\">Version Deluxe</strong><p>Depuis le Cañón de la Anaconda, nous roulons jusqu’à Uyuni et continuons jusqu’à Colchani, où vous passerez la nuit à l’hôtel Palacio de Sal ou dans un hôtel similaire ; les groupes de 3 logent à l’hôtel Luna Salada.</p></aside>"
+        "notes": "<aside class=\"note\"><strong class=\"note-tag\">Toutes les versions</strong><p>En raison de problèmes politiques dans le village, l’accès à la Laguna Catal (Laguna Negra) n’est pas autorisé actuellement ; il est donc probable que nous ne puissions pas la visiter.</p></aside><aside class=\"note\"><strong class=\"note-tag\">Basic, Comfort et Comfort+</strong><p>Pendant la saison des pluies (généralement de janvier à avril), si le salar est très inondé, nous ne pouvons pas dormir à Villa Candelaria. Depuis le Cañón de la Anaconda, nous irons alors passer la nuit à Uyuni ou à Colchani.</p></aside><aside class=\"note\"><strong class=\"note-tag\">Version Deluxe</strong><p>Depuis le Cañón de la Anaconda, nous roulons jusqu’à Uyuni et continuons jusqu’à Colchani, où vous passerez la nuit à l’hôtel Palacio de Sal ou dans un hôtel similaire ; les groupes de 3 logent à l’hôtel Luna Salada.</p></aside>"
       },
       {
         "day": "candelaria-salar-uyuni"
@@ -497,12 +496,28 @@
     "itineraryKind": "toggle",
     "gallery": [
       {
+        "src": "/assets/img/tours/ciudad_de_roma-639.webp",
+        "alt": "Ciudad de Roma"
+      },
+      {
+        "src": "/assets/img/tours/laguna_celeste-639.webp",
+        "alt": "Laguna Celeste"
+      },
+      {
         "src": "/assets/img/wp/el_sillar-639.webp",
         "alt": "El Sillar"
       },
       {
+        "src": "/assets/img/tours/ciudad_del_encanto-639.webp",
+        "alt": "Ciudad del Encanto"
+      },
+      {
         "src": "/assets/img/wp/aguas_termales-639.webp",
         "alt": "Sources chaudes"
+      },
+      {
+        "src": "/assets/img/tours/laguna_verde-639.webp",
+        "alt": "Laguna Verde"
       },
       {
         "src": "/assets/img/wp/desierto_dali-639.webp",
@@ -519,6 +534,14 @@
       {
         "src": "/assets/img/wp/laguna_honda-639.webp",
         "alt": "Laguna Honda"
+      },
+      {
+        "src": "/assets/img/tours/laguna_hedionda-639.webp",
+        "alt": "Laguna Hedionda"
+      },
+      {
+        "src": "/assets/img/tours/isla_incahuasi-639.webp",
+        "alt": "Île Incahuasi"
       },
       {
         "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",

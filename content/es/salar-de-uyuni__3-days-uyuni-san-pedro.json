@@ -464,8 +464,20 @@
     "itineraryKind": "toggle",
     "gallery": [
       {
-        "src": "/assets/img/wp/el_sillar-639.webp",
-        "alt": "El Sillar"
+        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+        "alt": "Laguna Colorada"
+      },
+      {
+        "src": "/assets/img/wp/geysers_2-639.webp",
+        "alt": "Géiseres"
       },
       {
         "src": "/assets/img/wp/aguas_termales-639.webp",
@@ -474,26 +486,6 @@
       {
         "src": "/assets/img/wp/desierto_dali-639.webp",
         "alt": "Desierto de Dalí"
-      },
-      {
-        "src": "/assets/img/wp/geysers_2-639.webp",
-        "alt": "Géiseres"
-      },
-      {
-        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
-        "alt": "Laguna Colorada"
-      },
-      {
-        "src": "/assets/img/wp/laguna_honda-639.webp",
-        "alt": "Laguna Honda"
-      },
-      {
-        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
-        "alt": "Salar de Uyuni"
-      },
-      {
-        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
-        "alt": "Salar de Uyuni"
       }
     ],
     "groups": [
@@ -511,7 +503,7 @@
               "Oxígeno para emergencias",
               "Conductor-guía de habla hispana",
               "Todas las comidas durante el tour, preparadas por nuestro cocinero o por un cocinero local",
-              "Minivan compartida desde la frontera hasta San Pedro",
+              "Minivan compartida desde la frontera hasta San Pedro (normalmente 10–15 personas)",
               "2 noches en hospedajes básicos (refugios)",
               "Bolsas de dormir",
               "Dormitorio de 5 camas con baño compartido",
@@ -530,7 +522,7 @@
               "Oxígeno para emergencias",
               "Conductor-guía de habla hispana",
               "Todas las comidas durante el tour, preparadas por nuestro cocinero o por un cocinero local",
-              "Minivan compartida desde la frontera hasta San Pedro",
+              "Minivan compartida desde la frontera hasta San Pedro (normalmente 10–15 personas)",
               "2 noches en hospedajes básicos (refugios)",
               "Bolsas de dormir",
               "Habitación privada doble o matrimonial (precio para 2 personas que comparten la habitación)",
@@ -559,7 +551,7 @@
               "Todas las comidas durante el tour, preparadas por nuestro cocinero o por un cocinero local",
               "Bolsas de dormir",
               "Recojo en cualquier alojamiento de Tupiza o Uyuni",
-              "Minivan compartida desde la frontera hasta San Pedro",
+              "Minivan compartida desde la frontera hasta San Pedro (normalmente 10–15 personas)",
               "2 noches en hospedajes básicos (refugios)",
               "Habitación doble con baño compartido",
               "Ducha como servicio extra (cuando hay disponibilidad)"
@@ -580,7 +572,7 @@
               "Todas las comidas durante el tour, preparadas por nuestro cocinero o por un cocinero local",
               "Bolsas de dormir",
               "Recojo en cualquier alojamiento de Tupiza o Uyuni",
-              "Minivan compartida desde la frontera hasta San Pedro",
+              "Minivan compartida desde la frontera hasta San Pedro (normalmente 10–15 personas)",
               "2 noches en hospedajes básicos (refugios)",
               "Habitación doble o matrimonial con baño privado",
               "Ducha caliente en la habitación",
@@ -630,7 +622,7 @@
               "Todas las comidas durante el tour, preparadas por nuestro cocinero o por un cocinero local",
               "Bolsas de dormir",
               "Recojo en cualquier alojamiento de Tupiza o Uyuni",
-              "Minivan compartida desde la frontera hasta San Pedro",
+              "Minivan compartida desde la frontera hasta San Pedro (normalmente 10–15 personas)",
               "2 noches en hospedajes básicos (refugios)",
               "Habitación triple con baño compartido",
               "Ducha como servicio extra (cuando hay disponibilidad)"
@@ -651,7 +643,7 @@
               "Todas las comidas durante el tour, preparadas por nuestro cocinero o por un cocinero local",
               "Bolsas de dormir",
               "Recojo en cualquier alojamiento de Tupiza o Uyuni",
-              "Minivan compartida desde la frontera hasta San Pedro",
+              "Minivan compartida desde la frontera hasta San Pedro (normalmente 10–15 personas)",
               "2 noches en hospedajes básicos (refugios)",
               "Habitación triple con baño privado",
               "Ducha caliente en la habitación",
@@ -701,7 +693,7 @@
               "Todas las comidas durante el tour, preparadas por nuestro cocinero o por un cocinero local",
               "Bolsas de dormir",
               "Recojo en cualquier alojamiento de Tupiza o Uyuni",
-              "Minivan compartida desde la frontera hasta San Pedro",
+              "Minivan compartida desde la frontera hasta San Pedro (normalmente 10–15 personas)",
               "2 noches en hospedajes básicos (refugios)",
               "Habitación cuádruple con baño compartido",
               "Ducha como servicio extra (cuando hay disponibilidad)"
@@ -722,7 +714,7 @@
               "Todas las comidas durante el tour, preparadas por nuestro cocinero o por un cocinero local",
               "Bolsas de dormir",
               "Recojo en cualquier alojamiento de Tupiza o Uyuni",
-              "Minivan compartida desde la frontera hasta San Pedro",
+              "Minivan compartida desde la frontera hasta San Pedro (normalmente 10–15 personas)",
               "2 noches en hospedajes básicos (refugios)",
               "2 habitaciones dobles o matrimoniales con baño privado",
               "Ducha caliente en la habitación",

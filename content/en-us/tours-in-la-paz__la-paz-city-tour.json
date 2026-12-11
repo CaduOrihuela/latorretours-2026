@@ -83,40 +83,40 @@
             "price": 125,
             "period": "Per person",
             "features": [
-              "Private transportation",
+              "Private transportation (a small car for up to 4 people; for 5 or more, we generally use a minivan)",
+              "Hotel pickup (we pick you up at your hotel in La Paz)",
               "Bilingual guide (Spanish and English)",
-              "Entrance fees",
-              "Cable car tickets",
+              "Entrance fees (museums, cable car tickets, and the Valle de la Luna)",
               "Lunch"
             ],
             "ribbon": ""
           },
           {
-            "name": "3 People",
+            "name": "3–6 People",
             "note": "",
             "currency": "$",
-            "price": 95,
+            "price": 100,
             "period": "Per person",
             "features": [
-              "Private transportation",
+              "Private transportation (a small car for up to 4 people; for 5 or more, we generally use a minivan)",
+              "Hotel pickup (we pick you up at your hotel in La Paz)",
               "Bilingual guide (Spanish and English)",
-              "Entrance fees",
-              "Cable car tickets",
+              "Entrance fees (museums, cable car tickets, and the Valle de la Luna)",
               "Lunch"
             ],
             "ribbon": ""
           },
           {
-            "name": "4 People",
+            "name": "7–13 People",
             "note": "",
             "currency": "$",
-            "price": 85,
+            "price": 75,
             "period": "Per person",
             "features": [
-              "Private transportation",
+              "Private transportation (a small car for up to 4 people; for 5 or more, we generally use a minivan)",
+              "Hotel pickup (we pick you up at your hotel in La Paz)",
               "Bilingual guide (Spanish and English)",
-              "Entrance fees",
-              "Cable car tickets",
+              "Entrance fees (museums, cable car tickets, and the Valle de la Luna)",
               "Lunch"
             ],
             "ribbon": ""
@@ -129,6 +129,11 @@
     "sharedIntro": "",
     "privateIntro": "",
     "book": {},
-    "extras": []
+    "extras": [
+      {
+        "title": "NOT INCLUDED",
+        "html": "<ul><li><strong>Snacks and bottled water:</strong> Bring your own water and something to eat mid-morning or mid-afternoon, such as cookies or chips.</li></ul>"
+      }
+    ]
   }
 }

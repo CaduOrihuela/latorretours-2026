@@ -475,16 +475,24 @@
         "notes": "<aside class=\"note\"><strong class=\"note-tag\">Basic, Comfort, and Comfort+</strong><p>During the rainy season (normally January to April), if there is a lot of water on the salt flat, we cannot stay in Villa Candelaria. From Laguna Negra, we will go to Uyuni or Colchani and stay there instead.</p></aside><aside class=\"note\"><strong class=\"note-tag\">Deluxe version</strong><p>From Hotel Tayka Desierto, we visit the Andean lagoons, then drive to Uyuni and on to Colchani, where you will stay at Hotel Palacio de Sal or a similar hotel; groups of 3 stay at Hotel Luna Salada.</p></aside>"
       },
       {
-        "day": "candelaria-tunupa-coquesa"
+        "title": "DAY 4: CANDELARIA - SALAR DE UYUNI - ISLA INCAHUASI - COQUESA",
+        "html": "<p>Today we will visit the immense <b>Salar de Uyuni</b> (3,650 m above sea level). At 12,000 km², the Salar de Uyuni is the world’s largest salt flat, stretching away in all directions as far as the eye can see. From here you can see Tunupa Volcano looming impressively over the salt flat. The salt flat is made up of 11 separate layers ranging from 2 to 10 m thick. The salt is 120 meters deep, which makes it the world’s largest reserve of minerals such as lithium, magnesium, potassium, nitrogen, phosphorus, and borax. It has 14 small islands, the most important of which is <b>Isla Incahuasi</b>. Around the island you can see the <b>Ojos de Agua</b>, springs that act as pores for the salt flat. You will have time to take photos on the salt flat and to watch the <b>sunset</b>. After that, we will drive to <b>Coquesa</b>, at the foot of Tunupa Volcano, where we will spend the night.</p><aside class=\"note\"><strong class=\"note-tag\">All versions</strong><p>During the rainy season (normally January to April), if there is a lot of water on the salt flat, we cannot visit Isla Incahuasi.</p></aside><aside class=\"note\"><strong class=\"note-tag\">Deluxe version</strong><p>Since you spent the night in Colchani, we enter the salt flat from there, visit Isla Incahuasi, and cross to Coquesa, on the northern shore, where you will stay at Hotel Tambo Coquesa or a similar hotel.</p></aside>"
       },
       {
-        "day": "candelaria-salar-uyuni",
-        "title": "COQUESA - ISLA INCAHUASI - CEMENTERIO DE TRENES - UYUNI",
-        "notes": "<aside class=\"note\"><strong class=\"note-tag\">All versions</strong><ul><li>If you want to finish in Tupiza, that is possible at no extra cost: after we finish the tour in Uyuni, we will drive about 3 more hours to get to Tupiza. You need to let us know before the tour starts.</li><li>During the rainy season (normally January to April), if there is a lot of water on the salt flat, we cannot visit Isla Incahuasi.</li></ul></aside>"
+        "title": "DAY 5: COQUESA - VOLCÁN TUNUPA - UYUNI",
+        "html": "<p>Today we will climb <b>Tunupa Volcano</b>. After breakfast, we will drive for 15 minutes to the first viewpoint of the volcano (4,200 m above sea level), where we will start the trek up Tunupa Volcano. It takes approximately 5 hours to reach the highest point we can get to (around 5,200 m above sea level); unfortunately, access to the summit is not easy and requires special equipment and experience. After that, we will go down to the first viewpoint and then to <b>Coquesa</b>. Then we will cross the <b>Salar de Uyuni</b> once more to get to <b>Uyuni</b>, where the tour ends.</p><aside class=\"note\"><strong class=\"note-tag\">All versions</strong><p>If you want to finish in Tupiza, that is possible at no extra cost: after we finish the tour in Uyuni, we will drive about 3 more hours to get to Tupiza. You need to let us know before the tour starts.</p></aside>"
       }
     ],
     "itineraryKind": "toggle",
     "gallery": [
+      {
+        "src": "/assets/img/tours/volcan_tunupa_atardecer-639.webp",
+        "alt": "Tunupa Volcano"
+      },
+      {
+        "src": "/assets/img/tours/volcan_tunupa-639.webp",
+        "alt": "Tunupa Volcano"
+      },
       {
         "src": "/assets/img/wp/el_sillar-639.webp",
         "alt": "El Sillar"
@@ -504,10 +512,6 @@
       {
         "src": "/assets/img/wp/laguna_colorada_2-639.webp",
         "alt": "Laguna Colorada"
-      },
-      {
-        "src": "/assets/img/wp/laguna_honda-639.webp",
-        "alt": "Laguna Honda"
       },
       {
         "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",

@@ -475,16 +475,24 @@
         "notes": "<aside class=\"note\"><strong class=\"note-tag\">Basic, Comfort et Comfort+</strong><p>Pendant la saison des pluies (généralement de janvier à avril), si le salar est très inondé, nous ne pouvons pas dormir à Villa Candelaria. Depuis la Laguna Negra, nous irons alors passer la nuit à Uyuni ou à Colchani.</p></aside><aside class=\"note\"><strong class=\"note-tag\">Version Deluxe</strong><p>Depuis l’hôtel Tayka Desierto, nous visitons les lagunes andines, puis nous roulons jusqu’à Uyuni et continuons jusqu’à Colchani, où vous passerez la nuit à l’hôtel Palacio de Sal ou dans un hôtel similaire ; les groupes de 3 logent à l’hôtel Luna Salada.</p></aside>"
       },
       {
-        "day": "candelaria-tunupa-coquesa"
+        "title": "JOUR 4 : CANDELARIA - SALAR DE UYUNI - ISLA INCAHUASI - COQUESA",
+        "html": "<p>Aujourd’hui, nous visiterons l’immense <b>Salar d’Uyuni</b> (3650 m d’altitude). Avec ses 12 000 km², le Salar d’Uyuni est le plus grand désert de sel du monde ; il s’étend à perte de vue dans toutes les directions. De là, vous verrez l’imposant volcan Tunupa dominer le paysage. Le salar est constitué de 11 couches distinctes dont l’épaisseur varie de 2 à 10 m. La profondeur du sel atteint 120 mètres, ce qui en fait la plus grande réserve au monde de minéraux tels que le lithium, le magnésium, le potassium, l’azote, le phosphore et le borax. Il compte 14 petites îles, dont la plus importante est l’<b>île Incahuasi</b>. Autour de l’île, vous pourrez voir les <b>Ojos de Agua</b>, des sources qui sont comme les pores du salar. Vous aurez le temps de prendre des photos sur le salar et d’admirer le <b>coucher du soleil</b>. Nous roulerons ensuite jusqu’à <b>Coquesa</b>, au pied du volcan Tunupa, où nous passerons la nuit.</p><aside class=\"note\"><strong class=\"note-tag\">Toutes les versions</strong><p>Pendant la saison des pluies (généralement de janvier à avril), si le salar est très inondé, nous ne pouvons pas visiter l’île Incahuasi.</p></aside><aside class=\"note\"><strong class=\"note-tag\">Version Deluxe</strong><p>Comme vous avez passé la nuit à Colchani, nous entrons sur le salar par là, nous visitons l’île Incahuasi et nous traversons jusqu’à Coquesa, sur la rive nord, où vous passerez la nuit à l’hôtel Tambo Coquesa ou dans un hôtel similaire.</p></aside>"
       },
       {
-        "day": "candelaria-salar-uyuni",
-        "title": "COQUESA - ISLA INCAHUASI - CEMENTERIO DE TRENES - UYUNI",
-        "notes": "<aside class=\"note\"><strong class=\"note-tag\">Toutes les versions</strong><ul><li>Si vous souhaitez terminer à Tupiza, c’est possible sans frais supplémentaires : une fois le circuit terminé à Uyuni, nous roulerons environ 3 heures de plus pour rejoindre Tupiza. Vous devez nous prévenir avant le début du circuit.</li><li>Pendant la saison des pluies (généralement de janvier à avril), si le salar est très inondé, nous ne pouvons pas visiter l’île Incahuasi.</li></ul></aside>"
+        "title": "JOUR 5 : COQUESA - VOLCÁN TUNUPA - UYUNI",
+        "html": "<p>Aujourd’hui, nous gravirons le <b>volcan Tunupa</b>. Après le petit-déjeuner, nous roulerons 15 minutes pour arriver au 1er belvédère du volcan (4200 m d’altitude), d’où nous commencerons l’ascension à pied du Tunupa. Il faut environ 5 heures pour atteindre le point le plus haut accessible (environ 5200 m d’altitude) ; malheureusement, l’accès au sommet n’est pas facile et exige un équipement spécial et de l’expérience. Nous redescendrons ensuite jusqu’au 1er belvédère, puis jusqu’à <b>Coquesa</b>. Nous traverserons ensuite une nouvelle fois le <b>Salar d’Uyuni</b> pour rejoindre <b>Uyuni</b>, où le circuit se termine.</p><aside class=\"note\"><strong class=\"note-tag\">Toutes les versions</strong><p>Si vous souhaitez terminer à Tupiza, c’est possible sans frais supplémentaires : une fois le circuit terminé à Uyuni, nous roulerons environ 3 heures de plus pour rejoindre Tupiza. Vous devez nous prévenir avant le début du circuit.</p></aside>"
       }
     ],
     "itineraryKind": "toggle",
     "gallery": [
+      {
+        "src": "/assets/img/tours/volcan_tunupa_atardecer-639.webp",
+        "alt": "Volcan Tunupa"
+      },
+      {
+        "src": "/assets/img/tours/volcan_tunupa-639.webp",
+        "alt": "Volcan Tunupa"
+      },
       {
         "src": "/assets/img/wp/el_sillar-639.webp",
         "alt": "El Sillar"
@@ -504,10 +512,6 @@
       {
         "src": "/assets/img/wp/laguna_colorada_2-639.webp",
         "alt": "Laguna Colorada"
-      },
-      {
-        "src": "/assets/img/wp/laguna_honda-639.webp",
-        "alt": "Laguna Honda"
       },
       {
         "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",

@@ -18,11 +18,11 @@
     "itinerary": [
       {
         "title": "Giorno 1: La Paz - Patacamaya - Curahuara de Carangas - Sajama",
-        "html": "<p>Partiremo da La Paz alle 9:00 e attraverseremo l’Altiplano fino a <b>Patacamaya</b>, dove imboccheremo la strada internazionale Patacamaya-Tambo Quemado in direzione di Sajama.</p><p>Lungo il percorso ci fermeremo ai <b>Chullpares de Pataj Chullpa</b>, costruzioni rettangolari in adobe dove si trovano resti ossei di mummie; si possono inoltre vedere tracce degli abiti con cui gli abitanti seppellivano i propri morti.</p><p>Proseguendo il viaggio arriveremo alle <b>Rocas Volcánicas</b>. Queste rocce sono formate da un tipo di lava silicea con ossidazione rossa e devono la loro forma all’erosione del vento. Qui faremo una pausa per il pranzo al sacco.</p><p>Poi viaggeremo per circa 40 minuti fino alla chiesa coloniale di <b>Curahuara de Carangas</b>, considerata la “Cappella Sistina dell’Altiplano” per la qualità delle opere d’arte al suo interno: i dipinti ricoprono le pareti e in diversi affreschi sono raffigurate scene bibliche. Ci fermeremo 30 minuti e scatteremo qualche fotografia.</p><p>Infine impiegheremo circa 2 ore per arrivare a <strong>Sajama</strong>. Pernotteremo nel villaggio di Sajama o a Tomarapi.</p>"
+        "html": "<p>Partiremo da La Paz alle 9:00 e attraverseremo l’Altiplano fino a <b>Patacamaya</b>, dove imboccheremo la strada internazionale Patacamaya-Tambo Quemado in direzione di Sajama.</p><p>Lungo il percorso ci fermeremo ai <b>Chullpares de Pataj Chullpa</b>, costruzioni rettangolari in adobe dove si trovano resti ossei di mummie; si possono inoltre vedere tracce degli abiti con cui gli abitanti seppellivano i propri morti.</p><p>Proseguendo il viaggio arriveremo alle <b>Rocas Volcánicas</b>. Queste rocce sono formate da un tipo di lava silicea con ossidazione rossa e devono la loro forma all’erosione del vento. Qui faremo una pausa per il pranzo al sacco.</p><p>Poi viaggeremo per circa 40 minuti fino alla chiesa coloniale di <b>Curahuara de Carangas</b>, considerata la “Cappella Sistina dell’Altiplano” per la qualità delle opere d’arte al suo interno: i dipinti ricoprono le pareti e in diversi affreschi sono raffigurate scene bibliche. Ci fermeremo 30 minuti e scatteremo qualche fotografia.</p><p>Infine impiegheremo circa 2 ore per arrivare a <strong>Sajama</strong>. Pernotteremo in un ostello nel villaggio di Sajama.</p><aside class=\"note\"><strong class=\"note-tag\">Versione Deluxe</strong><p>Trascorrerete la notte all’Ecolodge Tomarapi, nel villaggio di Tomarapi, anziché nell’ostello del villaggio di Sajama.</p></aside>"
       },
       {
         "title": "Giorno 2: Parco Nazionale Sajama - La Paz",
-        "html": "<p>Dopo la colazione esploreremo le meraviglie del <b>Parco Nazionale Sajama</b> e dei suoi dintorni, dove si erge il vulcano innevato Sajama (la montagna più alta della Bolivia, 6542 m s.l.m.).</p><p>Alla <b>laguna Huayna Kota</b> ci fermeremo per osservare i fenicotteri che si nutrono nella laguna andina e le vigogne. Qui potremo scattare alcune fotografie di questo splendido paesaggio. Continueremo poi verso le <b>sorgenti termali</b>, dove avrete il tempo di fare un bagno e di pranzare.</p><p>Dopo pranzo viaggeremo fino ai <b>geyser</b>. Lungo il percorso potremo vedere i camelidi andini, come alpaca e lama, e anche i gemelli innevati “Parinacota” e “Pomerape”. Arrivati ai geyser vedremo il vapore che esce dalle fumarole, poi saliremo a piedi fino al <b>belvedere di Huallaqueri</b> (4410 m), da cui godremo di un meraviglioso panorama sul parco e sul vulcano Sajama.</p><p>Visiteremo anche il <b>Bosque de las Queñuas</b> (il bosco di queñua). La queñua è una sottospecie endemica della regione e l’albero che cresce alle quote più alte del mondo. Qui faremo una breve passeggiata, ci godremo il paesaggio e osserveremo i camelidi (vigogne, lama, alpaca).</p><p>Dopo la visita rientreremo a La Paz, dove il tour termina tra le 16:00 e le 17:00.</p>"
+        "html": "<p>Dopo la colazione esploreremo le meraviglie del <b>Parco Nazionale Sajama</b> e dei suoi dintorni, dove si erge il vulcano innevato Sajama (la montagna più alta della Bolivia, 6542 m s.l.m.).</p><p>Per prima cosa andremo ai <b>geyser</b>; lungo il percorso potremo vedere i camelidi andini, come alpaca e lama, e anche i gemelli innevati “Parinacota” e “Pomerape”. Arrivati ai geyser vedremo il vapore che esce dalle fumarole, poi saliremo a piedi fino al <b>belvedere di Huallaqueri</b> (4410 m), da cui godremo di un meraviglioso panorama sul parco e sul vulcano Sajama.</p><p>Da lì scenderemo alle <b>sorgenti termali</b>, dove avrete il tempo di fare un bagno e di pranzare.</p><p>Dopo pranzo visiteremo il <b>Bosque de las Queñuas</b> (il bosco di queñua). La queñua è una sottospecie endemica della regione e l’albero che cresce alle quote più alte del mondo. Qui faremo una breve passeggiata, ci godremo il paesaggio e osserveremo i camelidi (vigogne, lama, alpaca).</p><p>Poi andremo alla <b>laguna Huayna Kota</b>, dove osserveremo i fenicotteri che si nutrono nella laguna andina e le vigogne e scatteremo alcune fotografie di questo splendido paesaggio.</p><p>Dopo la visita rientreremo a La Paz, dove il tour termina tra le 16:00 e le 17:00.</p>"
       }
     ],
     "itineraryKind": "toggle",
@@ -38,61 +38,131 @@
     ],
     "groups": [
       {
-        "key": "4",
+        "key": "2",
         "plans": [
           {
-            "name": "2 persone",
-            "note": "",
-            "currency": "$",
-            "price": 400,
-            "period": "A persona",
-            "features": [
-              "Trasporto privato",
-              "Guida bilingue (spagnolo e inglese)",
-              "Biglietti d’ingresso",
-              "Pasti durante il tour (2 pranzi, 1 cena e 1 colazione)",
-              "1 notte a Sajama o a Tomarapi"
-            ],
-            "ribbon": ""
-          },
-          {
-            "name": "3 persone",
-            "note": "",
-            "currency": "$",
-            "price": 350,
-            "period": "A persona",
-            "features": [
-              "Trasporto privato",
-              "Guida bilingue (spagnolo e inglese)",
-              "Biglietti d’ingresso",
-              "Pasti durante il tour (2 pranzi, 1 cena e 1 colazione)",
-              "1 notte a Sajama o a Tomarapi"
-            ],
-            "ribbon": ""
-          },
-          {
-            "name": "4 persone",
+            "name": "COMFORT",
             "note": "",
             "currency": "$",
             "price": 300,
             "period": "A persona",
             "features": [
-              "Trasporto privato",
+              "Trasporto privato (un’auto piccola fino a 4 persone; da 5 in su, di solito un minivan)",
               "Guida bilingue (spagnolo e inglese)",
-              "Biglietti d’ingresso",
+              "Biglietti d’ingresso (compreso quello del Parco Nazionale Sajama)",
               "Pasti durante il tour (2 pranzi, 1 cena e 1 colazione)",
-              "1 notte a Sajama o a Tomarapi"
+              "1 notte in un ostello a Sajama",
+              "Camera doppia o matrimoniale con bagno privato"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "",
+            "currency": "$",
+            "price": 400,
+            "period": "A persona",
+            "features": [
+              "Trasporto privato (un’auto piccola fino a 4 persone; da 5 in su, di solito un minivan)",
+              "Guida bilingue (spagnolo e inglese)",
+              "Biglietti d’ingresso (compreso quello del Parco Nazionale Sajama)",
+              "Pasti durante il tour (2 pranzi, 1 cena e 1 colazione)",
+              "1 notte all’Ecolodge Tomarapi",
+              "Camera doppia o matrimoniale con bagno privato"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "3_6",
+        "plans": [
+          {
+            "name": "COMFORT",
+            "note": "",
+            "currency": "$",
+            "price": 200,
+            "period": "A persona",
+            "features": [
+              "Trasporto privato (un’auto piccola fino a 4 persone; da 5 in su, di solito un minivan)",
+              "Guida bilingue (spagnolo e inglese)",
+              "Biglietti d’ingresso (compreso quello del Parco Nazionale Sajama)",
+              "Pasti durante il tour (2 pranzi, 1 cena e 1 colazione)",
+              "1 notte in un ostello a Sajama",
+              "Camere doppie, matrimoniali o triple con bagno privato"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "",
+            "currency": "$",
+            "price": 300,
+            "period": "A persona",
+            "features": [
+              "Trasporto privato (un’auto piccola fino a 4 persone; da 5 in su, di solito un minivan)",
+              "Guida bilingue (spagnolo e inglese)",
+              "Biglietti d’ingresso (compreso quello del Parco Nazionale Sajama)",
+              "Pasti durante il tour (2 pranzi, 1 cena e 1 colazione)",
+              "1 notte all’Ecolodge Tomarapi",
+              "Camere doppie, matrimoniali o triple con bagno privato"
+            ],
+            "ribbon": ""
+          }
+        ]
+      },
+      {
+        "key": "7_13",
+        "plans": [
+          {
+            "name": "COMFORT",
+            "note": "",
+            "currency": "$",
+            "price": 150,
+            "period": "A persona",
+            "features": [
+              "Trasporto privato (un’auto piccola fino a 4 persone; da 5 in su, di solito un minivan)",
+              "Guida bilingue (spagnolo e inglese)",
+              "Biglietti d’ingresso (compreso quello del Parco Nazionale Sajama)",
+              "Pasti durante il tour (2 pranzi, 1 cena e 1 colazione)",
+              "1 notte in un ostello a Sajama",
+              "Camere doppie, matrimoniali o triple con bagno privato"
+            ],
+            "ribbon": ""
+          },
+          {
+            "name": "DELUXE",
+            "note": "",
+            "currency": "$",
+            "price": 250,
+            "period": "A persona",
+            "features": [
+              "Trasporto privato (un’auto piccola fino a 4 persone; da 5 in su, di solito un minivan)",
+              "Guida bilingue (spagnolo e inglese)",
+              "Biglietti d’ingresso (compreso quello del Parco Nazionale Sajama)",
+              "Pasti durante il tour (2 pranzi, 1 cena e 1 colazione)",
+              "1 notte all’Ecolodge Tomarapi",
+              "Camere doppie, matrimoniali o triple con bagno privato"
             ],
             "ribbon": ""
           }
         ]
       }
     ],
-    "groupLabels": {},
+    "groupLabels": {
+      "2": "2 PERSONE",
+      "3_6": "3–6 PERSONE",
+      "7_13": "7–13 PERSONE"
+    },
     "modeLabels": {},
     "sharedIntro": "",
     "privateIntro": "",
     "book": {},
-    "extras": []
+    "extras": [
+      {
+        "title": "NON INCLUSO",
+        "html": "<ul><li><strong>Snack e acqua minerale:</strong> Portate la vostra acqua e qualche snack per entrambi i giorni.</li></ul>"
+      }
+    ]
   }
 }

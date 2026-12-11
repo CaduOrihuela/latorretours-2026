@@ -464,11 +464,12 @@
         "day": "tupiza-lipez-quetena"
       },
       {
-        "title": "DAY 2: QUETENA - VOLCÁN UTURUNCU - LAGUNA KOLLPA - POLQUES",
-        "html": "<p>Today we will depart early in the morning, around 4:30, and drive for 1 to 2 hours toward <strong>Volcán Uturuncu</strong>. We can drive up to approximately 5,300 m above sea level. Around 7:00, we will start our trek up the volcano; it takes around 3 hours to reach the top of Uturuncu Volcano (6,008 m above sea level) and around 2 more hours to get back to the car. Then we will go back to Quetena for lunch, arriving at approximately 13:30. After lunch, we will continue our trip past two small lagoons, <strong>Laguna Hedionda</strong> and <strong>Laguna Kollpa</strong>. Finally, we will arrive at <strong>Polques, the hot springs,</strong> where we will spend our second night. Here you can swim while enjoying a nice view of the stars.</p><aside class=\"note\"><strong class=\"note-tag\">All versions</strong><ul><li>The trek up this volcano is not difficult, but it can be a little hard because of the altitude.</li><li>Polques has few accommodations, and it is normally quite difficult to find space there. If we cannot find space in Polques, we will stay in Quetena and visit Polques the next morning.</li></ul></aside>"
+        "title": "DAY 2: QUETENA - VOLCÁN UTURUNCU - QUETENA",
+        "html": "<p>Today we will depart early in the morning, around 4:30, and drive for 1 to 2 hours toward <strong>Volcán Uturuncu</strong>. We can drive up to approximately 5,300 m above sea level. Around 7:00, we will start our trek up the volcano; it takes around 3 hours to reach the top of Uturuncu Volcano (6,008 m above sea level) and around 2 more hours to get back to the car. Then we will go back to Quetena for lunch, arriving at approximately 13:30. We will spend the rest of the afternoon in <strong>Quetena</strong>, where we will stay for our second night.</p><aside class=\"note\"><strong class=\"note-tag\">All versions</strong><p>The trek up this volcano is not difficult, but it can be a little hard because of the altitude.</p></aside>"
       },
       {
-        "day": "polques-huayllajara"
+        "day": "quetena-huayllajara",
+        "notes": "<aside class=\"note\"><strong class=\"note-tag\">Deluxe version</strong><p>After Laguna Colorada, we drive about 2 more hours to spend the night at Hotel Tayka Desierto, in Desierto de Siloli, or at a similar hotel such as Hotel Mallku Cueva, in Villamar.</p></aside>"
       },
       {
         "day": "siloli-candelaria"
@@ -479,6 +480,14 @@
     ],
     "itineraryKind": "toggle",
     "gallery": [
+      {
+        "src": "/assets/img/tours/volcan_uturuncu-639.webp",
+        "alt": "Uturuncu Volcano"
+      },
+      {
+        "src": "/assets/img/wp/volcan_uturuncu-444.jpg",
+        "alt": "Uturuncu Volcano"
+      },
       {
         "src": "/assets/img/wp/el_sillar-639.webp",
         "alt": "El Sillar"
@@ -498,10 +507,6 @@
       {
         "src": "/assets/img/wp/laguna_colorada_2-639.webp",
         "alt": "Laguna Colorada"
-      },
-      {
-        "src": "/assets/img/wp/laguna_honda-639.webp",
-        "alt": "Laguna Honda"
       },
       {
         "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",

@@ -50,7 +50,7 @@ for (const lang of LANGS) for (const page of PAGES) {
 {
   const made = JSON.parse(readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), '..', 'src', '_data', 'bannerSizes.json'), 'utf8'));
   const css = await readFile(join(DIST, 'assets', 'css', 'site.css'), 'utf8').catch(() => '');
-  const now = Object.fromEntries([...css.matchAll(/\.page-hero-img\[src\$="\/([\w-]+)\.jpg"\]\s*\{\s*object-position:\s*([\d.]+)%/g)].map((m) => [m[1], Number(m[2])]));
+  const now = Object.fromEntries([...css.matchAll(/^\.page-hero-img\[src\$="\/([\w-]+)\.jpg"\]\s*\{\s*object-position:\s*([\d.]+)%/gm)].map((m) => [m[1], Number(m[2])]));
   const homeNow = Number((css.match(/\.hero-img\s*\{[^}]*object-position:\s*([\d.]+)%/) || [0, 50])[1]);
   for (const [name, s] of Object.entries(made)) {
     if ((now[name] ?? 50) !== s.x) errors.push(`banner ${name}: el encuadre en site.css es ${now[name] ?? 50}% y su recorte para teléfono se hizo con ${s.x}%; corre "npm run banners"`);

@@ -83,40 +83,40 @@
             "price": 125,
             "period": "Por pessoa",
             "features": [
-              "Transporte privativo",
+              "Transporte privativo (um carro pequeno para até 4 pessoas; a partir de 5, geralmente usamos uma van)",
+              "Busca no hotel (buscamos você no seu hotel em La Paz)",
               "Guia bilíngue (espanhol e inglês)",
-              "Ingressos",
-              "Bilhetes do teleférico",
+              "Ingressos (museus, bilhetes do teleférico e Valle de la Luna)",
               "Almoço"
             ],
             "ribbon": ""
           },
           {
-            "name": "3 Pessoas",
+            "name": "3–6 Pessoas",
             "note": "",
             "currency": "$",
-            "price": 95,
+            "price": 100,
             "period": "Por pessoa",
             "features": [
-              "Transporte privativo",
+              "Transporte privativo (um carro pequeno para até 4 pessoas; a partir de 5, geralmente usamos uma van)",
+              "Busca no hotel (buscamos você no seu hotel em La Paz)",
               "Guia bilíngue (espanhol e inglês)",
-              "Ingressos",
-              "Bilhetes do teleférico",
+              "Ingressos (museus, bilhetes do teleférico e Valle de la Luna)",
               "Almoço"
             ],
             "ribbon": ""
           },
           {
-            "name": "4 Pessoas",
+            "name": "7–13 Pessoas",
             "note": "",
             "currency": "$",
-            "price": 85,
+            "price": 75,
             "period": "Por pessoa",
             "features": [
-              "Transporte privativo",
+              "Transporte privativo (um carro pequeno para até 4 pessoas; a partir de 5, geralmente usamos uma van)",
+              "Busca no hotel (buscamos você no seu hotel em La Paz)",
               "Guia bilíngue (espanhol e inglês)",
-              "Ingressos",
-              "Bilhetes do teleférico",
+              "Ingressos (museus, bilhetes do teleférico e Valle de la Luna)",
               "Almoço"
             ],
             "ribbon": ""
@@ -129,6 +129,11 @@
     "sharedIntro": "",
     "privateIntro": "",
     "book": {},
-    "extras": []
+    "extras": [
+      {
+        "title": "NÃO INCLUÍDO",
+        "html": "<ul><li><strong>Lanches e água mineral:</strong> Leve sua própria água e algo para comer no meio da manhã ou no meio da tarde, como biscoitos ou batatas chips.</li></ul>"
+      }
+    ]
   }
 }

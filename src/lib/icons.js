@@ -19,8 +19,8 @@ export const iconSprite = '<svg xmlns="http://www.w3.org/2000/svg" style="positi
 export const icon = (name) => `<svg class="ico" aria-hidden="true"><use href="#i-${name}"></use></svg>`;
 
 // Íconos de contacto y redes, incrustados uno a uno: los del pie de página (va en todas las páginas)
-// y los de la página de contacto, que además usa el de teléfono y el de dirección.
-const SOCIAL = { whatsapp: 'brands/whatsapp', email: 'solid/envelope', instagram: 'brands/instagram', facebook: 'brands/facebook-f', tiktok: 'brands/tiktok', youtube: 'brands/youtube', google: 'brands/google', phone: 'solid/phone', address: 'solid/location-dot' };
+// y los de la página de contacto, que además usa el de horario y el de dirección.
+const SOCIAL = { whatsapp: 'brands/whatsapp', email: 'solid/envelope', instagram: 'brands/instagram', facebook: 'brands/facebook-f', tiktok: 'brands/tiktok', youtube: 'brands/youtube', google: 'brands/google', hours: 'solid/clock', address: 'solid/location-dot' };
 export const socialIcons = Object.fromEntries(Object.entries(SOCIAL).map(([name, file]) => {
   const { viewBox, path } = parts(file);
   return [name, '<svg viewBox="' + viewBox + '" aria-hidden="true">' + path + '</svg>'];

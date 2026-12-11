@@ -80,6 +80,22 @@ export default {
       'Gêiseres Sol de Mañana, Laguna Colorada, Árbol de Piedra, lagoas andinas, Laguna Negra',
       'Geysers Sol de Mañana, Laguna Colorada, Árbol de Piedra, lagunes andines, Laguna Negra',
       'Geyser Sol de Mañana, Laguna Colorada, Árbol de Piedra, lagune andine, Laguna Negra'],
+    // Observaciones del dueño del 2026-12-07: Uturuncu duerme en Quetena; Tunupa hace el salar el día 4 y el volcán el día 5.
+    'Uturuncu Volcano summit trek, afternoon in Quetena': [
+      'Ascenso a la cumbre del volcán Uturuncu, tarde en Quetena',
+      'Subida ao cume do vulcão Uturuncu, tarde em Quetena',
+      'Ascension du volcan Uturuncu, après-midi à Quetena',
+      'Salita in vetta al vulcano Uturuncu, pomeriggio a Quetena'],
+    'Salar de Uyuni, Incahuasi Island, Ojos de Agua, salt flat sunset': [
+      'Salar de Uyuni, Isla Incahuasi, Ojos de Agua, atardecer en el salar',
+      'Salar de Uyuni, Isla Incahuasi, Ojos de Agua, pôr do sol no salar',
+      'Salar d’Uyuni, île Incahuasi, Ojos de Agua, coucher de soleil sur le salar',
+      'Salar de Uyuni, isola Incahuasi, Ojos de Agua, tramonto sul salar'],
+    'Tunupa Volcano viewpoint, trek up the volcano, crossing the salt flat to Uyuni': [
+      'Mirador del volcán Tunupa, ascenso al volcán, cruce del salar hasta Uyuni',
+      'Mirante do vulcão Tunupa, subida ao vulcão, travessia do salar até Uyuni',
+      'Belvédère du Tunupa, ascension du volcan, traversée du salar jusqu’à Uyuni',
+      'Belvedere del vulcano Tunupa, salita al vulcano, traversata del salar fino a Uyuni'],
     'Early drive to Coquesa, Tunupa Volcano viewpoint, trek up the volcano, salt flat sunset': [
       'Viaje temprano a Coquesa, mirador del volcán Tunupa, ascenso al volcán, atardecer en el salar',
       'Viagem cedo a Coquesa, mirante do vulcão Tunupa, subida ao vulcão, pôr do sol no salar',
@@ -121,16 +137,32 @@ export default {
       'Povoado de Chipaya, lagoa Sakewa, chullpares do rio Lauca, lagoa Macaya',
       'Village de Chipaya, lagune Sakewa, chullpares du Rio Lauca, lagune Macaya',
       'Villaggio di Chipaya, laguna Sakewa, chullpares del Rio Lauca, laguna Macaya'],
+    // 3 días Uyuni–La Paz por Sajama, itinerario nuevo del dueño (2026-12-09): noche en Chipaya y el parque el último día.
+    'Salar de Uyuni crossing, Tunupa Volcano viewpoint, Salinas de Garci Mendoza, Alcaya, Chipaya village': [
+      'Cruce del Salar de Uyuni, mirador del volcán Tunupa, Salinas de Garci Mendoza, Alcaya, pueblo de Chipaya',
+      'Travessia do Salar de Uyuni, mirante do vulcão Tunupa, Salinas de Garci Mendoza, Alcaya, povoado de Chipaya',
+      'Traversée du Salar d’Uyuni, belvédère du volcan Tunupa, Salinas de Garci Mendoza, Alcaya, village de Chipaya',
+      'Traversata del Salar de Uyuni, belvedere del vulcano Tunupa, Salinas de Garci Mendoza, Alcaya, villaggio di Chipaya'],
+    'Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon': [
+      'Laguna Sakewa, chullpares del río Lauca, laguna Macaya',
+      'Lagoa Sakewa, chullpares do rio Lauca, lagoa Macaya',
+      'Lagune Sakewa, chullpares du Rio Lauca, lagune Macaya',
+      'Laguna Sakewa, chullpares del Rio Lauca, laguna Macaya'],
+    'Geysers, Huallaqueri viewpoint, hot springs, queñua forest, Huayna Kota lagoon, Curahuara de Carangas church': [
+      'Géiseres, mirador de Huallaqueri, aguas termales, bosque de queñuas, laguna Huayna Kota, iglesia de Curahuara de Carangas',
+      'Gêiseres, mirante de Huallaqueri, fontes termais, floresta de queñuas, lagoa Huayna Kota, igreja de Curahuara de Carangas',
+      'Geysers, belvédère de Huallaqueri, sources chaudes, forêt de queñuas, lagune Huayna Kota, église de Curahuara de Carangas',
+      'Geyser, belvedere di Huallaqueri, sorgenti termali, bosco di queñua, laguna Huayna Kota, chiesa di Curahuara de Carangas'],
     'Salar de Uyuni crossing, Chipaya village, Sakewa lagoon, Río Lauca Chullpares, Macaya lagoon': [
       'Cruce del Salar de Uyuni, pueblo de Chipaya, laguna Sakewa, chullpares del río Lauca, laguna Macaya',
       'Travessia do Salar de Uyuni, povoado de Chipaya, lagoa Sakewa, chullpares do rio Lauca, lagoa Macaya',
       'Traversée du Salar d’Uyuni, village de Chipaya, lagune Sakewa, chullpares du Rio Lauca, lagune Macaya',
       'Traversata del Salar de Uyuni, villaggio di Chipaya, laguna Sakewa, chullpares del Rio Lauca, laguna Macaya'],
-    'Huayna Kota lagoon, hot springs, geysers, Huallaqueri viewpoint, queñua forest': [
-      'Laguna Huayna Kota, aguas termales, géiseres, mirador de Huallaqueri, bosque de queñuas',
-      'Lagoa Huayna Kota, fontes termais, gêiseres, mirante de Huallaqueri, floresta de queñuas',
-      'Lagune Huayna Kota, sources chaudes, geysers, belvédère de Huallaqueri, forêt de queñuas',
-      'Laguna Huayna Kota, sorgenti termali, geyser, belvedere di Huallaqueri, bosco di queñua'],
+    'Geysers, Huallaqueri viewpoint, hot springs, queñua forest, Huayna Kota lagoon': [
+      'Géiseres, mirador de Huallaqueri, aguas termales, bosque de queñuas, laguna Huayna Kota',
+      'Gêiseres, mirante de Huallaqueri, fontes termais, floresta de queñuas, lagoa Huayna Kota',
+      'Geysers, belvédère de Huallaqueri, sources chaudes, forêt de queñuas, lagune Huayna Kota',
+      'Geyser, belvedere di Huallaqueri, sorgenti termali, bosco di queñua, laguna Huayna Kota'],
     'Curahuara de Carangas colonial church, Rocas Volcánicas, Chullpares de Pataj Chullpa': [
       'Iglesia colonial de Curahuara de Carangas, Rocas Volcánicas, Chullpares de Pataj Chullpa',
       'Igreja colonial de Curahuara de Carangas, Rocas Volcánicas, Chullpares de Pataj Chullpa',

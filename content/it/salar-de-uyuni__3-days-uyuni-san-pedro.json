@@ -464,8 +464,20 @@
     "itineraryKind": "toggle",
     "gallery": [
       {
-        "src": "/assets/img/wp/el_sillar-639.webp",
-        "alt": "El Sillar"
+        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
+        "alt": "Salar de Uyuni"
+      },
+      {
+        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
+        "alt": "Laguna Colorada"
+      },
+      {
+        "src": "/assets/img/wp/geysers_2-639.webp",
+        "alt": "Geyser"
       },
       {
         "src": "/assets/img/wp/aguas_termales-639.webp",
@@ -474,26 +486,6 @@
       {
         "src": "/assets/img/wp/desierto_dali-639.webp",
         "alt": "Desierto Dalí"
-      },
-      {
-        "src": "/assets/img/wp/geysers_2-639.webp",
-        "alt": "Geyser"
-      },
-      {
-        "src": "/assets/img/wp/laguna_colorada_2-639.webp",
-        "alt": "Laguna Colorada"
-      },
-      {
-        "src": "/assets/img/wp/laguna_honda-639.webp",
-        "alt": "Laguna Honda"
-      },
-      {
-        "src": "/assets/img/wp/crazy_photo_salar_2-639.webp",
-        "alt": "Salar de Uyuni"
-      },
-      {
-        "src": "/assets/img/wp/crazy_photo_salar_4-639.webp",
-        "alt": "Salar de Uyuni"
       }
     ],
     "groups": [
@@ -511,7 +503,7 @@
               "Ossigeno per le emergenze",
               "Autista-guida di lingua spagnola",
               "Tutti i pasti durante il tour, preparati dal nostro cuoco o da un cuoco locale",
-              "Minivan condiviso dal confine a San Pedro",
+              "Minivan condiviso dal confine a San Pedro (di solito 10–15 persone)",
               "2 notti in alloggio semplice (rifugi)",
               "Sacchi a pelo",
               "Dormitorio da 5 letti con bagno in comune",
@@ -530,7 +522,7 @@
               "Ossigeno per le emergenze",
               "Autista-guida di lingua spagnola",
               "Tutti i pasti durante il tour, preparati dal nostro cuoco o da un cuoco locale",
-              "Minivan condiviso dal confine a San Pedro",
+              "Minivan condiviso dal confine a San Pedro (di solito 10–15 persone)",
               "2 notti in alloggio semplice (rifugi)",
               "Sacchi a pelo",
               "Camera privata doppia o matrimoniale (prezzo per 2 persone che condividono la camera)",
@@ -559,7 +551,7 @@
               "Tutti i pasti durante il tour, preparati dal nostro cuoco o da un cuoco locale",
               "Sacchi a pelo",
               "Pick-up da qualsiasi alloggio a Tupiza o a Uyuni",
-              "Minivan condiviso dal confine a San Pedro",
+              "Minivan condiviso dal confine a San Pedro (di solito 10–15 persone)",
               "2 notti in alloggio semplice (rifugi)",
               "Doppia con bagno in comune",
               "Doccia come servizio extra (quando disponibile)"
@@ -580,7 +572,7 @@
               "Tutti i pasti durante il tour, preparati dal nostro cuoco o da un cuoco locale",
               "Sacchi a pelo",
               "Pick-up da qualsiasi alloggio a Tupiza o a Uyuni",
-              "Minivan condiviso dal confine a San Pedro",
+              "Minivan condiviso dal confine a San Pedro (di solito 10–15 persone)",
               "2 notti in alloggio semplice (rifugi)",
               "Camera doppia o matrimoniale con bagno privato",
               "Doccia calda in camera",
@@ -630,7 +622,7 @@
               "Tutti i pasti durante il tour, preparati dal nostro cuoco o da un cuoco locale",
               "Sacchi a pelo",
               "Pick-up da qualsiasi alloggio a Tupiza o a Uyuni",
-              "Minivan condiviso dal confine a San Pedro",
+              "Minivan condiviso dal confine a San Pedro (di solito 10–15 persone)",
               "2 notti in alloggio semplice (rifugi)",
               "Tripla con bagno in comune",
               "Doccia come servizio extra (quando disponibile)"
@@ -651,7 +643,7 @@
               "Tutti i pasti durante il tour, preparati dal nostro cuoco o da un cuoco locale",
               "Sacchi a pelo",
               "Pick-up da qualsiasi alloggio a Tupiza o a Uyuni",
-              "Minivan condiviso dal confine a San Pedro",
+              "Minivan condiviso dal confine a San Pedro (di solito 10–15 persone)",
               "2 notti in alloggio semplice (rifugi)",
               "Camera tripla con bagno privato",
               "Doccia calda in camera",
@@ -701,7 +693,7 @@
               "Tutti i pasti durante il tour, preparati dal nostro cuoco o da un cuoco locale",
               "Sacchi a pelo",
               "Pick-up da qualsiasi alloggio a Tupiza o a Uyuni",
-              "Minivan condiviso dal confine a San Pedro",
+              "Minivan condiviso dal confine a San Pedro (di solito 10–15 persone)",
               "2 notti in alloggio semplice (rifugi)",
               "Quadrupla con bagno in comune",
               "Doccia come servizio extra (quando disponibile)"
@@ -722,7 +714,7 @@
               "Tutti i pasti durante il tour, preparati dal nostro cuoco o da un cuoco locale",
               "Sacchi a pelo",
               "Pick-up da qualsiasi alloggio a Tupiza o a Uyuni",
-              "Minivan condiviso dal confine a San Pedro",
+              "Minivan condiviso dal confine a San Pedro (di solito 10–15 persone)",
               "2 notti in alloggio semplice (rifugi)",
               "2 camere doppie o matrimoniali con bagno privato",
               "Doccia calda in camera",
