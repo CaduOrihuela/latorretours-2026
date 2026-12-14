@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://latorretours-tupiza.com/sitemap.xml
