@@ -6,6 +6,7 @@ import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
+import sharp from 'sharp';
 import { LANGS, PAGES, NEW_PAGES } from './pages.mjs';
 import { yearsRunning } from './format.mjs';
 import site from '../src/_data/site.js';
@@ -65,6 +66,8 @@ const HOST = new URL(site.origin).hostname;
 // Fichas retiradas (unlisted): su página existe, pero no se anuncia a buscadores ni lleva ficha de datos.
 const RETIRED = new Set([...PAGES, ...NEW_PAGES].filter((page) => page.unlisted).flatMap((page) => LANGS.map((lang) => lang.prefix + page.path)));
 const flat = (text) => String(text || '').replace(/[\u00a0\u202f]/g, ' ').replace(/\s+/g, ' ').trim();
+const shareSizes = new Map();      // foto para compartir -> su tamaño real
+const shareTexts = JSON.parse(readFileSync(resolve(dirname(fileURLToPath(import.meta.url)), '..', 'src', '_data', 'shareTexts.json'), 'utf8'));   // qué texto lleva cada foto
 const consentTexts = new Map();   // idioma -> los textos distintos del aviso de cookies que se encontraron
 for (const file of files) {
   const rel = file.slice(DIST.length).replace(/index\.html$/, '');
@@ -78,6 +81,33 @@ for (const file of files) {
   if (html.includes('wp-content')) errors.push(`${rel}: referencia a wp-content`);
   const text = $('body').text();
   for (const re of FORBIDDEN) { const m = text.match(re); if (m) errors.push(`${rel}: texto vetado "${m[0]}"`); }
+  // Foto al compartir el enlace (WhatsApp, Facebook…): cada página tiene la suya, en su idioma: su banner con el título y las
+  // etiquetas encima, de 1200 × 630 (python3 scripts/share.py). Tiene que existir, medir eso y llevar el mismo texto que hoy
+  // muestra el banner de la página: si alguien cambia un título y no vuelve a generar las fotos, aquí se avisa.
+  {
+    const sl = site.langs.find((l) => l.html === $('html').attr('lang')) || site.langs[0];
+    const pagePath = rel.slice(sl.prefix.length);
+    const key = is404 ? 'en/index' : `${sl.code}/${pagePath.replace(/^\/|\/$/g, '').replace(/\//g, '__') || 'index'}`;
+    const og = $('meta[property="og:image"]').attr('content') || '';
+    const want = `${site.origin}/assets/img/share/${key}.jpg`;
+    if (og !== want) errors.push(`${rel}: la foto para compartir debe ser ${want.slice(site.origin.length)} y es ${og.slice(site.origin.length)}`);
+    else {
+      const file = join(DIST, og.slice(site.origin.length));
+      if (!shareSizes.has(file)) shareSizes.set(file, await sharp(file).metadata().then((m) => `${m.width}x${m.height} ${m.format}`, () => 'no existe'));
+      if (shareSizes.get(file) !== '1200x630 jpeg') errors.push(`${rel}: la foto para compartir es "${shareSizes.get(file)}" y debe ser un JPG de 1200 × 630; corre "npm run share"`);
+    }
+    if ($('meta[property="og:image:width"]').attr('content') !== '1200' || $('meta[property="og:image:height"]').attr('content') !== '630') errors.push(`${rel}: falta decir el tamaño de la foto para compartir`);
+    if ($('meta[name="twitter:card"]').attr('content') !== 'summary_large_image') errors.push(`${rel}: falta pedir la vista previa grande (twitter:card)`);
+    if (!is404) {
+      const h1 = $('h1').first().clone();
+      const eyebrow = flat(h1.find('.eyebrow').text()), sub = flat(h1.find('.h1-sub').text());
+      h1.find('.eyebrow, .h1-sub').remove();
+      const shown = { eyebrow, title: flat(h1.text()), sub, chips: $('.page-hero .chip').map((_, c) => flat($(c).text())).get().join(' | '), banner: (($('.page-hero-img, .hero-img').first().attr('src') || '').match(/([\w-]+)\.jpg$/) || [])[1] || '' };
+      const made = shareTexts[key] || {};
+      const told = { eyebrow: flat(made.eyebrow), title: flat(made.title), sub: flat(made.sub), chips: (made.chips || []).map((c) => flat(c[0])).join(' | '), banner: made.banner || '' };
+      if (JSON.stringify(shown) !== JSON.stringify(told)) errors.push(`${rel}: su foto para compartir dice otra cosa que el banner (${Object.keys(shown).filter((k) => shown[k] !== told[k]).join(', ')}); corre "npm run share"`);
+    }
+  }
   // Datos estructurados: una ficha escondida (JSON-LD) que dice a buscadores e IAs qué es cada cosa. En todas las páginas, la
   // empresa; en cada ficha de tour, el tour con sus días y su precio "desde"; en las preguntas frecuentes, cada pregunta con su
   // respuesta, iguales a las que se ven; en la página de inicio, el nombre del sitio.
@@ -99,7 +129,7 @@ for (const file of files) {
         const trip = trips[0];
         if (trips.length !== 1) errors.push(`${rel}: ${trips.length} fichas de tour`);
         else {
-          if (trip.url !== canonical || flat(trip.name) !== flat($('meta[property="og:title"]').attr('content')) || !trip.description || !/^https:\/\//.test(trip.image || '')) errors.push(`${rel}: a la ficha del tour le falta nombre, descripción, foto o dirección`);
+          if (trip.url !== canonical || flat(trip.name) !== flat($('meta[property="og:title"]').attr('content')) || !trip.description || trip.image !== $('meta[property="og:image"]').attr('content')) errors.push(`${rel}: a la ficha del tour le falta nombre, descripción, foto o dirección`);
           if ((trip.itinerary || {}).numberOfItems !== $('.t-itin details.day').length) errors.push(`${rel}: la ficha del tour no nombra los mismos días que el itinerario`);
           if (!trip.provider || trip.provider['@id'] !== agency['@id']) errors.push(`${rel}: la ficha del tour no dice quién lo ofrece`);
           const offer = trip.offers;

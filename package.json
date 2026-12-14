@@ -10,6 +10,7 @@
     "extract": "node scripts/extract.mjs",
     "images": "node scripts/images.mjs",
     "banners": "node scripts/banners.mjs",
+    "share": "python3 scripts/share.py",
     "i18n:export": "node scripts/i18n-export.mjs",
     "i18n:apply": "node scripts/i18n-apply.mjs",
     "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",

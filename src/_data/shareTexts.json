@@ -1,0 +1,2042 @@
+{
+ "en/around-bolivia__10-days-tupiza-la-paz-altiplano-tour": {
+  "eyebrow": "",
+  "title": "10 Day Trip from Tupiza to La Paz",
+  "sub": "Altiplano Tour",
+  "chips": [
+   [
+    "10 days",
+    false
+   ]
+  ],
+  "banner": "bolivia-altiplano"
+ },
+ "en/around-bolivia__10-days-tupiza-la-paz-cities-and-nature": {
+  "eyebrow": "",
+  "title": "10 Day Trip from Tupiza to La Paz",
+  "sub": "Cities and Nature",
+  "chips": [
+   [
+    "10 days",
+    false
+   ]
+  ],
+  "banner": "bolivia-ciudades"
+ },
+ "en/around-bolivia__18-days-explore-bolivia": {
+  "eyebrow": "",
+  "title": "18 Day Trip: Explore Bolivia",
+  "sub": "",
+  "chips": [
+   [
+    "18 days",
+    false
+   ]
+  ],
+  "banner": "grupo-king-top"
+ },
+ "en/around-bolivia": {
+  "eyebrow": "",
+  "title": "Bolivia tailor-made",
+  "sub": "",
+  "chips": [],
+  "banner": "grupo-king-top"
+ },
+ "en/bassic-accommodation": {
+  "eyebrow": "",
+  "title": "Basic accommodation on the route",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "en/contact-us": {
+  "eyebrow": "",
+  "title": "Contact",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "es/around-bolivia__10-days-tupiza-la-paz-altiplano-tour": {
+  "eyebrow": "",
+  "title": "Tour de 10 días de Tupiza a La Paz",
+  "sub": "Tour Altiplánico",
+  "chips": [
+   [
+    "10 días",
+    false
+   ]
+  ],
+  "banner": "bolivia-altiplano"
+ },
+ "es/around-bolivia__10-days-tupiza-la-paz-cities-and-nature": {
+  "eyebrow": "",
+  "title": "Tour de 10 días de Tupiza a La Paz",
+  "sub": "Ciudades y naturaleza",
+  "chips": [
+   [
+    "10 días",
+    false
+   ]
+  ],
+  "banner": "bolivia-ciudades"
+ },
+ "es/around-bolivia__18-days-explore-bolivia": {
+  "eyebrow": "",
+  "title": "Tour de 18 días: Explora Bolivia",
+  "sub": "",
+  "chips": [
+   [
+    "18 días",
+    false
+   ]
+  ],
+  "banner": "grupo-king-top"
+ },
+ "es/around-bolivia": {
+  "eyebrow": "",
+  "title": "Bolivia a medida",
+  "sub": "",
+  "chips": [],
+  "banner": "grupo-king-top"
+ },
+ "es/bassic-accommodation": {
+  "eyebrow": "",
+  "title": "Hospedaje básico en la ruta",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "es/contact-us": {
+  "eyebrow": "",
+  "title": "Contacto",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "es/faqs": {
+  "eyebrow": "",
+  "title": "Preguntas frecuentes",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "es/how-to-arrive-tupiza": {
+  "eyebrow": "",
+  "title": "Cómo llegar a Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "es/index": {
+  "eyebrow": "Tours al Salar de Uyuni",
+  "title": "Convertimos sueños en historias reales para contar",
+  "sub": "",
+  "chips": [],
+  "banner": "isla-incahuasi"
+ },
+ "es/our-hotels": {
+  "eyebrow": "",
+  "title": "Nuestros hoteles",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-atardecer"
+ },
+ "es/privacy-policy": {
+  "eyebrow": "",
+  "title": "Política de privacidad",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "es/salar-de-uyuni__3-days-san-pedro-uyuni": {
+  "eyebrow": "",
+  "title": "Tour de 3 días de San Pedro a Uyuni o Tupiza",
+  "sub": "",
+  "chips": [
+   [
+    "3 días",
+    false
+   ],
+   [
+    "Desde San Pedro de Atacama",
+    false
+   ],
+   [
+    "Estándar",
+    true
+   ]
+  ],
+  "banner": "geysers"
+ },
+ "es/salar-de-uyuni__3-days-uyuni-la-paz-sajama": {
+  "eyebrow": "",
+  "title": "Tour de 3 días de Uyuni a La Paz",
+  "sub": "Parque Nacional Sajama",
+  "chips": [
+   [
+    "3 días",
+    false
+   ],
+   [
+    "Desde Uyuni",
+    false
+   ]
+  ],
+  "banner": "sajama"
+ },
+ "es/salar-de-uyuni__3-days-uyuni-san-pedro": {
+  "eyebrow": "",
+  "title": "Tour de 3 días de Tupiza o Uyuni a San Pedro",
+  "sub": "",
+  "chips": [
+   [
+    "3 días",
+    false
+   ],
+   [
+    "Desde Uyuni",
+    false
+   ],
+   [
+    "Estándar",
+    true
+   ]
+  ],
+  "banner": "salar-atardecer"
+ },
+ "es/salar-de-uyuni__3-days-uyuni-uyuni": {
+  "eyebrow": "",
+  "title": "Tour de 3 días de Uyuni a Uyuni",
+  "sub": "",
+  "chips": [
+   [
+    "3 días",
+    false
+   ],
+   [
+    "Desde Uyuni",
+    false
+   ],
+   [
+    "Estándar",
+    true
+   ]
+  ],
+  "banner": "salar-atardecer"
+ },
+ "es/salar-de-uyuni__4-days-tupiza-uyuni": {
+  "eyebrow": "",
+  "title": "Tour de 4 días de Tupiza a Uyuni",
+  "sub": "",
+  "chips": [
+   [
+    "4 días",
+    false
+   ],
+   [
+    "Desde Tupiza",
+    false
+   ],
+   [
+    "Estándar",
+    true
+   ]
+  ],
+  "banner": "laguna-colorada"
+ },
+ "es/salar-de-uyuni__5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste": {
+  "eyebrow": "",
+  "title": "Tour de 5 días de Tupiza a Uyuni",
+  "sub": "Ciudad de Roma y Laguna Celeste",
+  "chips": [
+   [
+    "5 días",
+    false
+   ],
+   [
+    "Desde Tupiza",
+    false
+   ],
+   [
+    "Ruta larga",
+    true
+   ]
+  ],
+  "banner": "ciudad-de-roma"
+ },
+ "es/salar-de-uyuni__5-days-tupiza-uyuni-licancabur": {
+  "eyebrow": "",
+  "title": "Tour de 5 días de Tupiza a Uyuni",
+  "sub": "Escalando el Licancabur",
+  "chips": [
+   [
+    "5 días",
+    false
+   ],
+   [
+    "Desde Tupiza",
+    false
+   ],
+   [
+    "Con ascenso a volcán",
+    true
+   ]
+  ],
+  "banner": "laguna-verde"
+ },
+ "es/salar-de-uyuni__5-days-tupiza-uyuni-tunupa": {
+  "eyebrow": "",
+  "title": "Tour de 5 días de Tupiza a Uyuni",
+  "sub": "Escalando el Tunupa",
+  "chips": [
+   [
+    "5 días",
+    false
+   ],
+   [
+    "Desde Tupiza",
+    false
+   ],
+   [
+    "Con ascenso a volcán",
+    true
+   ]
+  ],
+  "banner": "tunupa"
+ },
+ "es/salar-de-uyuni__5-days-tupiza-uyuni-uturuncu": {
+  "eyebrow": "",
+  "title": "Tour de 5 días de Tupiza a Uyuni",
+  "sub": "Escalando el Uturuncu",
+  "chips": [
+   [
+    "5 días",
+    false
+   ],
+   [
+    "Desde Tupiza",
+    false
+   ],
+   [
+    "Con ascenso a volcán",
+    true
+   ]
+  ],
+  "banner": "uturuncu"
+ },
+ "es/salar-de-uyuni__6-day-trip-tupiza-uyuni-full-lipez-tour": {
+  "eyebrow": "",
+  "title": "Tour de 6 días de Tupiza a Uyuni",
+  "sub": "Tour completo de Lípez",
+  "chips": [
+   [
+    "6 días",
+    false
+   ],
+   [
+    "Desde Tupiza",
+    false
+   ],
+   [
+    "Ruta larga",
+    true
+   ]
+  ],
+  "banner": "ciudad-de-roma"
+ },
+ "es/salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni": {
+  "eyebrow": "",
+  "title": "Tour de 6 días de Tupiza a Uyuni",
+  "sub": "Visitando San Pedro de Atacama",
+  "chips": [
+   [
+    "6 días",
+    false
+   ],
+   [
+    "Desde Tupiza",
+    false
+   ],
+   [
+    "Ruta larga",
+    true
+   ]
+  ],
+  "banner": "laguna-colorada"
+ },
+ "es/salar-de-uyuni__7-days-tupiza-uyuni-climbing-lovers": {
+  "eyebrow": "",
+  "title": "Tour de 7 días de Tupiza a Uyuni",
+  "sub": "Amantes de la escalada",
+  "chips": [
+   [
+    "7 días",
+    false
+   ],
+   [
+    "Desde Tupiza",
+    false
+   ],
+   [
+    "Con ascenso a volcán",
+    true
+   ]
+  ],
+  "banner": "tunupa-2"
+ },
+ "es/salar-de-uyuni": {
+  "eyebrow": "",
+  "title": "Tours al Salar de Uyuni",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-caminante"
+ },
+ "es/terms-and-conditions": {
+  "eyebrow": "",
+  "title": "Términos y condiciones",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "es/tours-in-la-paz__2-days-sajama-national-park": {
+  "eyebrow": "",
+  "title": "Tour de 2 días desde La Paz",
+  "sub": "Parque Nacional Sajama",
+  "chips": [
+   [
+    "2 días",
+    false
+   ]
+  ],
+  "banner": "sajama"
+ },
+ "es/tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca": {
+  "eyebrow": "",
+  "title": "Tour de 2 días desde La Paz",
+  "sub": "Tiwanaku y lago Titicaca",
+  "chips": [
+   [
+    "2 días",
+    false
+   ]
+  ],
+  "banner": "copacabana"
+ },
+ "es/tours-in-la-paz": {
+  "eyebrow": "",
+  "title": "Tours en La Paz",
+  "sub": "",
+  "chips": [],
+  "banner": "copacabana"
+ },
+ "es/tours-in-la-paz__la-paz-city-tour": {
+  "eyebrow": "",
+  "title": "City Tour de La Paz",
+  "sub": "Día completo",
+  "chips": [],
+  "banner": "la-paz"
+ },
+ "es/tours-in-tupiza__horse-tours-around-tupiza": {
+  "eyebrow": "",
+  "title": "Cabalgatas alrededor de Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-caballos"
+ },
+ "es/tours-in-tupiza": {
+  "eyebrow": "",
+  "title": "Tours en Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-atardecer"
+ },
+ "es/tours-in-tupiza__jeep-tours-around-tupiza": {
+  "eyebrow": "",
+  "title": "Tour en jeep alrededor de Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-jeep"
+ },
+ "es/tours-in-tupiza__triathlon-in-tupiza": {
+  "eyebrow": "",
+  "title": "Triatlón en Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-triatlon"
+ },
+ "en/faqs": {
+  "eyebrow": "",
+  "title": "FAQs",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "fr/around-bolivia__10-days-tupiza-la-paz-altiplano-tour": {
+  "eyebrow": "",
+  "title": "Circuit de 10 jours de Tupiza à La Paz",
+  "sub": "Circuit de l’Altiplano",
+  "chips": [
+   [
+    "10 jours",
+    false
+   ]
+  ],
+  "banner": "bolivia-altiplano"
+ },
+ "fr/around-bolivia__10-days-tupiza-la-paz-cities-and-nature": {
+  "eyebrow": "",
+  "title": "Circuit de 10 jours de Tupiza à La Paz",
+  "sub": "Villes et nature",
+  "chips": [
+   [
+    "10 jours",
+    false
+   ]
+  ],
+  "banner": "bolivia-ciudades"
+ },
+ "fr/around-bolivia__18-days-explore-bolivia": {
+  "eyebrow": "",
+  "title": "Circuit de 18 jours : Explorer la Bolivie",
+  "sub": "",
+  "chips": [
+   [
+    "18 jours",
+    false
+   ]
+  ],
+  "banner": "grupo-king-top"
+ },
+ "fr/around-bolivia": {
+  "eyebrow": "",
+  "title": "Bolivie sur mesure",
+  "sub": "",
+  "chips": [],
+  "banner": "grupo-king-top"
+ },
+ "fr/bassic-accommodation": {
+  "eyebrow": "",
+  "title": "Hébergement basique sur l’itinéraire",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "fr/contact-us": {
+  "eyebrow": "",
+  "title": "Contact",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "fr/faqs": {
+  "eyebrow": "",
+  "title": "Questions fréquentes",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "fr/how-to-arrive-tupiza": {
+  "eyebrow": "",
+  "title": "Comment se rendre à Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "fr/index": {
+  "eyebrow": "Circuits au Salar d’Uyuni",
+  "title": "Transformer les rêves en histoires vraies à raconter",
+  "sub": "",
+  "chips": [],
+  "banner": "isla-incahuasi"
+ },
+ "fr/our-hotels": {
+  "eyebrow": "",
+  "title": "Nos hôtels",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-atardecer"
+ },
+ "fr/privacy-policy": {
+  "eyebrow": "",
+  "title": "Politique de confidentialité",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "fr/salar-de-uyuni__3-days-san-pedro-uyuni": {
+  "eyebrow": "",
+  "title": "Circuit de 3 jours de San Pedro à Uyuni ou Tupiza",
+  "sub": "",
+  "chips": [
+   [
+    "3 jours",
+    false
+   ],
+   [
+    "Au départ de San Pedro de Atacama",
+    false
+   ],
+   [
+    "Standard",
+    true
+   ]
+  ],
+  "banner": "geysers"
+ },
+ "fr/salar-de-uyuni__3-days-uyuni-la-paz-sajama": {
+  "eyebrow": "",
+  "title": "Circuit de 3 jours d’Uyuni à La Paz",
+  "sub": "Parc national Sajama",
+  "chips": [
+   [
+    "3 jours",
+    false
+   ],
+   [
+    "Au départ d’Uyuni",
+    false
+   ]
+  ],
+  "banner": "sajama"
+ },
+ "fr/salar-de-uyuni__3-days-uyuni-san-pedro": {
+  "eyebrow": "",
+  "title": "Circuit de 3 jours de Tupiza ou d’Uyuni à San Pedro",
+  "sub": "",
+  "chips": [
+   [
+    "3 jours",
+    false
+   ],
+   [
+    "Au départ d’Uyuni",
+    false
+   ],
+   [
+    "Standard",
+    true
+   ]
+  ],
+  "banner": "salar-atardecer"
+ },
+ "fr/salar-de-uyuni__3-days-uyuni-uyuni": {
+  "eyebrow": "",
+  "title": "Circuit de 3 jours d’Uyuni à Uyuni",
+  "sub": "",
+  "chips": [
+   [
+    "3 jours",
+    false
+   ],
+   [
+    "Au départ d’Uyuni",
+    false
+   ],
+   [
+    "Standard",
+    true
+   ]
+  ],
+  "banner": "salar-atardecer"
+ },
+ "fr/salar-de-uyuni__4-days-tupiza-uyuni": {
+  "eyebrow": "",
+  "title": "Circuit de 4 jours de Tupiza à Uyuni",
+  "sub": "",
+  "chips": [
+   [
+    "4 jours",
+    false
+   ],
+   [
+    "Au départ de Tupiza",
+    false
+   ],
+   [
+    "Standard",
+    true
+   ]
+  ],
+  "banner": "laguna-colorada"
+ },
+ "fr/salar-de-uyuni__5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste": {
+  "eyebrow": "",
+  "title": "Circuit de 5 jours de Tupiza à Uyuni",
+  "sub": "Ciudad de Roma et Laguna Celeste",
+  "chips": [
+   [
+    "5 jours",
+    false
+   ],
+   [
+    "Au départ de Tupiza",
+    false
+   ],
+   [
+    "Itinéraire long",
+    true
+   ]
+  ],
+  "banner": "ciudad-de-roma"
+ },
+ "fr/salar-de-uyuni__5-days-tupiza-uyuni-licancabur": {
+  "eyebrow": "",
+  "title": "Circuit de 5 jours de Tupiza à Uyuni",
+  "sub": "Ascension du Licancabur",
+  "chips": [
+   [
+    "5 jours",
+    false
+   ],
+   [
+    "Au départ de Tupiza",
+    false
+   ],
+   [
+    "Avec ascension de volcan",
+    true
+   ]
+  ],
+  "banner": "laguna-verde"
+ },
+ "fr/salar-de-uyuni__5-days-tupiza-uyuni-tunupa": {
+  "eyebrow": "",
+  "title": "Circuit de 5 jours de Tupiza à Uyuni",
+  "sub": "Ascension du Tunupa",
+  "chips": [
+   [
+    "5 jours",
+    false
+   ],
+   [
+    "Au départ de Tupiza",
+    false
+   ],
+   [
+    "Avec ascension de volcan",
+    true
+   ]
+  ],
+  "banner": "tunupa"
+ },
+ "fr/salar-de-uyuni__5-days-tupiza-uyuni-uturuncu": {
+  "eyebrow": "",
+  "title": "Circuit de 5 jours de Tupiza à Uyuni",
+  "sub": "Ascension de l’Uturuncu",
+  "chips": [
+   [
+    "5 jours",
+    false
+   ],
+   [
+    "Au départ de Tupiza",
+    false
+   ],
+   [
+    "Avec ascension de volcan",
+    true
+   ]
+  ],
+  "banner": "uturuncu"
+ },
+ "fr/salar-de-uyuni__6-day-trip-tupiza-uyuni-full-lipez-tour": {
+  "eyebrow": "",
+  "title": "Circuit de 6 jours de Tupiza à Uyuni",
+  "sub": "Circuit complet du Lípez",
+  "chips": [
+   [
+    "6 jours",
+    false
+   ],
+   [
+    "Au départ de Tupiza",
+    false
+   ],
+   [
+    "Itinéraire long",
+    true
+   ]
+  ],
+  "banner": "ciudad-de-roma"
+ },
+ "fr/salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni": {
+  "eyebrow": "",
+  "title": "Circuit de 6 jours de Tupiza à Uyuni",
+  "sub": "Visite de San Pedro de Atacama",
+  "chips": [
+   [
+    "6 jours",
+    false
+   ],
+   [
+    "Au départ de Tupiza",
+    false
+   ],
+   [
+    "Itinéraire long",
+    true
+   ]
+  ],
+  "banner": "laguna-colorada"
+ },
+ "fr/salar-de-uyuni__7-days-tupiza-uyuni-climbing-lovers": {
+  "eyebrow": "",
+  "title": "Circuit de 7 jours de Tupiza à Uyuni",
+  "sub": "Passionnés d’ascension",
+  "chips": [
+   [
+    "7 jours",
+    false
+   ],
+   [
+    "Au départ de Tupiza",
+    false
+   ],
+   [
+    "Avec ascension de volcan",
+    true
+   ]
+  ],
+  "banner": "tunupa-2"
+ },
+ "fr/salar-de-uyuni": {
+  "eyebrow": "",
+  "title": "Circuits au Salar d’Uyuni",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-caminante"
+ },
+ "fr/terms-and-conditions": {
+  "eyebrow": "",
+  "title": "Conditions générales",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "fr/tours-in-la-paz__2-days-sajama-national-park": {
+  "eyebrow": "",
+  "title": "Circuit de 2 jours depuis La Paz",
+  "sub": "Parc national Sajama",
+  "chips": [
+   [
+    "2 jours",
+    false
+   ]
+  ],
+  "banner": "sajama"
+ },
+ "fr/tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca": {
+  "eyebrow": "",
+  "title": "Circuit de 2 jours depuis La Paz",
+  "sub": "Tiwanaku et lac Titicaca",
+  "chips": [
+   [
+    "2 jours",
+    false
+   ]
+  ],
+  "banner": "copacabana"
+ },
+ "fr/tours-in-la-paz": {
+  "eyebrow": "",
+  "title": "Circuits à La Paz",
+  "sub": "",
+  "chips": [],
+  "banner": "copacabana"
+ },
+ "fr/tours-in-la-paz__la-paz-city-tour": {
+  "eyebrow": "",
+  "title": "Visite de la ville de La Paz",
+  "sub": "Journée complète",
+  "chips": [],
+  "banner": "la-paz"
+ },
+ "fr/tours-in-tupiza__horse-tours-around-tupiza": {
+  "eyebrow": "",
+  "title": "Excursions à cheval autour de Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-caballos"
+ },
+ "fr/tours-in-tupiza": {
+  "eyebrow": "",
+  "title": "Excursions à Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-atardecer"
+ },
+ "fr/tours-in-tupiza__jeep-tours-around-tupiza": {
+  "eyebrow": "",
+  "title": "Excursion en jeep autour de Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-jeep"
+ },
+ "fr/tours-in-tupiza__triathlon-in-tupiza": {
+  "eyebrow": "",
+  "title": "Triathlon à Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-triatlon"
+ },
+ "en/how-to-arrive-tupiza": {
+  "eyebrow": "",
+  "title": "How to get to Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "en/index": {
+  "eyebrow": "Salar de Uyuni tours",
+  "title": "Turning dreams into real stories to tell",
+  "sub": "",
+  "chips": [],
+  "banner": "isla-incahuasi"
+ },
+ "it/around-bolivia__10-days-tupiza-la-paz-altiplano-tour": {
+  "eyebrow": "",
+  "title": "Tour di 10 giorni da Tupiza a La Paz",
+  "sub": "Altiplano Tour",
+  "chips": [
+   [
+    "10 giorni",
+    false
+   ]
+  ],
+  "banner": "bolivia-altiplano"
+ },
+ "it/around-bolivia__10-days-tupiza-la-paz-cities-and-nature": {
+  "eyebrow": "",
+  "title": "Tour di 10 giorni da Tupiza a La Paz",
+  "sub": "Città e natura",
+  "chips": [
+   [
+    "10 giorni",
+    false
+   ]
+  ],
+  "banner": "bolivia-ciudades"
+ },
+ "it/around-bolivia__18-days-explore-bolivia": {
+  "eyebrow": "",
+  "title": "Tour di 18 giorni: Esplora la Bolivia",
+  "sub": "",
+  "chips": [
+   [
+    "18 giorni",
+    false
+   ]
+  ],
+  "banner": "grupo-king-top"
+ },
+ "it/around-bolivia": {
+  "eyebrow": "",
+  "title": "Bolivia su misura",
+  "sub": "",
+  "chips": [],
+  "banner": "grupo-king-top"
+ },
+ "it/bassic-accommodation": {
+  "eyebrow": "",
+  "title": "Alloggi semplici lungo il percorso",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "it/contact-us": {
+  "eyebrow": "",
+  "title": "Contatti",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "it/faqs": {
+  "eyebrow": "",
+  "title": "Domande frequenti",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "it/how-to-arrive-tupiza": {
+  "eyebrow": "",
+  "title": "Come arrivare a Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "it/index": {
+  "eyebrow": "Tour al Salar de Uyuni",
+  "title": "Trasformiamo i sogni in storie vere da raccontare",
+  "sub": "",
+  "chips": [],
+  "banner": "isla-incahuasi"
+ },
+ "it/our-hotels": {
+  "eyebrow": "",
+  "title": "I nostri hotel",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-atardecer"
+ },
+ "it/privacy-policy": {
+  "eyebrow": "",
+  "title": "Informativa sulla privacy",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "it/salar-de-uyuni__3-days-san-pedro-uyuni": {
+  "eyebrow": "",
+  "title": "Tour di 3 giorni da San Pedro a Uyuni o Tupiza",
+  "sub": "",
+  "chips": [
+   [
+    "3 giorni",
+    false
+   ],
+   [
+    "Da San Pedro de Atacama",
+    false
+   ],
+   [
+    "Standard",
+    true
+   ]
+  ],
+  "banner": "geysers"
+ },
+ "it/salar-de-uyuni__3-days-uyuni-la-paz-sajama": {
+  "eyebrow": "",
+  "title": "Tour di 3 giorni da Uyuni a La Paz",
+  "sub": "Parco Nazionale Sajama",
+  "chips": [
+   [
+    "3 giorni",
+    false
+   ],
+   [
+    "Da Uyuni",
+    false
+   ]
+  ],
+  "banner": "sajama"
+ },
+ "it/salar-de-uyuni__3-days-uyuni-san-pedro": {
+  "eyebrow": "",
+  "title": "Tour di 3 giorni da Tupiza o Uyuni a San Pedro",
+  "sub": "",
+  "chips": [
+   [
+    "3 giorni",
+    false
+   ],
+   [
+    "Da Uyuni",
+    false
+   ],
+   [
+    "Standard",
+    true
+   ]
+  ],
+  "banner": "salar-atardecer"
+ },
+ "it/salar-de-uyuni__3-days-uyuni-uyuni": {
+  "eyebrow": "",
+  "title": "Tour di 3 giorni da Uyuni a Uyuni",
+  "sub": "",
+  "chips": [
+   [
+    "3 giorni",
+    false
+   ],
+   [
+    "Da Uyuni",
+    false
+   ],
+   [
+    "Standard",
+    true
+   ]
+  ],
+  "banner": "salar-atardecer"
+ },
+ "it/salar-de-uyuni__4-days-tupiza-uyuni": {
+  "eyebrow": "",
+  "title": "Tour di 4 giorni da Tupiza a Uyuni",
+  "sub": "",
+  "chips": [
+   [
+    "4 giorni",
+    false
+   ],
+   [
+    "Da Tupiza",
+    false
+   ],
+   [
+    "Standard",
+    true
+   ]
+  ],
+  "banner": "laguna-colorada"
+ },
+ "it/salar-de-uyuni__5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste": {
+  "eyebrow": "",
+  "title": "Tour di 5 giorni da Tupiza a Uyuni",
+  "sub": "Ciudad de Roma e Laguna Celeste",
+  "chips": [
+   [
+    "5 giorni",
+    false
+   ],
+   [
+    "Da Tupiza",
+    false
+   ],
+   [
+    "Itinerario lungo",
+    true
+   ]
+  ],
+  "banner": "ciudad-de-roma"
+ },
+ "it/salar-de-uyuni__5-days-tupiza-uyuni-licancabur": {
+  "eyebrow": "",
+  "title": "Tour di 5 giorni da Tupiza a Uyuni",
+  "sub": "Salita al Licancabur",
+  "chips": [
+   [
+    "5 giorni",
+    false
+   ],
+   [
+    "Da Tupiza",
+    false
+   ],
+   [
+    "Con salita al vulcano",
+    true
+   ]
+  ],
+  "banner": "laguna-verde"
+ },
+ "it/salar-de-uyuni__5-days-tupiza-uyuni-tunupa": {
+  "eyebrow": "",
+  "title": "Tour di 5 giorni da Tupiza a Uyuni",
+  "sub": "Salita al Tunupa",
+  "chips": [
+   [
+    "5 giorni",
+    false
+   ],
+   [
+    "Da Tupiza",
+    false
+   ],
+   [
+    "Con salita al vulcano",
+    true
+   ]
+  ],
+  "banner": "tunupa"
+ },
+ "it/salar-de-uyuni__5-days-tupiza-uyuni-uturuncu": {
+  "eyebrow": "",
+  "title": "Tour di 5 giorni da Tupiza a Uyuni",
+  "sub": "Salita all’Uturuncu",
+  "chips": [
+   [
+    "5 giorni",
+    false
+   ],
+   [
+    "Da Tupiza",
+    false
+   ],
+   [
+    "Con salita al vulcano",
+    true
+   ]
+  ],
+  "banner": "uturuncu"
+ },
+ "it/salar-de-uyuni__6-day-trip-tupiza-uyuni-full-lipez-tour": {
+  "eyebrow": "",
+  "title": "Tour di 6 giorni da Tupiza a Uyuni",
+  "sub": "Tour completo del Lípez",
+  "chips": [
+   [
+    "6 giorni",
+    false
+   ],
+   [
+    "Da Tupiza",
+    false
+   ],
+   [
+    "Itinerario lungo",
+    true
+   ]
+  ],
+  "banner": "ciudad-de-roma"
+ },
+ "it/salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni": {
+  "eyebrow": "",
+  "title": "Tour di 6 giorni da Tupiza a Uyuni",
+  "sub": "Visita a San Pedro de Atacama",
+  "chips": [
+   [
+    "6 giorni",
+    false
+   ],
+   [
+    "Da Tupiza",
+    false
+   ],
+   [
+    "Itinerario lungo",
+    true
+   ]
+  ],
+  "banner": "laguna-colorada"
+ },
+ "it/salar-de-uyuni__7-days-tupiza-uyuni-climbing-lovers": {
+  "eyebrow": "",
+  "title": "Tour di 7 giorni da Tupiza a Uyuni",
+  "sub": "Amanti delle scalate",
+  "chips": [
+   [
+    "7 giorni",
+    false
+   ],
+   [
+    "Da Tupiza",
+    false
+   ],
+   [
+    "Con salita al vulcano",
+    true
+   ]
+  ],
+  "banner": "tunupa-2"
+ },
+ "it/salar-de-uyuni": {
+  "eyebrow": "",
+  "title": "Tour al Salar de Uyuni",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-caminante"
+ },
+ "it/terms-and-conditions": {
+  "eyebrow": "",
+  "title": "Termini e condizioni",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "it/tours-in-la-paz__2-days-sajama-national-park": {
+  "eyebrow": "",
+  "title": "Tour di 2 giorni da La Paz",
+  "sub": "Parco Nazionale Sajama",
+  "chips": [
+   [
+    "2 giorni",
+    false
+   ]
+  ],
+  "banner": "sajama"
+ },
+ "it/tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca": {
+  "eyebrow": "",
+  "title": "Tour di 2 giorni da La Paz",
+  "sub": "Tiwanaku e lago Titicaca",
+  "chips": [
+   [
+    "2 giorni",
+    false
+   ]
+  ],
+  "banner": "copacabana"
+ },
+ "it/tours-in-la-paz": {
+  "eyebrow": "",
+  "title": "Tour a La Paz",
+  "sub": "",
+  "chips": [],
+  "banner": "copacabana"
+ },
+ "it/tours-in-la-paz__la-paz-city-tour": {
+  "eyebrow": "",
+  "title": "Tour della città di La Paz",
+  "sub": "Giornata intera",
+  "chips": [],
+  "banner": "la-paz"
+ },
+ "it/tours-in-tupiza__horse-tours-around-tupiza": {
+  "eyebrow": "",
+  "title": "Escursioni a cavallo intorno a Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-caballos"
+ },
+ "it/tours-in-tupiza": {
+  "eyebrow": "",
+  "title": "Tour a Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-atardecer"
+ },
+ "it/tours-in-tupiza__jeep-tours-around-tupiza": {
+  "eyebrow": "",
+  "title": "Escursione in jeep intorno a Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-jeep"
+ },
+ "it/tours-in-tupiza__triathlon-in-tupiza": {
+  "eyebrow": "",
+  "title": "Triathlon a Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-triatlon"
+ },
+ "en/our-hotels": {
+  "eyebrow": "",
+  "title": "Our hotels",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-atardecer"
+ },
+ "en/privacy-policy": {
+  "eyebrow": "",
+  "title": "Privacy policy",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "pt/around-bolivia__10-days-tupiza-la-paz-altiplano-tour": {
+  "eyebrow": "",
+  "title": "Tour de 10 dias de Tupiza a La Paz",
+  "sub": "Tour no Altiplano",
+  "chips": [
+   [
+    "10 dias",
+    false
+   ]
+  ],
+  "banner": "bolivia-altiplano"
+ },
+ "pt/around-bolivia__10-days-tupiza-la-paz-cities-and-nature": {
+  "eyebrow": "",
+  "title": "Tour de 10 dias de Tupiza a La Paz",
+  "sub": "Cidades e natureza",
+  "chips": [
+   [
+    "10 dias",
+    false
+   ]
+  ],
+  "banner": "bolivia-ciudades"
+ },
+ "pt/around-bolivia__18-days-explore-bolivia": {
+  "eyebrow": "",
+  "title": "Tour de 18 dias: Explore a Bolívia",
+  "sub": "",
+  "chips": [
+   [
+    "18 dias",
+    false
+   ]
+  ],
+  "banner": "grupo-king-top"
+ },
+ "pt/around-bolivia": {
+  "eyebrow": "",
+  "title": "Bolívia sob medida",
+  "sub": "",
+  "chips": [],
+  "banner": "grupo-king-top"
+ },
+ "pt/bassic-accommodation": {
+  "eyebrow": "",
+  "title": "Hospedagem básica no roteiro",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "pt/contact-us": {
+  "eyebrow": "",
+  "title": "Contato",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "pt/faqs": {
+  "eyebrow": "",
+  "title": "Perguntas frequentes",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "pt/how-to-arrive-tupiza": {
+  "eyebrow": "",
+  "title": "Como chegar a Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "pt/index": {
+  "eyebrow": "Tours ao Salar de Uyuni",
+  "title": "Transformamos sonhos em histórias reais para contar",
+  "sub": "",
+  "chips": [],
+  "banner": "isla-incahuasi"
+ },
+ "pt/our-hotels": {
+  "eyebrow": "",
+  "title": "Nossos hotéis",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-atardecer"
+ },
+ "pt/privacy-policy": {
+  "eyebrow": "",
+  "title": "Política de privacidade",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "pt/salar-de-uyuni__3-days-san-pedro-uyuni": {
+  "eyebrow": "",
+  "title": "Tour de 3 dias de San Pedro a Uyuni ou Tupiza",
+  "sub": "",
+  "chips": [
+   [
+    "3 dias",
+    false
+   ],
+   [
+    "Saindo de San Pedro de Atacama",
+    false
+   ],
+   [
+    "Padrão",
+    true
+   ]
+  ],
+  "banner": "geysers"
+ },
+ "pt/salar-de-uyuni__3-days-uyuni-la-paz-sajama": {
+  "eyebrow": "",
+  "title": "Tour de 3 dias de Uyuni a La Paz",
+  "sub": "Parque Nacional Sajama",
+  "chips": [
+   [
+    "3 dias",
+    false
+   ],
+   [
+    "Saindo de Uyuni",
+    false
+   ]
+  ],
+  "banner": "sajama"
+ },
+ "pt/salar-de-uyuni__3-days-uyuni-san-pedro": {
+  "eyebrow": "",
+  "title": "Tour de 3 dias de Tupiza ou Uyuni a San Pedro",
+  "sub": "",
+  "chips": [
+   [
+    "3 dias",
+    false
+   ],
+   [
+    "Saindo de Uyuni",
+    false
+   ],
+   [
+    "Padrão",
+    true
+   ]
+  ],
+  "banner": "salar-atardecer"
+ },
+ "pt/salar-de-uyuni__3-days-uyuni-uyuni": {
+  "eyebrow": "",
+  "title": "Tour de 3 dias de Uyuni a Uyuni",
+  "sub": "",
+  "chips": [
+   [
+    "3 dias",
+    false
+   ],
+   [
+    "Saindo de Uyuni",
+    false
+   ],
+   [
+    "Padrão",
+    true
+   ]
+  ],
+  "banner": "salar-atardecer"
+ },
+ "pt/salar-de-uyuni__4-days-tupiza-uyuni": {
+  "eyebrow": "",
+  "title": "Tour de 4 dias de Tupiza a Uyuni",
+  "sub": "",
+  "chips": [
+   [
+    "4 dias",
+    false
+   ],
+   [
+    "Saindo de Tupiza",
+    false
+   ],
+   [
+    "Padrão",
+    true
+   ]
+  ],
+  "banner": "laguna-colorada"
+ },
+ "pt/salar-de-uyuni__5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste": {
+  "eyebrow": "",
+  "title": "Tour de 5 dias de Tupiza a Uyuni",
+  "sub": "Ciudad de Roma e Laguna Celeste",
+  "chips": [
+   [
+    "5 dias",
+    false
+   ],
+   [
+    "Saindo de Tupiza",
+    false
+   ],
+   [
+    "Roteiro longo",
+    true
+   ]
+  ],
+  "banner": "ciudad-de-roma"
+ },
+ "pt/salar-de-uyuni__5-days-tupiza-uyuni-licancabur": {
+  "eyebrow": "",
+  "title": "Tour de 5 dias de Tupiza a Uyuni",
+  "sub": "Escalando o Licancabur",
+  "chips": [
+   [
+    "5 dias",
+    false
+   ],
+   [
+    "Saindo de Tupiza",
+    false
+   ],
+   [
+    "Com subida a vulcão",
+    true
+   ]
+  ],
+  "banner": "laguna-verde"
+ },
+ "pt/salar-de-uyuni__5-days-tupiza-uyuni-tunupa": {
+  "eyebrow": "",
+  "title": "Tour de 5 dias de Tupiza a Uyuni",
+  "sub": "Escalando o Tunupa",
+  "chips": [
+   [
+    "5 dias",
+    false
+   ],
+   [
+    "Saindo de Tupiza",
+    false
+   ],
+   [
+    "Com subida a vulcão",
+    true
+   ]
+  ],
+  "banner": "tunupa"
+ },
+ "pt/salar-de-uyuni__5-days-tupiza-uyuni-uturuncu": {
+  "eyebrow": "",
+  "title": "Tour de 5 dias de Tupiza a Uyuni",
+  "sub": "Escalando o Uturuncu",
+  "chips": [
+   [
+    "5 dias",
+    false
+   ],
+   [
+    "Saindo de Tupiza",
+    false
+   ],
+   [
+    "Com subida a vulcão",
+    true
+   ]
+  ],
+  "banner": "uturuncu"
+ },
+ "pt/salar-de-uyuni__6-day-trip-tupiza-uyuni-full-lipez-tour": {
+  "eyebrow": "",
+  "title": "Tour de 6 dias de Tupiza a Uyuni",
+  "sub": "Tour completo de Lípez",
+  "chips": [
+   [
+    "6 dias",
+    false
+   ],
+   [
+    "Saindo de Tupiza",
+    false
+   ],
+   [
+    "Roteiro longo",
+    true
+   ]
+  ],
+  "banner": "ciudad-de-roma"
+ },
+ "pt/salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni": {
+  "eyebrow": "",
+  "title": "Tour de 6 dias de Tupiza a Uyuni",
+  "sub": "Visitando San Pedro de Atacama",
+  "chips": [
+   [
+    "6 dias",
+    false
+   ],
+   [
+    "Saindo de Tupiza",
+    false
+   ],
+   [
+    "Roteiro longo",
+    true
+   ]
+  ],
+  "banner": "laguna-colorada"
+ },
+ "pt/salar-de-uyuni__7-days-tupiza-uyuni-climbing-lovers": {
+  "eyebrow": "",
+  "title": "Tour de 7 dias de Tupiza a Uyuni",
+  "sub": "Amantes da escalada",
+  "chips": [
+   [
+    "7 dias",
+    false
+   ],
+   [
+    "Saindo de Tupiza",
+    false
+   ],
+   [
+    "Com subida a vulcão",
+    true
+   ]
+  ],
+  "banner": "tunupa-2"
+ },
+ "pt/salar-de-uyuni": {
+  "eyebrow": "",
+  "title": "Tours ao Salar de Uyuni",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-caminante"
+ },
+ "pt/terms-and-conditions": {
+  "eyebrow": "",
+  "title": "Termos e condições",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "pt/tours-in-la-paz__2-days-sajama-national-park": {
+  "eyebrow": "",
+  "title": "Tour de 2 dias saindo de La Paz",
+  "sub": "Parque Nacional Sajama",
+  "chips": [
+   [
+    "2 dias",
+    false
+   ]
+  ],
+  "banner": "sajama"
+ },
+ "pt/tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca": {
+  "eyebrow": "",
+  "title": "Tour de 2 dias saindo de La Paz",
+  "sub": "Tiwanaku e lago Titicaca",
+  "chips": [
+   [
+    "2 dias",
+    false
+   ]
+  ],
+  "banner": "copacabana"
+ },
+ "pt/tours-in-la-paz": {
+  "eyebrow": "",
+  "title": "Tours em La Paz",
+  "sub": "",
+  "chips": [],
+  "banner": "copacabana"
+ },
+ "pt/tours-in-la-paz__la-paz-city-tour": {
+  "eyebrow": "",
+  "title": "City Tour em La Paz",
+  "sub": "Dia inteiro",
+  "chips": [],
+  "banner": "la-paz"
+ },
+ "pt/tours-in-tupiza__horse-tours-around-tupiza": {
+  "eyebrow": "",
+  "title": "Passeios a cavalo nos arredores de Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-caballos"
+ },
+ "pt/tours-in-tupiza": {
+  "eyebrow": "",
+  "title": "Passeios em Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-atardecer"
+ },
+ "pt/tours-in-tupiza__jeep-tours-around-tupiza": {
+  "eyebrow": "",
+  "title": "Passeio de jipe nos arredores de Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-jeep"
+ },
+ "pt/tours-in-tupiza__triathlon-in-tupiza": {
+  "eyebrow": "",
+  "title": "Triatlo em Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-triatlon"
+ },
+ "en/salar-de-uyuni__3-days-san-pedro-uyuni": {
+  "eyebrow": "",
+  "title": "3 Day Trip from San Pedro to Uyuni or Tupiza",
+  "sub": "",
+  "chips": [
+   [
+    "3 days",
+    false
+   ],
+   [
+    "From San Pedro de Atacama",
+    false
+   ],
+   [
+    "Standard",
+    true
+   ]
+  ],
+  "banner": "geysers"
+ },
+ "en/salar-de-uyuni__3-days-uyuni-la-paz-sajama": {
+  "eyebrow": "",
+  "title": "3 Day Trip from Uyuni to La Paz",
+  "sub": "Sajama National Park",
+  "chips": [
+   [
+    "3 days",
+    false
+   ],
+   [
+    "From Uyuni",
+    false
+   ]
+  ],
+  "banner": "sajama"
+ },
+ "en/salar-de-uyuni__3-days-uyuni-san-pedro": {
+  "eyebrow": "",
+  "title": "3 Day Trip from Tupiza or Uyuni to San Pedro",
+  "sub": "",
+  "chips": [
+   [
+    "3 days",
+    false
+   ],
+   [
+    "From Uyuni",
+    false
+   ],
+   [
+    "Standard",
+    true
+   ]
+  ],
+  "banner": "salar-atardecer"
+ },
+ "en/salar-de-uyuni__3-days-uyuni-uyuni": {
+  "eyebrow": "",
+  "title": "3 Day Trip from Uyuni to Uyuni",
+  "sub": "",
+  "chips": [
+   [
+    "3 days",
+    false
+   ],
+   [
+    "From Uyuni",
+    false
+   ],
+   [
+    "Standard",
+    true
+   ]
+  ],
+  "banner": "salar-atardecer"
+ },
+ "en/salar-de-uyuni__4-days-tupiza-uyuni": {
+  "eyebrow": "",
+  "title": "4 Day Trip from Tupiza to Uyuni",
+  "sub": "",
+  "chips": [
+   [
+    "4 days",
+    false
+   ],
+   [
+    "From Tupiza",
+    false
+   ],
+   [
+    "Standard",
+    true
+   ]
+  ],
+  "banner": "laguna-colorada"
+ },
+ "en/salar-de-uyuni__5-days-tupiza-uyuni-ciudad-de-roma-and-laguna-celeste": {
+  "eyebrow": "",
+  "title": "5 Day Trip from Tupiza to Uyuni",
+  "sub": "Ciudad de Roma and Laguna Celeste",
+  "chips": [
+   [
+    "5 days",
+    false
+   ],
+   [
+    "From Tupiza",
+    false
+   ],
+   [
+    "Longer route",
+    true
+   ]
+  ],
+  "banner": "ciudad-de-roma"
+ },
+ "en/salar-de-uyuni__5-days-tupiza-uyuni-licancabur": {
+  "eyebrow": "",
+  "title": "5 Day Trip from Tupiza to Uyuni",
+  "sub": "Climbing Licancabur",
+  "chips": [
+   [
+    "5 days",
+    false
+   ],
+   [
+    "From Tupiza",
+    false
+   ],
+   [
+    "With volcano climb",
+    true
+   ]
+  ],
+  "banner": "laguna-verde"
+ },
+ "en/salar-de-uyuni__5-days-tupiza-uyuni-tunupa": {
+  "eyebrow": "",
+  "title": "5 Day Trip from Tupiza to Uyuni",
+  "sub": "Climbing Tunupa",
+  "chips": [
+   [
+    "5 days",
+    false
+   ],
+   [
+    "From Tupiza",
+    false
+   ],
+   [
+    "With volcano climb",
+    true
+   ]
+  ],
+  "banner": "tunupa"
+ },
+ "en/salar-de-uyuni__5-days-tupiza-uyuni-uturuncu": {
+  "eyebrow": "",
+  "title": "5 Day Trip from Tupiza to Uyuni",
+  "sub": "Climbing Uturuncu",
+  "chips": [
+   [
+    "5 days",
+    false
+   ],
+   [
+    "From Tupiza",
+    false
+   ],
+   [
+    "With volcano climb",
+    true
+   ]
+  ],
+  "banner": "uturuncu"
+ },
+ "en/salar-de-uyuni__6-day-trip-tupiza-uyuni-full-lipez-tour": {
+  "eyebrow": "",
+  "title": "6 Day Trip from Tupiza to Uyuni",
+  "sub": "Full Lipez Tour",
+  "chips": [
+   [
+    "6 days",
+    false
+   ],
+   [
+    "From Tupiza",
+    false
+   ],
+   [
+    "Longer route",
+    true
+   ]
+  ],
+  "banner": "ciudad-de-roma"
+ },
+ "en/salar-de-uyuni__6-days-tupiza-san-pedro-atacama-uyuni": {
+  "eyebrow": "",
+  "title": "6 Day Trip from Tupiza to Uyuni",
+  "sub": "Visiting San Pedro de Atacama",
+  "chips": [
+   [
+    "6 days",
+    false
+   ],
+   [
+    "From Tupiza",
+    false
+   ],
+   [
+    "Longer route",
+    true
+   ]
+  ],
+  "banner": "laguna-colorada"
+ },
+ "en/salar-de-uyuni__7-days-tupiza-uyuni-climbing-lovers": {
+  "eyebrow": "",
+  "title": "7 Day Trip from Tupiza to Uyuni",
+  "sub": "Climbing Lovers",
+  "chips": [
+   [
+    "7 days",
+    false
+   ],
+   [
+    "From Tupiza",
+    false
+   ],
+   [
+    "With volcano climb",
+    true
+   ]
+  ],
+  "banner": "tunupa-2"
+ },
+ "en/salar-de-uyuni": {
+  "eyebrow": "",
+  "title": "Salar de Uyuni tours",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-caminante"
+ },
+ "en/terms-and-conditions": {
+  "eyebrow": "",
+  "title": "Terms and conditions",
+  "sub": "",
+  "chips": [],
+  "banner": "salar-latorre"
+ },
+ "en/tours-in-la-paz__2-days-sajama-national-park": {
+  "eyebrow": "",
+  "title": "2 Day Trip from La Paz",
+  "sub": "Sajama National Park",
+  "chips": [
+   [
+    "2 days",
+    false
+   ]
+  ],
+  "banner": "sajama"
+ },
+ "en/tours-in-la-paz__2-days-tiwanaku-and-lake-titicaca": {
+  "eyebrow": "",
+  "title": "2 Day Trip from La Paz",
+  "sub": "Tiwanaku and Lake Titicaca",
+  "chips": [
+   [
+    "2 days",
+    false
+   ]
+  ],
+  "banner": "copacabana"
+ },
+ "en/tours-in-la-paz": {
+  "eyebrow": "",
+  "title": "Tours in La Paz",
+  "sub": "",
+  "chips": [],
+  "banner": "copacabana"
+ },
+ "en/tours-in-la-paz__la-paz-city-tour": {
+  "eyebrow": "",
+  "title": "La Paz City Tour",
+  "sub": "Full Day",
+  "chips": [],
+  "banner": "la-paz"
+ },
+ "en/tours-in-tupiza__horse-tours-around-tupiza": {
+  "eyebrow": "",
+  "title": "Horse Tours around Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-caballos"
+ },
+ "en/tours-in-tupiza": {
+  "eyebrow": "",
+  "title": "Tours in Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-atardecer"
+ },
+ "en/tours-in-tupiza__jeep-tours-around-tupiza": {
+  "eyebrow": "",
+  "title": "Jeep Tour around Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-jeep"
+ },
+ "en/tours-in-tupiza__triathlon-in-tupiza": {
+  "eyebrow": "",
+  "title": "Triathlon in Tupiza",
+  "sub": "",
+  "chips": [],
+  "banner": "tupiza-triatlon"
+ }
+}

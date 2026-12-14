@@ -2,7 +2,7 @@
 // Armazón común. Toda página recibe "p" (idioma, url, título, descripción, alternativas).
 import site from '../_data/site.js';
 import ui from '../_data/ui.js';
-import { loc, wa, year, noindex, bannerSet, asset } from '../lib/helpers.js';
+import { loc, wa, year, noindex, bannerSet, asset, shareImage } from '../lib/helpers.js';
 import { iconSprite, socialIcons } from '../lib/icons.js';
 import { schema } from '../lib/schema.js';
 
@@ -13,7 +13,8 @@ const LP = t.hubs.lapaz || ui.en.hubs.lapaz;
 const current = site.langs.find((l) => l.code === p.lang);
 // La foto del banner es lo más grande que se ve al abrir la página: se pide por adelantado, en la versión que toca.
 const banner = p.banner ? bannerSet(p.banner, p.kind === 'home') : null;
-const ogImage = site.origin + (p.tour && p.tour.image ? p.tour.image : '/assets/img/hero-salar.jpg');
+// Foto que se ve al compartir el enlace (WhatsApp, Facebook…): el banner de la página con su título, en grande.
+const ogImage = site.origin + shareImage(p);
 // La página de "no encontrada" (404) no es una página del sitio para los buscadores: sin dirección propia ni versiones por idioma.
 const lost = p.kind === 'lost';
 // Datos estructurados de la página (src/lib/schema.js).
@@ -47,6 +48,9 @@ const social = [
 <meta property="og:description" content={p.desc}>
 {lost ? null : <meta property="og:url" content={site.origin + p.url}>}
 <meta property="og:image" content={ogImage}>
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#264653">
 {/* Ícono del sitio: el flamenco de la marca sobre el azul oscuro (imagen del dueño, 2026-12-14). El .ico es para la pestaña,
     el de 192 para Google y Android, y el de Apple para cuando alguien guarda la web en la pantalla de su teléfono.

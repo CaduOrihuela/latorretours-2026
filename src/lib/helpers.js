@@ -51,6 +51,9 @@ export function bannerSet(src, home = false) {
 export const year = Math.max(2027, new Date().getFullYear());
 // Años completos que lleva operando la empresa (desde mayo de 2004), al momento de generar el sitio.
 export const yearsRunning = countYears(site);
+// Foto para compartir de una página: su banner con el título y las etiquetas, en su idioma, de 1200 × 630 (las genera
+// "npm run share", scripts/share.py). La página de "no encontrada" usa la de la página de inicio.
+export const shareImage = (p) => (p.kind === 'lost' ? '/assets/img/share/en/index.jpg' : `/assets/img/share/${p.lang}/${p.path.replace(/^\/|\/$/g, '').replace(/\//g, '__') || 'index'}.jpg`);
 // Dirección de una hoja de estilo o un programa propio con su versión: asset('/assets/css/site.css') -> '/assets/css/site.css?v=1a2b3c4d'.
 // La versión sale del contenido del archivo: si cambia, cambia la dirección, y el servidor puede pedirle al navegador que lo guarde
 // un año (deploy/htaccess) sin que nadie se quede con una copia vieja.

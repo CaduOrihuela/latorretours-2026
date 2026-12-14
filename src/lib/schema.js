@@ -8,6 +8,7 @@
 // Las fichas retiradas (unlisted) no llevan ficha de tour. check-site.mjs comprueba que coincidan con lo que se ve.
 import site from '../_data/site.js';
 import ui from '../_data/ui.js';
+import { shareImage } from './helpers.js';
 
 const AGENCY = `${site.origin}/#empresa`;
 const abs = (path) => site.origin + path;
@@ -33,7 +34,7 @@ const trip = (p) => ({
   name: p.title,
   description: p.desc,
   url: abs(p.url),
-  image: abs(p.tour.image),
+  image: abs(shareImage(p)),
   inLanguage: p.htmlLang,
   provider: { '@id': AGENCY },
   itinerary: {
