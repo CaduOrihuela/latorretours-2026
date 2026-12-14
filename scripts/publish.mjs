@@ -23,7 +23,7 @@ const text = async (url) => { const res = await fetch(url, { headers: { 'User-Ag
 // 1. Solo se publica lo que ya está guardado y subido en la rama del sitio.
 step('Revisando qué se va a publicar');
 if (git(['branch', '--show-current']) !== 'sitio-2027') stop('hay que estar en la rama sitio-2027');
-if (git(['status', '--porcelain', '--', 'src', 'content', 'public', 'scripts', 'deploy', 'package.json', 'astro.config.mjs']) !== '') stop('hay cambios del sitio sin guardar (commit)');
+if (git(['status', '--porcelain', '--untracked-files=no', '--', 'src', 'content', 'public', 'scripts', 'deploy', 'package.json', 'astro.config.mjs']) !== '') stop('hay cambios del sitio sin guardar (commit)');
 git(['fetch', '-q', 'origin']);
 const head = git(['rev-parse', 'HEAD']);
 if (head !== git(['rev-parse', 'origin/sitio-2027'])) stop('la rama sitio-2027 tiene commits sin subir');

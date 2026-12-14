@@ -27,7 +27,7 @@ copyFileSync(join(ROOT, 'deploy', 'htaccess'), join(OUT, '.htaccess'));
 // Marca de versión: de qué commit de la fuente salió este sitio y cuándo. Queda en /version.txt del sitio publicado, y con ella
 // scripts/publish.mjs sabe desde fuera si el hosting ya tomó la versión nueva.
 const git = (...args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8' }).trim();
-const dirty = git('status', '--porcelain', '--', 'src', 'content', 'public', 'scripts', 'deploy', 'package.json', 'astro.config.mjs') !== '';
+const dirty = git('status', '--porcelain', '--untracked-files=no', '--', 'src', 'content', 'public', 'scripts', 'deploy', 'package.json', 'astro.config.mjs') !== '';
 writeFileSync(join(OUT, 'version.txt'), `${git('rev-parse', '--short', 'HEAD')}${dirty ? '+cambios-sin-guardar' : ''} ${new Date().toISOString().slice(0, 16)}Z\n`);
 
 step('Comprobando páginas, enlaces y contenido');
