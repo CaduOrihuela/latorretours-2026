@@ -1,0 +1,8 @@
+---
+# Rama "produccion": el sitio de Torre Tours ya generado (carpeta sitio/), tal como se publica en el hosting.
+# cPanel (Git Version Control) copia esa carpeta a la carpeta pública al pulsar "Deploy HEAD Commit".
+# No se edita a mano: sale de "npm run package" en la rama sitio-2027.
+deployment:
+  tasks:
+    - export DEPLOYPATH=~/public_html/
+    - /bin/cp -R sitio/. $DEPLOYPATH

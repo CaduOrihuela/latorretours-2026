@@ -17,7 +17,8 @@
     "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev --port 8080",
     "check": "node scripts/check-site.mjs",
     "test": "node --test scripts/tests/consent.test.mjs",
-    "package": "node scripts/package.mjs"
+    "package": "node scripts/package.mjs",
+    "publish:site": "node scripts/publish.mjs"
   },
   "devDependencies": {
     "@fortawesome/fontawesome-free": "^6.7.2",

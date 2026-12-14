@@ -4,7 +4,7 @@
 //   3. Corre todas las comprobaciones sobre ese resultado; si algo falla, no hay paquete.
 //   4. Deja el sitio comprimido en paquete/torre-tours-sitio.zip, listo para subir y descomprimir en public_html.
 import { execFileSync } from 'node:child_process';
-import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync } from 'node:fs';
+import { copyFileSync, mkdirSync, readFileSync, readdirSync, rmSync, statSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import site from '../src/_data/site.js';
@@ -24,6 +24,11 @@ rmSync(OUT, { recursive: true, force: true });
 run('npx', ['astro', 'build', '--silent']);
 rmSync(join(OUT, '_headers'), { force: true });           // reglas de Cloudflare Pages: aquí no se usan
 copyFileSync(join(ROOT, 'deploy', 'htaccess'), join(OUT, '.htaccess'));
+// Marca de versión: de qué commit de la fuente salió este sitio y cuándo. Queda en /version.txt del sitio publicado, y con ella
+// scripts/publish.mjs sabe desde fuera si el hosting ya tomó la versión nueva.
+const git = (...args) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8' }).trim();
+const dirty = git('status', '--porcelain', '--', 'src', 'content', 'public', 'scripts', 'deploy', 'package.json', 'astro.config.mjs') !== '';
+writeFileSync(join(OUT, 'version.txt'), `${git('rev-parse', '--short', 'HEAD')}${dirty ? '+cambios-sin-guardar' : ''} ${new Date().toISOString().slice(0, 16)}Z\n`);
 
 step('Comprobando páginas, enlaces y contenido');
 run('node', ['scripts/check-site.mjs']);
@@ -44,7 +49,7 @@ for (const file of files.filter((f) => f.endsWith('.html'))) {
   if (rel !== '/404.html' && !html.includes(`<link rel="canonical" href="${site.origin}/`)) problems.push(`${rel}: su dirección oficial no es la del dominio`);
   if (/latorretours-2026|localhost/.test(html)) problems.push(`${rel}: nombra la vista de pruebas o la vista local`);
 }
-for (const name of ['.htaccess', '404.html', 'robots.txt', 'sitemap.xml', 'index.html']) if (!files.includes(join(OUT, name))) problems.push(`falta ${name}`);
+for (const name of ['.htaccess', '404.html', 'robots.txt', 'sitemap.xml', 'index.html', 'version.txt']) if (!files.includes(join(OUT, name))) problems.push(`falta ${name}`);
 if (files.some((f) => /(^|\/)(\.DS_Store|_headers)$/.test(f))) problems.push('hay archivos que no son del sitio (.DS_Store, _headers)');
 if (problems.length) { console.log(problems.slice(0, 30).join('\n')); process.exit(1); }
 console.log('sin problemas');
