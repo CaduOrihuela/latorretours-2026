@@ -49,7 +49,7 @@ for (const file of files.filter((f) => f.endsWith('.html'))) {
   if (rel !== '/404.html' && !html.includes(`<link rel="canonical" href="${site.origin}/`)) problems.push(`${rel}: su dirección oficial no es la del dominio`);
   if (/latorretours-2026|localhost/.test(html)) problems.push(`${rel}: nombra la vista de pruebas o la vista local`);
 }
-for (const name of ['.htaccess', '404.html', 'robots.txt', 'sitemap.xml', 'index.html', 'version.txt', 'favicon.ico', 'apple-touch-icon.png']) if (!files.includes(join(OUT, name))) problems.push(`falta ${name}`);
+for (const name of ['.htaccess', '404.html', 'robots.txt', 'sitemap.xml', 'index.html', 'version.txt', 'favicon.ico', 'apple-touch-icon.png', 'llms.txt']) if (!files.includes(join(OUT, name))) problems.push(`falta ${name}`);
 if (files.some((f) => /(^|\/)(\.DS_Store|_headers)$/.test(f))) problems.push('hay archivos que no son del sitio (.DS_Store, _headers)');
 if (problems.length) { console.log(problems.slice(0, 30).join('\n')); process.exit(1); }
 console.log('sin problemas');

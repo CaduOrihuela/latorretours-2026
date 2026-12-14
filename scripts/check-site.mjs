@@ -62,6 +62,9 @@ for (const lang of LANGS) for (const page of PAGES) {
 const files = await walk(DIST);
 const linkCache = new Map();
 const HOST = new URL(site.origin).hostname;
+// Fichas retiradas (unlisted): su página existe, pero no se anuncia a buscadores ni lleva ficha de datos.
+const RETIRED = new Set([...PAGES, ...NEW_PAGES].filter((page) => page.unlisted).flatMap((page) => LANGS.map((lang) => lang.prefix + page.path)));
+const flat = (text) => String(text || '').replace(/[\u00a0\u202f]/g, ' ').replace(/\s+/g, ' ').trim();
 const consentTexts = new Map();   // idioma -> los textos distintos del aviso de cookies que se encontraron
 for (const file of files) {
   const rel = file.slice(DIST.length).replace(/index\.html$/, '');
@@ -75,6 +78,44 @@ for (const file of files) {
   if (html.includes('wp-content')) errors.push(`${rel}: referencia a wp-content`);
   const text = $('body').text();
   for (const re of FORBIDDEN) { const m = text.match(re); if (m) errors.push(`${rel}: texto vetado "${m[0]}"`); }
+  // Datos estructurados: una ficha escondida (JSON-LD) que dice a buscadores e IAs qué es cada cosa. En todas las páginas, la
+  // empresa; en cada ficha de tour, el tour con sus días y su precio "desde"; en las preguntas frecuentes, cada pregunta con su
+  // respuesta, iguales a las que se ven; en la página de inicio, el nombre del sitio.
+  {
+    const ld = $('script[type="application/ld+json"]');
+    let graph = null;
+    if (is404) { if (ld.length) errors.push(`${rel}: la página de "no encontrada" no lleva datos estructurados`); }
+    else if (ld.length !== 1) errors.push(`${rel}: ${ld.length} fichas de datos estructurados`);
+    else { try { graph = JSON.parse(ld.html())['@graph']; } catch (e) { errors.push(`${rel}: los datos estructurados no se pueden leer`); } }
+    if (graph) {
+      const one = (type) => graph.filter((node) => node['@type'] === type);
+      const canonical = $('link[rel="canonical"]').attr('href');
+      if (/La Torre Tours/.test(ld.html())) errors.push(`${rel}: los datos estructurados dicen "La Torre Tours"`);
+      const agency = one('TravelAgency')[0];
+      if (!agency || agency.name !== 'Torre Tours' || agency.url !== site.origin + '/' || !agency.address || agency.address.addressLocality !== 'Tupiza' || !agency.telephone || !(agency.sameAs || []).length) errors.push(`${rel}: falta la ficha de la empresa o está incompleta`);
+      const body = $('body').attr('class') || '';
+      const trips = one('TouristTrip');
+      if (/\bk-tour\b/.test(body) && !RETIRED.has(rel)) {
+        const trip = trips[0];
+        if (trips.length !== 1) errors.push(`${rel}: ${trips.length} fichas de tour`);
+        else {
+          if (trip.url !== canonical || flat(trip.name) !== flat($('meta[property="og:title"]').attr('content')) || !trip.description || !/^https:\/\//.test(trip.image || '')) errors.push(`${rel}: a la ficha del tour le falta nombre, descripción, foto o dirección`);
+          if ((trip.itinerary || {}).numberOfItems !== $('.t-itin details.day').length) errors.push(`${rel}: la ficha del tour no nombra los mismos días que el itinerario`);
+          if (!trip.provider || trip.provider['@id'] !== agency['@id']) errors.push(`${rel}: la ficha del tour no dice quién lo ofrece`);
+          const offer = trip.offers;
+          if (!offer || offer.priceCurrency !== 'USD' || !(Number(offer.lowPrice) > 0)) errors.push(`${rel}: la ficha del tour no trae su precio "desde" en USD`);
+        }
+      } else if (trips.length) errors.push(`${rel}: lleva una ficha de tour y no corresponde`);
+      const faq = one('FAQPage')[0];
+      if (/\bk-plan\b/.test(body)) {
+        const shown = $('.faq-item .faq-q').map((_, q) => flat($(q).text())).get();
+        const told = faq ? (faq.mainEntity || []).map((q) => flat(q.name)) : [];
+        if (!shown.length || shown.join('|') !== told.join('|')) errors.push(`${rel}: las preguntas de los datos estructurados no son las que se ven`);
+        else if (faq.mainEntity.some((q) => !q.acceptedAnswer || !flat(q.acceptedAnswer.text))) errors.push(`${rel}: hay preguntas sin respuesta en los datos estructurados`);
+      } else if (faq) errors.push(`${rel}: lleva preguntas frecuentes en los datos y no corresponde`);
+      if (/\bk-home\b/.test(body) && (one('WebSite')[0] || {}).name !== 'Torre Tours') errors.push(`${rel}: falta el nombre del sitio en los datos estructurados`);
+    }
+  }
   // Ícono del sitio (el flamenco de la marca): el clásico favicon.ico para la pestaña, uno grande para Google y Android, y el
   // de los teléfonos de Apple. El logo horizontal ya no se usa como ícono: en una pestaña no se distingue.
   const icons = $('link[rel="icon"]').map((_, l) => $(l).attr('href')).get();
@@ -147,6 +188,33 @@ if (new Set([...consentTexts.values()].flatMap((set) => [...set])).size !== LANG
     const png = await readFile(join(DIST, file)).catch(() => null);
     if (!png) errors.push(`falta ${file}`);
     else if (png.toString('latin1', 1, 4) !== 'PNG' || png.readUInt32BE(16) !== size || png.readUInt32BE(20) !== size) errors.push(`${file} no es un PNG de ${size} × ${size}`);
+  }
+}
+
+// 4b. llms.txt: el resumen del sitio para asistentes de IA (formato de llmstxt.org). Nombra la empresa, trae cada tour que
+//      se ofrece con su precio "desde" y no nombra los retirados; todos sus enlaces son del dominio real y existen.
+{
+  const llms = await readFile(join(DIST, 'llms.txt'), 'utf8').catch(() => null);
+  if (llms === null) errors.push('falta llms.txt');
+  else {
+    if (!llms.startsWith('# Torre Tours\n') || !/^> .+/m.test(llms)) errors.push('llms.txt: debe empezar con el nombre y un resumen');
+    if (/La Torre Tours/.test(llms)) errors.push('llms.txt dice "La Torre Tours"');
+    const links = [...llms.matchAll(/\]\((https?:\/\/[^)\s]+)\)/g)].map((m) => m[1]);
+    for (const url of links) {
+      if (!url.startsWith(site.origin + '/')) errors.push(`llms.txt: enlace fuera del dominio: ${url}`);
+      else if (!(await exists(join(DIST, url.slice(site.origin.length), 'index.html')))) errors.push(`llms.txt: enlace a una página que no existe: ${url}`);
+    }
+    for (const page of [...PAGES, ...NEW_PAGES].filter((pg) => pg.type === 'tour')) {
+      const url = site.origin + page.path;
+      const line = llms.split('\n').find((l) => l.includes(`](${url})`));
+      if (page.unlisted) { if (line) errors.push(`llms.txt nombra un tour retirado: ${page.path}`); }
+      else if (!line) errors.push(`llms.txt: falta el tour ${page.path}`);
+      else {
+        const html = await readFile(join(DIST, page.path, 'index.html'), 'utf8').catch(() => '');
+        const low = (html.match(/"lowPrice":(\d+)/) || [])[1];
+        if (low && !line.includes(`USD ${Number(low).toLocaleString('en-US')}`)) errors.push(`llms.txt: el precio de ${page.path} no es el de su ficha (USD ${low})`);
+      }
+    }
   }
 }
 

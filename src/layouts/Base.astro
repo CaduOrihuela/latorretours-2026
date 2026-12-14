@@ -4,6 +4,7 @@ import site from '../_data/site.js';
 import ui from '../_data/ui.js';
 import { loc, wa, year, noindex, bannerSet, asset } from '../lib/helpers.js';
 import { iconSprite, socialIcons } from '../lib/icons.js';
+import { schema } from '../lib/schema.js';
 
 const { p } = Astro.props;
 const t = ui[p.lang];
@@ -15,6 +16,8 @@ const banner = p.banner ? bannerSet(p.banner, p.kind === 'home') : null;
 const ogImage = site.origin + (p.tour && p.tour.image ? p.tour.image : '/assets/img/hero-salar.jpg');
 // La página de "no encontrada" (404) no es una página del sitio para los buscadores: sin dirección propia ni versiones por idioma.
 const lost = p.kind === 'lost';
+// Datos estructurados de la página (src/lib/schema.js).
+const ld = schema(p);
 // Contacto y redes del pie: solo íconos. Una red sin enlace en site.js no se muestra.
 // Íconos: Font Awesome Free (fontawesome.com), CC BY 4.0.
 const social = [
@@ -56,6 +59,7 @@ const social = [
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/montserrat-latin.woff2" crossorigin>
 <link rel="stylesheet" href={asset('/assets/css/site.css')}>
+{ld ? <script is:inline type="application/ld+json" set:html={ld} /> : null}
 <script is:inline>document.documentElement.classList.add('js')</script>
 </head>
 <body class={`k-${p.kind}${p.banner ? ' has-hero' : ''}`} data-close={t.tour.close} data-prev={t.tour.prev} data-next={t.tour.next}>
