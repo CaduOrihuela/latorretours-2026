@@ -75,6 +75,11 @@ for (const file of files) {
   if (html.includes('wp-content')) errors.push(`${rel}: referencia a wp-content`);
   const text = $('body').text();
   for (const re of FORBIDDEN) { const m = text.match(re); if (m) errors.push(`${rel}: texto vetado "${m[0]}"`); }
+  // Los botones de reservar y los de WhatsApp abren en otra pestaña, para que el visitante no pierda la página del tour
+  // (pedido del dueño, 2026-12-14). Vale para todo enlace a WhatsApp o al sistema de reservas, esté donde esté.
+  $('a[href*="//wa.me/"], a[href*="//api.whatsapp.com/"], a[href*="//book."]').each((_, a) => {
+    if ($(a).attr('target') !== '_blank' || !/\bnoopener\b/.test($(a).attr('rel') || '')) errors.push(`${rel}: el enlace "${$(a).text().replace(/\s+/g, ' ').trim().slice(0, 40)}" (${$(a).attr('href').slice(0, 40)}…) no abre en otra pestaña`);
+  });
   // Aviso de cookies: está en la página, oculto hasta que el programa decide mostrarlo, con los dos botones, el enlace a la
   // política de privacidad en el idioma de la página y el enlace del pie para cambiar la elección. Las herramientas de
   // medición no vienen en la página: las carga consent.js y solo si el visitante acepta.
