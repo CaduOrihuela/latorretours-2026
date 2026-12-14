@@ -58,7 +58,10 @@
           "html": "<strong>De van compartilhada:</strong> Vá à <em>terminal antigua</em> (antiga rodoviária) de Uyuni, onde você pode pegar uma van compartilhada (chamada de “rapidito” na Bolívia) para 7 a 9 pessoas. Elas saem a cada 1 ou 2 horas, assim que o grupo se completa. A viagem leva cerca de 3 horas e custa cerca de USD 20 por pessoa."
         },
         {
-          "html": "<strong>Com a La Torre Tours:</strong> Às vezes, quando temos um tour que termina nesse dia, podemos buscar você às 14h na rodoviária de Uyuni e levá-lo até Tupiza (chegada entre 17h e 18h). Esse traslado custa USD 15."
+          "html": "<strong>Com a Torre Tours:</strong> Às vezes, quando temos um tour que termina nesse dia, podemos buscar você às 14h na rodoviária de Uyuni e levá-lo até Tupiza (chegada entre 17h e 18h). Esse traslado custa USD 15."
+        },
+        {
+          "html": "<strong>De carro privativo:</strong> Podemos ir buscar você em um traslado privativo. Custa USD 190 pelo carro, para 1 a 5 pessoas."
         }
       ]
     },
@@ -87,7 +90,7 @@
       "type": "icon-list",
       "items": [
         {
-          "html": "<strong>De ônibus:</strong> Há ônibus diários às 8h, 12h e 20h. A viagem leva 5 horas. Recomendamos a Expreso Tupiza. A passagem custa cerca de USD 10. Você pode reservar em <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a>, no site da empresa ou na rodoviária."
+          "html": "<strong>De ônibus:</strong> Há ônibus diários às 8h, 12h e 20h. A viagem leva 5 horas. Recomendamos a Expreso Tupiza. A passagem custa cerca de USD 10. Você pode reservar em <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a> ou na rodoviária."
         },
         {
           "html": "<strong>De van compartilhada:</strong> Vá à <em>terminal antigua</em> (antiga rodoviária) de Potosí, onde você pode pegar uma van compartilhada (“rapidito”) para 7 a 9 pessoas. Elas saem a cada 1 ou 2 horas, assim que o grupo se completa. O preço é de cerca de USD 12–15 por pessoa."

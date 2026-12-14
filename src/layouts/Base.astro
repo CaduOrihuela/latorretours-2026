@@ -30,14 +30,14 @@ const social = [
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>{p.title}{p.kind !== 'home' ? ' | La Torre Tours' : ''}</title>
+<title>{p.title}{p.kind !== 'home' ? ' | Torre Tours' : ''}</title>
 <meta name="description" content={p.desc}>
 {noindex ? <meta name="robots" content="noindex, nofollow"> : null}
 <link rel="canonical" href={site.origin + p.url}>
 {site.langs.map((l) => <link rel="alternate" hreflang={l.html} href={site.origin + p.alt[l.code]}>)}
 <link rel="alternate" hreflang="x-default" href={site.origin + p.alt.en}>
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="La Torre Tours">
+<meta property="og:site_name" content="Torre Tours">
 <meta property="og:title" content={p.title}>
 <meta property="og:description" content={p.desc}>
 <meta property="og:url" content={site.origin + p.url}>
@@ -57,8 +57,8 @@ const social = [
 
 <header class="hdr">
   <div class="wrap hdr-in">
-    <a class="logo" href={loc('/', p.lang)} aria-label={`La Torre Tours — ${t.c.home}`}>
-      <img src={site.logo} alt="La Torre Tours" width="132" height="45">
+    <a class="logo" href={loc('/', p.lang)} aria-label={`Torre Tours — ${t.c.home}`}>
+      <img src={site.logo} alt="Torre Tours" width="132" height="45">
     </a>
     <nav class="nav" id="nav" aria-label={t.nav.menu}>
       <a href={loc('/', p.lang)}>{t.c.home}</a>

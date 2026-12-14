@@ -110,7 +110,7 @@ export default {
         list: [
           {
             key: 'boutique', name: 'Hotel Boutique La Torre', kind: 'Boutique hotel', stars: 4, price: 90, room: 'Suite, twin or double',
-            deal: { big: '40% off', text: 'for La Torre Tours guests', ask: 'Ask for it on WhatsApp', wa: 'Hi! I am booking a tour with La Torre Tours and would like the 40% discount at Hotel Boutique La Torre.' },
+            deal: { big: '40% off', text: 'for Torre Tours guests', ask: 'Ask for it on WhatsApp', wa: 'Hi! I am booking a tour with Torre Tours and would like the 40% discount at Hotel Boutique La Torre.' },
             text: 'Twenty-four themed rooms, each one a tribute to a landscape of the Bolivian Andes: Laguna Colorada, Laguna Verde, Laguna Amarilla, the Salar de Uyuni, and Tupiza itself, with a suite named after Butch Cassidy.',
             facts: [
               '7 Master Suites (42–54 m²) with a hydromassage bathtub',
@@ -136,14 +136,14 @@ export default {
               'Reception open 24 hours',
               '300 m from the main square, 400 m from the bus terminal, and 450 m from the train station',
             ],
-            address: 'Avenida Chichas 220, Tupiza',
+            address: 'Av. Regimiento Chichas 220, Tupiza',
             photos: [['hostal_sala', 'Lounge'], ['hostal_habitacion', 'Twin room'], ['hostal_comedor', 'Breakfast room'], ['hostal_terraza', 'Terrace'], ['hostal_habitacion_2', 'Twin room']],
           },
         ],
       },
     },
-    info: { 'how-to-arrive-tupiza': { title: 'How to get to Tupiza', desc: 'Buses, shared minivans, and private cars to Tupiza from La Paz, Uyuni, Villazón, Potosí, Sucre, and Tarija.' }, 'bassic-accommodation': { title: 'Basic accommodation on the route', desc: 'What the basic accommodation is like in Quetena, Polques, Huayllajara, Villamar, and Villa Candelaria.' }, 'terms-and-conditions': { title: 'Terms and conditions', desc: 'Booking, payment, and cancellation terms of La Torre Tours.' }, 'privacy-policy': { title: 'Privacy policy', desc: 'What personal information La Torre Tours receives, what we use it for, and how to ask us to delete it.' } },
-    contact: { title: 'Contact', desc: 'Write to La Torre Tours in Tupiza, Bolivia: WhatsApp, email, office hours, and address.', lead: 'We answer by WhatsApp and email.', email: 'Email', whatsapp: 'WhatsApp', hours: 'Office hours', hoursText: 'Every day, 8:00 am – 12:30 pm and 2:00 pm – 7:30 pm', address: 'Address', mapTitle: 'La Torre Tours on Google Maps' },
+    info: { 'how-to-arrive-tupiza': { title: 'How to get to Tupiza', desc: 'Buses, shared minivans, and private cars to Tupiza from La Paz, Uyuni, Villazón, Potosí, Sucre, and Tarija.' }, 'bassic-accommodation': { title: 'Basic accommodation on the route', desc: 'What the basic accommodation is like in Quetena, Polques, Huayllajara, Villamar, and Villa Candelaria.' }, 'terms-and-conditions': { title: 'Terms and conditions', desc: 'Booking, payment, and cancellation terms of Torre Tours.' }, 'privacy-policy': { title: 'Privacy policy', desc: 'What personal information Torre Tours receives, what we use it for, and how to ask us to delete it.' } },
+    contact: { title: 'Contact', desc: 'Write to Torre Tours in Tupiza, Bolivia: WhatsApp, email, office hours, and address.', lead: 'We answer by WhatsApp and email.', email: 'Email', whatsapp: 'WhatsApp', hours: 'Office hours', hoursText: 'Every day, 8:00 am – 12:30 pm and 2:00 pm – 7:30 pm', address: 'Address', mapTitle: 'Torre Tours on Google Maps' },
     // faq: las preguntas de la landing del tour de 4 días. Cada una: q (pregunta), a (respuesta), list (puntos bajo la
     // respuesta), after (frase de cierre) y link (página a la que enlaza: los términos). Solo q y a son obligatorios.
     // La de cancelación no repite la de la landing ("hasta 48 horas antes", texto vetado): dice lo mismo que los términos del sitio
@@ -271,7 +271,7 @@ export default {
         list: [
           {
             key: 'boutique', name: 'Hotel Boutique La Torre', kind: 'Hotel boutique', stars: 4, price: 90, room: 'Suite doble o matrimonial',
-            deal: { big: '40% de descuento', text: 'para clientes de La Torre Tours', ask: 'Solicítalo por WhatsApp', wa: '¡Hola! Voy a hacer un tour con La Torre Tours y quisiera el 40% de descuento en el Hotel Boutique La Torre.' },
+            deal: { big: '40% de descuento', text: 'para clientes de Torre Tours', ask: 'Solicítalo por WhatsApp', wa: '¡Hola! Voy a hacer un tour con Torre Tours y quisiera el 40% de descuento en el Hotel Boutique La Torre.' },
             text: 'Veinticuatro habitaciones temáticas, cada una un homenaje a un paisaje de los Andes bolivianos: la Laguna Colorada, la Laguna Verde, la Laguna Amarilla, el Salar de Uyuni y la propia Tupiza, con una suite que lleva el nombre de Butch Cassidy.',
             facts: [
               '7 Master Suites (42–54 m²) con tina de hidromasaje',
@@ -297,14 +297,14 @@ export default {
               'Recepción abierta las 24 horas',
               'A 300 m de la plaza principal, a 400 m de la terminal de buses y a 450 m de la estación de trenes',
             ],
-            address: 'Avenida Chichas 220, Tupiza',
+            address: 'Av. Regimiento Chichas 220, Tupiza',
             photos: [['hostal_sala', 'Sala de estar'], ['hostal_habitacion', 'Habitación doble'], ['hostal_comedor', 'Comedor'], ['hostal_terraza', 'Terraza'], ['hostal_habitacion_2', 'Habitación doble']],
           },
         ],
       },
     },
-    info: { 'how-to-arrive-tupiza': { title: 'Cómo llegar a Tupiza', desc: 'Buses, minivans compartidas y vehículos privados a Tupiza desde La Paz, Uyuni, Villazón, Potosí, Sucre y Tarija.' }, 'bassic-accommodation': { title: 'Hospedaje básico en la ruta', desc: 'Cómo es el hospedaje básico en Quetena, Polques, Huayllajara, Villamar y Villa Candelaria.' }, 'terms-and-conditions': { title: 'Términos y condiciones', desc: 'Condiciones de reserva, pago y cancelación de La Torre Tours.' }, 'privacy-policy': { title: 'Política de privacidad', desc: 'Qué información personal recibe La Torre Tours, para qué la usamos y cómo pedirnos que la borremos.' } },
-    contact: { title: 'Contacto', desc: 'Escribe a La Torre Tours en Tupiza, Bolivia: WhatsApp, correo, horario de atención y dirección.', lead: 'Respondemos por WhatsApp y correo.', email: 'Correo', whatsapp: 'WhatsApp', hours: 'Horario de atención', hoursText: 'Todos los días, de 8:00 am a 12:30 pm y de 2:00 pm a 7:30 pm', address: 'Dirección', mapTitle: 'La Torre Tours en Google Maps' },
+    info: { 'how-to-arrive-tupiza': { title: 'Cómo llegar a Tupiza', desc: 'Buses, minivans compartidas y vehículos privados a Tupiza desde La Paz, Uyuni, Villazón, Potosí, Sucre y Tarija.' }, 'bassic-accommodation': { title: 'Hospedaje básico en la ruta', desc: 'Cómo es el hospedaje básico en Quetena, Polques, Huayllajara, Villamar y Villa Candelaria.' }, 'terms-and-conditions': { title: 'Términos y condiciones', desc: 'Condiciones de reserva, pago y cancelación de Torre Tours.' }, 'privacy-policy': { title: 'Política de privacidad', desc: 'Qué información personal recibe Torre Tours, para qué la usamos y cómo pedirnos que la borremos.' } },
+    contact: { title: 'Contacto', desc: 'Escribe a Torre Tours en Tupiza, Bolivia: WhatsApp, correo, horario de atención y dirección.', lead: 'Respondemos por WhatsApp y correo.', email: 'Correo', whatsapp: 'WhatsApp', hours: 'Horario de atención', hoursText: 'Todos los días, de 8:00 am a 12:30 pm y de 2:00 pm a 7:30 pm', address: 'Dirección', mapTitle: 'Torre Tours en Google Maps' },
     plan: {
       title: 'Preguntas frecuentes', desc: 'Respuestas a las preguntas más frecuentes sobre nuestros tours: altura, clima, electricidad, cancelaciones, seguro de viaje, niños, vehículos y dietas especiales.', lead: 'Lo que conviene saber antes del tour.', bringNote: 'Para el tour de 4 días de Tupiza a Uyuni.',
       faq: [
@@ -427,7 +427,7 @@ export default {
         list: [
           {
             key: 'boutique', name: 'Hotel Boutique La Torre', kind: 'Hotel boutique', stars: 4, price: 90, room: 'Suíte dupla ou de casal',
-            deal: { big: '40% de desconto', text: 'para clientes da La Torre Tours', ask: 'Peça pelo WhatsApp', wa: 'Olá! Vou fazer um tour com a La Torre Tours e gostaria do desconto de 40% no Hotel Boutique La Torre.' },
+            deal: { big: '40% de desconto', text: 'para clientes da Torre Tours', ask: 'Peça pelo WhatsApp', wa: 'Olá! Vou fazer um tour com a Torre Tours e gostaria do desconto de 40% no Hotel Boutique La Torre.' },
             text: 'Vinte e quatro quartos temáticos, cada um uma homenagem a uma paisagem dos Andes bolivianos: a Laguna Colorada, a Laguna Verde, a Laguna Amarilla, o Salar de Uyuni e a própria Tupiza, com uma suíte que leva o nome de Butch Cassidy.',
             facts: [
               '7 Master Suites (42–54 m²) com banheira de hidromassagem',
@@ -453,14 +453,14 @@ export default {
               'Recepção aberta 24 horas',
               'A 300 m da praça principal, a 400 m do terminal de ônibus e a 450 m da estação de trem',
             ],
-            address: 'Avenida Chichas 220, Tupiza',
+            address: 'Av. Regimiento Chichas 220, Tupiza',
             photos: [['hostal_sala', 'Sala de estar'], ['hostal_habitacion', 'Quarto duplo'], ['hostal_comedor', 'Sala do café da manhã'], ['hostal_terraza', 'Terraço'], ['hostal_habitacion_2', 'Quarto duplo']],
           },
         ],
       },
     },
-    info: { 'how-to-arrive-tupiza': { title: 'Como chegar a Tupiza', desc: 'Ônibus, vans compartilhadas e carros privativos para Tupiza saindo de La Paz, Uyuni, Villazón, Potosí, Sucre e Tarija.' }, 'bassic-accommodation': { title: 'Hospedagem básica no roteiro', desc: 'Como é a hospedagem básica em Quetena, Polques, Huayllajara, Villamar e Villa Candelaria.' }, 'terms-and-conditions': { title: 'Termos e condições', desc: 'Condições de reserva, pagamento e cancelamento da La Torre Tours.' }, 'privacy-policy': { title: 'Política de privacidade', desc: 'Quais informações pessoais a La Torre Tours recebe, para que as usamos e como pedir que sejam apagadas.' } },
-    contact: { title: 'Contato', desc: 'Escreva para a La Torre Tours em Tupiza, Bolívia: WhatsApp, e-mail, horário de atendimento e endereço.', lead: 'Respondemos por WhatsApp e e-mail.', email: 'E-mail', whatsapp: 'WhatsApp', hours: 'Horário de atendimento', hoursText: 'Todos os dias, das 8h às 12h30 e das 14h às 19h30', address: 'Endereço', mapTitle: 'La Torre Tours no Google Maps' },
+    info: { 'how-to-arrive-tupiza': { title: 'Como chegar a Tupiza', desc: 'Ônibus, vans compartilhadas e carros privativos para Tupiza saindo de La Paz, Uyuni, Villazón, Potosí, Sucre e Tarija.' }, 'bassic-accommodation': { title: 'Hospedagem básica no roteiro', desc: 'Como é a hospedagem básica em Quetena, Polques, Huayllajara, Villamar e Villa Candelaria.' }, 'terms-and-conditions': { title: 'Termos e condições', desc: 'Condições de reserva, pagamento e cancelamento da Torre Tours.' }, 'privacy-policy': { title: 'Política de privacidade', desc: 'Quais informações pessoais a Torre Tours recebe, para que as usamos e como pedir que sejam apagadas.' } },
+    contact: { title: 'Contato', desc: 'Escreva para a Torre Tours em Tupiza, Bolívia: WhatsApp, e-mail, horário de atendimento e endereço.', lead: 'Respondemos por WhatsApp e e-mail.', email: 'E-mail', whatsapp: 'WhatsApp', hours: 'Horário de atendimento', hoursText: 'Todos os dias, das 8h às 12h30 e das 14h às 19h30', address: 'Endereço', mapTitle: 'Torre Tours no Google Maps' },
     plan: {
       title: 'Perguntas frequentes', desc: 'Respostas às perguntas mais frequentes sobre os nossos tours: altitude, clima, eletricidade, cancelamentos, seguro viagem, crianças, veículos e dietas especiais.', lead: 'O que vale saber antes do tour.', bringNote: 'Para o tour de 4 dias de Tupiza a Uyuni.',
       faq: [
@@ -583,7 +583,7 @@ export default {
         list: [
           {
             key: 'boutique', name: 'Hotel Boutique La Torre', kind: 'Hôtel-boutique', stars: 4, price: 90, room: 'Suite twin ou double',
-            deal: { big: '40 % de réduction', text: 'pour les clients de La Torre Tours', ask: 'Demandez-la sur WhatsApp', wa: 'Bonjour ! Je fais un circuit avec La Torre Tours et je souhaite bénéficier de la réduction de 40 % à l’Hotel Boutique La Torre.' },
+            deal: { big: '40 % de réduction', text: 'pour les clients de Torre Tours', ask: 'Demandez-la sur WhatsApp', wa: 'Bonjour ! Je fais un circuit avec Torre Tours et je souhaite bénéficier de la réduction de 40 % à l’Hotel Boutique La Torre.' },
             text: 'Vingt-quatre chambres à thème, chacune en hommage à un paysage des Andes boliviennes : la Laguna Colorada, la Laguna Verde, la Laguna Amarilla, le Salar d’Uyuni et Tupiza elle-même, avec une suite qui porte le nom de Butch Cassidy.',
             facts: [
               '7 Master Suites (42–54 m²) avec baignoire balnéo',
@@ -609,14 +609,14 @@ export default {
               'Réception ouverte 24 h/24',
               'À 300 m de la place principale, à 400 m de la gare routière et à 450 m de la gare ferroviaire',
             ],
-            address: 'Avenida Chichas 220, Tupiza',
+            address: 'Av. Regimiento Chichas 220, Tupiza',
             photos: [['hostal_sala', 'Salon'], ['hostal_habitacion', 'Chambre twin'], ['hostal_comedor', 'Salle du petit-déjeuner'], ['hostal_terraza', 'Terrasse'], ['hostal_habitacion_2', 'Chambre twin']],
           },
         ],
       },
     },
-    info: { 'how-to-arrive-tupiza': { title: 'Comment se rendre à Tupiza', desc: 'Bus, minibus collectifs et voitures privées pour Tupiza depuis La Paz, Uyuni, Villazón, Potosí, Sucre et Tarija.' }, 'bassic-accommodation': { title: 'Hébergement basique sur l’itinéraire', desc: 'À quoi ressemble l’hébergement basique à Quetena, Polques, Huayllajara, Villamar et Villa Candelaria.' }, 'terms-and-conditions': { title: 'Conditions générales', desc: 'Conditions de réservation, de paiement et d’annulation de La Torre Tours.' }, 'privacy-policy': { title: 'Politique de confidentialité', desc: 'Quelles informations personnelles La Torre Tours reçoit, à quoi elles nous servent et comment nous demander de les supprimer.' } },
-    contact: { title: 'Contact', desc: 'Écrivez à La Torre Tours à Tupiza, en Bolivie : WhatsApp, e-mail, horaires d’ouverture et adresse.', lead: 'Nous répondons par WhatsApp et par e-mail.', email: 'E-mail', whatsapp: 'WhatsApp', hours: 'Horaires d’ouverture', hoursText: 'Tous les jours, de 8 h à 12 h 30 et de 14 h à 19 h 30', address: 'Adresse', mapTitle: 'La Torre Tours sur Google Maps' },
+    info: { 'how-to-arrive-tupiza': { title: 'Comment se rendre à Tupiza', desc: 'Bus, minibus collectifs et voitures privées pour Tupiza depuis La Paz, Uyuni, Villazón, Potosí, Sucre et Tarija.' }, 'bassic-accommodation': { title: 'Hébergement basique sur l’itinéraire', desc: 'À quoi ressemble l’hébergement basique à Quetena, Polques, Huayllajara, Villamar et Villa Candelaria.' }, 'terms-and-conditions': { title: 'Conditions générales', desc: 'Conditions de réservation, de paiement et d’annulation de Torre Tours.' }, 'privacy-policy': { title: 'Politique de confidentialité', desc: 'Quelles informations personnelles Torre Tours reçoit, à quoi elles nous servent et comment nous demander de les supprimer.' } },
+    contact: { title: 'Contact', desc: 'Écrivez à Torre Tours à Tupiza, en Bolivie : WhatsApp, e-mail, horaires d’ouverture et adresse.', lead: 'Nous répondons par WhatsApp et par e-mail.', email: 'E-mail', whatsapp: 'WhatsApp', hours: 'Horaires d’ouverture', hoursText: 'Tous les jours, de 8 h à 12 h 30 et de 14 h à 19 h 30', address: 'Adresse', mapTitle: 'Torre Tours sur Google Maps' },
     plan: {
       title: 'Questions fréquentes', desc: 'Les réponses aux questions les plus fréquentes sur nos circuits : altitude, météo, électricité, annulations, assurance voyage, enfants, véhicules et régimes particuliers.', lead: 'Ce qu’il faut savoir avant le circuit.', bringNote: 'Pour le circuit de 4 jours de Tupiza à Uyuni.',
       faq: [
@@ -739,7 +739,7 @@ export default {
         list: [
           {
             key: 'boutique', name: 'Hotel Boutique La Torre', kind: 'Boutique hotel', stars: 4, price: 90, room: 'Suite doppia o matrimoniale',
-            deal: { big: '40% di sconto', text: 'per i clienti di La Torre Tours', ask: 'Richiedetelo su WhatsApp', wa: 'Ciao! Faccio un tour con La Torre Tours e vorrei lo sconto del 40% all’Hotel Boutique La Torre.' },
+            deal: { big: '40% di sconto', text: 'per i clienti di Torre Tours', ask: 'Richiedetelo su WhatsApp', wa: 'Ciao! Faccio un tour con Torre Tours e vorrei lo sconto del 40% all’Hotel Boutique La Torre.' },
             text: 'Ventiquattro camere a tema, ognuna un omaggio a un paesaggio delle Ande boliviane: la Laguna Colorada, la Laguna Verde, la Laguna Amarilla, il Salar de Uyuni e la stessa Tupiza, con una suite intitolata a Butch Cassidy.',
             facts: [
               '7 Master Suite (42–54 m²) con vasca idromassaggio',
@@ -765,14 +765,14 @@ export default {
               'Reception aperta 24 ore su 24',
               'A 300 m dalla piazza principale, a 400 m dal terminal degli autobus e a 450 m dalla stazione ferroviaria',
             ],
-            address: 'Avenida Chichas 220, Tupiza',
+            address: 'Av. Regimiento Chichas 220, Tupiza',
             photos: [['hostal_sala', 'Salotto'], ['hostal_habitacion', 'Camera doppia'], ['hostal_comedor', 'Sala colazioni'], ['hostal_terraza', 'Terrazza'], ['hostal_habitacion_2', 'Camera doppia']],
           },
         ],
       },
     },
-    info: { 'how-to-arrive-tupiza': { title: 'Come arrivare a Tupiza', desc: 'Autobus, minibus collettivi e auto private per Tupiza da La Paz, Uyuni, Villazón, Potosí, Sucre e Tarija.' }, 'bassic-accommodation': { title: 'Alloggi semplici lungo il percorso', desc: 'Come sono gli alloggi semplici a Quetena, Polques, Huayllajara, Villamar e Villa Candelaria.' }, 'terms-and-conditions': { title: 'Termini e condizioni', desc: 'Condizioni di prenotazione, pagamento e cancellazione di La Torre Tours.' }, 'privacy-policy': { title: 'Informativa sulla privacy', desc: 'Quali dati personali riceve La Torre Tours, per cosa li usiamo e come chiederci di cancellarli.' } },
-    contact: { title: 'Contatti', desc: 'Scrivete a La Torre Tours a Tupiza, Bolivia: WhatsApp, e-mail, orari di apertura e indirizzo.', lead: 'Rispondiamo via WhatsApp e via e-mail.', email: 'E-mail', whatsapp: 'WhatsApp', hours: 'Orari di apertura', hoursText: 'Tutti i giorni, dalle 8:00 alle 12:30 e dalle 14:00 alle 19:30', address: 'Indirizzo', mapTitle: 'La Torre Tours su Google Maps' },
+    info: { 'how-to-arrive-tupiza': { title: 'Come arrivare a Tupiza', desc: 'Autobus, minibus collettivi e auto private per Tupiza da La Paz, Uyuni, Villazón, Potosí, Sucre e Tarija.' }, 'bassic-accommodation': { title: 'Alloggi semplici lungo il percorso', desc: 'Come sono gli alloggi semplici a Quetena, Polques, Huayllajara, Villamar e Villa Candelaria.' }, 'terms-and-conditions': { title: 'Termini e condizioni', desc: 'Condizioni di prenotazione, pagamento e cancellazione di Torre Tours.' }, 'privacy-policy': { title: 'Informativa sulla privacy', desc: 'Quali dati personali riceve Torre Tours, per cosa li usiamo e come chiederci di cancellarli.' } },
+    contact: { title: 'Contatti', desc: 'Scrivete a Torre Tours a Tupiza, Bolivia: WhatsApp, e-mail, orari di apertura e indirizzo.', lead: 'Rispondiamo via WhatsApp e via e-mail.', email: 'E-mail', whatsapp: 'WhatsApp', hours: 'Orari di apertura', hoursText: 'Tutti i giorni, dalle 8:00 alle 12:30 e dalle 14:00 alle 19:30', address: 'Indirizzo', mapTitle: 'Torre Tours su Google Maps' },
     plan: {
       title: 'Domande frequenti', desc: 'Le risposte alle domande più frequenti sui nostri tour: altitudine, clima, elettricità, cancellazioni, assicurazione di viaggio, bambini, veicoli e diete speciali.', lead: 'Quello che conviene sapere prima del tour.', bringNote: 'Per il tour di 4 giorni da Tupiza a Uyuni.',
       faq: [

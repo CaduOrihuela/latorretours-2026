@@ -58,7 +58,10 @@
           "html": "<strong>By shared minivan:</strong> Go to the <em>terminal antigua</em> (old bus terminal) in Uyuni, where you can take a shared minivan, known in Bolivia as a “rapidito,” for 7 to 9 people. They leave about every 1 to 2 hours, as soon as the group is complete. The trip takes about 3 hours and costs about USD 20 per person."
         },
         {
-          "html": "<strong>With La Torre Tours:</strong> Sometimes, when one of our tours ends that day, we can pick you up at the bus station in Uyuni at 2:00 pm and drive you to Tupiza (arriving between 5:00 and 6:00 pm). This transfer costs USD 15."
+          "html": "<strong>With Torre Tours:</strong> Sometimes, when one of our tours ends that day, we can pick you up at the bus station in Uyuni at 2:00 pm and drive you to Tupiza (arriving between 5:00 and 6:00 pm). This transfer costs USD 15."
+        },
+        {
+          "html": "<strong>By private car:</strong> We can pick you up with a private transfer. It costs USD 190 for the car, for 1 to 5 people."
         }
       ]
     },
@@ -87,7 +90,7 @@
       "type": "icon-list",
       "items": [
         {
-          "html": "<strong>By bus:</strong> There are daily buses at 8:00 am, 12:00 pm, and 8:00 pm. The trip takes 5 hours. We recommend Expreso Tupiza. A ticket costs about USD 10. You can book at <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a>, on the company’s website, or at the bus terminal."
+          "html": "<strong>By bus:</strong> There are daily buses at 8:00 am, 12:00 pm, and 8:00 pm. The trip takes 5 hours. We recommend Expreso Tupiza. A ticket costs about USD 10. You can book at <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a> or at the bus terminal."
         },
         {
           "html": "<strong>By shared minivan:</strong> Go to the <em>terminal antigua</em> (old bus terminal) in Potosí, where you can take a shared minivan (“rapidito”) for 7 to 9 people. They leave about every 1 to 2 hours, as soon as the group is complete. The price is about USD 12–15 per person."

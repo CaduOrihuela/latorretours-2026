@@ -69,7 +69,7 @@ export default {
   },
   // Licancabur: mismo día 1 y mismo día final que el tour de 4 días; el día 3 sale hacia el volcán a las 3:00 (texto).
   // Noches (dueño, 2026-12-03): Quetena, Cabañas (muy cerca del volcán), Polques y Candelaria; el día 4 sale de Polques
-  // por los géiseres Sol de Mañana. Altura máxima del día 3: la cumbre, con el número que da el texto (5.868 m); día 4: los
+  // por los géiseres Sol de Mañana. Altura máxima del día 3: la cumbre, 5.916 m (la cifra que aprobó el dueño el 2026-12-13; antes 5.868); día 4: los
   // géiseres (5.000 m, como en los demás tours). Día 2: el texto no la da; según el modelo de elevación SRTM, el camino de
   // Polques a Laguna Verde sube a unos 4.725 m pasando el Desierto Dalí (redondeado, 4.700).
   'salar-de-uyuni__5-days-tupiza-uyuni-licancabur': {
@@ -78,21 +78,23 @@ export default {
     days: [
       { start: { en: '7:30 am', x: '07:30' } },
       { altitude: 4700 },
-      { start: { en: '3:00 am', x: '03:00' }, altitude: 5868 },
+      { start: { en: '3:00 am', x: '03:00' }, altitude: 5916 },
       { altitude: 5000 },
       { arrive: 'Uyuni', arriveTime: { en: '1:00 pm – 2:00 pm', x: '13:00 – 14:00' } },
     ],
   },
   // Tunupa: mismo día 1 que el tour de 4 días. Desde el 2026-12-07 (dueño) el día 4 es el salar, con noche en Coquesa, y el día 5
-  // la subida al volcán y el cruce a Uyuni. FALTA la hora de llegada a Uyuni (ya no es de 13:00 a 14:00) y la de salida del
-  // día 4: por eso la ficha dice solo "Ends in Uyuni". Cuando el dueño las dé, van en arriveTime (aquí y en el día 5) y en start.
+  // la subida al volcán y el cruce a Uyuni. Dueño, 2026-12-13: el día 4 sale temprano a ver el amanecer (no dio la hora: sin start);
+  // el día 5 cruza el salar por el primer hotel de sal (museo) y las banderas, pasa por Colchani y el Cementerio de Trenes y llega a
+  // Uyuni "alrededor de las 3-4pm".
   'salar-de-uyuni__5-days-tupiza-uyuni-tunupa': {
     meetTime: { en: '7:30 am', x: '07:30' },
+    arriveTime: { en: '3:00 pm – 4:00 pm', x: '15:00 – 16:00' },
     days: [
       { start: { en: '7:30 am', x: '07:30' } },
       {}, {},
       {},
-      { arrive: 'Uyuni' },
+      { arrive: 'Uyuni', arriveTime: { en: '3:00 pm – 4:00 pm', x: '15:00 – 16:00' } },
     ],
   },
   // San Pedro de Atacama: mismo día 1 y mismo día final que el tour de 4 días; horas de los días 3 y 4 según el texto.
@@ -290,9 +292,9 @@ export default {
     meetTime: { en: '8:30 am', x: '08:30' },
     arriveTime: { en: '5:00 – 6:00 pm', x: '17:00 – 18:00' },
     days: [
-      // Alturas máximas, del modelo de elevación SRTM sobre la ruta del mapa: día 1, unos 4.100 m en el mirador del Tunupa (el resto
-      // del día no pasa de 4.034 m); día 2, 4.346 m entre el río Lauca y Sajama; día 3, el mirador Huallaqueri (4.410 m, del texto).
-      { start: { en: '8:30 am', x: '08:30' }, altitude: 4100, night: 'Chipaya' },
+      // Alturas máximas: día 1, el primer mirador del Tunupa, 4.200 m, la altura que le da la ficha del Tunupa (el dueño, 2026-12-13: el
+      // mirador de las momias es "su primer mirador"; el resto del día no pasa de 4.034 m según el modelo de elevación SRTM); día 2, 4.346 m entre el río Lauca y Sajama; día 3, el mirador Huallaqueri (4.410 m, del texto).
+      { start: { en: '8:30 am', x: '08:30' }, altitude: 4200, night: 'Chipaya' },
       // Noche 2: Comfort en el hostal del pueblo de Sajama; Deluxe en el Ecolodge Tomarapi (dueño, 2026-12-04 y 2026-12-09).
       { altitude: 4350, night: 'Sajama / Tomarapi' },
       { altitude: 4410, arrive: 'La Paz', arriveTime: { en: '5:00 – 6:00 pm', x: '17:00 – 18:00' } },

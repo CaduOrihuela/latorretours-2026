@@ -58,7 +58,10 @@
           "html": "<strong>En minibus collectif :</strong> rendez-vous à la <em>terminal antigua</em> (ancienne gare routière) d’Uyuni, où vous pourrez prendre un minibus collectif (appelé « rapidito » en Bolivie) de 7 à 9 places. Ils partent environ toutes les 1 à 2 heures, dès que le groupe est complet. Le trajet dure environ 3 heures et coûte environ USD 20 par personne."
         },
         {
-          "html": "<strong>Avec La Torre Tours :</strong> parfois, lorsqu’un de nos circuits se termine ce jour-là, nous pouvons venir vous chercher à 14 h à la gare routière d’Uyuni et vous conduire à Tupiza (arrivée entre 17 h et 18 h). Ce transfert coûte USD 15."
+          "html": "<strong>Avec Torre Tours :</strong> parfois, lorsqu’un de nos circuits se termine ce jour-là, nous pouvons venir vous chercher à 14 h à la gare routière d’Uyuni et vous conduire à Tupiza (arrivée entre 17 h et 18 h). Ce transfert coûte USD 15."
+        },
+        {
+          "html": "<strong>En voiture privée :</strong> nous pouvons venir vous chercher en transfert privé. Le tarif est de USD 190 par véhicule, pour 1 à 5 personnes."
         }
       ]
     },
@@ -87,7 +90,7 @@
       "type": "icon-list",
       "items": [
         {
-          "html": "<strong>En bus :</strong> des bus circulent tous les jours à 8 h, 12 h et 20 h. Le trajet dure 5 heures. Nous vous recommandons Expreso Tupiza. Le billet coûte environ USD 10. Vous pouvez réserver sur <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a>, sur le site de la compagnie ou à la gare routière."
+          "html": "<strong>En bus :</strong> des bus circulent tous les jours à 8 h, 12 h et 20 h. Le trajet dure 5 heures. Nous vous recommandons Expreso Tupiza. Le billet coûte environ USD 10. Vous pouvez réserver sur <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a> ou à la gare routière."
         },
         {
           "html": "<strong>En minibus collectif :</strong> rendez-vous à la <em>terminal antigua</em> (ancienne gare routière) de Potosí, où vous pourrez prendre un minibus collectif (« rapidito ») de 7 à 9 places. Ils partent environ toutes les 1 à 2 heures, dès que le groupe est complet. Comptez environ USD 12–15 par personne."

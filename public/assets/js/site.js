@@ -1,4 +1,4 @@
-// La Torre Tours — comportamiento del sitio. Sin dependencias.
+// Torre Tours — comportamiento del sitio. Sin dependencias.
 (() => {
   const wide = window.matchMedia('(min-width: 1100px)');
 

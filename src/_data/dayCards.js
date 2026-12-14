@@ -86,16 +86,16 @@ export default {
       'Subida ao cume do vulcão Uturuncu, tarde em Quetena',
       'Ascension du volcan Uturuncu, après-midi à Quetena',
       'Salita in vetta al vulcano Uturuncu, pomeriggio a Quetena'],
-    'Salar de Uyuni, Incahuasi Island, Ojos de Agua, salt flat sunset': [
-      'Salar de Uyuni, Isla Incahuasi, Ojos de Agua, atardecer en el salar',
-      'Salar de Uyuni, Isla Incahuasi, Ojos de Agua, pôr do sol no salar',
-      'Salar d’Uyuni, île Incahuasi, Ojos de Agua, coucher de soleil sur le salar',
-      'Salar de Uyuni, isola Incahuasi, Ojos de Agua, tramonto sul salar'],
-    'Tunupa Volcano viewpoint, trek up the volcano, crossing the salt flat to Uyuni': [
-      'Mirador del volcán Tunupa, ascenso al volcán, cruce del salar hasta Uyuni',
-      'Mirante do vulcão Tunupa, subida ao vulcão, travessia do salar até Uyuni',
-      'Belvédère du Tunupa, ascension du volcan, traversée du salar jusqu’à Uyuni',
-      'Belvedere del vulcano Tunupa, salita al vulcano, traversata del salar fino a Uyuni'],
+    'Sunrise on the Salar, Incahuasi Island, Ojos de Agua, salt flat sunset': [
+      'Amanecer en el salar, Isla Incahuasi, Ojos de Agua, atardecer en el salar',
+      'Nascer do sol no salar, Isla Incahuasi, Ojos de Agua, pôr do sol no salar',
+      'Lever du soleil sur le salar, île Incahuasi, Ojos de Agua, coucher de soleil sur le salar',
+      'Alba sul salar, isola Incahuasi, Ojos de Agua, tramonto sul salar'],
+    'Tunupa Volcano viewpoint, trek up the volcano, salt flat crossing, Train Cemetery': [
+      'Mirador del volcán Tunupa, ascenso al volcán, cruce del salar, Cementerio de Trenes',
+      'Mirante do vulcão Tunupa, subida ao vulcão, travessia do salar, Cementerio de Trenes',
+      'Belvédère du Tunupa, ascension du volcan, traversée du salar, Cementerio de Trenes',
+      'Belvedere del vulcano Tunupa, salita al vulcano, traversata del salar, Cementerio de Trenes'],
     'Early drive to Coquesa, Tunupa Volcano viewpoint, trek up the volcano, salt flat sunset': [
       'Viaje temprano a Coquesa, mirador del volcán Tunupa, ascenso al volcán, atardecer en el salar',
       'Viagem cedo a Coquesa, mirante do vulcão Tunupa, subida ao vulcão, pôr do sol no salar',

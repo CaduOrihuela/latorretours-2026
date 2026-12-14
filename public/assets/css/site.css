@@ -1,4 +1,4 @@
-/* La Torre Tours — estilos del sitio.
+/* Torre Tours — estilos del sitio.
    Móvil primero: lo que está fuera de una media query es para teléfono (360–430 px).
    Las ampliaciones para pantallas anchas van al final de cada bloque con min-width. */
 
@@ -467,7 +467,7 @@ img[src$="/la_paz-444.jpg"] { object-position: 50% 12%; } /* el Illimani */
 .stay-price { position: absolute; z-index: 1; top: 10px; left: 10px; margin: 0; padding: 8px 13px 9px; border-radius: 12px; background: var(--dark); color: #fff; line-height: 1.25; box-shadow: 0 3px 12px rgba(20, 40, 50, .3); pointer-events: none; }
 .stay-price strong { display: block; font: 800 1.05rem/1.25 var(--head); }
 .stay-price small { display: block; font-size: .8rem; color: rgba(255, 255, 255, .88); }
-/* Descuento para clientes de La Torre Tours: recuadro en ámbar, el color de la marca que más resalta sobre la tarjeta blanca (pedido
+/* Descuento para clientes de Torre Tours: recuadro en ámbar, el color de la marca que más resalta sobre la tarjeta blanca (pedido
    del dueño, 2026-12-10). Todo el recuadro abre WhatsApp con el pedido escrito. */
 .stay-deal { display: flex; flex-direction: column; gap: 3px; margin: 0 0 16px; padding: 12px 16px; border-radius: 12px; background: var(--star); color: var(--dark); text-decoration: none; }
 .stay-deal strong { flex: none; font: 800 1.5rem/1.1 var(--head); }

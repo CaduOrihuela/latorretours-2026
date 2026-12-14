@@ -1,6 +1,7 @@
 // Datos fijos de la empresa. Lo que cambia con frecuencia (precios) vive en la hoja de cálculo.
 export default {
-  name: 'La Torre Tours',
+  // El nombre comercial es "Torre Tours", sin "La", como en el logo (dueño, 2026-12-05 para el pie y 2026-12-13 para todo el sitio).
+  name: 'Torre Tours',
   origin: 'https://latorretours-tupiza.com',
   since: 2004,
   sinceMonth: 5, // mayo: con esto se calculan los años que lleva operando
@@ -12,7 +13,7 @@ export default {
   facebook: 'https://www.facebook.com/latorretours',
   facebookLabel: '@latorretours',
   // Redes del pie de página y de la página de contacto. Las que estén vacías no se muestran.
-  // TikTok: la cuenta @torretours ("Tour operator in Bolivia"), encontrada el 2-12-2026 con el mismo nombre que la de Instagram.
+  // TikTok: la cuenta @torretours ("Tour operator in Bolivia"), encontrada el 2-12-2026 con el mismo nombre que la de Instagram; el dueño confirmó el 2026-12-13 que es suya.
   tiktok: 'https://www.tiktok.com/@torretours',
   tiktokLabel: '@torretours',
   youtube: '',

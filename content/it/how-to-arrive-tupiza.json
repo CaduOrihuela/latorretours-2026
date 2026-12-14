@@ -58,7 +58,10 @@
           "html": "<strong>In minibus collettivo:</strong> andate alla <em>terminal antigua</em> (vecchia autostazione) di Uyuni, dove potete prendere un minibus collettivo (in Bolivia chiamato “rapidito”) da 7-9 posti. Partono ogni 1-2 ore circa, non appena il gruppo è completo. Il viaggio dura circa 3 ore e costa circa USD 20 a persona."
         },
         {
-          "html": "<strong>Con La Torre Tours:</strong> a volte, quando abbiamo un tour che termina quel giorno, possiamo venire a prendervi alle 14:00 alla stazione degli autobus di Uyuni e portarvi a Tupiza (arrivo tra le 17:00 e le 18:00). Questo trasferimento costa USD 15."
+          "html": "<strong>Con Torre Tours:</strong> a volte, quando abbiamo un tour che termina quel giorno, possiamo venire a prendervi alle 14:00 alla stazione degli autobus di Uyuni e portarvi a Tupiza (arrivo tra le 17:00 e le 18:00). Questo trasferimento costa USD 15."
+        },
+        {
+          "html": "<strong>In auto privata:</strong> possiamo venire a prendervi con un trasferimento privato. Il costo è di USD 190 ad auto, per 1-5 persone."
         }
       ]
     },
@@ -87,7 +90,7 @@
       "type": "icon-list",
       "items": [
         {
-          "html": "<strong>In autobus:</strong> partenze tutti i giorni alle 8:00, alle 12:00 e alle 20:00. Il viaggio dura 5 ore. Vi consigliamo Expreso Tupiza. Il biglietto costa circa USD 10. Potete prenotare su <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a>, sul sito della compagnia o alla stazione degli autobus."
+          "html": "<strong>In autobus:</strong> partenze tutti i giorni alle 8:00, alle 12:00 e alle 20:00. Il viaggio dura 5 ore. Vi consigliamo Expreso Tupiza. Il biglietto costa circa USD 10. Potete prenotare su <a href=\"https://www.ticketsbolivia.com/\" target=\"_blank\" rel=\"noopener\">ticketsbolivia.com</a> o alla stazione degli autobus."
         },
         {
           "html": "<strong>In minibus collettivo:</strong> andate alla <em>terminal antigua</em> (vecchia autostazione) di Potosí, dove potete prendere un minibus collettivo (“rapidito”) da 7-9 posti. Partono ogni 1-2 ore circa, non appena il gruppo è completo. Il prezzo è di circa USD 12–15 a persona."
