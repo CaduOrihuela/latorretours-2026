@@ -190,6 +190,9 @@ export default {
     },
     wa: { generic: 'Hi! I would like information about your tours.', tour: 'Hi! I am interested in the tour "{t}". Could you help me with more information?', label: 'Chat on WhatsApp' },
     foot: { tagline: 'Local tour operator in Tupiza, Bolivia, since 2004.', rights: 'All rights reserved' },
+    // Aviso de cookies (sale una vez, abajo) y página de "no encontrada".
+    cookies: { title: 'Cookies', text: 'We use cookies to count visits and measure our ads, only if you accept.', accept: 'Accept', reject: 'Reject', settings: 'Cookie settings' },
+    lost: { title: 'Page not found', text: 'The page you are looking for does not exist or has moved.' },
   },
 
   es: {
@@ -346,6 +349,9 @@ export default {
     },
     wa: { generic: '¡Hola! Quisiera información sobre sus tours.', tour: '¡Hola! Me interesa el tour "{t}". ¿Me pueden dar más información?', label: 'Escríbenos por WhatsApp' },
     foot: { tagline: 'Operadora local en Tupiza, Bolivia, desde 2004.', rights: 'Todos los derechos reservados' },
+    // Aviso de cookies (sale una vez, abajo) y página de "no encontrada".
+    cookies: { title: 'Cookies', text: 'Usamos cookies para contar las visitas y medir nuestros anuncios, solo si aceptas.', accept: 'Aceptar', reject: 'Rechazar', settings: 'Preferencias de cookies' },
+    lost: { title: 'Página no encontrada', text: 'La página que buscas no existe o cambió de dirección.' },
   },
 
   pt: {
@@ -502,6 +508,9 @@ export default {
     },
     wa: { generic: 'Olá! Gostaria de informações sobre os tours.', tour: 'Olá! Tenho interesse no tour "{t}". Podem me passar mais informações?', label: 'Fale pelo WhatsApp' },
     foot: { tagline: 'Operadora local em Tupiza, Bolívia, desde 2004.', rights: 'Todos os direitos reservados' },
+    // Aviso de cookies (sale una vez, abajo) y página de "no encontrada".
+    cookies: { title: 'Cookies', text: 'Usamos cookies para contar as visitas e medir nossos anúncios, somente se você aceitar.', accept: 'Aceitar', reject: 'Recusar', settings: 'Preferências de cookies' },
+    lost: { title: 'Página não encontrada', text: 'A página que você procura não existe ou mudou de endereço.' },
   },
 
   fr: {
@@ -658,6 +667,9 @@ export default {
     },
     wa: { generic: 'Bonjour ! Je souhaite des informations sur vos circuits.', tour: 'Bonjour ! Je suis intéressé(e) par le circuit « {t} ». Pouvez-vous me donner plus d’informations ?', label: 'Écrivez-nous sur WhatsApp' },
     foot: { tagline: 'Agence locale à Tupiza, en Bolivie, depuis 2004.', rights: 'Tous droits réservés' },
+    // Aviso de cookies (sale una vez, abajo) y página de "no encontrada".
+    cookies: { title: 'Cookies', text: 'Nous utilisons des cookies pour compter les visites et mesurer nos publicités, uniquement si vous acceptez.', accept: 'Accepter', reject: 'Refuser', settings: 'Gestion des cookies' },
+    lost: { title: 'Page introuvable', text: 'La page que vous cherchez n’existe pas ou a changé d’adresse.' },
   },
 
   it: {
@@ -814,5 +826,8 @@ export default {
     },
     wa: { generic: 'Ciao! Vorrei informazioni sui vostri tour.', tour: 'Ciao! Sono interessato/a al tour "{t}". Potete darmi più informazioni?', label: 'Scrivici su WhatsApp' },
     foot: { tagline: 'Tour operator locale a Tupiza, Bolivia, dal 2004.', rights: 'Tutti i diritti riservati' },
+    // Aviso de cookies (sale una vez, abajo) y página de "no encontrada".
+    cookies: { title: 'Cookie', text: 'Usiamo i cookie per contare le visite e misurare i nostri annunci, solo se accettate.', accept: 'Accetto', reject: 'Rifiuto', settings: 'Preferenze cookie' },
+    lost: { title: 'Pagina non trovata', text: 'La pagina che cercate non esiste o ha cambiato indirizzo.' },
   },
 };

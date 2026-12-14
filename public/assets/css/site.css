@@ -873,4 +873,27 @@ html:not(.js) .day-hint, .map-box.is-failed ~ .day-hint { display: none; }
   .k-tour:has(.bar.is-on) .wa-float { bottom: calc(var(--bar) + 14px); }
 }
 
+/* Aviso de cookies: una franja abajo en el teléfono y una tarjeta en la esquina inferior izquierda en pantallas anchas
+   (a la derecha está el botón de WhatsApp). Va por encima de la franja de reserva y del botón flotante hasta que el visitante
+   elige. Los dos botones tienen el mismo tamaño y peso: rechazar es tan fácil como aceptar. */
+.consent { position: fixed; left: 0; right: 0; bottom: 0; z-index: 60; display: flex; flex-direction: column; gap: 10px; padding: 14px 16px calc(14px + env(safe-area-inset-bottom)); background: var(--white); color: var(--text); border-top: 3px solid var(--teal); box-shadow: 0 -8px 28px rgba(20, 40, 50, .22); font-size: .92rem; line-height: 1.45; }
+.consent p { margin: 0; }
+.consent a { font-weight: 600; white-space: nowrap; }
+.consent-btns { display: flex; gap: 10px; }
+.consent-btns .btn { flex: 1; min-height: 44px; border: 2px solid var(--teal-dark); }
+.consent-yes { background: var(--teal-dark); color: #fff; }
+.consent-yes:hover { background: var(--dark); border-color: var(--dark); }
+.consent-no { background: var(--white); color: var(--teal-dark); }
+.consent-no:hover { background: var(--teal-soft); }
+@media (min-width: 760px) {
+  .consent { left: 16px; right: auto; bottom: 16px; width: 400px; padding: 16px 18px; border: 1px solid var(--line); border-top: 3px solid var(--teal); border-radius: var(--radius); }
+}
+@media print { .consent { display: none; } }
+
+/* Página de "no encontrada" */
+.lost { min-height: 52vh; display: grid; align-content: center; padding: 56px 16px 72px; text-align: center; }
+.lost p { color: var(--muted); max-width: 34em; margin-inline: auto; }
+.lost-links { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px 22px; margin-top: 22px; }
+.lost-links a:not(.btn) { font-weight: 600; }
+
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }

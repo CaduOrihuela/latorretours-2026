@@ -5,3 +5,5 @@ dist/
 migration/raw/
 dist-preview/
 .astro/
+dist-prod/
+paquete/

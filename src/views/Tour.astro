@@ -6,7 +6,7 @@ import PageHero from '../components/PageHero.astro';
 import Cards from '../components/Cards.astro';
 import Reviews from '../components/Reviews.astro';
 import InfoCards from '../components/InfoCards.astro';
-import { usd, wa, fill, capitalize, colon } from '../lib/helpers.js';
+import { usd, wa, fill, capitalize, colon, asset } from '../lib/helpers.js';
 import { icon } from '../lib/icons.js';
 
 const { p } = Astro.props;
@@ -294,4 +294,4 @@ const levelLabel = (g, pl) => (c.included.length && T.alsoIn
     </>
   )}
 </div>
-{tour.map ? <script is:inline src="/assets/js/route-map.js" defer></script> : null}
+{tour.map ? <script is:inline src={asset('/assets/js/route-map.js')} defer></script> : null}

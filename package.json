@@ -15,7 +15,9 @@
     "build": "ASTRO_TELEMETRY_DISABLED=1 astro build",
     "build:preview": "ASTRO_TELEMETRY_DISABLED=1 PATH_PREFIX=/latorretours-2026/sitio/ NOINDEX=1 OUT_DIR=dist-preview astro build",
     "dev": "ASTRO_TELEMETRY_DISABLED=1 astro dev --port 8080",
-    "check": "node scripts/check-site.mjs"
+    "check": "node scripts/check-site.mjs",
+    "test": "node --test scripts/tests/consent.test.mjs",
+    "package": "node scripts/package.mjs"
   },
   "devDependencies": {
     "@fortawesome/fontawesome-free": "^6.7.2",

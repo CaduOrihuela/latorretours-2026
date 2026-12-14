@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import * as cheerio from 'cheerio';
-import { LANGS, PAGES } from './pages.mjs';
+import { LANGS, PAGES, NEW_PAGES } from './pages.mjs';
 import { yearsRunning } from './format.mjs';
 import site from '../src/_data/site.js';
 
@@ -61,17 +61,45 @@ for (const lang of LANGS) for (const page of PAGES) {
 // 2. Cada página, una por una.
 const files = await walk(DIST);
 const linkCache = new Map();
+const HOST = new URL(site.origin).hostname;
+const consentTexts = new Map();   // idioma -> los textos distintos del aviso de cookies que se encontraron
 for (const file of files) {
   const rel = file.slice(DIST.length).replace(/index\.html$/, '');
+  const is404 = rel === '/404.html';   // la página de "no encontrada": una sola, sin versiones por idioma
   const html = await readFile(file, 'utf8');
   const $ = cheerio.load(html);
   if ($('h1').length !== 1) errors.push(`${rel}: ${$('h1').length} títulos h1`);
   if (!$('meta[name="viewport"]').length) errors.push(`${rel}: sin meta viewport`);
   if (!$('title').text().trim() || !$('meta[name="description"]').attr('content')) errors.push(`${rel}: sin título o descripción`);
-  if ($('link[rel="alternate"][hreflang]').length !== LANGS.length + 1) errors.push(`${rel}: hreflang incompleto`);
+  if (!is404 && $('link[rel="alternate"][hreflang]').length !== LANGS.length + 1) errors.push(`${rel}: hreflang incompleto`);
   if (html.includes('wp-content')) errors.push(`${rel}: referencia a wp-content`);
   const text = $('body').text();
   for (const re of FORBIDDEN) { const m = text.match(re); if (m) errors.push(`${rel}: texto vetado "${m[0]}"`); }
+  // Aviso de cookies: está en la página, oculto hasta que el programa decide mostrarlo, con los dos botones, el enlace a la
+  // política de privacidad en el idioma de la página y el enlace del pie para cambiar la elección. Las herramientas de
+  // medición no vienen en la página: las carga consent.js y solo si el visitante acepta.
+  const pageLang = site.langs.find((l) => l.html === $('html').attr('lang')) || site.langs[0];
+  const consent = $('[data-consent]');
+  if (consent.length !== 1) errors.push(`${rel}: ${consent.length} avisos de cookies`);
+  else {
+    if (consent.attr('hidden') === undefined) errors.push(`${rel}: el aviso de cookies no empieza oculto`);
+    if (!site.gtm || consent.attr('data-gtm') !== site.gtm) errors.push(`${rel}: el aviso de cookies no lleva el código de Tag Manager de site.js`);
+    if (consent.attr('data-host') !== HOST) errors.push(`${rel}: el aviso de cookies no lleva el dominio real (${HOST})`);
+    if (!$('[data-consent-accept]').text().trim() || !$('[data-consent-reject]').text().trim()) errors.push(`${rel}: al aviso de cookies le falta un botón`);
+    const policy = `${BASE}${pageLang.prefix}/privacy-policy/`;
+    if (!consent.find(`a[href="${policy}"]`).length) errors.push(`${rel}: el aviso de cookies no enlaza a ${policy}`);
+    const said = consent.text().replace(/\s+/g, ' ').trim();
+    consentTexts.set(pageLang.code, (consentTexts.get(pageLang.code) || new Set()).add(said));
+  }
+  if (!$('.ftr [data-consent-open]').length) errors.push(`${rel}: falta en el pie el enlace para cambiar la elección de cookies`);
+  if (!$('script[src*="/assets/js/consent.js"]').length) errors.push(`${rel}: no carga consent.js`);
+  if (/googletagmanager|google-analytics|connect\.facebook/.test(html)) errors.push(`${rel}: carga herramientas de medición sin esperar el permiso`);
+  // Hojas de estilo y programas propios llevan su versión en la dirección (?v=…): así el servidor puede decirle al navegador
+  // que los guarde un año sin que nadie se quede con un archivo viejo.
+  $('link[rel="stylesheet"][href^="/"], script[src^="/"]').each((_, e) => {
+    const ref = $(e).attr('href') || $(e).attr('src');
+    if (!/\?v=[0-9a-f]{8}$/.test(ref)) errors.push(`${rel}: ${ref} va sin versión`);
+  });
   // Ficha con mapa de ruta: sus datos existen, hay un bloque de día por cada bloque del itinerario y, si la ficha tenía
   // imagen de ruta, sigue ahí como respaldo.
   const mapBox = $('[data-route-map]');
@@ -89,6 +117,49 @@ for (const file of files) {
   for (const ref of refs) {
     if (!linkCache.has(ref)) linkCache.set(ref, await resolves(ref));
     if (!linkCache.get(ref)) errors.push(`${rel}: enlace o archivo que no existe: ${ref}`);
+  }
+}
+
+// 3. El aviso de cookies dice lo mismo en todas las páginas de un idioma y está traducido (cinco textos distintos).
+for (const lang of LANGS) {
+  const texts = consentTexts.get(lang.code) || new Set();
+  if (texts.size !== 1) errors.push(`aviso de cookies en ${lang.code}: ${texts.size} textos distintos`);
+}
+if (new Set([...consentTexts.values()].flatMap((set) => [...set])).size !== LANGS.length) errors.push('aviso de cookies: hay idiomas con el mismo texto (falta traducir)');
+
+// 4. Lo que leen los buscadores y la página de "no encontrada".
+{
+  const robots = await readFile(join(DIST, 'robots.txt'), 'utf8').catch(() => null);
+  if (robots === null) errors.push('falta robots.txt');
+  else {
+    if (!/^User-agent: \*$/m.test(robots)) errors.push('robots.txt: falta "User-agent: *"');
+    if (/^Disallow: \/$/m.test(robots)) errors.push('robots.txt cierra todo el sitio a los buscadores');
+    if (!robots.includes(`Sitemap: ${site.origin}/sitemap.xml`)) errors.push('robots.txt no anuncia el mapa del sitio');
+  }
+  // El mapa del sitio nombra cada página que sale en listados, en sus cinco idiomas, con la dirección del dominio real.
+  const sitemap = await readFile(join(DIST, 'sitemap.xml'), 'utf8').catch(() => null);
+  if (sitemap === null) errors.push('falta sitemap.xml');
+  else {
+    const hidden = new Set([...PAGES, ...NEW_PAGES].filter((page) => page.unlisted).flatMap((page) => LANGS.map((lang) => lang.prefix + page.path)));
+    const want = new Set(files.filter((f) => f.endsWith('index.html')).map((f) => f.slice(DIST.length).replace(/index\.html$/, '')).filter((rel) => !hidden.has(rel)).map((rel) => site.origin + rel));
+    const got = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+    for (const url of want) if (!got.includes(url)) errors.push(`sitemap.xml: falta ${url}`);
+    for (const url of got) if (!want.has(url)) errors.push(`sitemap.xml: sobra ${url}`);
+    if (new Set(got).size !== got.length) errors.push('sitemap.xml: hay direcciones repetidas');
+    const urls = sitemap.split('<url>').slice(1);
+    if (urls.some((u) => (u.match(/<xhtml:link /g) || []).length !== LANGS.length + 1)) errors.push('sitemap.xml: a alguna página le faltan sus otros idiomas');
+  }
+  const lost = await readFile(join(DIST, '404.html'), 'utf8').catch(() => null);
+  if (lost === null) errors.push('falta 404.html');
+  else {
+    const $ = cheerio.load(lost);
+    if (!/noindex/.test($('meta[name="robots"]').attr('content') || '')) errors.push('404.html: debe pedir a los buscadores que no la muestren');
+    for (const lang of site.langs) {
+      const box = $(`[data-lost="${lang.code}"]`);
+      if (box.length !== 1 || !box.text().trim()) errors.push(`404.html: falta el mensaje en ${lang.code}`);
+      else if (!box.find(`a[href="${BASE}${lang.prefix}/"]`).length) errors.push(`404.html: el mensaje en ${lang.code} no enlaza a su página de inicio`);
+    }
+    if (new Set(site.langs.map((lang) => $(`[data-lost="${lang.code}"]`).text().replace(/\s+/g, ' ').trim())).size !== site.langs.length) errors.push('404.html: hay mensajes sin traducir');
   }
 }
 

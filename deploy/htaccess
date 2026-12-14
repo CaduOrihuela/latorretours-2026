@@ -1,0 +1,72 @@
+# Torre Tours — configuración del servidor para el sitio publicado (TurboCloud: cPanel con LiteSpeed, que lee estas reglas de Apache).
+# Este archivo viaja como ".htaccess" en la raíz del sitio: lo copia "npm run package". Se prueba con scripts/tests/htaccess.test.mjs.
+
+# Páginas: sin extensión PHP ni listados de carpetas; la de "no encontrada" es una sola para todo el sitio.
+DirectoryIndex index.html
+Options -Indexes
+ErrorDocument 404 /404.html
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # La validación del certificado que hace el hosting (AutoSSL) pasa tal cual, sin redirecciones.
+  RewriteRule ^\.well-known/ - [L]
+  RewriteRule \.cpaneldcv$ - [L]
+
+  # Nada que empiece con punto se entrega (configuración, restos de programas).
+  RewriteRule (^|/)\. - [F]
+
+  # En el dominio real, siempre con https y sin www (como la web anterior). En otra dirección (pruebas) no se toca.
+  RewriteCond %{HTTP_HOST} ^(www\.)?latorretours-tupiza\.com$ [NC]
+  RewriteCond %{HTTPS} !=on
+  RewriteRule ^ https://latorretours-tupiza.com%{REQUEST_URI} [R=301,L]
+  RewriteCond %{HTTP_HOST} ^www\.latorretours-tupiza\.com$ [NC]
+  RewriteRule ^ https://latorretours-tupiza.com%{REQUEST_URI} [R=301,L]
+
+  # Única dirección de la web anterior (WordPress) que no existe en el sitio nuevo: la página de autor.
+  RewriteRule ^author/ / [R=301,L]
+</IfModule>
+
+# Tipos de archivo que algunos servidores no traen de fábrica.
+<IfModule mod_mime.c>
+  AddType image/avif .avif
+  AddType image/webp .webp
+  AddType font/woff2 .woff2
+  AddType image/svg+xml .svg
+  AddType application/json .json
+  AddDefaultCharset utf-8
+</IfModule>
+
+# Cuánto guarda el navegador cada cosa.
+<IfModule mod_headers.c>
+  # Páginas (y la de "no encontrada"): siempre pregunta si hay una versión nueva.
+  <FilesMatch "\.html$">
+    Header always set Cache-Control "no-cache"
+  </FilesMatch>
+  # Hojas de estilo y programas: un año. Su dirección lleva la versión (?v=…), así que al cambiar se piden de nuevo.
+  <FilesMatch "\.(css|js|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  # Fotos e íconos: un mes.
+  <FilesMatch "\.(avif|webp|jpe?g|png|gif|svg|ico)$">
+    Header set Cache-Control "public, max-age=2592000"
+  </FilesMatch>
+  # Datos de los mapas de ruta, mapa del sitio y robots: una hora.
+  <FilesMatch "\.(json|xml|txt)$">
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
+
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+
+# Texto comprimido al viajar (LiteSpeed además lo hace por su cuenta).
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript text/javascript application/json application/xml text/xml image/svg+xml
+</IfModule>
+
+# LiteSpeed guardaba copias de las páginas del WordPress anterior: que no las busque para este sitio.
+<IfModule LiteSpeed>
+  CacheLookup off
+</IfModule>

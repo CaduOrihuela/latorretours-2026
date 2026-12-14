@@ -27,6 +27,9 @@ export default {
   mapTiles: { url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png', credit: '© OpenStreetMap', creditUrl: 'https://www.openstreetmap.org/copyright' },
   // Mapa de la página de contacto: el mismo que incrusta la web actual (ficha de La Torre Tours). {l} es el idioma de la página.
   mapEmbed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3713.5822672322124!2d-65.72143698837662!3d-21.44565838022794!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x940729ab1628d88f%3A0x7770396a725b68bf!2sLa%20Torre%20Tours!5e0!3m2!1s{l}!2sbo!4v1683378250840!5m2!1s{l}!2sbo',
+  // Medición: el mismo contenedor de Google Tag Manager de la web anterior (trae Google Analytics, el píxel de Meta y Google Ads).
+  // No va escrito en las páginas: lo carga assets/js/consent.js, solo en el dominio real y solo si el visitante acepta las cookies.
+  gtm: 'GTM-W4ZVQLQ',
   logo: '/assets/img/wp/Logo_LaTorre_transparente.svg',
   // Webs de los dos hoteles de la familia (página "Our hotels"). La clave es la de cada hotel en ui.js (hubs.hotels.list).
   hotels: { boutique: 'https://hotelboutiquelatorre.com/', hostal: 'https://latorrehostal.com/' },

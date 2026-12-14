@@ -1,0 +1,42 @@
+---
+// Página de "no encontrada". El servidor la entrega para cualquier dirección que no existe (deploy/htaccess: ErrorDocument 404),
+// así que hay una sola para todo el sitio: trae el mensaje en los cinco idiomas y muestra el que corresponde a la dirección
+// pedida ("/es/…", "/fr/…"); sin eso, el inglés. El menú y el pie van en inglés.
+import site from '../_data/site.js';
+import ui from '../_data/ui.js';
+import Base from '../layouts/Base.astro';
+import { loc } from '../lib/helpers.js';
+
+const p = {
+  kind: 'lost', lang: 'en', htmlLang: 'en', path: '/404.html', url: '/404.html',
+  alt: Object.fromEntries(site.langs.map((l) => [l.code, l.prefix + '/'])),
+  title: ui.en.lost.title, desc: ui.en.lost.text, banner: null,
+};
+const base = (import.meta.env.BASE_URL || '/').replace(/\/$/, '');
+---
+<Base p={p}>
+  <section class="wrap lost" data-lost-base={base}>
+    <h1>{ui.en.lost.title}</h1>
+    {site.langs.map((l) => (
+      <div data-lost={l.code} data-title={ui[l.code].lost.title} lang={l.html} hidden={l.code !== 'en'}>
+        <p>{ui[l.code].lost.text}</p>
+        <div class="lost-links">
+          <a class="btn" href={loc('/', l.code)}>{ui[l.code].c.home}</a>
+          <a href={loc('/salar-de-uyuni/', l.code)}>{ui[l.code].nav.allSalar}</a>
+        </div>
+      </div>
+    ))}
+  </section>
+  <script is:inline>
+    (() => {
+      const box = document.querySelector('[data-lost-base]');
+      const lang = (location.pathname.slice(box.dataset.lostBase.length).match(/^\/(es|pt|fr|it)(\/|$)/) || [])[1];
+      const mine = lang && box.querySelector('[data-lost="' + lang + '"]');
+      if (!mine) return;
+      box.querySelectorAll('[data-lost]').forEach((el) => { el.hidden = el !== mine; });
+      box.querySelector('h1').textContent = mine.dataset.title;
+      box.querySelector('h1').lang = mine.lang;
+      document.title = document.title.replace(/^[^|]+/, mine.dataset.title + ' ');
+    })();
+  </script>
+</Base>

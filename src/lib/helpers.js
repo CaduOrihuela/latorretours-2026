@@ -2,6 +2,9 @@
 import site from '../_data/site.js';
 import bannerSizes from '../_data/bannerSizes.json';
 import { num as formatNum, yearsRunning as countYears } from '../../scripts/format.mjs';
+import { readFileSync } from 'node:fs';
+import { createHash } from 'node:crypto';
+import { join } from 'node:path';
 
 const PREFIX = Object.fromEntries(site.langs.map((l) => [l.code, l.prefix]));
 
@@ -48,5 +51,9 @@ export function bannerSet(src, home = false) {
 export const year = Math.max(2027, new Date().getFullYear());
 // Años completos que lleva operando la empresa (desde mayo de 2004), al momento de generar el sitio.
 export const yearsRunning = countYears(site);
+// Dirección de una hoja de estilo o un programa propio con su versión: asset('/assets/css/site.css') -> '/assets/css/site.css?v=1a2b3c4d'.
+// La versión sale del contenido del archivo: si cambia, cambia la dirección, y el servidor puede pedirle al navegador que lo guarde
+// un año (deploy/htaccess) sin que nadie se quede con una copia vieja.
+export const asset = (path) => `${path}?v=${createHash('sha1').update(readFileSync(join(process.cwd(), 'public', path))).digest('hex').slice(0, 8)}`;
 // Vista de pruebas: NOINDEX=1 pide a los buscadores que no la muestren.
 export const noindex = !!process.env.NOINDEX;

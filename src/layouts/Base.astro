@@ -2,7 +2,7 @@
 // Armazón común. Toda página recibe "p" (idioma, url, título, descripción, alternativas).
 import site from '../_data/site.js';
 import ui from '../_data/ui.js';
-import { loc, wa, year, noindex, bannerSet } from '../lib/helpers.js';
+import { loc, wa, year, noindex, bannerSet, asset } from '../lib/helpers.js';
 import { iconSprite, socialIcons } from '../lib/icons.js';
 
 const { p } = Astro.props;
@@ -13,6 +13,8 @@ const current = site.langs.find((l) => l.code === p.lang);
 // La foto del banner es lo más grande que se ve al abrir la página: se pide por adelantado, en la versión que toca.
 const banner = p.banner ? bannerSet(p.banner, p.kind === 'home') : null;
 const ogImage = site.origin + (p.tour && p.tour.image ? p.tour.image : '/assets/img/hero-salar.jpg');
+// La página de "no encontrada" (404) no es una página del sitio para los buscadores: sin dirección propia ni versiones por idioma.
+const lost = p.kind === 'lost';
 // Contacto y redes del pie: solo íconos. Una red sin enlace en site.js no se muestra.
 // Íconos: Font Awesome Free (fontawesome.com), CC BY 4.0.
 const social = [
@@ -32,15 +34,15 @@ const social = [
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{p.title}{p.kind !== 'home' ? ' | Torre Tours' : ''}</title>
 <meta name="description" content={p.desc}>
-{noindex ? <meta name="robots" content="noindex, nofollow"> : null}
-<link rel="canonical" href={site.origin + p.url}>
-{site.langs.map((l) => <link rel="alternate" hreflang={l.html} href={site.origin + p.alt[l.code]}>)}
-<link rel="alternate" hreflang="x-default" href={site.origin + p.alt.en}>
+{noindex || lost ? <meta name="robots" content="noindex, nofollow"> : null}
+{lost ? null : <link rel="canonical" href={site.origin + p.url}>}
+{lost ? null : site.langs.map((l) => <link rel="alternate" hreflang={l.html} href={site.origin + p.alt[l.code]}>)}
+{lost ? null : <link rel="alternate" hreflang="x-default" href={site.origin + p.alt.en}>}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Torre Tours">
 <meta property="og:title" content={p.title}>
 <meta property="og:description" content={p.desc}>
-<meta property="og:url" content={site.origin + p.url}>
+{lost ? null : <meta property="og:url" content={site.origin + p.url}>}
 <meta property="og:image" content={ogImage}>
 <meta name="theme-color" content="#264653">
 <link rel="icon" href={site.logo} type="image/svg+xml">
@@ -48,7 +50,7 @@ const social = [
 {banner ? <link rel="preload" as="image" type="image/avif" imagesrcset={banner.wide} imagesizes={banner.sizes} media={banner.wideMedia} fetchpriority="high"> : null}
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/montserrat-latin.woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/site.css">
+<link rel="stylesheet" href={asset('/assets/css/site.css')}>
 <script is:inline>document.documentElement.classList.add('js')</script>
 </head>
 <body class={`k-${p.kind}${p.banner ? ' has-hero' : ''}`} data-close={t.tour.close} data-prev={t.tour.prev} data-next={t.tour.next}>
@@ -102,6 +104,8 @@ const social = [
       <a href={loc('/faqs/', p.lang)}>{t.nav.plan}</a>
       <a href={loc('/terms-and-conditions/', p.lang)}>{t.nav.terms}</a>
       <a href={loc('/privacy-policy/', p.lang)}>{t.nav.privacy}</a>
+      {/* Vuelve a mostrar el aviso de cookies, para cambiar la elección cuando se quiera. */}
+      <a href="#cookies" data-consent-open>{t.cookies.settings}</a>
     </nav>
     <div class="ftr-social">
       {social.map((s) => <a class="ftr-ico" href={s[2]} aria-label={s[1]} title={s[1]} target={s[0] !== 'email' ? '_blank' : undefined} rel={s[0] !== 'email' ? 'noopener' : undefined} set:html={socialIcons[s[0]]} />)}
@@ -115,6 +119,17 @@ const social = [
   <span>{t.wa.label}</span>
 </a>
 
-<script is:inline src="/assets/js/site.js" defer></script>
+{/* Aviso de cookies. Empieza oculto: consent.js lo muestra en la primera visita y carga la medición (Tag Manager, data-gtm)
+    solo si el visitante acepta y solo en el dominio real (data-host). Los dos botones pesan lo mismo, como piden las normas europeas. */}
+<div class="consent" id="cookies" data-consent data-gtm={site.gtm} data-host={new URL(site.origin).hostname} role="region" aria-label={t.cookies.title} tabindex="-1" hidden>
+  <p>{t.cookies.text} <a href={loc('/privacy-policy/', p.lang)}>{t.nav.privacy}</a></p>
+  <div class="consent-btns">
+    <button type="button" class="btn btn-sm consent-no" data-consent-reject>{t.cookies.reject}</button>
+    <button type="button" class="btn btn-sm consent-yes" data-consent-accept>{t.cookies.accept}</button>
+  </div>
+</div>
+
+<script is:inline src={asset('/assets/js/site.js')} defer></script>
+<script is:inline src={asset('/assets/js/consent.js')} defer></script>
 </body>
 </html>
