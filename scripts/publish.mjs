@@ -1,5 +1,5 @@
 // Publica el sitio en el dominio real.   Uso: node scripts/publish.mjs          (publica lo que está guardado y subido en sitio-2027)
-//                                             node scripts/publish.mjs --check  (solo compara el dominio con lo que se publicaría)
+//                                             node scripts/publish.mjs --check  (solo compara el dominio con la última versión subida)
 // Cómo llega al hosting: este programa genera el sitio (npm run package) y lo sube a GitHub, a la rama "produccion" (carpeta
 // sitio/ más .cpanel.yml). En el hosting, una tarea programada revisa esa rama cada 10 minutos y copia lo nuevo a la carpeta
 // pública (~/actualizar-sitio.sh). Aquí se espera a que el dominio muestre la versión nueva y se compara archivo por archivo.
@@ -14,11 +14,50 @@ import site from '../src/_data/site.js';
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const CHECK_ONLY = process.argv.includes('--check');
 const UA = 'Mozilla/5.0 (compatible; site-check)';
-const git = (args, opts = {}) => execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', ...opts }).trim();
+const git = (args, opts = {}) => (execFileSync('git', args, { cwd: ROOT, encoding: 'utf8', ...opts }) || '').trim();
 const step = (text) => console.log(`\n── ${text}`);
 const stop = (text) => { console.error('No se publica: ' + text); process.exit(1); };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const text = async (url) => { const res = await fetch(url, { headers: { 'User-Agent': UA }, redirect: 'manual' }); return res.ok ? res.text() : null; };
+
+// Compara el dominio con una carpeta del sitio generado: páginas y archivos de texto, byte a byte; fotos, una de cada seis por tamaño.
+async function compare(built) {
+  const files = [];
+  const walk = (dir) => { for (const e of readdirSync(dir, { withFileTypes: true })) (e.isDirectory() ? walk(join(dir, e.name)) : files.push(join(dir, e.name))); };
+  walk(built);
+  const url = (file) => site.origin + '/' + relative(built, file).replace(/(^|\/)index\.html$/, '$1');
+  const problems = [];
+  const texts = files.filter((f) => /\.(html|css|js|json|xml|txt|svg|woff2)$/.test(f)).sort();
+  for (const file of texts) {
+    const res = await fetch(url(file), { headers: { 'User-Agent': UA } }).catch(() => null);
+    const same = res && Buffer.from(await res.arrayBuffer()).equals(readFileSync(file));
+    if (!same) problems.push('distinto: ' + url(file));
+  }
+  const photos = files.filter((f) => /\.(avif|jpg|webp|png)$/.test(f)).sort().filter((_, i) => i % 6 === 0);
+  for (const file of photos) {
+    const res = await fetch(url(file), { headers: { 'User-Agent': UA } }).catch(() => null);
+    const size = res && res.ok ? (await res.arrayBuffer()).byteLength : -1;
+    if (size !== statSync(file).size) problems.push('foto distinta: ' + url(file));
+  }
+  console.log(`páginas y archivos de texto: ${texts.length} · fotos revisadas: ${photos.length} · versión: ${readFileSync(join(built, 'version.txt'), 'utf8').trim()}`);
+  if (problems.length) { console.log(problems.slice(0, 30).join('\n')); throw new Error(`${problems.length} archivos del dominio no coinciden`); }
+  console.log('el dominio coincide');
+}
+
+// Solo comparar: el dominio contra la última versión subida a la rama "produccion" (lo que el hosting tiene que estar mostrando).
+if (CHECK_ONLY) {
+  step(`Comparando ${site.origin} con la última versión subida a "produccion"`);
+  git(['fetch', '-q', 'origin']);
+  console.log(git(['log', '--oneline', '-1', 'origin/produccion']));
+  const out = mkdtempSync(join(tmpdir(), 'tt-comparar-'));
+  let ok = true;
+  try {
+    execFileSync('sh', ['-c', `git archive origin/produccion sitio | tar -x -C "${out}"`], { cwd: ROOT });
+    await compare(join(out, 'sitio'));
+  } catch (e) { ok = false; console.error('\nFALLA: ' + e.message); }
+  rmSync(out, { recursive: true, force: true });
+  process.exit(ok ? 0 : 1);
+}
 
 // 1. Solo se publica lo que ya está guardado y subido en la rama del sitio.
 step('Revisando qué se va a publicar');
@@ -42,7 +81,7 @@ try {
   const built = join(src, 'dist-prod');
   const version = readFileSync(join(built, 'version.txt'), 'utf8').trim();
 
-  if (!CHECK_ONLY) {
+  {
     // 3. La rama "produccion": el sitio generado en sitio/ y las instrucciones para cPanel. El commit nuevo cuelga del anterior,
     //    así GitHub recibe solo lo que cambió.
     step('Subiendo a GitHub (rama produccion)');
@@ -70,28 +109,9 @@ try {
     console.log('el dominio ya muestra ' + version);
   }
 
-  // 5. Comparar el dominio con lo generado: páginas y archivos de texto, byte a byte; fotos, una de cada seis por tamaño.
+  // 5. Comparar el dominio con lo generado.
   step(`Comparando ${site.origin} con lo generado`);
-  const files = [];
-  const walk = (dir) => { for (const e of readdirSync(dir, { withFileTypes: true })) (e.isDirectory() ? walk(join(dir, e.name)) : files.push(join(dir, e.name))); };
-  walk(built);
-  const url = (file) => site.origin + '/' + relative(built, file).replace(/(^|\/)index\.html$/, '$1');
-  const problems = [];
-  const texts = files.filter((f) => /\.(html|css|js|json|xml|txt|svg|woff2)$/.test(f)).sort();
-  for (const file of texts) {
-    const res = await fetch(url(file), { headers: { 'User-Agent': UA } }).catch(() => null);
-    const same = res && Buffer.from(await res.arrayBuffer()).equals(readFileSync(file));
-    if (!same) problems.push('distinto: ' + url(file));
-  }
-  const photos = files.filter((f) => /\.(avif|jpg|webp|png)$/.test(f)).sort().filter((_, i) => i % 6 === 0);
-  for (const file of photos) {
-    const res = await fetch(url(file), { headers: { 'User-Agent': UA } }).catch(() => null);
-    const size = res && res.ok ? (await res.arrayBuffer()).byteLength : -1;
-    if (size !== statSync(file).size) problems.push('foto distinta: ' + url(file));
-  }
-  console.log(`páginas y archivos de texto: ${texts.length} · fotos revisadas: ${photos.length} · versión generada: ${version}`);
-  if (problems.length) { console.log(problems.slice(0, 30).join('\n')); throw new Error(`${problems.length} archivos no coinciden con lo generado`); }
-  console.log('el dominio coincide con lo generado');
+  await compare(built);
 } catch (e) {
   failed = true;
   console.error('\nFALLA: ' + e.message);
