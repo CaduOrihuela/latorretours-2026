@@ -45,7 +45,12 @@ const social = [
 {lost ? null : <meta property="og:url" content={site.origin + p.url}>}
 <meta property="og:image" content={ogImage}>
 <meta name="theme-color" content="#264653">
-<link rel="icon" href={site.logo} type="image/svg+xml">
+{/* Ícono del sitio: el flamenco de la marca sobre el azul oscuro (imagen del dueño, 2026-12-14). El .ico es para la pestaña,
+    el de 192 para Google y Android, y el de Apple para cuando alguien guarda la web en la pantalla de su teléfono.
+    Salen de assets/img/icons/icon-512.png. */}
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/img/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {banner ? <link rel="preload" as="image" type="image/avif" href={banner.phone} media={banner.phoneMedia} fetchpriority="high"> : null}
 {banner ? <link rel="preload" as="image" type="image/avif" imagesrcset={banner.wide} imagesizes={banner.sizes} media={banner.wideMedia} fetchpriority="high"> : null}
 <link rel="preload" as="font" type="font/woff2" href="/assets/fonts/inter-latin.woff2" crossorigin>

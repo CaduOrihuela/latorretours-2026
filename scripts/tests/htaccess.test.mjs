@@ -78,6 +78,12 @@ test('las fotos se guardan un mes y llegan con su tipo correcto', async () => {
     assert.equal(res.headers['content-type'], type, path);
     assert.equal(res.headers['cache-control'], 'public, max-age=2592000', path);
   }
+  // El ícono del sitio, donde lo piden los navegadores y los teléfonos aunque la página no lo diga.
+  for (const path of ['/favicon.ico', '/apple-touch-icon.png']) {
+    const res = await get(path);
+    assert.equal(res.status, 200, path);
+    assert.equal(res.headers['cache-control'], 'public, max-age=2592000', path);
+  }
 });
 
 test('los datos de los mapas, el mapa del sitio y robots se guardan solo una hora', async () => {

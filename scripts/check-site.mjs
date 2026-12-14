@@ -75,6 +75,12 @@ for (const file of files) {
   if (html.includes('wp-content')) errors.push(`${rel}: referencia a wp-content`);
   const text = $('body').text();
   for (const re of FORBIDDEN) { const m = text.match(re); if (m) errors.push(`${rel}: texto vetado "${m[0]}"`); }
+  // Ícono del sitio (el flamenco de la marca): el clásico favicon.ico para la pestaña, uno grande para Google y Android, y el
+  // de los teléfonos de Apple. El logo horizontal ya no se usa como ícono: en una pestaña no se distingue.
+  const icons = $('link[rel="icon"]').map((_, l) => $(l).attr('href')).get();
+  if (!icons.includes(`${BASE}/favicon.ico`) || !icons.includes(`${BASE}/assets/img/icons/icon-192.png`)) errors.push(`${rel}: faltan los íconos del sitio (favicon.ico e icon-192.png)`);
+  if ($('link[rel="apple-touch-icon"]').attr('href') !== `${BASE}/apple-touch-icon.png`) errors.push(`${rel}: falta el ícono para teléfonos de Apple`);
+  if ($('link[rel="icon"][type="image/svg+xml"]').length) errors.push(`${rel}: el logo horizontal sigue puesto como ícono`);
   // Los botones de reservar y los de WhatsApp abren en otra pestaña, para que el visitante no pierda la página del tour
   // (pedido del dueño, 2026-12-14). Vale para todo enlace a WhatsApp o al sistema de reservas, esté donde esté.
   $('a[href*="//wa.me/"], a[href*="//api.whatsapp.com/"], a[href*="//book."]').each((_, a) => {
@@ -118,7 +124,7 @@ for (const file of files) {
   }
   // Direcciones dentro de un srcset ("/a.avif 1400w, /b.avif 2048w"): las fotos en varios tamaños y sus precargas.
   const inSets = $('source[srcset], img[srcset], link[imagesrcset]').map((_, e) => ($(e).attr('srcset') || $(e).attr('imagesrcset')).split(',').map((part) => part.trim().split(/\s+/)[0])).get().filter((u) => u.startsWith('/'));
-  const refs = new Set([...$('a[href^="/"]').map((_, a) => $(a).attr('href')).get(), ...$('img[src^="/"], script[src^="/"], link[rel="stylesheet"][href^="/"], link[rel="preload"][href^="/"]').map((_, e) => $(e).attr('src') || $(e).attr('href')).get(), ...inSets]);
+  const refs = new Set([...$('a[href^="/"]').map((_, a) => $(a).attr('href')).get(), ...$('img[src^="/"], script[src^="/"], link[rel="stylesheet"][href^="/"], link[rel="preload"][href^="/"], link[rel="icon"][href^="/"], link[rel="apple-touch-icon"][href^="/"]').map((_, e) => $(e).attr('src') || $(e).attr('href')).get(), ...inSets]);
   for (const ref of refs) {
     if (!linkCache.has(ref)) linkCache.set(ref, await resolves(ref));
     if (!linkCache.get(ref)) errors.push(`${rel}: enlace o archivo que no existe: ${ref}`);
@@ -132,7 +138,19 @@ for (const lang of LANGS) {
 }
 if (new Set([...consentTexts.values()].flatMap((set) => [...set])).size !== LANGS.length) errors.push('aviso de cookies: hay idiomas con el mismo texto (falta traducir)');
 
-// 4. Lo que leen los buscadores y la página de "no encontrada".
+// 4. Los archivos de ícono son lo que dicen ser: un .ico con varios tamaños y dos PNG cuadrados del tamaño justo.
+{
+  const ico = await readFile(join(DIST, 'favicon.ico')).catch(() => null);
+  if (!ico) errors.push('falta favicon.ico');
+  else if (ico.readUInt16LE(0) !== 0 || ico.readUInt16LE(2) !== 1 || ico.readUInt16LE(4) < 3) errors.push('favicon.ico no es un ícono con al menos tres tamaños');
+  for (const [file, size] of [['apple-touch-icon.png', 180], ['assets/img/icons/icon-192.png', 192]]) {
+    const png = await readFile(join(DIST, file)).catch(() => null);
+    if (!png) errors.push(`falta ${file}`);
+    else if (png.toString('latin1', 1, 4) !== 'PNG' || png.readUInt32BE(16) !== size || png.readUInt32BE(20) !== size) errors.push(`${file} no es un PNG de ${size} × ${size}`);
+  }
+}
+
+// 5. Lo que leen los buscadores y la página de "no encontrada".
 {
   const robots = await readFile(join(DIST, 'robots.txt'), 'utf8').catch(() => null);
   if (robots === null) errors.push('falta robots.txt');
